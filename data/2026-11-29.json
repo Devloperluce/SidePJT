@@ -1,0 +1,148 @@
+{
+  "date": "2026-11-29",
+  "window": {
+    "from": "2026-11-28T07:00:00+09:00",
+    "to": "2026-11-29T01:52:42+09:00"
+  },
+  "generatedAt": "2026-11-29T07:38:30+09:00",
+  "overview": {
+    "headline": "스테이블코인 입법·국경결제 연결 속도 붙다",
+    "points": [
+      "원화 코인 발행 법안과 BC카드·우리은행 실증으로 해외결제 활용이 구체화된다.",
+      "아세안+3 실무그룹과 일본은행 발언 등 국경 간 결제 연결 규칙 논의가 커진다.",
+      "카드 수수료 재산정 압박과 에이전트 결제 오류로 비용·책임 문제가 부각된다."
+    ]
+  },
+  "top3": [
+    "a8d12b429564944c2bec451c8ed7903de5442e89",
+    "b1e0dd75222da10ef849ece5d8ed25f48d7d671a",
+    "41c8d228db7358a563322e1f29b9f180bae749d1"
+  ],
+  "items": [
+    {
+      "id": "1fdd71148962c53b945f2f87843087333f00ac0d",
+      "title": "BNB체인, 우리은행·BPN과 손잡고 스테이블코인 해외 결제 시범사업 추진",
+      "source": "블루밍비트",
+      "publishedAt": "2026-11-28T21:21:55+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1VQkVHT3RpcnJldGZqU2FXRHVBY3Zob2VLSHE2THVERzdsQ01FdXp0TmlnUURULU4wTVYzdjVGLXR6UDh5eHVGVmdCMmhCUUtP?oc=5",
+      "category": "settlement",
+      "summary": [
+        "BNB체인이 우리은행·BPN과 스테이블코인 해외 결제 시범사업을 추진한다."
+      ],
+      "insight": "은행이 낀 스테이블코인 해외결제 구조에서 환전·정산 주체가 누구인지 BC카드 모델과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "a8d12b429564944c2bec451c8ed7903de5442e89",
+      "title": "한·중·일·아세안, 국경 간 디지털결제 실무그룹 꾸린다(종합)",
+      "source": "블록미디어",
+      "publishedAt": "2026-11-28T13:03:30+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1171727?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "아세안+3가 국경 간 디지털 결제 협력 실무그룹을 꾸리기로 했다.",
+        "각국 국내용 결제수단을 역외에서도 쓰도록 잇는 공동 정책이 목표다.",
+        "재무차관·중앙은행 부총재들이 일본 교토 회의에서 상호운용성을 논의했다."
+      ],
+      "insight": "동남아 QR 연동 국가 목록과 자사 해외결제 지원국을 대조해 공백 국가를 표로 정리.",
+      "importance": 3,
+      "why": [
+        "각국이 QR·즉시결제망을 따로 키우며 역내 연결 수요가 커졌다.",
+        "한국 결제사의 동남아 QR 연동이 정부 간 틀 안에서 빨라질 수 있다."
+      ]
+    },
+    {
+      "id": "3812ea18244d46aa494a25b113117f6fd240cff0",
+      "title": "일본은행 \"스테이블코인·토큰화 예금 확산...시장 파편화 막을 안전장치 필요\"",
+      "source": "디지털투데이",
+      "publishedAt": "2026-11-28T10:54:08+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=718993",
+      "category": "regulation",
+      "summary": [
+        "일본은행 가미야마 이사가 스테이블코인 시장 파편화를 막을 안전장치를 주문했다.",
+        "준비자산·운영 구조 관리와 중앙은행 화폐와의 연결 설계를 강조했다.",
+        "스테이블코인과 토큰화 예금이 함께 쓰일 가능성이 크다고 봤다."
+      ],
+      "insight": "스테이블코인과 토큰화 예금을 모두 받을 때 가맹점 정산 흐름이 어떻게 갈리는지 그려보기.",
+      "importance": 1
+    },
+    {
+      "id": "d8d2b1a994d50f3dd5f043c7fbb7345706ee4543",
+      "title": "“스미마셍, 엔화가 없는데요”…일본 라멘집서 원화코인 쓸 날 올까",
+      "source": "매일경제",
+      "publishedAt": "2026-11-28T10:31:16+09:00",
+      "link": "https://www.mk.co.kr/news/economy/12220665",
+      "category": "payment",
+      "summary": [
+        "외국인은 달러 스테이블코인으로 내고 가맹점은 원화로 받는 결제가 검증됐다.",
+        "BC카드가 8월 코인베이스·웨이브릿지와 시험했고 QR 결제망에서도 검증했다.",
+        "원화 코인을 해외에서 쓰는 역방향 결제 가능성도 거론된다."
+      ],
+      "insight": "가맹점이 원화로 받는 구조에서 환전 시점·환차손 부담 주체를 기존 카드 해외결제와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "5e7d1dc528b1371c5475f7ade36d3ef52aa16dea",
+      "title": "[르포] “샴푸 주문해줘”…AI 에이전트 '피클', 카드결제 성공 뒤 주문번호 오류",
+      "source": "전자신문",
+      "publishedAt": "2026-11-28T09:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Zb29rbkhVU2xFbWFxM3A3VU5Tdm5MVGg0dTJ4QVc0djg3V3BtNGFzRjkwMk10ZllVbmhnR3RCVE85TmY2aTN4U3psSk44UQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트 '피클'로 샴푸를 주문하자 카드결제는 됐지만 주문번호 오류가 났다."
+      ],
+      "insight": "에이전트 결제 성공 후 주문 생성 실패 시 취소·환불을 누가 처리할지 예외 흐름을 점검.",
+      "importance": 2
+    },
+    {
+      "id": "acb36f6f7775e7c7f8cf3e79d1aeb77cef136692",
+      "title": "[청년발언대] AI가 대신 결제하는 시대…책임과 권한 설계가 먼저다",
+      "source": "청년일보",
+      "publishedAt": "2026-11-28T09:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rdmROZVVaNWhoZW82VzMxOGlyNWs1OGNXN2N2TkVyWkZ0TVhTVVJORVhGdmJhQWRoazJIOG5xOUdtMzdLcWpXOTJIblZXSVZUbldJWEQwbHdKLWdpMk1iUnJoZ0RfRWM?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 대리 결제에 앞서 책임과 권한 설계가 먼저라는 기고다."
+      ],
+      "insight": "에이전트에 위임할 결제 한도·승인 단계 항목을 정리해 약관 초안 논의에 올리기.",
+      "importance": 1
+    },
+    {
+      "id": "b1e0dd75222da10ef849ece5d8ed25f48d7d671a",
+      "title": "[의정브리프] 원화 스테이블코인 발행 허용 추진…수능장 전파차단도 검토",
+      "source": "전자신문",
+      "publishedAt": "2026-11-28T09:00:00+09:00",
+      "link": "https://www.etnews.com/20261127000140",
+      "category": "regulation",
+      "summary": [
+        "국회에서 원화 스테이블코인 발행과 ICO를 허용하는 입법이 추진된다.",
+        "해킹·전산장애로 이용자가 본 손해는 사업자가 과실과 관계없이 배상하도록 했다."
+      ],
+      "insight": "무과실 배상이 PG·결제대행에도 적용될지 조문을 확인하고 보험·충당금 비용을 추산.",
+      "importance": 3,
+      "why": [
+        "원화 스테이블코인 제도화 논의가 법안 단계로 들어섰다.",
+        "무과실 배상 원칙은 결제사업자의 사고 비용 구조를 바꿀 수 있다."
+      ]
+    },
+    {
+      "id": "41c8d228db7358a563322e1f29b9f180bae749d1",
+      "title": "적격비용 재산정 주기 6년됐지만… 카드사, 내년 안심 못한다",
+      "source": "머니투데이",
+      "publishedAt": "2026-11-28T08:00:00+09:00",
+      "link": "https://www.mt.co.kr/finance/2026/11/28/2026111914161448100",
+      "category": "regulation",
+      "summary": [
+        "카드 수수료 적격비용 재산정 주기는 6년이 됐지만 3년마다 재검토 단서가 있다.",
+        "내년 상반기 별도 위원회가 필요성을 점검해 하반기 재산정 가능성이 있다.",
+        "대형마트·소상공인 단체는 벌써 수수료 추가 인하를 요구하고 있다."
+      ],
+      "insight": "카드 수수료가 더 내려가면 자사 PG 수수료와 간편결제 수수료 격차가 어떻게 될지 시뮬레이션.",
+      "importance": 3,
+      "why": [
+        "카드 수수료는 적격비용 재산정 때마다 정책적으로 인하돼 왔다.",
+        "추가 인하 시 간편결제·PG 수수료에도 인하 압박이 번질 수 있다."
+      ]
+    }
+  ]
+}
