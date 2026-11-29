@@ -2,11 +2,110 @@
   "date": "2026-11-30",
   "window": {
     "from": "2026-11-29T07:00:00+09:00",
-    "to": "2026-11-29T08:39:34+09:00"
+    "to": "2026-11-29T16:23:12+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "4005718e796838d014028d7a90c0e1f6e1c5dc2c",
+      "title": "카카오페이, 526억 걸음에 담은 상생···소상공인에 20억 기부",
+      "source": "파이낸셜뉴스",
+      "description": "카카오페이가 한달 간 진행한 온라인 마라톤 캠페인과 마지막 오프라인 대회를 통해 기부금 20억원을 마련해 소상공인들에게 전달했다. 29일 카카오페이에 따르면 지난 28일 오프라인 마라톤 대회를 끝으로 앞서 한달 동안 가수 션의 유튜브 채널 '션과 함께'와 추진했던 '2026 LONG RUN'이 마무리 됐다. 해당 캠페인은 소상공인과의 상생 관계가 장기간 지속되기를 바란다는 의미를 담았다. 지난 10월 20일부터 11월 22일까지 한달여간 진행된 온라인 대회에는 총 35만249명이 참여했다. 카카오페이 만보기 서비스를 통해 이뤄졌다. 신규 도입된 친구 초대 이벤트와 최대 30명이 함께하는 크루전 기능 등을 바탕으로 최종 누적 526억 걸음을 달성했다. 목표치였던 500억 걸음을 넘어섰다. 이후 지난 28일…",
+      "link": "https://www.fnnews.com/news/202611291013368656",
+      "publishedAt": "2026-11-29T13:35:24+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "501d6934164eb7056f2f470df68082bfff056643",
+      "title": "카카오페이 신사업 속도 늦춰지자 다날·헥토파이낸셜 결제 인프라 주목",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xcHpfX0F6VWVSNUl4SXYzU2I3VjdDN09FX1d0U3htOWxOc3JBdFJiWjFrcVV5bzBodzlnejBxMkhhR2FzajBjdHJKZTF1azN5UlNPeG8xZXY1LUlCVm5XS3MwbVBwYUVfV0NkZGFLb19FM2vSAXdBVV95cUxPdF90NjAtcVZxV3FqQXpsM0xpYUhWSTFyMEZFelRFVlBsLXJLdFEtOUQ5bngyeDhIWlNiQlZ2WlJoZlk1RDUwVU5aSUFueUsxa2MyZlVNbWpveC1KU2V1ODl1RVdKR2pZU0JpTjFVWjl1LTRzT21wNA?oc=5",
+      "publishedAt": "2026-11-29T12:54:32+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f2ab7c954021f3fc1b8225f342d4173fca4bee55",
+      "title": "\"한일 입국심사 줄이고 간편결제 장벽 낮추자\" 경제계, 양국 국회에 첫 공동건의",
+      "source": "파이낸셜뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNZWRkbEdNWDJsa0pJNzNJTngycGIxZDFMeEFJLXVDb0QyREw0WXF0WUFMZXJ2cWI1VXZxdXV1N0RKcVdwVUpIWTR2SUdHRDZuVW95b1daYktndw?oc=5",
+      "publishedAt": "2026-11-29T12:34:14+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "bf72e864514d22a318d0ae16ca95a840bb4cc13f",
+      "title": "\"스테이블코인 실제 돈이 되고 있다\"…전미경제硏이 밝힌 5가지 팩트",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1VDbjZob01TOUdYMDhWXzh4am02dDU4T0IwWm9BNGM5YmI3V0M2eWp4Q0M1TUhMUlFaaHBQVnRpaVhXVlZzWHNvbWZxM0FXN2k2aFRiVkdPeVdvcXZWaWpIVVZjVUhNQUNtSUJxODJmMGRtQWxpOExYcUtTV2cxTQ?oc=5",
+      "publishedAt": "2026-11-29T11:59:08+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "8b4554bccbc711f24fb44a8c3c1e5d1f8116a642",
+      "title": "Midnight (NIGHT), 일본 결제 MOU에 4.7% 급등 | 주요 뉴스 | 코인마켓캡",
+      "source": "CoinMarketCap",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ENGRWM3lad1Q1SXBtMU1PVWR4NzhybGFGZHJpRldObF9YcElwUXZNWW53UlBmd0xzNkpfYVZaa3l3UjdrbEdVNk9XU29XQTVhMDNTcHA1VmhkX2Q0VnVPdkZIX00wUFZ3YXRhbXFTcHBaVUtp?oc=5",
+      "publishedAt": "2026-11-29T11:04:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "28608402e4e87a7a559f558cde10cf02c78ab267",
+      "title": "스테이블코인發 합종연횡 급물살 타나…네이버페이·카카오페이는 ‘물밑 작업’",
+      "source": "이코노미톡뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5fVW4ybGdBYV90cGp0WWlTWFFIQ2tmX0tSSDMwLWRXUkN5UndsX25jZG5SZERNMl9wMWtPd0R2ZjNSdnM5cDYwaWJnTW8tRS1EeS1iYTRyaGgyU2JTTTRlRXdwSlBVN0ZFQkpHSnBB?oc=5",
+      "publishedAt": "2026-11-29T10:33:51+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "1f9e494e95162df5ccf604d9d6f551da87dc2e13",
+      "title": "GLN, 중국 이페이와 맞손…한중 여행 결제·무역대금 정산 추진",
+      "source": "전자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vRWNscTI0V3hHMm5YVVdNSy0yM3B1NkFSTDdNUWYyRjNKWUJuYkxBakIzT2V0VFFsd0dJX3NCclc5YUxhZVNhZlB5cGRuYXNZbUVZ?oc=5",
+      "publishedAt": "2026-11-29T10:00:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "1761ea15fb1efcf703c084f7da0ecee8a7116195",
+      "title": "[르포]35만명이 527억 걸음…카카오페이 '롱런' 세계 신기록",
+      "source": "전자신문",
+      "description": "“작년에 이 자리에서 '올해 한국 기록을 세웠으니까 내년에는 세계 신기록에 도전해 보죠'라고 했는데 그 말이 정말 현실이 됐습니다. 여러분 모두가 세계 기록 보유자입니다.” 가수 션은 28일 경기 하남시 미사경정공원에서 열린 '카카오페이 롱런 2026' 마라톤에서 세계 최다 참가 기록을 함께 세운 러너들에게 감사 인사를 전했다. 각자의 출퇴근길과 산책길에서 걸음을 보탠 참가자들이 노란 바람막이를 입고 10㎞ 코스 출발선에 모이자 노란 물결이 일",
+      "link": "https://www.etnews.com/20261129000033",
+      "publishedAt": "2026-11-29T09:52:56+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "0b9dd5451d0dd486fb2ad85425e122d7ece427e6",
+      "title": "\"日 법 시행 3년만에 스테이블코인 발행…韓, 입법 직후 회계·세제 정비해야\"[인터뷰]",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXRVYzl3M1lJU0VQaHFsd3c1NVNGNVQ3NmU0WXFlV0RTVFdvYUVBU1VILXBXYU1sb2VYSEpOT29qMjMtMEhtOGh5MEQ5aGxKaEZ5WGdXZFpZRFBpVlphb2VMbHk5UzZzNEYtVzdqX0tERjZtb0laVVFwV1I5am9nVA?oc=5",
+      "publishedAt": "2026-11-29T09:34:42+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "5cd9433d67de06673310e01ae247c47f6382dc0c",
+      "title": "\"지원금 1만엔 지급에 사무비 1000엔\"…日지자체가 코인지갑 꺼낸 까닭",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlFRQjY4aXY5RVU2dWVNNW5Hc0JiT3g0T2xjX3dPaGhEZnRlWnZzZUdwNFZIV2pFdmlWUTRNTWlkbHZLaVFLR3NWU3hrLVg4U19KNV9TRTdqR2Yxd2E3UmN3d0NsRFlrdC1ZUjNUdm4tX0xnRFVUbmoxNFNINkRXVg?oc=5",
+      "publishedAt": "2026-11-29T09:32:20+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ec967a830dd5ef1d56fa1a8915ef0eec999e716a",
+      "title": "[현장기획] AI가 대출 심사 돕고 손바닥으로 결제…'핀테크 위크'서 만난 미래 금융",
+      "source": "더퍼블릭",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Dbko4UDNldTJvVmsyYzdPcGc1RjFRZGFkZ0tHX1FwQTR5TFptd3FGWHlZRF90N2hZVW54RC1BYUpuTk9CUXNWTmliTkplVGw2cnRMX0FvSVY2c0pZeGdwcGpuNmRlUHh6RzF30gFvQVVfeXFMTW1EYzJicnA4bW5ldGFGYTJnVUVxeGIxTk1sbUVKOTV2SFA2SGkxTnkwTVQxU05FbjIweU5nYXBHNThfTzJ6c01EZkVKUzBmWjZVdHVfbDdRZG9nN0k1cWtOaVJuZ3hrUzctY1BjZWI0?oc=5",
+      "publishedAt": "2026-11-29T09:02:28+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
     {
       "id": "e7c2c46632a53ffa2654b52b523d0c0cb7bae26c",
       "title": "GLN, 말레이시아 QR결제 서비스 개시…글로벌 결제 네트워크 17개국 확대",
