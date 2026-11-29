@@ -2,11 +2,83 @@
   "date": "2026-11-30",
   "window": {
     "from": "2026-11-29T07:00:00+09:00",
-    "to": "2026-11-29T16:23:12+09:00"
+    "to": "2026-11-30T01:55:45+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "701fce88d78a2de9717172876983b6e9c0b1ddde",
+      "title": "김종현 쿠콘 대표, 데이터 연결로 외국인 결제 확대…아세안 정산 공략 [핀테크 해외 전략 ②]",
+      "source": "한국금융신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14VlpYQWJZclZIbU5sZnkwQ1FVOENKQ0dwUm4tbHh3RF9hWUlsSVltbnBOMlVpTWxQRTQ1cy1VcGtwcFNCUGY0THFJdlRfT2ZwYlBGV2VmcXlRbVdnVmJEZlhtazBsYURSNFpxTzktUkY4UnljSkNneVBvelc?oc=5",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "996936ea9fdaa3660da5bf0948dd075ca2f2b0bf",
+      "title": "[KOREA FINTECH WEEK 2026] 역대 최대 핀테크 축제… 금융 AX·신뢰체계 화두",
+      "source": "한국보험신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xdGNMa3BOY3BXWHF0dkxoYXlDT1M4djhVYmtDdGtTVjVnVkx6YmFod1NwMWM0Vmc5Y0lQZFdBV0xJempwZ0dOZkkzOWRJaFphZk1lLWcxem8ybll4WGl1S2FzMHdpR1F3RVlJ0gFvQVVfeXFMUGRQdG03LWd3dXBNYVZqRTZrR3NlU2NvQTlrUFRsNy1Na1hXclNyTmxJanR0QndHVVZHdzBma25mWWYtWXFmWVdud00ySW1YdGRSR3V1OGNQX2hxMng4cXNfb2VnMGdla3hSb2lTMFRn?oc=5",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "0b5f6df149e7a8bbe66b70586d4667ae0c201142",
+      "title": "까르띠에, 산토스·팬더 재해석한 새 아이웨어 선봬",
+      "source": "머니투데이",
+      "description": "2026 가을·겨울 캠페인 공개, 티타늄 신규 디자인과 첫 풀 렌즈 마스크 제시 까르띠에가 2026 가을·겨울 시즌을 맞아 고유의 디자인 요소에 현대적 감각을 더한 새 아이웨어 캠페인을 공개한다. 이번 컬렉션은 선글라스와 안경테 전반으로 구성됐다. 주얼리와 시계, 가죽 제품에서 쌓아 온 까르띠에의 장인정신을 아이웨어로 넓힌 것이 특징이다. 산토스 드 까르띠에 아이웨어는 산토스 시계의 선구적인 정신을 담아 새로운 티타늄 소재 디자인을 내놓고 기능성과 가벼움을 강조했다. 더블 브릿지와 입체적인 힌지 블록에는 최신 티타늄 산토스 시계의 건축적인 정밀함을 반영했다....",
+      "link": "https://www.mt.co.kr/living/2026/11/29/2026112923145932998",
+      "publishedAt": "2026-11-29T23:15:42+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "545198ace6209387c0740a6c593ffc461f5c3e15",
+      "title": "테더, 아르헨티나 핀테크 레몬에 투자...중남미서 디지털 달러·금 토큰 확대",
+      "source": "디지털투데이",
+      "description": "테더가 아르헨티나 디지털자산 핀테크 기업 레몬에 투자했다고 밝혔다.테더는 이번 투자로 중남미 지역에서 자사 달러 스테이블코인 USDT와 금 토큰 XAUT 활용 사례를 확대한다는 계획이다. 테더는 레몬이 비용을 낮추고 사용자 경험을 개선한 디지털자산 금융상품을 개발하도록 지원한다.레몬은 디지털자산과 일상 자금 관리를 단일 앱에서 제공하는 핀테크 플랫폼이다. 사용자들은 앱에서 저축하고 이자를 받거나 주식에 투자할 수 있다. 해외 송금과 수신도 가능하다. 서비스 지역에서는 비자 선불 가상카드로 결제도 할 수 있",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719034",
+      "publishedAt": "2026-11-29T21:21:59+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "71f91b8715ec751a6a0be52c98f0563cbb284f9c",
+      "title": "XRP레저 활동 급랭⋯ 일일 결제 68% 급감",
+      "source": "블록미디어",
+      "description": "엑스알피(XRP)의 기반 블록체인인 XRP레저(XRPL)의 온체인 활동이 11월 들어 급증했다가 월말로 갈수록 둔화하고 있다. 일일 결제 건수가 월초 고점 대비 68% 가까이 감소했다. 신규 계정 생성 건수도 절반 이상 줄었다. 29일 블록체인 데이터 플랫폼 엑스알피스캔(XRPSCAN)과 관련 외신에 따르면 지난 27일 XRP레저의 일일 결제 건수는 52만1986건으로 집계됐다. 지난 3일 기록한 161만9415건 대비 67.8% 감소한 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1171904?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-11-29T20:45:52+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "bf39c4c3d475162bb8f4603f57bdf2dcc8f4cde5",
+      "title": "코인 거래계정 1163만 시대…편의점에서 코인으로 결제하는 날 올까",
+      "source": "용인신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBydmVlcGVOMkVmdEFKMlJxTWpYdzU2S3psNkFhNUM1ZWNKcW5ienA0S1U0bmVQMlZMbjZaNzdrWDJoZEgyRHZ1eV83aGJRVldXaHNtMmtzeElVaGxNdzNGdHZsR08?oc=5",
+      "publishedAt": "2026-11-29T20:33:39+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "af8a69a8156f88830a76fd834f6506635cfdc393",
+      "title": "비피엠지 미국 자회사 아라코어, 디지털자산 인프라 기업 유틸라와 기관용 스테이블코인 결제·정산 MOU 체결",
+      "source": "Naver Blog",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0pPaU9oMUs2bEJPWWtXLTMzREVVSU1lclA1LUpqLVdrT2s5N0FNUkdEQnB2SHpvbi1hd2xtUjFXTTRuRlJDanNkcUJyd1NVUl9pRmNZN25FeGRXMkJOSF9mdmxKVFp6OUxLWldUakVpemJmRGV5eVFLR216WjNNbkE3X1NrdFBfZnB4S1loWQ?oc=5",
+      "publishedAt": "2026-11-29T19:52:10+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "938c8774ffe882b33c540146cf289b12c1dc0a90",
+      "title": "쇼핑·송금 새 판…네카오 '원화 코인' 전쟁",
+      "source": "매일경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VakxlU3J4TFJFMkNldVdOUE5tc2R3SnBVMF9rUm9FdzI3Z0cwMWRyc0Y4SnRtTl94bzhzV195MEM1d1l6eDhFNE8xcTA0RS1YMEs2MA?oc=5",
+      "publishedAt": "2026-11-29T17:16:16+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
     {
       "id": "4005718e796838d014028d7a90c0e1f6e1c5dc2c",
       "title": "카카오페이, 526억 걸음에 담은 상생···소상공인에 20억 기부",
@@ -95,6 +167,15 @@
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlFRQjY4aXY5RVU2dWVNNW5Hc0JiT3g0T2xjX3dPaGhEZnRlWnZzZUdwNFZIV2pFdmlWUTRNTWlkbHZLaVFLR3NWU3hrLVg4U19KNV9TRTdqR2Yxd2E3UmN3d0NsRFlrdC1ZUjNUdm4tX0xnRFVUbmoxNFNINkRXVg?oc=5",
       "publishedAt": "2026-11-29T09:32:20+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "9b1aa718419429110851edcfa4871f5623c00b41",
+      "title": "스테이블코인 발행 인가제 추진…다날·갤럭시아머니트리 수혜주 부각",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9maTlMRWtPdWxDdFhmbHhTVHFlbXN3ekUwSS1BZVBSa2JONlV0WFhlREdQcDl0OUlSbXhNMUpETVlUUnJtRnVPV1I1dnhpOHJ2T202UXNQWWJCNkRpX1dxWU9Vd1RGTFQzTWMtRzQyMDNET0XSAXdBVV95cUxPQ1dSSkJVeVBGR29EYmN3Q1ZxMG1jSzhRZ2VnNG9jSGtlai1lSVEzWi11SVlSbDBWVjI1cm1wbVBFYVh3WWJxN0xBN1Q2NENoMTF3QXRLLTlpOTZoV1hPX2UxMVhNcmd3ejVlbTcwZDg1V255N2VDdw?oc=5",
+      "publishedAt": "2026-11-29T09:08:26+09:00",
       "feed": "키워드: 스테이블코인 결제"
     },
     {
