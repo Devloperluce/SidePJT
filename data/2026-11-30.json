@@ -1,0 +1,221 @@
+{
+  "date": "2026-11-30",
+  "window": {
+    "from": "2026-11-29T07:00:00+09:00",
+    "to": "2026-11-30T01:55:45+09:00"
+  },
+  "generatedAt": "2026-11-30T07:38:36+09:00",
+  "overview": {
+    "headline": "원화 코인 경쟁과 국경 간 QR 결제 확장",
+    "points": [
+      "네카오가 원화 스테이블코인 선점에 나서고 회계·세제 정비 요구도 나온다.",
+      "삼성·비자, GLN의 말레이시아·중국 연결로 해외 QR 결제망이 넓어진다.",
+      "한일 간편결제 장벽 완화 건의와 일본 지자체 코인지갑 등 실사용 논의가 커진다."
+    ]
+  },
+  "top3": [
+    "938c8774ffe882b33c540146cf289b12c1dc0a90",
+    "f2ab7c954021f3fc1b8225f342d4173fca4bee55",
+    "305a4ce2ab2bcfc281637bc20898ef811b70cc93"
+  ],
+  "items": [
+    {
+      "id": "701fce88d78a2de9717172876983b6e9c0b1ddde",
+      "title": "김종현 쿠콘 대표, 데이터 연결로 외국인 결제 확대…아세안 정산 공략 [핀테크 해외 전략 ②]",
+      "source": "한국금융신문",
+      "publishedAt": "2026-11-30T00:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE14VlpYQWJZclZIbU5sZnkwQ1FVOENKQ0dwUm4tbHh3RF9hWUlsSVltbnBOMlVpTWxQRTQ1cy1VcGtwcFNCUGY0THFJdlRfT2ZwYlBGV2VmcXlRbVdnVmJEZlhtazBsYURSNFpxTzktUkY4UnljSkNneVBvelc?oc=5",
+      "category": "settlement",
+      "summary": [
+        "쿠콘 김종현 대표가 데이터 연결을 무기로 외국인 결제를 늘리고 아세안 정산 시장을 공략한다고 밝혔다."
+      ],
+      "insight": "쿠콘의 아세안 정산 연동 국가를 확인하고 우리 해외 가맹점 정산 경로와 겹치는지 점검.",
+      "importance": 2
+    },
+    {
+      "id": "545198ace6209387c0740a6c593ffc461f5c3e15",
+      "title": "테더, 아르헨티나 핀테크 레몬에 투자...중남미서 디지털 달러·금 토큰 확대",
+      "source": "디지털투데이",
+      "publishedAt": "2026-11-29T21:21:59+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719034",
+      "category": "market",
+      "summary": [
+        "테더가 아르헨티나 디지털자산 핀테크 레몬에 투자했다.",
+        "USDT와 금 토큰 XAUT의 중남미 활용 사례를 넓히려는 목적이다.",
+        "레몬은 한 앱에서 저축·투자·해외송금과 비자 선불 가상카드 결제를 제공한다."
+      ],
+      "insight": "스테이블코인 충전→비자 가상카드 결제 흐름을 우리 해외송금·카드 연동 구조와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "bf39c4c3d475162bb8f4603f57bdf2dcc8f4cde5",
+      "title": "코인 거래계정 1163만 시대…편의점에서 코인으로 결제하는 날 올까",
+      "source": "용인신문",
+      "publishedAt": "2026-11-29T20:33:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBydmVlcGVOMkVmdEFKMlJxTWpYdzU2S3psNkFhNUM1ZWNKcW5ienA0S1U0bmVQMlZMbjZaNzdrWDJoZEgyRHZ1eV83aGJRVldXaHNtMmtzeElVaGxNdzNGdHZsR08?oc=5",
+      "category": "payment",
+      "summary": [
+        "코인 거래계정이 1163만 개에 이르며 편의점 코인 결제 가능성이 거론됐다."
+      ],
+      "insight": "편의점 결제에 코인을 붙일 때 환전 시점·가맹점 정산 통화를 어떻게 처리할지 정리.",
+      "importance": 1
+    },
+    {
+      "id": "af8a69a8156f88830a76fd834f6506635cfdc393",
+      "title": "비피엠지 미국 자회사 아라코어, 디지털자산 인프라 기업 유틸라와 기관용 스테이블코인 결제·정산 MOU 체결",
+      "source": "Naver Blog",
+      "publishedAt": "2026-11-29T19:52:10+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0pPaU9oMUs2bEJPWWtXLTMzREVVSU1lclA1LUpqLVdrT2s5N0FNUkdEQnB2SHpvbi1hd2xtUjFXTTRuRlJDanNkcUJyd1NVUl9pRmNZN25FeGRXMkJOSF9mdmxKVFp6OUxLWldUakVpemJmRGV5eVFLR216WjNNbkE3X1NrdFBfZnB4S1loWQ?oc=5",
+      "category": "settlement",
+      "summary": [
+        "비피엠지 미국 자회사 아라코어가 유틸라와 기관용 스테이블코인 결제·정산 MOU를 맺었다."
+      ],
+      "insight": "기관용 스테이블코인 정산 MOU가 실제 정산 주기·수수료를 공개하는지 후속 확인.",
+      "importance": 1
+    },
+    {
+      "id": "938c8774ffe882b33c540146cf289b12c1dc0a90",
+      "title": "쇼핑·송금 새 판…네카오 '원화 코인' 전쟁",
+      "source": "매일경제",
+      "publishedAt": "2026-11-29T17:16:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1VakxlU3J4TFJFMkNldVdOUE5tc2R3SnBVMF9rUm9FdzI3Z0cwMWRyc0Y4SnRtTl94bzhzV195MEM1d1l6eDhFNE8xcTA0RS1YMEs2MA?oc=5",
+      "category": "market",
+      "summary": [
+        "네이버와 카카오가 쇼핑·송금에 쓸 원화 스테이블코인 경쟁에 나섰다.",
+        "네이버페이·카카오페이는 발행을 위한 물밑 작업과 합종연횡을 진행 중이다."
+      ],
+      "insight": "네이버페이·카카오페이 원화 코인이 송금·쇼핑에 붙을 때 우리 PG 수수료 구조가 받을 영향 정리.",
+      "importance": 3,
+      "why": [
+        "원화 스테이블코인 발행 법제화가 추진되며 대형 플랫폼이 선점에 나섰다.",
+        "플랫폼 자체 코인이 결제·송금에 쓰이면 카드·PG를 거치지 않는 결제 경로가 생길 수 있다."
+      ]
+    },
+    {
+      "id": "f2ab7c954021f3fc1b8225f342d4173fca4bee55",
+      "title": "\"한일 입국심사 줄이고 간편결제 장벽 낮추자\" 경제계, 양국 국회에 첫 공동건의",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-11-29T12:34:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNZWRkbEdNWDJsa0pJNzNJTngycGIxZDFMeEFJLXVDb0QyREw0WXF0WUFMZXJ2cWI1VXZxdXV1N0RKcVdwVUpIWTR2SUdHRDZuVW95b1daYktndw?oc=5",
+      "category": "regulation",
+      "summary": [
+        "한일 경제계가 입국심사 간소화와 간편결제 장벽 완화를 양국 국회에 처음 공동건의했다."
+      ],
+      "insight": "한국 간편결제의 일본 가맹점 사용 가능 범위와 일본 결제수단의 국내 수용 현황을 표로 정리.",
+      "importance": 3,
+      "why": [
+        "한일 여행객이 늘면서 상대국에서 자국 간편결제를 쓰기 어려운 점이 불편으로 꼽혀 왔다.",
+        "양국 국회가 움직이면 간편결제 상호 연동과 해외 가맹점 확대가 빨라질 수 있다."
+      ]
+    },
+    {
+      "id": "bf72e864514d22a318d0ae16ca95a840bb4cc13f",
+      "title": "\"스테이블코인 실제 돈이 되고 있다\"…전미경제硏이 밝힌 5가지 팩트",
+      "source": "이데일리",
+      "publishedAt": "2026-11-29T11:59:08+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa1VDbjZob01TOUdYMDhWXzh4am02dDU4T0IwWm9BNGM5YmI3V0M2eWp4Q0M1TUhMUlFaaHBQVnRpaVhXVlZzWHNvbWZxM0FXN2k2aFRiVkdPeVdvcXZWaWpIVVZjVUhNQUNtSUJxODJmMGRtQWxpOExYcUtTV2cxTQ?oc=5",
+      "category": "settlement",
+      "summary": [
+        "전미경제연구소가 스테이블코인이 실제 돈처럼 쓰이고 있다는 5가지 근거를 제시했다."
+      ],
+      "insight": "스테이블코인이 실제 결제·송금에 쓰이는 비중 근거를 확인해 내부 도입 검토 자료에 반영.",
+      "importance": 1
+    },
+    {
+      "id": "1f9e494e95162df5ccf604d9d6f551da87dc2e13",
+      "title": "GLN, 중국 이페이와 맞손…한중 여행 결제·무역대금 정산 추진",
+      "source": "전자신문",
+      "publishedAt": "2026-11-29T10:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5vRWNscTI0V3hHMm5YVVdNSy0yM3B1NkFSTDdNUWYyRjNKWUJuYkxBakIzT2V0VFFsd0dJX3NCclc5YUxhZVNhZlB5cGRuYXNZbUVZ?oc=5",
+      "category": "settlement",
+      "summary": [
+        "GLN이 중국 이페이와 손잡고 한중 여행 결제와 무역대금 정산을 추진한다."
+      ],
+      "insight": "GLN·이페이 무역대금 정산이 기존 은행 송금 대비 비용·소요일을 얼마나 줄이는지 비교.",
+      "importance": 2
+    },
+    {
+      "id": "0b9dd5451d0dd486fb2ad85425e122d7ece427e6",
+      "title": "\"日 법 시행 3년만에 스테이블코인 발행…韓, 입법 직후 회계·세제 정비해야\"[인터뷰]",
+      "source": "이데일리",
+      "publishedAt": "2026-11-29T09:34:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXRVYzl3M1lJU0VQaHFsd3c1NVNGNVQ3NmU0WXFlV0RTVFdvYUVBU1VILXBXYU1sb2VYSEpOT29qMjMtMEhtOGh5MEQ5aGxKaEZ5WGdXZFpZRFBpVlphb2VMbHk5UzZzNEYtVzdqX0tERjZtb0laVVFwV1I5am9nVA?oc=5",
+      "category": "regulation",
+      "summary": [
+        "일본은 법 시행 3년 만에 스테이블코인을 발행했으며, 한국은 입법 직후 회계·세제를 정비해야 한다는 제언이 나왔다."
+      ],
+      "insight": "스테이블코인 정산 시 회계 처리·부가세 이슈를 재무팀과 미리 질문 목록으로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "5cd9433d67de06673310e01ae247c47f6382dc0c",
+      "title": "\"지원금 1만엔 지급에 사무비 1000엔\"…日지자체가 코인지갑 꺼낸 까닭",
+      "source": "이데일리",
+      "publishedAt": "2026-11-29T09:32:20+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRlFRQjY4aXY5RVU2dWVNNW5Hc0JiT3g0T2xjX3dPaGhEZnRlWnZzZUdwNFZIV2pFdmlWUTRNTWlkbHZLaVFLR3NWU3hrLVg4U19KNV9TRTdqR2Yxd2E3UmN3d0NsRFlrdC1ZUjNUdm4tX0xnRFVUbmoxNFNINkRXVg?oc=5",
+      "category": "settlement",
+      "summary": [
+        "일본 지자체가 1만엔 지원금 지급에 1000엔이 드는 사무비를 줄이려 코인지갑을 도입했다."
+      ],
+      "insight": "지자체 지원금 지급에 드는 건당 비용을 우리 대량지급 서비스 단가와 비교해 제안 기회 점검.",
+      "importance": 2
+    },
+    {
+      "id": "ec967a830dd5ef1d56fa1a8915ef0eec999e716a",
+      "title": "[현장기획] AI가 대출 심사 돕고 손바닥으로 결제…'핀테크 위크'서 만난 미래 금융",
+      "source": "더퍼블릭",
+      "publishedAt": "2026-11-29T09:02:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9Dbko4UDNldTJvVmsyYzdPcGc1RjFRZGFkZ0tHX1FwQTR5TFptd3FGWHlZRF90N2hZVW54RC1BYUpuTk9CUXNWTmliTkplVGw2cnRMX0FvSVY2c0pZeGdwcGpuNmRlUHh6RzF30gFvQVVfeXFMTW1EYzJicnA4bW5ldGFGYTJnVUVxeGIxTk1sbUVKOTV2SFA2SGkxTnkwTVQxU05FbjIweU5nYXBHNThfTzJ6c01EZkVKUzBmWjZVdHVfbDdRZG9nN0k1cWtOaVJuZ3hrUzctY1BjZWI0?oc=5",
+      "category": "payment",
+      "summary": [
+        "코리아 핀테크 위크에서 AI 대출 심사 보조와 손바닥 결제 등이 소개됐다.",
+        "역대 최대 규모로 열린 행사에서는 금융 AX와 신뢰체계가 화두였다."
+      ],
+      "insight": "손바닥 결제 도입 시 단말 교체 비용과 본인인증 흐름을 기존 QR·카드와 비교.",
+      "importance": 1
+    },
+    {
+      "id": "e7c2c46632a53ffa2654b52b523d0c0cb7bae26c",
+      "title": "GLN, 말레이시아 QR결제 서비스 개시…글로벌 결제 네트워크 17개국 확대",
+      "source": "나눔경제뉴스",
+      "publishedAt": "2026-11-29T08:21:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZay1SbGt0ZEdjWlRzeVc3M1RuUV80X2dmOVY3bVZlMUFFbkFuYm1zZVVsaFlkN0FsUkRQX3Rodlppak1xUWIwdFIxSUN6QVpUWWJYVVFVc1VHd19qZWc4NTRkczJuMnF2R2luQg?oc=5",
+      "category": "payment",
+      "summary": [
+        "GLN이 말레이시아에서 QR결제 서비스를 열어 결제 네트워크를 17개국으로 넓혔다."
+      ],
+      "insight": "GLN 17개국 목록과 우리 해외결제 지원 국가를 대조해 빠진 아세안 국가 확인.",
+      "importance": 2
+    },
+    {
+      "id": "212840e4c27c44f8b8a856ffdda6a8013da4ddf3",
+      "title": "나 대신 전화하고 결제하는 AI 비서…기업들은 대리 업무에 ‘빗장’",
+      "source": "서울경제TV",
+      "publishedAt": "2026-11-29T08:00:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JMjZQWHlkdmg4ekphS29YdjgwaVhXbEJNZXRTcWcydGtQTDZTVnFRdmhmQVNfTGVrdmFrUmh0Ty1mWDdiZURMSzlCQnN1LXJTb1FXcWl4a05TaVBBcmZPTEl1VVM?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "전화·결제를 대신하는 AI 비서가 늘자 기업들이 대리 업무 접근을 막고 있다."
+      ],
+      "insight": "우리 결제창이 AI 에이전트 접속을 차단하는지, 허용 시 본인확인을 어떻게 할지 정책 정리.",
+      "importance": 2
+    },
+    {
+      "id": "305a4ce2ab2bcfc281637bc20898ef811b70cc93",
+      "title": "[영상] 삼성전자, 비자와 손잡고 해외 QR 결제 시장 공략",
+      "source": "더구루",
+      "publishedAt": "2026-11-29T08:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CTUd0c0NBSmpBUGZ4WXppZ2FMRTFxdnpkRzB0c2VQWWZrV1d4eFN6amk2bVdUZXVaaTBzZ2lJcldINjhPZUowcG5Ha25GNW5ReDF0c2I1SDlGamJETjBkM2Fhdw?oc=5",
+      "category": "payment",
+      "summary": [
+        "삼성전자가 비자와 손잡고 해외 QR 결제 시장 공략에 나섰다."
+      ],
+      "insight": "삼성페이 해외 QR 지원국과 수수료를 확인해 우리 해외 QR 결제 상품과 겹치는 시장 비교.",
+      "importance": 3,
+      "why": [
+        "해외에서는 카드 단말 대신 QR 결제가 널리 쓰여 삼성페이 사용처가 제한돼 왔다.",
+        "단말 제조사와 카드 네트워크가 QR을 직접 잡으면 국내 PG의 해외 QR 중개 역할이 줄 수 있다."
+      ]
+    }
+  ]
+}
