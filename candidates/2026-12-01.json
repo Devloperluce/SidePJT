@@ -2,11 +2,218 @@
   "date": "2026-12-01",
   "window": {
     "from": "2026-11-30T07:00:00+09:00",
-    "to": "2026-11-30T09:10:34+09:00"
+    "to": "2026-11-30T17:15:53+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "49fe68636532edf468b992d258b145168df801b2",
+      "title": "전자금융업자 대주주 바뀌면 15일 내 신고…위반시 과태료 최대 5000만원",
+      "source": "머니투데이",
+      "description": "전자금융업자는 오는 12월17일부터 대주주가 변경될 경우 15일 내로 금융당국에 변경허가 또는 변경등록을 신청해야 한다. 이를 위반하면 허가·등록이 취소되거나 최대 5000만원의 과태료가 부과될 수 있다. 금융감독원은 30일 오후 한국핀테크산업협회와 함께 전자금융업자 임직원 등을 대상으로 대주주 변경허가·등록 업무 설명회를 개최했다. 금감원은 지난해 12월 개정된 전자금융거래법 시행을 앞두고 새롭게 도입되는 대주주 변경허가·등록 제도의 주요 내용과 유의사항을 안내했다. 실무기준과 절차, 방법 등을 담은 전자금융업 대주주 변경허가·등록 매뉴얼 도 제정했다....",
+      "link": "https://www.mt.co.kr/finance/2026/11/30/2026113016092098850",
+      "publishedAt": "2026-11-30T16:31:24+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "8ee006195ef0c3cd03a6d329a76c282e0e3e609f",
+      "title": "다날, 가상자산 결제 블록체인 '페이체인' 테스트 오늘 종료...메인넷 출시 준비",
+      "source": "디지털애셋",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJT0wxUVdYeEhVT1NjLTU4VVZsSHZ5ZTlUTnU1amNGVUpFMi1LVjFkZHlCLUtyMGduTDIxRDE1NWpCSUk3enpILUZOQkVFbzRBVWpudGFSUWRDSGM5ajBYZFB3SHlqb2pVS0JvOFF3OFNUUQ?oc=5",
+      "publishedAt": "2026-11-30T16:10:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "3ef35599d4d1e9c75ac7e46ce434d6e14830ee60",
+      "title": "개정 전자금융거래법 내달 17일 시행…전자금융업자 대주주 변경 시 15일 내 신청 의무화",
+      "source": "포인트데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wb2M5QjkzV3pqVkd1c3JVVUctbFRsaGUzVkFzWTlDVjUxb0RzTjY4Y20wT0d6c0V6TFppbWhWdGR4dEIzUVFNZ0pmRDJvTC1yaE9kdDdhQ0dWVEFvRW1jTUM0U2lGWENWVVRQMGktTUrSAXRBVV95cUxQWjhXaG1qb3Y1clB0YldnYm9BaElrcGFBZWhkc0FtZVczMGNScWxfdndKR05rc094VkNMZnVWV2VEOEphWkROZkNCNHJOVFRNNXhwMDZMdVNESDktVGFvWGlpSzlBbUhSaGxWZHFla3V4MnlVdA?oc=5",
+      "publishedAt": "2026-11-30T16:01:58+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "87f6b4d0a6f8cfc5b6ea4342927011c286603836",
+      "title": "쿠콘, ‘코리아 핀테크 위크 2026’ 참가",
+      "source": "패트론타임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBfU1VWRW80dklmSnVPdDRRMmtQdGdUTjNpdVlLM1k1VkFHV0JicGp1YTNOTDZCNWpQWnl0R25YRlpXc2pDSHBmU2R2WDZ2Y0tHY1dz?oc=5",
+      "publishedAt": "2026-11-30T15:59:55+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "73511e8a0f150e52f9aea498726a902c7413d33b",
+      "title": "토스뱅크, 3분기 누적 순익 992억원...\"역대 최대\"",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크가 올해 3·4분기 누적 순이익 992억원을 시현하며 역대 최대 실적을 기록했다. 보증부 대출 비중을 끌어올려 여신 안정성을 강화하고, 상품 경쟁력이 수신 잔액 증가를 이끌었다. 특히, 결제·자산관리 서비스 이용을 늘리면서 비이자손익은 흑자로 돌아섰다. 30일 토스뱅크는 3·4분기 누적 당기순이익 992억원을 시현했다고 밝혔다. 이는 전년비 21.8% 증가한 규모다. 토스뱅크는 \"직관적인 적금과 투명한 해외송금, 투자로 연결되는 자산관리까지 고객의 일상의 금융습관으로 자리잡으며 비이자이익과 수익 기반을 함께 넓혔다\"며 \"여신 다변화, 수신 상품 경쟁력 강화를 더해 수익성과 자산 건전성을 동시에 끌어올렸다\"고 설명했다. 9월 말 수신 잔액은 28조6831억원, 여신 잔액은 15조8979억원",
+      "link": "https://www.fnnews.com/news/202611301140328595",
+      "publishedAt": "2026-11-30T15:56:33+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "295b34288b64f55c8e6394747fcd2979b4a3305e",
+      "title": "핀테크 기업 대주주 바뀌면 15일 내 신고…12월 17일부터 의무화",
+      "source": "디지털데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA1dUI0ZnpuQWVJejh3TzItSmswbUdCZVRJR2dVUUFfd2lXX2NxdkNMbWhHdWxWWVVIQlNkLXVEOFBKa0F3eVJHX0JhdVRxcWdsNmVXUWc4THdodEgxeFV3NVQteWk?oc=5",
+      "publishedAt": "2026-11-30T15:42:15+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "e7b38e09f2be0edefd2782132894da361e4d1e14",
+      "title": "\"AI가 결제하면 책임은 누가\"…전략경제자문단, 대리권한 법제화 건의",
+      "source": "데일리팝",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IYXNYRTNuYmRwcUFRWS1zZEZWSDhfVGJJZXp5VVdjNEl1Y1AxNHBvLXpuazNtWWJUVjdqaEFneHE0TnNqbUdjU0VSMTZiOGJzUmg2REp1cXJDT2ZHcUx6c0FJTmJkeDNS?oc=5",
+      "publishedAt": "2026-11-30T15:37:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "a8b730dc7ad78e15c28c3c120dfffc3f8731c4d6",
+      "title": "금융위, 디지털 자산 법안 추진…자본 요건·스테이블코인 감독·ICO 허용 한묶음",
+      "source": "한국공공정책신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE04ajJfdFJhcFROX1VPWW05NjgwRFY3bmFZNjF3VWNzWDFfU1dLU0Vkb1VGYVFvVk5hYl9NUGIwWUZPWWM?oc=5",
+      "publishedAt": "2026-11-30T15:34:44+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c5a6eff08eab89ca34d6fdb11abfdfd743177891",
+      "title": "BOJ, 스테이블코인 위험 지적하며 일본 블록체인 거래 개발",
+      "source": "IDNFinancials",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQb1Y2TGtRYUFKTkYyd1lzNW5aYjBGTm1uc05hTHQyTVpxNnliWTVfRkZsTEliWW41ZEwwRnNPa1pxeWVQdWhKVFBPS3FRdndqaDRGRXNuWW5QM2ZIcHphc3h1LVNaeTdTaXBiSnM1Q3p3Yzh3cjhxZEhQUlVOTUx4bTBZZEtQMGRWaE4wWXlkN1JYeDJyUklnZmZJSUdqVWlBakhMMlFfOFpkQ0tfanZXc1BPWDc2LVBTSEtVTnA2dUh2UkRfMUx5ZVdBX3BEcmVkT1NDbnZXSS1TdS1rQlVzOXlhNWRfZzdHU0g5UDJNTmlVVDZUVFJpR2ZUeFZLMVhwcURINlY1U2pnbVBoVlhtdzAtdGVfa1V3WnQtOXd4OWgxUHdPX1FuSlc5ZUg1dk54Mk1QVldib0EyMVJsTlVyQ09FQzFicGxheno4b09LOWRhcGp6MkNoVk5JN1c5Sk4xeERna1ZOQnBtOThfcDFhYVVaYjItOEwx?oc=5",
+      "publishedAt": "2026-11-30T15:20:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "29e16ec2bb5dec1bd2f06d3a3b157d717955fc5f",
+      "title": "금감원, 전자금융업 대주주 변경허가·등록 제도 안내",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1walVfalFDdkw0eWUxNUdmTm56Szd6eXdzaUttdWdHZXJjLVRlT3JLNVdzd2p4dFVkTGJYa1FxU2tFUTBqWTRWczIyV3FhM19PUGlhLWZBYW0xVEZHaGtvYdIBeEFVX3lxTE0xeE5kRzJiWVMwZlNpMENvbVR1Mk9rU3NsUUxfT1JmQ3ZEaFdUZjREQUE3ZENvZ21CLVhjRzVvZFRjYWQ0RDczcFJBVzdVdGtSTGR4Zjcyc0dRVXk2UzFPeGNwMmJJUDRqdDZ4aVpoRFBXLXl0TEdrXw?oc=5",
+      "publishedAt": "2026-11-30T15:00:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "7948e1e4b2cf4ee8fbcbf524c974ead3b3fd3aa2",
+      "title": "기업 결제 시장 판도 바뀐다…가상카드 거래액 10조달러 전망",
+      "source": "디지털투데이",
+      "description": "기업 간 거래(B2B)에서 가상카드(Virtual Card) 사용이 빠르게 확산하면서 은행들의 새로운 수익원으로 떠오르고 있다. 특히 AI 에이전트를 활용한 자동 결제와 다중통화 결제 서비스가 성장 동력으로 주목받고 있다.최근 아메리칸 뱅커에 따르면 시장조사업체 주니퍼리서치(Juniper Research)는 글로벌 가상카드 서비스 매출이 올해 432억달러(약 57조4214억원)에서 2031년 1475억달러(약 196조570억원)로 3배 이상 증가할 것으로 전망했다.같은 기간 가상카드 결제액도 2조8000",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719208",
+      "publishedAt": "2026-11-30T15:00:00+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "4c0b86da44e14737fb53e532631b2ed8a70915e7",
+      "title": "[단독]이나인페이 25억 탈취...“오픈뱅킹 FDS 탐지 못했다”",
+      "source": "전자신문",
+      "description": "금융결제원의 오픈뱅킹 이상거래탐지시스템(FDS)이 소액해외송금업체 이나인페이 해킹에 따른 이상이체를 포착하지 못했다. 역대 최대 규모인 약 25억원이 탈취된 가운데 자체 FDS를 갖추기 어려운 중소 핀테크사의 이상거래 탐지 공백이 드러났다. 금융업계에 따르면 공격자는 인공지능(AI)을 활용해 이나인페이 지급결제 응용프로그램 인터페이스(API)를 통해 전달되는 이체 요청을 변조한 것으로 파악됐다. 가맹점에 지급할 자금의 수취계좌를 해커 계좌로 바",
+      "link": "https://www.etnews.com/20261130000370",
+      "publishedAt": "2026-11-30T14:47:41+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "823c2c9278ef1adb1b2ad943949ec8eee3fab6f8",
+      "title": "토스뱅크, 스테이블코인 실험 확대...\"기관 간 전송 기술검증\"",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크가 기관 간 스테이블코인 전송 기술검증(PoC)을 마쳤다. 고객의 해외송금 흐름을 점검한 데 이어 기관 간 전송으로 실험 범위를 넓히며 은행 간 정산에 스테이블코인을 활용할 가능성을 살폈다. 30일 금융권에 따르면 토스뱅크는 영국 스탠다드차타드 그룹이 육성한 디지털자산 플랫폼 조디아 마켓츠와 스테이블코인 기반 기관 간 전송 기술검증 성공적으로 마쳤다. 이번 검증은 실제 자금 이동이 없는 이더리움의 테스트넷 환경에서 진행됐다. 양사는 각각 개설한 지갑을 이용해 달러 스테이블코인 USDC의 왕복 전송을 시험했다. 토스뱅크가 전송한 USDC를 조디아 마켓츠가 받은 뒤 반환하는 방식으로, 전송·수취·반환 전 과정이 정상 처리됐다. 블록체인에 기록된 동일한 거래 내역을 양측이 실시간으로 확인하며",
+      "link": "https://www.fnnews.com/news/202611301205241677",
+      "publishedAt": "2026-11-30T14:33:59+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "ff54f63b8c52c11683f3c34f50835e9d2c60cdee",
+      "title": "토스뱅크 순익 1000억 눈앞…신용대출 의존 낮추고 수익원 넓혔다",
+      "source": "블로터",
+      "description": "토스뱅크가 출범 초기 신용대출에 의존했던 수익구조를 재편하고 있다. 보증부 대출을 확대해 여신 포트폴리오의 안정성을 높이는 동시에 결제와 자산관리 사업을 기반으로 비이자 부문에서도 이익을 내기 시작했다. 대출자산 증가율을 웃도는 순이익 성장세는 수익구조 변화가 실적으로 이어지고 있음을 보여준다. 주택담보대출에 이어 내년 기업뱅킹 진출까지 예고한 만큼 안정적인 자금 조달과 신규 사업의 건전성 관리가 향후 성장의 관건이 될 전망이다.30일 토스뱅크에 따르면 3분기 누적 당기순이익은 992억원으로 전년 동기(814억원) 대비 21.8%",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680003",
+      "publishedAt": "2026-11-30T14:31:54+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "d8904d9a79a60b5e46187d46a339df6c216f3b4b",
+      "title": "이나인페이 \"보안사고는 고객자금 아닌 회사 운영자금 피해\"",
+      "source": "디지털투데이",
+      "description": "소액 해외송금업체 이나인페이가 최근 발생한 보안사고와 관련해 무단 이체된 자금은 고객자금이 아닌 회사 운영자금으로 파악됐다고 밝혔다. 고객 개인정보 유출 정황도 현재까지 확인되지 않았다는 입장이다.이나인페이는 30일 공식 입장문을 통해 \"현재까지의 조사 결과 무단 이체된 자금은 고객자금이 아닌 당사의 운영자금으로 파악됐다\"며 \"이에 따른 자금 손실은 회사가 부담하며 고객에게 해당 손실이 전가되지 않도록 필요한 조치를 취하겠다\"고 밝혔다.회사 측은 고객 개인정보가 외부로 유출된 정황도 현재까지 확인되지 않",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719199",
+      "publishedAt": "2026-11-30T14:11:21+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "29f941eac3d647054cee52557bf86824018921c7",
+      "title": "잠자는 카드포인트, 지역상품권으로 전환된다···내년 5월 서비스 개통",
+      "source": "서울파이낸스",
+      "description": "여러 카드사에 흩어진 미사용 카드포인트를 지역사랑상품권으로 전환하는 서비스가 내년 5월 도입된다.행정안전부와 금융위원회는 30일 금융결제원, 카드사, 지역사랑상품권 운영 대행사 등과 '카드포인트의 지역사랑상품권 전환 서비스 구축 및 활성화를 위한 업무협약'을 체결했다고 밝혔다.서비스가 개통되면 소비자는 여러 카드사에 적립된 포인트를 한 번에 조회하고 원하는 지역의 지역사랑상품권으로 전환할 수 있다.이용 방법은 두 가지다. 지역사랑상품권 앱에서 카드포인트를 통합 조회한 뒤 전환할 포인트와 금액을 선택하거나",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644310",
+      "publishedAt": "2026-11-30T12:00:00+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "470868595265e1cac0089e805da3ab79f7484d4b",
+      "title": "원화코인으로 결제하면 캐시백…‘K-크립토카드’ 나온다 [H-EXCLUSIVE]",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EZDVXLThYZ2VtOWlublZzT3lIeHNrZUN5b1lyQ2R3YlREN1NOcVlaTTlSQXBCVnVZczFMNVY5c2tYMVZBcUNrOUJrVjUwOUlrZjJpUWJn?oc=5",
+      "publishedAt": "2026-11-30T11:41:36+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "b8b332279eb285ca0e1a35f42de98861d01a1793",
+      "title": "스타벅스서 5.7호주달러 결제했더니 0.35달러 바로 할인",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaYlFlaVV1T2dNc3dsdkNqWlB0ZGg0QTB0OERobUxEa1d6Ti1UWWtmTVR3N3V1Z0tweU02NFpjVklXdGdxaG5WaGNaSGkxblktNTA5OGF3?oc=5",
+      "publishedAt": "2026-11-30T11:34:40+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c424572a447ec242d3ca755d286e1bb9427d54b5",
+      "title": "스테이블코인 결제 실증 마친 카드사…‘지갑·정산’ 업무 근거 요구",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoUjhOa3pCZHZTaG9DeWhIa0VoUXpheVZwV1V4dXJtYUxtTnVFVzg0SUx3cFdGd1BGVHJQVG5QQU1ia2NXT0p6dWJDbkhwRjQ4c291NEU0ODdMNzAxbzZCdk55QVNaQWpUYmRkSjFSM2lQVE3SAXdBVV95cUxOV01CVHR0ZkcyZklwTFpkc3BobUh4ZkxEVGpVYlo3LVZGN3JMVjFSVElxLUdVRGIzNHN2UWl5ZGNDbU9PY0xsRFZrXzd4c2JLQUFSM0VweFhYZDVHN0NESW5hbEo0MTZMWHB1NzhRUVRGa2NQbUtTMA?oc=5",
+      "publishedAt": "2026-11-30T11:20:39+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "2b65fbd04a61a94379b23de7e6209bc92ae14350",
+      "title": "호주 소비자 당국, “AI 쇼핑 에이전트 결제 전 직접 확인해야”",
+      "source": "AI 매터스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10STZDalNrS1Faa0tPdzY2UlBHZHl4Y0JOY2xEOGwtck55OFlRYkFuUzRmVXJDNjFKMFdkZGJOQkhqTDEzWmZWRGxKRDJZbHRvaHVfSg?oc=5",
+      "publishedAt": "2026-11-30T10:23:49+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "f72f351a061ed5bc71b4813e2ada20f79467b80e",
+      "title": "에버에스지, '제9회 핀테크 아이디어 공모전' 장려상 수상",
+      "source": "한국경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAyNUVVS1ptXzVSOEhzdG1GWE5TZmxIMDM5elQyY3phU3dENWNyZG5FSnMwQUkzTGNydVlQS09FY0xaZlVXQVBLRjJ5Q2VZVnRDdldLVWd3WVZCdw?oc=5",
+      "publishedAt": "2026-11-30T10:07:58+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "6a826183febf6cd55b80557f3f3f867252b3bd0d",
+      "title": "원주시, 노상주차장 무인화 속도…QR코드·키오스크 결제",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfTVVqZWMxUi1oRHJZNmhtN21CdnU1bF9lZ1EtNUtKbVA2UUt0bU1nV2I3MWZlWTRyNkE0RXQ1amp1REE1NC1La0NpVVRXeUVaekdUSDNQQk93OXZOaW5ORNIBeEFVX3lxTFAzVXBwQlFWTW1EbzFHSl9TdXpTRjdVd1FSY2N6Y0xZZC0yeUVwOUV1WXZMbktwZ2k2ckdpZzlKUWpPSlJZYU90a0NjcFNqaUpwbGJIR05nZEVDdUNsajc2UXRGdE1sb19kOERrdFlYTm5UMWZZQzhPcQ?oc=5",
+      "publishedAt": "2026-11-30T10:07:15+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "2182ac0e76f8c58a517fe099fb592b31b76adb59",
+      "title": "[AI스토리] 블랙프라이데이 AI 에이전트 결제액 사상 최대…일주일 새 95% 급증",
+      "source": "이코노미트리뷴",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9ZdXF6QzhyRXJYSXhQdENDYjA3VzJtLTVsSUoyNGFhVm5KVTRfeDBjeWhHdGpMV3Azb05UWVFEQ250TkRRSGUtOUpGOUdjTnNEZS1FLWhtVkYydXJnZkVtdkllLTJSY1pfUV9NME1DajBhTWIwb3M4?oc=5",
+      "publishedAt": "2026-11-30T09:07:03+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
     {
       "id": "d460c79b8326780676131c2d3fd73a713c30594c",
       "title": "쿠콘, 핀테크위크서 ‘300개 API·스테이블코인’ 선봬",
@@ -24,6 +231,15 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84MDBrY19wR3cwYm1ycWZ6STNhTnpkeHlmdmxseWJMLUk3ZjI1QkhxOGQwVVJYck9rM09Say1yU3NlX1RVQkZkY0lWczhtcXdR?oc=5",
       "publishedAt": "2026-11-30T07:53:45+09:00",
       "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "6e77f3c965e7549cc3a30d29dbdc4f32ef046432",
+      "title": "'HSBC 발행' 홍콩 첫 스테이블코인 첫달 이용자만 10만명 돌파",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYmhlcV9BY1ZHUkt4dWIxaUNacGIwQ3RZM2VBVU83Rld5d3dvRG85MmxPN3ZkUjVDc2xnYWJzUDhlMGpReUVXM3loQnNBaUhvQVlQbUdoMnc4V2N4Q0dNNkY4VEpNc3g4dFBSTUlPbmZXQWVVT1R3ZEM3MEFJTllpNw?oc=5",
+      "publishedAt": "2026-11-30T07:50:46+09:00",
+      "feed": "키워드: 스테이블코인 결제"
     }
   ]
 }
