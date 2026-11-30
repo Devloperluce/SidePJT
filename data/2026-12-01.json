@@ -1,0 +1,271 @@
+{
+  "date": "2026-12-01",
+  "window": {
+    "from": "2026-11-30T07:00:00+09:00",
+    "to": "2026-12-01T06:28:09+09:00"
+  },
+  "generatedAt": "2026-12-01T07:39:48+09:00",
+  "overview": {
+    "headline": "AI 대리 결제, 실사용 늘자 책임·보안 과제 부상",
+    "points": [
+      "블프 AI 에이전트 주문이 늘었지만 비중 1% 미만, 대리권한 법제화도 거론됐다.",
+      "이나인페이 25억 탈취와 대주주 신고 의무화로 중소 핀테크 관리 요건이 세진다.",
+      "토스뱅크 USDC 기관 전송과 카드사 정산 근거 요구로 스테이블코인 정산이 구체화된다."
+    ]
+  },
+  "top3": [
+    "d9a8cf5525856a2be111b04a7854cf6de08ae5ab",
+    "49fe68636532edf468b992d258b145168df801b2",
+    "4c0b86da44e14737fb53e532631b2ed8a70915e7"
+  ],
+  "items": [
+    {
+      "id": "d9a8cf5525856a2be111b04a7854cf6de08ae5ab",
+      "title": "AI 쇼핑 에이전트 결제 115배 폭증…구매 비중은 아직 1% 미만",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-01T05:29:24+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1172381?utm_source=general&utm_medium=rss",
+      "category": "ai_agent",
+      "summary": [
+        "어서티파이 분석 결과 올해 블랙프라이데이에 AI 쇼핑 에이전트가 조사 대상 유통업체 절반 이상(55%)에서 주문을 처리했다.",
+        "다만 전체 구매 중 비중은 1%에도 못 미쳤고, 소비자는 결제정보 제공을 여전히 경계했다.",
+        "별도 집계에선 AI 에이전트 결제액이 일주일 새 95% 늘어 사상 최대를 기록했다."
+      ],
+      "insight": "에이전트 주문에 카드정보 대신 토큰·위임 한도를 쓰는 방식을 우리 결제창에 붙일 때 필요한 단계를 정리.",
+      "importance": 3,
+      "why": [
+        "에이전트 결제가 블랙프라이데이라는 대목에서 처음으로 대규모 실전 검증을 받았다.",
+        "주문은 퍼졌지만 신뢰가 병목이라, 결제정보 보호 설계가 경쟁력이 될 수 있다."
+      ]
+    },
+    {
+      "id": "f230d3a26eaa4461fd0aede35176226e8e5cae5c",
+      "title": "HSBC 레드코인, 출시 한 달 만에 이용자 10만명 돌파…홍콩 스테이블코인 상용화 속도",
+      "source": "thedailyeconomy.kr",
+      "publishedAt": "2026-12-01T04:26:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA0ZlEyaWJTNTB3WkFWNWx4Yk1GWDBXY0xpRFpWNVoyYXAtU3hxTThSRWViQ2l4cmRaTUJ2ZzcydTlfcVVFWG5WeVhMSGVVbHFocm5qS1c0bDJ2cjhscFRMZmhPT2tKNUlLNWpHazg4aDI?oc=5",
+      "category": "settlement",
+      "summary": [
+        "HSBC의 스테이블코인 서비스 '레드코인'이 출시 한 달 만에 이용자 10만명을 넘었다."
+      ],
+      "insight": "레드코인 가입·충전·사용 흐름을 확인해 원화 스테이블코인 지갑 온보딩 단계 수와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "eafaca19f08315e94da954d8336fe906e456b9c8",
+      "title": "에이전트형 커머스에 결제 버튼 이상의 것이 필요한 이유",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-01T00:41:20+09:00",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVJjT2hrSnpOZUJYVURVaDNMZ1hoX2tZdnlNNE9DeHJ4MXpiRVlPYXltVDcwNnFCTEtNMUdiVjd5LUhmSFRhZkNfQ3Qxb09Dckc2Z0JjOHFpOVp6UWxYTUZJeWdrTlViX1dld2h1Ty1tU0dULTlXUS1pbG9WOTNFSGgzS2gxQQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "Unite.AI는 에이전트형 커머스에 결제 버튼 이상의 인프라가 필요하다고 짚었다."
+      ],
+      "insight": "에이전트 결제에 필요한 요소(신원·권한·환불·분쟁)를 체크리스트로 만들어 현재 API 지원 여부를 표시.",
+      "importance": 1
+    },
+    {
+      "id": "49fe68636532edf468b992d258b145168df801b2",
+      "title": "전자금융업자 대주주 바뀌면 15일 내 신고…위반시 과태료 최대 5000만원",
+      "source": "머니투데이",
+      "publishedAt": "2026-11-30T16:31:24+09:00",
+      "link": "https://www.mt.co.kr/finance/2026/11/30/2026113016092098850",
+      "category": "regulation",
+      "summary": [
+        "12월17일부터 전자금융업자는 대주주가 바뀌면 15일 안에 변경허가·등록을 신청해야 한다.",
+        "위반 시 허가·등록 취소나 최대 5000만원 과태료가 부과될 수 있다.",
+        "금감원은 핀테크산업협회와 설명회를 열고 실무 매뉴얼도 제정했다."
+      ],
+      "insight": "우리 회사·제휴 PG의 지분 변동 계획을 확인하고 15일 신청 일정이 가능한지 법무와 점검.",
+      "importance": 3,
+      "why": [
+        "지난해 12월 개정된 전자금융거래법이 시행되면서 대주주 심사 제도가 새로 생긴다.",
+        "핀테크 M&A·지분투자 때 당국 심사 기간이 거래 일정에 반영돼야 할 수 있다."
+      ]
+    },
+    {
+      "id": "8ee006195ef0c3cd03a6d329a76c282e0e3e609f",
+      "title": "다날, 가상자산 결제 블록체인 '페이체인' 테스트 오늘 종료...메인넷 출시 준비",
+      "source": "디지털애셋",
+      "publishedAt": "2026-11-30T16:10:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJT0wxUVdYeEhVT1NjLTU4VVZsSHZ5ZTlUTnU1amNGVUpFMi1LVjFkZHlCLUtyMGduTDIxRDE1NWpCSUk3enpILUZOQkVFbzRBVWpudGFSUWRDSGM5ajBYZFB3SHlqb2pVS0JvOFF3OFNUUQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "다날이 가상자산 결제 블록체인 '페이체인' 테스트를 마치고 메인넷 출시를 준비한다."
+      ],
+      "insight": "페이체인 메인넷 출시 시 가맹점 정산 통화·수수료 조건을 확인해 우리 코인 결제 계획과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "73511e8a0f150e52f9aea498726a902c7413d33b",
+      "title": "토스뱅크, 3분기 누적 순익 992억원...\"역대 최대\"",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-11-30T15:56:33+09:00",
+      "link": "https://www.fnnews.com/news/202611301140328595",
+      "category": "market",
+      "summary": [
+        "토스뱅크의 3분기 누적 순이익이 992억원으로 전년보다 21.8% 늘며 역대 최대였다.",
+        "결제·자산관리 이용이 늘며 비이자손익이 흑자로 돌아섰다.",
+        "보증부 대출을 늘려 신용대출 의존을 낮췄고, 내년 기업뱅킹 진출도 예고했다."
+      ],
+      "insight": "토스뱅크 기업뱅킹 진출이 가맹점 정산계좌·법인결제 영역과 겹치는 지점을 정리.",
+      "importance": 2
+    },
+    {
+      "id": "e7b38e09f2be0edefd2782132894da361e4d1e14",
+      "title": "\"AI가 결제하면 책임은 누가\"…전략경제자문단, 대리권한 법제화 건의",
+      "source": "데일리팝",
+      "publishedAt": "2026-11-30T15:37:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1IYXNYRTNuYmRwcUFRWS1zZEZWSDhfVGJJZXp5VVdjNEl1Y1AxNHBvLXpuazNtWWJUVjdqaEFneHE0TnNqbUdjU0VSMTZiOGJzUmg2REp1cXJDT2ZHcUx6c0FJTmJkeDNS?oc=5",
+      "category": "regulation",
+      "summary": [
+        "전략경제자문단이 AI가 결제할 때의 책임을 정하기 위해 대리권한 법제화를 건의했다.",
+        "피클 사례 등으로 AI의 대리 결제·계약 통제 공백과 이용자보호법 필요성도 함께 거론됐다."
+      ],
+      "insight": "에이전트 결제 분쟁 시 책임 주체(이용자·플랫폼·PG)를 우리 약관이 어떻게 정하는지 점검.",
+      "importance": 2
+    },
+    {
+      "id": "a8b730dc7ad78e15c28c3c120dfffc3f8731c4d6",
+      "title": "금융위, 디지털 자산 법안 추진…자본 요건·스테이블코인 감독·ICO 허용 한묶음",
+      "source": "한국공공정책신문",
+      "publishedAt": "2026-11-30T15:34:44+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE04ajJfdFJhcFROX1VPWW05NjgwRFY3bmFZNjF3VWNzWDFfU1dLU0Vkb1VGYVFvVk5hYl9NUGIwWUZPWWM?oc=5",
+      "category": "regulation",
+      "summary": [
+        "금융위가 자본 요건, 스테이블코인 감독, ICO 허용을 묶은 디지털자산 법안을 추진한다."
+      ],
+      "insight": "법안의 스테이블코인 발행·유통 자본 요건이 결제사업자 참여 방식에 주는 제약을 확인.",
+      "importance": 2
+    },
+    {
+      "id": "c5a6eff08eab89ca34d6fdb11abfdfd743177891",
+      "title": "BOJ, 스테이블코인 위험 지적하며 일본 블록체인 거래 개발",
+      "source": "IDNFinancials",
+      "publishedAt": "2026-11-30T15:20:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxQb1Y2TGtRYUFKTkYyd1lzNW5aYjBGTm1uc05hTHQyTVpxNnliWTVfRkZsTEliWW41ZEwwRnNPa1pxeWVQdWhKVFBPS3FRdndqaDRGRXNuWW5QM2ZIcHphc3h1LVNaeTdTaXBiSnM1Q3p3Yzh3cjhxZEhQUlVOTUx4bTBZZEtQMGRWaE4wWXlkN1JYeDJyUklnZmZJSUdqVWlBakhMMlFfOFpkQ0tfanZXc1BPWDc2LVBTSEtVTnA2dUh2UkRfMUx5ZVdBX3BEcmVkT1NDbnZXSS1TdS1rQlVzOXlhNWRfZzdHU0g5UDJNTmlVVDZUVFJpR2ZUeFZLMVhwcURINlY1U2pnbVBoVlhtdzAtdGVfa1V3WnQtOXd4OWgxUHdPX1FuSlc5ZUg1dk54Mk1QVldib0EyMVJsTlVyQ09FQzFicGxheno4b09LOWRhcGp6MkNoVk5JN1c5Sk4xeERna1ZOQnBtOThfcDFhYVVaYjItOEwx?oc=5",
+      "category": "settlement",
+      "summary": [
+        "일본은행(BOJ)이 스테이블코인 위험을 지적하며 자체 블록체인 거래 개발을 진행한다."
+      ],
+      "insight": "한일 간 결제·정산 사업이 있다면 BOJ 방식과 민간 스테이블코인 중 어느 쪽에 맞출지 검토.",
+      "importance": 1
+    },
+    {
+      "id": "7948e1e4b2cf4ee8fbcbf524c974ead3b3fd3aa2",
+      "title": "기업 결제 시장 판도 바뀐다…가상카드 거래액 10조달러 전망",
+      "source": "디지털투데이",
+      "publishedAt": "2026-11-30T15:00:00+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=719208",
+      "category": "payment",
+      "summary": [
+        "주니퍼리서치는 글로벌 가상카드 매출이 올해 432억달러에서 2031년 1475억달러로 늘 것으로 봤다.",
+        "B2B 결제에서 가상카드가 확산하며 은행의 새 수익원으로 떠올랐다.",
+        "AI 에이전트 자동결제와 다중통화 결제가 성장 동력으로 꼽혔다."
+      ],
+      "insight": "B2B 고객 대상 일회용 가상카드 발급·정산 대사 기능을 제공하는 국내 사업자를 조사.",
+      "importance": 2
+    },
+    {
+      "id": "4c0b86da44e14737fb53e532631b2ed8a70915e7",
+      "title": "[단독]이나인페이 25억 탈취...“오픈뱅킹 FDS 탐지 못했다”",
+      "source": "전자신문",
+      "publishedAt": "2026-11-30T14:47:41+09:00",
+      "link": "https://www.etnews.com/20261130000370",
+      "category": "settlement",
+      "summary": [
+        "소액해외송금업체 이나인페이에서 약 25억원이 탈취됐지만 금결원 오픈뱅킹 FDS는 이를 잡지 못했다.",
+        "공격자는 AI로 지급결제 API 이체 요청을 변조해 가맹점 지급 수취계좌를 바꾼 것으로 파악됐다.",
+        "회사는 피해금이 고객자금이 아닌 운영자금이며 개인정보 유출 정황도 없다고 밝혔다."
+      ],
+      "insight": "우리 지급 API에서 수취계좌 변경 요청에 서명검증·이상탐지가 있는지 오늘 점검.",
+      "importance": 3,
+      "why": [
+        "자체 FDS를 갖추기 어려운 중소 핀테크는 오픈뱅킹 공용 FDS에 의존해 왔다.",
+        "API 변조형 공격이 늘면 중소 송금·PG사에 보안 요건 강화가 요구될 수 있다."
+      ]
+    },
+    {
+      "id": "823c2c9278ef1adb1b2ad943949ec8eee3fab6f8",
+      "title": "토스뱅크, 스테이블코인 실험 확대...\"기관 간 전송 기술검증\"",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-11-30T14:33:59+09:00",
+      "link": "https://www.fnnews.com/news/202611301205241677",
+      "category": "settlement",
+      "summary": [
+        "토스뱅크가 SC그룹 계열 조디아 마켓츠와 기관 간 스테이블코인 전송 기술검증을 마쳤다.",
+        "이더리움 테스트넷에서 USDC 왕복 전송을 시험해 전송·수취·반환이 정상 처리됐다.",
+        "고객 해외송금 점검에 이어 은행 간 정산 활용 가능성을 살핀 것이다."
+      ],
+      "insight": "USDC 기관 간 전송을 해외 가맹점 정산에 쓸 때 기존 SWIFT 대비 소요 시간·비용을 비교.",
+      "importance": 2
+    },
+    {
+      "id": "29f941eac3d647054cee52557bf86824018921c7",
+      "title": "잠자는 카드포인트, 지역상품권으로 전환된다···내년 5월 서비스 개통",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-11-30T12:00:00+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644310",
+      "category": "payment",
+      "summary": [
+        "여러 카드사의 미사용 포인트를 지역사랑상품권으로 바꾸는 서비스가 내년 5월 개통된다.",
+        "행안부·금융위가 금결원, 카드사, 상품권 운영대행사와 업무협약을 맺었다.",
+        "소비자는 포인트를 한 번에 조회해 원하는 지역 상품권으로 전환할 수 있다."
+      ],
+      "insight": "포인트 전환 연계 API 규격이 공개되는지 확인하고 우리 포인트·리워드와 연동 가능성 검토.",
+      "importance": 2
+    },
+    {
+      "id": "c424572a447ec242d3ca755d286e1bb9427d54b5",
+      "title": "스테이블코인 결제 실증 마친 카드사…‘지갑·정산’ 업무 근거 요구",
+      "source": "핀포인트뉴스",
+      "publishedAt": "2026-11-30T11:20:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBoUjhOa3pCZHZTaG9DeWhIa0VoUXpheVZwV1V4dXJtYUxtTnVFVzg0SUx3cFdGd1BGVHJQVG5QQU1ia2NXT0p6dWJDbkhwRjQ4c291NEU0ODdMNzAxbzZCdk55QVNaQWpUYmRkSjFSM2lQVE3SAXdBVV95cUxOV01CVHR0ZkcyZklwTFpkc3BobUh4ZkxEVGpVYlo3LVZGN3JMVjFSVElxLUdVRGIzNHN2UWl5ZGNDbU9PY0xsRFZrXzd4c2JLQUFSM0VweFhYZDVHN0NESW5hbEo0MTZMWHB1NzhRUVRGa2NQbUtTMA?oc=5",
+      "category": "regulation",
+      "summary": [
+        "스테이블코인 결제 실증을 마친 카드사들이 지갑·정산 업무를 할 법적 근거를 요구했다."
+      ],
+      "insight": "카드사가 지갑·정산 업무를 맡으면 PG·간편결제사 역할이 어떻게 겹칠지 시나리오 정리.",
+      "importance": 2
+    },
+    {
+      "id": "2b65fbd04a61a94379b23de7e6209bc92ae14350",
+      "title": "호주 소비자 당국, “AI 쇼핑 에이전트 결제 전 직접 확인해야”",
+      "source": "AI 매터스",
+      "publishedAt": "2026-11-30T10:23:49+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10STZDalNrS1Faa0tPdzY2UlBHZHl4Y0JOY2xEOGwtck55OFlRYkFuUzRmVXJDNjFKMFdkZGJOQkhqTDEzWmZWRGxKRDJZbHRvaHVfSg?oc=5",
+      "category": "regulation",
+      "summary": [
+        "호주 소비자 당국이 AI 쇼핑 에이전트 결제 전 소비자가 직접 확인해야 한다고 권고했다."
+      ],
+      "insight": "에이전트 결제 직전 최종 확인 화면을 넣을지, 넣는다면 금액·판매자 중 무엇을 보여줄지 정리.",
+      "importance": 1
+    },
+    {
+      "id": "d460c79b8326780676131c2d3fd73a713c30594c",
+      "title": "쿠콘, 핀테크위크서 ‘300개 API·스테이블코인’ 선봬",
+      "source": "핀포인트뉴스",
+      "publishedAt": "2026-11-30T08:41:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIdVp1eUtKTnBSd0hXZDRTTkJReVdQRFhnSkNwbnVQemlvQnpUaFlzRXVMelZjb0JPUFVjQWR1N1dPSThKdl95ekNwSjFkN18wRDgwbG93a1c2a0w5dGU1eTVmVTJvNzNrX3BERDFVUmYxdG_SAXdBVV95cUxNRl9oVlEzbUpBM2VxcGdfdHRua3lySkEtOTVlU093STZ2c2tYcE9xVGcwSlJMUW54cGU2WnNNMENfNHVGUnVsRFRpU0JkcmdPa2NQTjAzWTIxVk9XcGpIQTJpSUwwS2k1cDk2WS1wRXJLSS1NaV9nSQ?oc=5",
+      "category": "market",
+      "summary": [
+        "쿠콘이 코리아 핀테크 위크 2026에서 300개 API와 스테이블코인 관련 인프라를 선보였다."
+      ],
+      "insight": "쿠콘 API 목록 중 우리가 자체 개발 중인 기능(계좌조회·정산)이 있는지 대조.",
+      "importance": 1
+    },
+    {
+      "id": "4df0421fcddb54ef0990cb1b72d45429f3c3f9d2",
+      "title": "\"지정대리인·위탁테스트 활용 핀테크에 연 1억2천만원 지원\"",
+      "source": "매일경제 마켓",
+      "publishedAt": "2026-11-30T07:53:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE84MDBrY19wR3cwYm1ycWZ6STNhTnpkeHlmdmxseWJMLUk3ZjI1QkhxOGQwVVJYck9rM09Say1yU3NlX1RVQkZkY0lWczhtcXdR?oc=5",
+      "category": "regulation",
+      "summary": [
+        "지정대리인·위탁테스트 제도를 활용하는 핀테크에 연 1억2천만원을 지원한다."
+      ],
+      "insight": "금융사와 협업 중인 결제 기능 중 지정대리인 신청으로 지원받을 수 있는 과제가 있는지 확인.",
+      "importance": 1
+    }
+  ]
+}
