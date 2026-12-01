@@ -1,0 +1,344 @@
+{
+  "date": "2026-12-02",
+  "window": {
+    "from": "2026-12-01T07:00:00+09:00",
+    "to": "2026-12-01T19:53:58+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "e76dba88f6f6c710d93de89d3bf621d48ad6b587",
+      "title": "비피엠지 美 자회사 아라코어, 브라질 국제결제 시장 공략",
+      "source": "워크투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUcmJPMUhxV0did1BhVkczVUpTdWs4cmRoc1dseXFZSlNpLVVxVHNuUXZoZnFnd0NpeFBlX2JkQWpkeC1YcHJIUGowSXBMV3ZaWWstMGhRYVRzQUJwcEtNMTBNd3U1bVgtRnQ1Tg?oc=5",
+      "publishedAt": "2026-12-01T19:07:50+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "76550c2b60099ca2f3b52168dd0a0857627cb00b",
+      "title": "“스테이블코인로 게임 결제”…카카오·넷마블, 디지털자산 생태계 맞손",
+      "source": "더퍼블릭",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xLVNTTWVxSGVNTFFsSjFrLTJMOXJSMUlHczVoMzJuNE9pd3hJVnhVODVnNWpOai1Ta0hRLXZtY25zVFh1X0hqYU54UHlSMEQ0a1NNLTZURkdGT1pLd29NMXhXSUdHNGhrTVpN0gFvQVVfeXFMUHU5YXBKcm1XRWlNUFVZMVdRYThDSE4zemN0bzFvaHlWeEV0U1k4dkJ4ZzJBX0NJeTRQQWREUEo3V2ZsWlRPWFZ3QUVxUnRkTFVqZHMyemR0Z1pMeW1ESExuWUtIMkJQZm1QeHNJejlR?oc=5",
+      "publishedAt": "2026-12-01T18:27:09+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f5ef63dc036012bfd1d8eb00dab6621d00901c5b",
+      "title": "[단독] 롯데카드, 애플페이 도입 추진…불붙는 간편결제 시장",
+      "source": "서울경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0yUUZvc3pobmpCYTNLSThyTEpBYldRUUdOZG0zZnJWLVVwampLSXdKX2VNSjNoSWVIdGlzLXZKWnBleXl2dkktWHBncGdiYjRfN3fSAVNBVV95cUxOWlZTVmFhc1QzNlIzOVJQLTlQdDNWX2xCZkhsdDEwZzRDX1E2YjhtSm9FRl9jUml6MU44TGVlZU9jX0xfY0JUT3ppU281dWN3bVhxQQ?oc=5",
+      "publishedAt": "2026-12-01T17:47:46+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "9fde7b9ae4df59a6fc474dc84466850ad44f5470",
+      "title": "비피엠지 아라코어, 브라질 블로쿠와 스테이블코인 정산 연계 협약",
+      "source": "머니투데이",
+      "description": "[이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 ‘데이터랩’에서 볼 수 있습니다.] 블록체인·인공지능(AI) 기업 비피엠지(BPMG)는 미국 자회사 아라코어(ARACORE)가 브라질 디지털 금융 인프라 기업 블로쿠(Bloquo)와 현지 결제망 및 스테이블코인 정산 인프라 연계를 위한 업무협약(MOU)을 체결했다고 1일 밝혔다. 이번 협약은 브라질의 현지통화 결제·환전 인프라와 아라코어의 기관 간 정산 네트워크(ISN)를 연결해 기업 간 국제결제 및 해외 공급업체 대금 지급 모델을 공동 발굴하기 위한 것이다....",
+      "link": "https://www.mt.co.kr/future/2026/12/01/2026120115224724540",
+      "publishedAt": "2026-12-01T17:30:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "7de56c566fe74d5ae842df869dc1f1f1a3bcd155",
+      "title": "AI 에이전트가 이체·결제하는 시대 온다… 당국, 금융권 규제 손질",
+      "source": "한국일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1VMlVNVW5nTmpTM05rSHNJZG1oTTFnS1FOUTdfd2tBc2o5UjQ0eUl0VHN5X2FxQlRfUEN5eWJnUmM1TGdhY1NjUnFuUkpwaWhFb0M0Ums5bDduQVAyUlh3dXhWdXFHODlWUzlEdDdhVmdZeUnSAXNBVV95cUxNVTJVTVVuZ05qUzNOa0hzSWRtaE0xZ0tRTlE3X3drQXNqOVI0NHlJdFRzeV9hcUJUX1BDeXliZ1JjNUxnYWNTY1JxblJKcGloRW9DNFJrOWw3bkFQMlJYd3V4VnVxRzg5VlM5RHQ3YVZnWXlJ?oc=5",
+      "publishedAt": "2026-12-01T17:30:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "9898b8b310cf421c8618ffe75ad76f724c2e2987",
+      "title": "[금융 풍향계] 게임에 원화 스테이블코인 확산 실험…카카오그룹·넷마블 협력 外",
+      "source": "에너지경제신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1YU1hIRGdKVG9oZmNJV1BRbEV2ZFFURWdCOWVpVkJWS0ZLV3JaaGl2NzI0eDQydDJEZnJRZ3p1djNWTWY2TW5Jbm9Nb2FxZlZvamJEOGZ1ZzAzOHFScHYwTURLVQ?oc=5",
+      "publishedAt": "2026-12-01T17:29:30+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "6ea95c5c33e00c825934b15cf1841a53cd87cd97",
+      "title": "＂예약부터 결제까지＂…네이버·카카오 AI 비서, 어디까지 대신하나",
+      "source": "KPI뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zQ0taQ1YxTC1RV1UzeWlDTjlIc21MdUF1NWJKUDU0bUlNS3hiQnAwazdyYldQVTlpTUJJOTBONDByQUk4X0Z6ckVydENIbjhNd21z0gFTQVVfeXFMTjNDS1pDVjFMLVFXVTN5aUNOOUhzbUx1QXU1YkpQNTRtSU1LeGJCcDBrN3JiV1BVOWlNQkk5ME40MHJBSThfRnpyRXJ0Q0huOE13bXM?oc=5",
+      "publishedAt": "2026-12-01T17:20:12+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "7d130edec66c26ee7c5be8c2fd7e533bb32d75b8",
+      "title": "AI가 대신 결제하는 AI에이전트 결제, 테스트베드부터 시작한다",
+      "source": "서울신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HOS1HTG9qRE1ENTdFQTJDZmdqVXBZUFdjd2dDeHJCbFlPaFlSRU02SjhDem1LUldlLVVIOUdDME81YkFpQUFzUmNKWFdxNEUyTlJoTjdZbWp4RmhZYkh4b1JobXBuSGVyaEVNNl9xWQ?oc=5",
+      "publishedAt": "2026-12-01T17:14:16+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "d935a9c9ff9e8c57172013865999d166ade555bc",
+      "title": "\"외국인 사장님도 통장 개설\"...케이뱅크, 외국인 금융서비스 출시",
+      "source": "파이낸셜뉴스",
+      "description": "케이뱅크가 국내 거주 외국인에게 비대면 계좌 개설부터 예·적금, 개인사업자 통장까지 다양한 금융서비스를 제공한다. 내년에는 해외송금과 오픈뱅킹도 도입해 외국인 고객의 금융 편의를 높일 계획이다. 1일 금융권에 따르면 케이뱅크는 미국·중국·일본 등 200여개 국적의 국내 거주 외국인을 대상으로 금융서비스를 시작했다. 만 17세 이상 외국인은 케이뱅크 앱에서 비대면으로 계좌를 개설할 수 있다. 본인 확인 절차는 내국인과 동일하게 진행된다. 외국인등록증이나 영주증, 국내거소신고증을 촬영한 뒤 안면인증 또는 타행계좌인증을 거치면 된다. 추가 서류 제출 대상이 아니면 약 5분 만에 계좌 개설을 마칠 수 있다. 지원 언어는 한국어와 영어다. 외국인 고객은 입출금통장인 '생활통장'과 모임통장, 최고",
+      "link": "https://www.fnnews.com/news/202612011412557534",
+      "publishedAt": "2026-12-01T17:08:35+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "bdae53054f554db85bfcb6f1280e411b7bb98b22",
+      "title": "은행권, 원화 스테이블코인 판 짜기 본격화…발행 넘어 결제·정산 경쟁",
+      "source": "뉴스1",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAycWh0Rk11WFRDTFJ6bndPbGg0VWh4NFAtSGZyMC1USFhqVWYybndnMkpyVXVkcGRJMWk2azBtU1NqVF9ROHV5aEtMblJwdmN4NlNNRXRpSDNwRHpxNGE4Yjk3cmVsdw?oc=5",
+      "publishedAt": "2026-12-01T17:08:05+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "7209d93202a0bcaebd738a454cc37366c3a2c460",
+      "title": "[금융 Pick] 카카오뱅크, 넷마블과 원화 스테이블코인 게임 결제 모색…케이뱅크·토스뱅크는",
+      "source": "라이센스뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5iTjVNNjNIRWVib1BxU1FFb3RtYUF3REJjY3Ztc3NFWHF1cGlwNk85cElRaVFfNFhaOThlUWN4NWJ4MGlJcHh3c0FpRzBmb1pqcWF6RjVLenl3TkhhQjFZQ0F1NmNIZUxLN0pB?oc=5",
+      "publishedAt": "2026-12-01T16:55:18+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "acd0950dda882e1e2c83a2875662cf223b4054f5",
+      "title": "AI 비서가 계좌이체 대신한다…금융위, 내년 1월부터 단계적 허용",
+      "source": "경향신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9oa0NVMENXaW91elgwcVBxSDFkNlVhTkppNWIzMDVuOVNreVVlVENwRzNPLWtySzVQeU9xVW5UaHgtc2p3VG9pU0FqOFlNR1JlamJjRDlyZzUtV3MyT1lF0gFfQVVfeXFMT2hrQ1UwQ1dpb3V6WDBxUHFIMWQ2VWFOSmk1YjMwNW45U2t5VWVUQ3BHM08ta3JLNVB5T3FVblRoeC1zandUb2lTQWo4WU1HUmVqYmNEOXJnNS1XczJPWUU?oc=5",
+      "publishedAt": "2026-12-01T16:54:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "efcca07efa61be4e5877168438cbfb551cc084d0",
+      "title": "카카오페이, 3분기 웃었지만…‘스테이블코인·증권’ 두 가지 숙제 남았다",
+      "source": "S저널",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9GN1hlaks3ZmZvek9RZ2d6bUJ6TFJHTTV5Ny1KMUhXVV9saUl4aDB0TktlVFlQSXVoNThBZWxiUmt1Ti0wMEZ3Y3RiNDlDbjE4WTFjRVc5VnJRa09RbUJXNHhqN3RhMWhaeEh4N1Bn?oc=5",
+      "publishedAt": "2026-12-01T16:34:25+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "1844000c984cf35d2b8408d1cf8ad2194ee393a6",
+      "title": "네이버가 논란 끝에 포기한 실검…토스는 괜찮을까?",
+      "source": "바이라인네트워크",
+      "description": "금융 앱 토스에 ‘실시간 검색어(실검)’를 닮은 서비스가 등장했다. 인공지능(AI)이 언론사 기사와 온라인 커뮤니티 글을 분석해, 지금 어떤 일이 벌어졌고 여론은 어떤지 한 화면에 정리해 준다. 앞서 네이버는 지난 2021년 여론 왜곡 등의 논란 끝에 실시간 급상승 검색어 서비스를 폐지한 바 있다.",
+      "link": "https://byline.network/2026/12/01_2912873/",
+      "publishedAt": "2026-12-01T16:28:08+09:00",
+      "feed": "바이라인네트워크"
+    },
+    {
+      "id": "23cca01c85b7135b940d689b122e11f6e5dc5278",
+      "title": "“주식투자부터 금융사고 예방까지”…토스증권, 서울시와 청소년 금융교육",
+      "source": "매일경제",
+      "description": "서울런 청소년의 금융교육 기회 확대 건강한 금융생활의 기반 마련토스증권이 서울시와 손잡고 취약계층 청소년의 금융 이해도를 높이기 위한 금융교육에 나섰다. 저축과 소비, 주식투자 등..",
+      "link": "https://www.mk.co.kr/news/stock/12222904",
+      "publishedAt": "2026-12-01T16:24:03+09:00",
+      "feed": "매일경제"
+    },
+    {
+      "id": "76af48fd10849810133449cb2742efc52a745824",
+      "title": "금융권 'AI 에이전트 결제' 길 열린다 … 망분리 완화·지급지시업 신설 추진",
+      "source": "뉴데일리 경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQS1vc290VjFzTTZWbWV1eEI5bVYyd1JJbHhjTVBrS1dpRnFLOVNpMEk4QXpwTERjMU1ydk5MV2tONERxTGJwWVY1RGpVanFtRUVveE90YXJ3V21KY1h4bXBDYm1uaUs1U3djcGU0Z3VPZzFaaEtWLTgyc19GendaR9IBgAFBVV95cUxQQS1vc290VjFzTTZWbWV1eEI5bVYyd1JJbHhjTVBrS1dpRnFLOVNpMEk4QXpwTERjMU1ydk5MV2tONERxTGJwWVY1RGpVanFtRUVveE90YXJ3V21KY1h4bXBDYm1uaUs1U3djcGU0Z3VPZzFaaEtWLTgyc19GendaRw?oc=5",
+      "publishedAt": "2026-12-01T16:19:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "6ad718c9295781c8b9f1978441b77b0e6e803424",
+      "title": "사람대신 결제하는 AI…‘지급지시업’으로 에이전틱 커머스 길 튼다",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9sZXdYV0NmckxfUWlNdE82cW1SWklpckRqV25oMDlFVmRoOFAwWjBBUTNwYVhENjBITVZibUxENUpKSFZOUGktb3BpY0UzdFpYbGZmZldR?oc=5",
+      "publishedAt": "2026-12-01T16:00:03+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "41df7581b36beb9dc74cce5cec99951bd734d684",
+      "title": "\"클로드야 나한테 딱 맞는 펀드 찾아서 가입해줘\" ..AI 에이전트 결제·이체 실증",
+      "source": "파이낸셜뉴스",
+      "description": "내년부터 인공지능(AI) 에이전트를 활용한 지급·이체 실증 사업이 시작된다. 본인 계좌간 이체부터 저위험상품 거래까지 범위를 넓혀 나가는 방식이다. '금융 AX 그라운드'를 설정해 제한된 환경에서 안전성을 확인하고, 데이터·결제 표준과 AI의 권한과 책임 기준도 마련한다. 1일 금융위원회는 이 같은 내용을 골자로 하는 '민관합동 금융권 인공지능 전환(AX) 추진 방안'을 발표했다. 'AI 시대, 금융의 미래를 어떻게 선도할 것인가'를 주제로 마련된 추진방안에는 AI에이전트가 소비자의 지급·이체는 물론 금융상품 가입까지 대신 해줄 수 있도록 법과 제도를 개선하는 계획이 담겼다. 먼저 기획형 샌드박스(규제 유예)를 활용해 AI에이전트 테스트베드를 운영한다. 민관이 협력해 위험도를 측정한 뒤 검증 결과에 맞춰",
+      "link": "https://www.fnnews.com/news/202612011412162879",
+      "publishedAt": "2026-12-01T16:00:00+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "e52a52f063d497cbb18e9a4d7789b1ca995039d5",
+      "title": "AI 에이전트로 결제·이체 가능해진다..정부, 내년 실증 추진",
+      "source": "파이낸셜뉴스",
+      "description": "정부가 인공지능(AI) 에이전트가 지급·이체와 금융상품 가입까지 지원할 수 있도록 제도 개선에 나선다. AI의 일상화가 급속도로 진행되는 가운데 금융권의 인공지능 전환(AX)에 민관이 협력체계를 구축한 것이다. 금융위원회는 1일 'AI와 금융이 만드는 새로운 미래'를 주제로 간담회를 열었다. 금융권을 비롯해 AI산업 관계자, 투자회사 등이 참여한 이날 간담회에서 금융위는 '금융의 AI 산업 지원 방향'과 '금융권 AX 추진방안'을 발표했다. 금융권 AX 추진방안의 핵심은 규제 유예(샌드박스)를 통한 실증사업이다. 금융위는 내년부터 제한된 환경에서 AI 에이전트의 안전성과 신뢰성을 검증하는 실증 사업을 허용한다. 실증은 단계적으로 확대된다. 1단계에서는 본인 계좌 간 이체, 결제일 변경 등 이용자에게 유리한…",
+      "link": "https://www.fnnews.com/news/202612011440245388",
+      "publishedAt": "2026-12-01T16:00:00+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "6e44771c1761900a1ec4a957caa5547eb1315ebd",
+      "title": "[단독] 김혜정 위대한상상 대표 “이달 내 통합 결제 도입…AI 에이전트도 대비”",
+      "source": "전자신문",
+      "description": "배달 플랫폼 요기요가 이달 내 여러 가게를 한 번에 결제하는 '통합 결제' 기능을 도입한다. 월 2900원에 배달·놀이공원·숙박·청소 서비스 할인을 이용할 수 있는 신규 멤버십인 '요기패스 플러스(Plus)'를 출시하면서 멤버십 확장에도 승부를 걸었다. 웹·애플리케이션(앱)을 아우르는 환경을 구축해 인공지능(AI) 에이전트 시대에도 대비한다. 요기요를 운영하는 위대한상상의 김혜정 공동대표는 30일 서울 위대한상상 본사에서 진행한 전자신문과 인터",
+      "link": "https://www.etnews.com/20261201000237",
+      "publishedAt": "2026-12-01T16:00:00+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "c47d8b6374b4e8f6db0ffc352a84d3ec043f465f",
+      "title": "제2서울핀테크랩·서울핀테크랩, ‘코리아 핀테크 위크 2026’ 공동부스 운영…방문객 1000명 돌파",
+      "source": "beSUCCESS",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBfWXdGT2JXY3l4TTQ5VGhZdUZwOC1HcmZ4XzNSYmtwdXNfWlkwR3Q1anNoU0hGTUREeVpoRHNIY3AwWllrdUE?oc=5",
+      "publishedAt": "2026-12-01T15:49:44+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "2ad3a806ddfc8d64fd7756860ce3bc2f4f5a5101",
+      "title": "법무법인 임팩터스, 미국 진출 스타트업 대상 법인·세무·정산 전략 제시",
+      "source": "beSUCCESS",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBNWlJrdmFmRkU1UENWNE1vclpUaE02RG42bG9KUm9IclM5bTFlcWNkcTVNYkQ3SlBOMjFOVGhUSVJwenl3VXc?oc=5",
+      "publishedAt": "2026-12-01T15:48:51+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "18d6b7f15afd3a8b68f736a1971add2557ff2dda",
+      "title": "벤처기업에 돈 대는 카드사들···\"생산적 금융에 새 먹거리까지\"",
+      "source": "파이낸셜뉴스",
+      "description": "금융그룹들의 생산적 금융 확대 기조에 발맞춰 카드사들도 성장 가능성 높은 벤처기업과 첨단산업 등에 투자하고 있다. 은행과 달리 기업대출 대신 주로 투자조합이나 펀드에 출자하는 방식이다. 그룹 차원의 생산적 금융에 힘을 보태는 동시에 중장기 투자수익을 확보하고 기업카드 등 본업과의 시너지 효과도 꾀한다는 전략이다. 1일 여신금융업계에 따르면 우리카드는 지난 11월 6일 '우리첨단전략성장 재간접벤처투자조합'에 7억5000만원을 출자했다. 지분 7.5%를 취득하고 대금을 납입하는 방식으로, 총 출자약정금액은 37억5000만원이다. 지난 10월 21일 이사회에서 결정된 사안이다. '우리 미래동반성장 첨단전략 일반사모투자신탁'에도 지난 10월 23일 15억원을 출자했다. 지난해 12월 이사회에서 결의된 데 따른…",
+      "link": "https://www.fnnews.com/news/202612011045295849",
+      "publishedAt": "2026-12-01T15:38:23+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "dcfe76a7483c44947e96ce45ce8177a3b802c251",
+      "title": "CJ올리브네트웍스, 자체 간편결제 ‘CJ페이’ 단계적 종료…출시 3년 만",
+      "source": "메디컬투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBKbnM3Y0tJbEZuXzRJdTI5Q2ZyTVN2SFRsSWR6aVN5eGF4UmY2SFhKcU5FVndfWjRvTGtVbVZmdHp0aC1GV0Rmb0hualRxSFNCOVpHNW10QVVyQTBRazZ4MlFLcUF2aUNVdE9Jcw?oc=5",
+      "publishedAt": "2026-12-01T15:33:41+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "62f1e58feee1cea2c438f9cfcddd781b21fa4bfa",
+      "title": "카카오·넷마블, 원화 스테이블코인 기반 게임 결제 생태계 구축",
+      "source": "파이낸셜뉴스",
+      "description": "카카오그룹(카카오·카카오뱅크·카카오페이)이 넷마블과 손잡고 원화 스테이블코인을 게임 결제에 활용하는 방안을 모색한다. 전자지갑과 은행 계좌를 연동하는 등 실제 이용자가 쓸 수 있는 결제 모델을 발굴한다는 구상이다. 1일 금융권에 따르면 카카오·카카오뱅크·카카오페이 등 카카오그룹은 넷마블과 원화 스테이블코인 기반 게임 결제 생태계 구축을 위한 전략적 업무협약을 체결했다. 양사는 원화 스테이블코인 발행·유통 생태계 구축과 게임 내 결제 등 원화 스테이블코인 활용 서비스 발굴, 전자지갑(월렛)·은행 계좌 연동 등 다양한 영역에서 협력할 예정이다. 카카오그룹의 플랫폼·금융·결제 인프라 역량과 넷마블의 게임 포트폴리오 및 글로벌 서비스 경험을 결합한다는",
+      "link": "https://www.fnnews.com/news/202612010810498285",
+      "publishedAt": "2026-12-01T15:31:39+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ac6df81068cc01223854358121d4309245147a42",
+      "title": "토스뱅크, 퇴직연금 정기예금 공급...\"1년 만기 연 3.75%\"",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크가 최고 연 3.75% 금리의 퇴직연금 정기예금 공급에 나선다. 협약을 맺은 퇴직연금사업자를 통해 상품을 제공해 고객들의 적립금 운용 선택지를 넓힌다는 계획이다. 1일 금융권에 따르면 토스뱅크는 '토스뱅크 퇴직연금 정기예금' 공급을 시작했다. 가입대상은 근로자퇴직급여 보장법에 따라 자산관리업무를 수행하는 퇴직연금사업자다. 가입기간은 12개월·24개월·36개월이며 최소 가입금액은 1원이다. 출시일 기준 금리는 12개월 연 3.75%, 24개월과 36개월은 각각 연 3.50%다. 확정급여형(DB)과 디폴트옵션에 편입된 예금은 만기에 원금과 이자를 합쳐 자동 재예치한다. 재예치 시에는 당시 고시된 계약기간별 금리가 적용된다. 디폴트옵션으로 편입하는 경우 가입기간은 3년이다. 확정기여형(DC)과…",
+      "link": "https://www.fnnews.com/news/202612011417185430",
+      "publishedAt": "2026-12-01T15:29:43+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "40164b802b18109273b9fbb942e296a555e64f47",
+      "title": "CJ그룹, 간편결제 'CJ페이' 3년 만에 운영 종료",
+      "source": "파이낸셜포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CLXFPVG9rQ2pSSHdqbU40TDZiaTJUdmhNcDlzdTVZSURpbnNJVmFPRXZlVlZqV09qRm9ncjdHRUlFSE9pMGMzdmF6bHQ2VjBqRmwtTlUyOS1GeHk2akFxdUxILTNlZGZFQWJXS1NFLURiYm56?oc=5",
+      "publishedAt": "2026-12-01T14:48:37+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "92bfafdd8e895d41e8ec9c50946224ae289e9e48",
+      "title": "[단독] 무신사, 새해 '무신사머니 추가 적립' 접는다…이커머스 '효율화 전략' 확산",
+      "source": "전자신문",
+      "description": "무신사가 새해 가입 회원 혜택 구조를 대폭 손질한다. 선불충전 결제 서비스 '무신사머니' 추가 적립을 종료하고, 결제 수단과 관계없이 회원 등급 기준으로 혜택을 일원화한다. 단순히 회원 수를 늘리는 양적 성장에서 벗어나 충성 고객과 반복 구매를 확대하기 위한 전략으로 풀이된다. 1일 유통업계에 따르면 무신사는 오는 2027년 1월 1일부터 무신사머니로 결제할 때 제공한 등급별 최대 3% 추가 적립과 1% 프로모션 적립, 등급 점수 가산 혜택을",
+      "link": "https://www.etnews.com/20261201000270",
+      "publishedAt": "2026-12-01T14:08:18+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "50c9071a7fe21af439acd7f317906812e3cddc5e",
+      "title": "[뉴스락 특별기획｜War of Darkmarket : 추격자 대 도망자 ㉘] 애플페이 vs 토종페이",
+      "source": "뉴스락",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vN1g0Y2VJUl82QlhkTXNhNE02LVhPRktKdklDRGdTZWo4ZnctUHNIN1g4TlJuOGVsVFRqanBWMDZMYnQ1MDMzaURJQUJYWVBJVF9ia1dkeG11NUNkSGFLYkZ4TndxVGk1MEs0TA?oc=5",
+      "publishedAt": "2026-12-01T13:27:05+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "148ca25b91bfe78e4d8fee0c38c223ea1b93579d",
+      "title": "[단독] CJ, 자체 간편결제 접는다…'CJ페이' 출시 3년 만에 종료",
+      "source": "뉴스1",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0wMnlraThtWTFsRGNTcDdMS1RTRkw1R3lKR2wyZmRoaTN6bFRTV2w1dHFzR2s3RUtQZUxlNVoxNU53all2YUtEMjNQcUprbU1yZjl1VjZKcEY0ZE5LaGZJ?oc=5",
+      "publishedAt": "2026-12-01T12:48:51+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "32534cfee6b3a02de3565ce2e069e2191b49775a",
+      "title": "토스플레이스, 자체 '키오스크' 공개···오프라인 결제 영토 확장",
+      "source": "파이낸셜뉴스",
+      "description": "토스플레이스가 첫 자체 브랜드 키오스크를 선보였다. 1일 토스에 따르면 토스플레이스는 이날 '토스 키오스크'를 출시했다. 이로써 토스플레이스는 결제 단말기 '토스 프론트', 포스(POS) 솔루션 '토스 포스'와 함께 키오스크까지 총 3개 오프라인 결제 체계를 구축했다. 토스 키오스크는 토스플레이스가 하드웨어 설계부터 소프트웨어까지 자체 개발했다. 안드로이드 운영체제(OS) 기반 터치스크린에 얼굴결제·바코드용 카메라와 토스 리더기를 일체형으로 실었다. 해당 기기에서 카드결제와 간편결제, 안면인식으로 결제하는 '페이스페이'까지 이용 가능하다. 지금까지는 이미 설치돼있는 기존 키오스크에 페이스페이를 적용하려면 별도 외장 카메라인 '프론트캠'을 부착하고, 포스·주문 솔루션과 추가 연동을 해야 했다. 토",
+      "link": "https://www.fnnews.com/news/202612010845263595",
+      "publishedAt": "2026-12-01T12:03:54+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "aa50cf477fe450510e7a23b334d111f8f95e4069",
+      "title": "간편결제 한도 500만원까지, AI가 바꾸는 소비 지갑",
+      "source": "kmjournal",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE96eUF1WFlKS205eEpLMHI5eUJtc0FENXY4QkN2U2xWOXlueHBJYlViZ2JfUkdkNkVvMmtIaEU5dGR5T0JXMjladWpfS2trTzAtT1VSMmowMGZfLXBrYnBySzN1al9oSjM5LUV3?oc=5",
+      "publishedAt": "2026-12-01T12:02:29+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "194fe51acf2e3c049dfca136f34bbce5fd1518d6",
+      "title": "‘코리아 핀테크 위크 2026’, 140곳 참여 115개 부스 운영",
+      "source": "와우테일",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vS043Z2FDRTR0ZUZyS01lLVRXWEhLaEtqTGc5QzdsaDA2N3g2T0tQTHNSRDgyZEZQcGZvTEhoVUJOU3VMb2VtdjlDTWxXTlk?oc=5",
+      "publishedAt": "2026-12-01T11:57:38+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "0bcbb7e2e4ca84a242c40644a6d9e49645320329",
+      "title": "서울, 외국인 관광객 위한 글로벌 결제플랫폼 도입",
+      "source": "미디어시시비비",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5rM0ZqdmVlYnJhdHJXeXJ0dnpvX2lPbkpqaHJrMndGOXVySWtMWG1XeTkxc2JMWTNyNFc1NHJQQm1kZGVOa05EdVhmdUNkVjBwb0JORXdVam9tTjg3SVFLMWFIUDlaZXBzRkRQcFlIajNNUQ?oc=5",
+      "publishedAt": "2026-12-01T11:54:30+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "157918f71cb747a7b71a5581ca1a9d165e4f48a6",
+      "title": "투세븐빗, 아르켄페이와 글로벌 결제 사업 MOU…디지털 금융 시장 공략",
+      "source": "스포츠경향",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE91MU9mX0lLRjRKRmFnNFRHUlp3V3o0Y2wtSjR5VndNYU56X1NJajE3TGJOTExSRnZBZTluLWg0b1kzRFRwQ3BTVjFiRnFrTjNabjBQZHVqZ0ZBUXFqQ0HSAWNBVV95cUxOVkZnb1J0b3FVUTNrQlFyaEVBWFBQRU5KMHRHbmN6dmVNV2U2YXAzWDVILVV0RnFZSm85Q19ScGkydDdmMEsyRWdNVVNRdVJQUVc4TW9TMlMzVXdaTTZVdmswQ2M?oc=5",
+      "publishedAt": "2026-12-01T11:44:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "225bf4bfbe3d3b489358f4ff3943e19da4f451d3",
+      "title": "토스증권 AI는 왜 ‘사라, 팔라’ 말하지 않을까",
+      "source": "바이라인네트워크",
+      "description": "토스증권이 인공지능(AI)을 활용해 개인 투자자의 정보 접근성과 이해도를 높이는 데 주력하고 있다. AI가 투자자를 대신해 투자 판단을 내리는 것이 아니라 뉴스와 공시, 리포트 등 흩어진 정보를 연결하고 맥락에 맞게 정리해 투자자의 의사결정을 돕는다는 전략이다. 올해 AI 어닝콜과 AI 시그널, 실시간 이슈 등 개별 서비스를 선보인 데 이어 내년에는 금융 데이터 연결을 강화하고 하나의 일관된 투자정보 경험을 제공하는 데 집중할 계획이다.",
+      "link": "https://byline.network/2026/12/1130-6/",
+      "publishedAt": "2026-12-01T10:10:35+09:00",
+      "feed": "바이라인네트워크"
+    },
+    {
+      "id": "119161107dba1aca582c93ac8e8c046f630ee158",
+      "title": "[핀테크핫이슈] 은행 중심 디지털자산법 윤곽...증안펀드 가동할까",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1iMjAtaTJXOEFlYUxod3VueE4taHpocFJEVGJHaWpXYy1NWC1GYUIzN204UmlHMFVaNjlxdms0MlU2MDVlZnJhc2pta2E0ODdHRFp4a21URDA3bERXRURndmJhdmJPOXM0NDJ3VEhqQlJLVlU?oc=5",
+      "publishedAt": "2026-12-01T07:30:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    }
+  ]
+}
