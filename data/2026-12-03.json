@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-03",
+  "window": {
+    "from": "2026-12-02T07:00:00+09:00",
+    "to": "2026-12-02T19:48:52+09:00"
+  },
+  "generatedAt": "2026-12-03T07:39:15+09:00",
+  "overview": {
+    "headline": "AI 대리결제, 규격 만들기와 카드사 경계 동시에",
+    "points": [
+      "금결원과 17개 금융사가 AI 결제 공통 규격에 나섰고, 카드사는 피클 대리결제 대책을 논의했다.",
+      "원화 스테이블코인 법안이 국회 심사에 들어가고 원스토어·카이아는 결제·정산 실증에 나섰다.",
+      "CJ페이 종료 뒤 유통사들은 자체 페이 대신 앱 결합·계좌연동 결제로 방향을 틀었다."
+    ]
+  },
+  "top3": [
+    "fc31eb844673f061d9b57ac318b30759982910ba",
+    "758e5af66d269a5b312c7494bb91a30367300eb0",
+    "5551119562b5c910b22f4b294d2911630c058906"
+  ],
+  "items": [
+    {
+      "id": "eac3342409215567f37415b1a115e25d9df135d9",
+      "title": "경상원 통큰 세일 준비 완료…양평서 결제·페이백 최종 점검",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-02T17:41:41+09:00",
+      "link": "https://www.mt.co.kr/policy/2026/12/02/2026120217350122050",
+      "category": "payment",
+      "summary": [
+        "경기도시장상권진흥원이 4~10일 570여 개 전통시장·골목상권에서 '통큰 세일'을 연다.",
+        "경기지역화폐로 결제하면 최대 20%를 돌려주며, 양평 물맑은시장에서 결제·페이백을 미리 점검했다."
+      ],
+      "insight": "행사 기간 지역화폐 결제 급증에 대비해 우리 가맹점 단말의 지역화폐 승인 처리량 점검.",
+      "importance": 1
+    },
+    {
+      "id": "fc31eb844673f061d9b57ac318b30759982910ba",
+      "title": "원화 스테이블코인 법안 국회 심사 착수⋯금융그룹, 발행·활용처 선점 경쟁",
+      "source": "브릿지경제",
+      "publishedAt": "2026-12-02T16:15:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE91NUtDN1dxeEROU2h6eTNEeXZjUzIzNy1tblg4Y0YwVmdCbnpkb2RyWHU3aUdpc0ZPRlYyWGVSNDlUQWlkYk9jS09rLVZJT1FtU29DWFBqT2NLUQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "원화 스테이블코인 법안에 대한 국회 심사가 시작됐고, 금융그룹들은 발행과 활용처 선점 경쟁에 나섰다."
+      ],
+      "insight": "법안 심사 쟁점(발행 주체·준비금)별로 PG 정산에 미칠 영향을 시나리오 표로 정리.",
+      "importance": 3,
+      "why": [
+        "은행 중심 디지털자산법 윤곽이 나온 뒤 입법이 실제 국회 단계로 넘어갔다.",
+        "법 통과 시기에 따라 결제·정산 사업자의 스테이블코인 도입 일정이 정해질 수 있다."
+      ]
+    },
+    {
+      "id": "f53ae85d7e533636e044abf5502f2d1bf8e16598",
+      "title": "빅테크에 밀린 유통사 페이…CJ 퇴장, 롯데·이마트 '앱 올인'",
+      "source": "블로터",
+      "publishedAt": "2026-12-02T15:53:53+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680228",
+      "category": "payment",
+      "summary": [
+        "CJ그룹이 CJ페이를 3년 만에 접는 반면 롯데·이마트는 기존 앱에 결제와 혜택을 결합한다.",
+        "상미당홀딩스는 계좌연동 결제 이용을 유도하고 있다.",
+        "빅테크 중심 간편결제 시장에서 유통사들이 운영 부담과 고객 확보 효과를 다시 따지는 모습이다."
+      ],
+      "insight": "유통사 앱의 계좌연동 결제 혜택 구조를 조사해 우리 가맹점에 제안할 결제 옵션 정리.",
+      "importance": 2
+    },
+    {
+      "id": "7f0976f9c1c35cbad80c987154f66b524e63c3da",
+      "title": "챗GPT, 게임 제치고 국내 모바일 앱 결제 수익 1위",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-02T15:42:49+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644662",
+      "category": "market",
+      "summary": [
+        "센서타워에 따르면 챗GPT가 올해 게임을 제치고 국내 모바일 앱 인앱결제 수익 1위에 올랐다.",
+        "AI 어시스턴트 2위인 클로드보다 수익이 약 8배 많았고, 지난달 월간 역대 최대를 기록했다."
+      ],
+      "insight": "AI 구독 결제의 웹 결제 전환 가능성을 보고 구독 정기결제 상품 제안서 초안 작성.",
+      "importance": 1
+    },
+    {
+      "id": "895593baf4cc039cd7d046354f47f1d6df6d32df",
+      "title": "헥토·원스토어, 스테이블코인으로 앱 구매부터 개발사 정산까지 실증",
+      "source": "전자신문",
+      "publishedAt": "2026-12-02T15:15:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9ENmVWdTk2OXkzUF9HTzl6TDkxVXRiTXprTUJwcGx6TFZHWkxVM21KZWpsUFhHcXA4ZUZQNkpEOUZnMzRjNUlNVWw5SVRodw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "헥토이노베이션과 원스토어가 스테이블코인으로 앱 구매부터 개발사 정산까지 실증한다.",
+        "외국인 이용자 결제에 달러 스테이블코인을 시험해 해외 결제 수단을 넓히는 것이 목적이다."
+      ],
+      "insight": "외국인 결제에서 카드 대비 스테이블코인의 수수료·정산 주기를 비교해 도입 손익 추정.",
+      "importance": 2
+    },
+    {
+      "id": "d1c225923f958fae108cef7d6f8800a8869dea5b",
+      "title": "[타이거리서치] 보험업 토큰화 도입 더딘 이유, ‘정산 단축 실익’ 부족",
+      "source": "이투데이",
+      "publishedAt": "2026-12-02T14:58:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE40YktSdmxSajlwb0JrWnlBb3ZsRHczdFZaM09McTJUZE1ZT1NGeWJLc3lQSVpiU2FneXc4aHFEMWNxLTdTRm9Kd0pLRzJSV2tMRWlzeA?oc=5",
+      "category": "settlement",
+      "summary": [
+        "타이거리서치는 보험업 토큰화가 더딘 이유로 정산 단축 실익 부족을 꼽았다."
+      ],
+      "insight": "토큰화 정산 제안 시 정산 기간 단축으로 줄어드는 자금 비용을 숫자로 제시할 수 있는지 점검.",
+      "importance": 1
+    },
+    {
+      "id": "758e5af66d269a5b312c7494bb91a30367300eb0",
+      "title": "[단독] 'AI 피클' 결제에 카드사 골머리…대책 회의 열었지만 '고심'",
+      "source": "전자신문",
+      "publishedAt": "2026-12-02T14:22:43+09:00",
+      "link": "https://www.etnews.com/20261202000320",
+      "category": "ai_agent",
+      "summary": [
+        "여신금융협회가 2일 9개 카드사와 AI 에이전트 '피클'의 카드결제 대책 회의를 열었다.",
+        "피클은 예약·일정관리·쇼핑을 대신하는 서비스로, 이용자가 빠르게 늘며 보안 우려가 커졌다.",
+        "AI가 대신 결제해도 카드사가 이를 구분하지 못한다는 대리결제 논란이 핵심이다."
+      ],
+      "insight": "우리 가맹점 거래에서 AI 대리결제를 식별할 수단(디바이스·세션 신호)이 있는지 FDS팀과 점검.",
+      "importance": 3,
+      "why": [
+        "카드 결제는 본인이 직접 승인한다는 전제로 설계돼 AI 대리결제를 가려낼 장치가 없다.",
+        "카드사 대응에 따라 에이전트 결제에 추가 인증이나 제한이 붙을 수 있다."
+      ]
+    },
+    {
+      "id": "5551119562b5c910b22f4b294d2911630c058906",
+      "title": "국민은행, 금융결제원과 AI 에이전트 결제 생태계 조성 협약",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-02T10:58:23+09:00",
+      "link": "https://www.fnnews.com/news/202612021042595794",
+      "category": "ai_agent",
+      "summary": [
+        "KB국민은행·카카오페이·iM뱅크 등 17곳이 1일 금융결제원과 AI 에이전트 결제 생태계 협약을 맺었다.",
+        "AI의 신원과 고객이 위임한 결제 권한 범위를 확인하는 체계를 함께 만든다.",
+        "금결원은 계좌·카드·간편결제를 잇는 AI 결제 공통 규격을 마련하고 법률·국제 규격 호환성도 검토한다."
+      ],
+      "insight": "우리 결제 API에 '에이전트 신원·위임 범위' 필드를 넣으려면 무엇이 바뀌는지 승인 흐름도로 정리.",
+      "importance": 3,
+      "why": [
+        "AI가 검색부터 결제까지 대신하는 서비스가 늘며 위임 결제의 안전 기준이 필요해졌다.",
+        "공통 규격이 나오면 PG·간편결제사도 에이전트 결제 연동 방식을 맞춰야 할 수 있다."
+      ]
+    },
+    {
+      "id": "01e027e56dd76e90ad4a4be5a87ef39b0ff4f49b",
+      "title": "한국첨단솔루션 비트팔, x402 사용량 기반 결제 ‘업투’ 지원",
+      "source": "딜사이트",
+      "publishedAt": "2026-12-02T10:37:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5Zbnl4T0NDSHB3dk0yTXdpYjl4SXFjQWVZbElKM3MtSzNRbFExdmV5WnlFUFpuS3FqcTZ0dkFSd2FmeWJpanpqdGFrbmo0WkU?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "한국첨단솔루션의 비트팔이 x402 기반 사용량 과금 결제 '업투'를 지원한다."
+      ],
+      "insight": "x402 사용량 기반 과금이 API 소액결제에 맞는지 기존 정기결제와 수수료 구조 비교.",
+      "importance": 1
+    },
+    {
+      "id": "73004703c7ce5eb3728471bc03c0028baae4d19c",
+      "title": "에이루트, 구글 클라우드·맨디언트 도입…B2B 결제망 ‘포타’ 글로벌 확장",
+      "source": "이투데이",
+      "publishedAt": "2026-12-02T10:25:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE91Q21ybXBTLTlOblVQek1lSFpfemtDTVRqa19IRS0wVE1Ma1o0M25SNnlnRUpOa2E0aU14M0owYlNUbk1xOTEwZ0ZYUTF4ZUJGSl9yeA?oc=5",
+      "category": "market",
+      "summary": [
+        "에이루트가 구글 클라우드·맨디언트를 도입하고 B2B 결제망 '포타'의 글로벌 확장에 나섰다."
+      ],
+      "insight": "B2B 해외 결제망 '포타'의 지원 국가·정산 통화를 확인해 기업 고객 해외 정산 대안으로 검토.",
+      "importance": 1
+    },
+    {
+      "id": "6bf445efee69629a4909cb860ca5b121bdf2a817",
+      "title": "카이아, 日 마이나월렛과 실명 인증 스테이블코인 지역화폐 모델 구축",
+      "source": "뉴스후플러스",
+      "publishedAt": "2026-12-02T09:45:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1NekxianlkN2RieElLSkhHd0lSemxXZ3dyMXBQYi1PT0hHdEx2SkJKMnM3NUpfT08zNU5JYnNjUUR4M0RIUHhBakdhZzdGVHdMTnhmNnhRcG52U1drNWNqZWo3SFFuU2RLT3JOWmZn?oc=5",
+      "category": "settlement",
+      "summary": [
+        "카이아가 일본 마이나월렛과 실명 인증 기반 스테이블코인 지역화폐 모델을 구축했다."
+      ],
+      "insight": "실명 인증 스테이블코인 지역화폐 구조를 국내 지역화폐 결제 연동에 적용할 수 있는지 검토.",
+      "importance": 2
+    }
+  ]
+}
