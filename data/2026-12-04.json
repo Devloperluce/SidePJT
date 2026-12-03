@@ -1,0 +1,334 @@
+{
+  "date": "2026-12-04",
+  "window": {
+    "from": "2026-12-03T07:00:00+09:00",
+    "to": "2026-12-04T00:03:29+09:00"
+  },
+  "generatedAt": "2026-12-04T07:39:17+09:00",
+  "overview": {
+    "headline": "외부결제 문 열리고 애플페이는 인터넷은행으로",
+    "points": [
+      "구글이 31일 외부결제를 허용하고 토스뱅크가 애플페이에 합류해 결제 창구가 넓어진다.",
+      "G마켓·요기요가 에이전트 결제를 붙였지만 미국 블프에선 AI 결제 이용이 드물었다.",
+      "라인페이 대만·EA·포톤페이 등 해외 결제는 현지 수단 연동과 정산 속도 경쟁이다."
+    ]
+  },
+  "top3": [
+    "d479c24ffacd1232134043760a46061a0b44f707",
+    "373c82372d4eb1486a8119a21e6d6f59828ff7be",
+    "89f0898d26524569cf315fb3e47f630e9a051106"
+  ],
+  "items": [
+    {
+      "id": "84a35a6b9a5c1d7cf0f9da184ebcbd52616921b0",
+      "title": "[동향과 전망] 스테이블코인에도 국경이 생긴다…자메이카, 디지털 달러화에 제동",
+      "source": "www.climatepol.com",
+      "publishedAt": "2026-12-03T20:22:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xYU1CazZRMUo5TGY0SW1Yd2NvZ1RXTWFrV0VDZ2dBXzEzeDRJeVM5ZXFTUE1XZ01uajFka3BYYU5SQmluRVVGVGFCOVRhdkhyeFhvWTJITXFISWd4dGc4MzItS1otQjhiTnFnWA?oc=5",
+      "category": "regulation",
+      "summary": [
+        "자메이카가 달러 스테이블코인 확산을 제한하며 자국 통화 보호에 나섰다."
+      ],
+      "insight": "해외 정산에 달러 스테이블코인을 쓸 때 국가별 사용 제한 목록부터 정리.",
+      "importance": 1
+    },
+    {
+      "id": "7cedb68b274a261e088c51ac50340fad33d1378d",
+      "title": "결제 주도권 경쟁의 서막…카드와 스테이블코인 [결제의 미래①]",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-03T18:38:33+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JQ1NtNG1iTm5rZ0pheF9mUXk4UVRLUnhCN0J0X0hnWGl1X3llOWN6dGd3cnk1M0Vjd0tJQ2ppb3l6RHpFVWFNbHE2dXFiNXNp?oc=5",
+      "category": "market",
+      "summary": [
+        "카드와 스테이블코인이 결제 주도권을 놓고 경쟁을 시작했다는 기획 기사다."
+      ],
+      "insight": "카드 결제 대비 스테이블코인 결제의 수수료·정산일·환불 처리 차이를 표로 비교.",
+      "importance": 1
+    },
+    {
+      "id": "c15a8313fd324795dde94ce34fc51d69bafeb53e",
+      "title": "스테이블코인 왜 쓰냐고? 리플 아태 총괄 “수출 대금 수초 만에 정산”",
+      "source": "미주중앙일보",
+      "publishedAt": "2026-12-03T18:17:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwTS1GU3ktUEYxeDl4bzNmclI1NHBFMHV1eWFTby1WcFRKT3RReWdKa01TU0lRTGgyQUYzdnQyUU9xclY5OUxWU1MyR1ByNUFqNDl2cHl6ZGw4UXdKeXdJMk9n?oc=5",
+      "category": "settlement",
+      "summary": [
+        "리플 아태 총괄은 스테이블코인으로 수출 대금을 수초 만에 정산할 수 있다고 강조했다."
+      ],
+      "insight": "수출 가맹점의 현재 해외 대금 입금 소요일을 집계해 스테이블코인 정산 효용을 수치화.",
+      "importance": 1
+    },
+    {
+      "id": "15d5828a18dfcef754f45a2561110cd8188047aa",
+      "title": "부산도시철도, 전국 최초 '라인페이 대만' 간편결제 서비스 제공",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-03T18:10:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkTldZUktvaElKNjFqMEwyOUhlcnJuZ0tVU254MzE2ZXJKTktwRFJKenhwcW5ueXY5ekI0ckhEVVJsX1lyWUV6R3ZubTAtcHg5QWVLQkNNcFJQaWtwdUVN?oc=5",
+      "category": "payment",
+      "summary": [
+        "부산도시철도가 전국 최초로 전 역사에서 라인페이 대만 승차권 결제를 지원한다."
+      ],
+      "insight": "대만 관광객 대상 교통·가맹점 결제에 해외 간편결제 연동 범위가 어디까지인지 점검.",
+      "importance": 2
+    },
+    {
+      "id": "695d8d36748dd4ac0f5d44ee03d972efe9b04bb9",
+      "title": "EA와 코다 파트너십, 아시아 및 중동 EA 앱에 25개 현지 결제 수단 추가",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-03T18:10:04+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261203181004",
+      "category": "payment",
+      "summary": [
+        "EA가 코다와 손잡고 아시아·중동 9개 시장의 EA 앱에 현지 결제 수단 25개를 붙였다.",
+        "PC 게임 플랫폼 이용자가 게임·추가 콘텐츠를 살 때 선택지가 늘어난다."
+      ],
+      "insight": "게임사 해외 결제 제안서에 시장별 현지 결제 수단 지원 수를 코다와 비교해 넣기.",
+      "importance": 2
+    },
+    {
+      "id": "23364e46fb0e9c06a14bd007c3a1fc28929e5125",
+      "title": "美 블프, AI에 결제까지 맡긴 손님 드물었다…\"소비자들은 쇼핑 즐긴다\"",
+      "source": "뉴시스",
+      "publishedAt": "2026-12-03T17:56:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FbE9IOTZsU19GeXd6UlVHbG5sX0dBcEdXckVtV1NTbF85cm9BNHFSdUlzLTVEQUlxZTVQV0diZndxOWZSOXMyTVpjR1dCNF9UeWUzMFFsZmNuZWl3TzgxNkQ1LWM0LS1TNTAxX2tkZlA4M2NxUjdENdIBeEFVX3lxTE5FbE9IOTZsU19GeXd6UlVHbG5sX0dBcEdXckVtV1NTbF85cm9BNHFSdUlzLTVEQUlxZTVQV0diZndxOWZSOXMyTVpjR1dCNF9UeWUzMFFsZmNuZWl3TzgxNkQ1LWM0LS1TNTAxX2tkZlA4M2NxUjdENQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "미국 블랙프라이데이에서 AI에 결제까지 맡긴 소비자는 드물었다."
+      ],
+      "insight": "에이전트 결제 로드맵에서 추천·장바구니 단계와 결제 위임 단계의 우선순위를 재점검.",
+      "importance": 2
+    },
+    {
+      "id": "a93fb85190aba7ed73593fef1f71041b9990962b",
+      "title": "이동의즐거움, 피엠그로우와 전략적 제휴… ‘전기 모빌리티’ 결제·충전·배터리 관리 일원화",
+      "source": "공감신문",
+      "publishedAt": "2026-12-03T17:55:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RWXgzMzdMNXV2WklVdkJuVHJSNHptUlBCTnhYSm5OXy1QQW14TzZzVkd3anlONWx0eHZia0NCcWxvWWJCUkJQLXFyTk4tYXRObzRTdmxfWkx2RWxBZXpTa28wSUdZQU5x?oc=5",
+      "category": "payment",
+      "summary": [
+        "이동의즐거움과 피엠그로우가 전기 모빌리티 결제·충전·배터리 관리를 하나로 묶기로 했다."
+      ],
+      "insight": "충전·모빌리티 가맹점의 결제와 이용료 정산을 한 번에 처리하는 상품 수요를 확인.",
+      "importance": 1
+    },
+    {
+      "id": "19e50b79f014cf3e8030e43e4dd1f791ca98c808",
+      "title": "[D-BIZ 글로벌 뉴스] 포톤페이, 마스터카드와 손잡고 '주 7일 결제' 도입…아태 첫 파일럿 참여",
+      "source": "데일리비즈온",
+      "publishedAt": "2026-12-03T17:22:12+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LR1lya0VRZEw2dDVSZU0zeTd5UEQyV2RiZnRUUWU3YkU4YlE3S2JTVDFkU1pWcXk3eEhTQm5NOTFHUHQ4blo3V0V6WFd2dE52ZEdKQ3M0dDVBWjlSb2ZucjRjY25jWUNvbE1wNg?oc=5",
+      "category": "settlement",
+      "summary": [
+        "포톤페이가 마스터카드와 함께 주 7일 결제·정산 파일럿에 아태 지역 처음으로 참여한다."
+      ],
+      "insight": "주말·공휴일 가맹점 정산 지연 건수를 집계해 주 7일 정산 도입 효과를 추정.",
+      "importance": 2
+    },
+    {
+      "id": "c97b4babfbb3be2b072a75a39c18657de977ff2e",
+      "title": "SC제일은행, 6일 금융거래 12시간 중단…전산시스템 점검",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-03T17:07:07+09:00",
+      "link": "https://www.fnnews.com/news/202612031704307389",
+      "category": "payment",
+      "summary": [
+        "SC제일은행이 6일 0시부터 낮 12시까지 전산 개선으로 일부 서비스를 멈춘다.",
+        "계좌 연동 체크카드 결제, 타행 입금, 오픈뱅킹·마이데이터가 제한된다.",
+        "SC제일 BC·제휴 신용카드 가맹점 결제는 정상 이용된다."
+      ],
+      "insight": "6일 오전 SC제일 계좌 기반 결제·출금이체 실패 대비 공지와 재시도 일정을 준비.",
+      "importance": 1
+    },
+    {
+      "id": "103e9e710cb7fe106592a0541bfda5ecffee7053",
+      "title": "크로스허브, ‘코리아 핀테크 위크 2026’서 2개 부문 수상…글로벌 결제 기술력 인정",
+      "source": "beSUCCESS",
+      "publishedAt": "2026-12-03T16:01:38+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0M2NYVEJZMEl3Sm9IdVo3TUVYbFlGd0dkRzktRUtMSDFXLWpmN0s3TFV4NjBCRFF0aHJJOWJDT3puZ2pVNEE?oc=5",
+      "category": "market",
+      "summary": [
+        "크로스허브가 코리아 핀테크 위크 2026에서 2개 부문 상을 받았다."
+      ],
+      "insight": "크로스허브의 해외 결제 상품 구성을 확인해 우리 크로스보더 상품과 기능 차이를 정리.",
+      "importance": 1
+    },
+    {
+      "id": "47bb7ec0b0a7fbdcd8f62a2c444957b638b63fec",
+      "title": "포트원, AI 기반 ‘커머스 OS’ 기업으로 리브랜딩…결제·정산·재고 관리 통합",
+      "source": "바이라인네트워크",
+      "publishedAt": "2026-12-03T15:25:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzYTBPQm1EUEYwQ0E3SVNBN1V6S1AxMWlyTndVUWF1YjNyQ1ZFUXZuTzVSOVEydVg4X2hpZjlMTDZwX05jUzFSMXRBc3ZpU3BfaUtjNw?oc=5",
+      "category": "market",
+      "summary": [
+        "포트원이 AI 기반 커머스 OS 기업으로 리브랜딩했다.",
+        "결제·정산에 재고 관리까지 한 서비스로 통합한다."
+      ],
+      "insight": "포트원이 결제 외에 묶은 기능을 목록화해 우리 가맹점 관리 기능과 빈 곳을 비교.",
+      "importance": 2
+    },
+    {
+      "id": "6308edd3606252b71e3a3cdd951a23ece8c40f7b",
+      "title": "[The COIN 2026] 아톤, AI 금융거래 보안 해법 제시…권한 위임부터 양자보안까지",
+      "source": "전자신문",
+      "publishedAt": "2026-12-03T15:00:00+09:00",
+      "link": "https://www.etnews.com/20261203000257",
+      "category": "ai_agent",
+      "summary": [
+        "아톤이 The COIN 2026에서 AI 에이전트 시대 금융보안 전략을 내놨다.",
+        "AI가 대신 결제·송금할 때 고객 허용 범위와 실제 요청자를 증명해야 한다고 봤다.",
+        "에이전트 인증·권한 관리, API 요청 검증, 양자내성암호 전환을 과제로 꼽았다."
+      ],
+      "insight": "에이전트 결제 설계에 위임 한도·유효기간·요청자 증빙 항목을 어떻게 남길지 정의.",
+      "importance": 1
+    },
+    {
+      "id": "d479c24ffacd1232134043760a46061a0b44f707",
+      "title": "방미통위-구글 면담…“31일부터 외부결제 허용”",
+      "source": "전자신문",
+      "publishedAt": "2026-12-03T14:40:34+09:00",
+      "link": "https://www.etnews.com/20261203000327",
+      "category": "regulation",
+      "summary": [
+        "구글 본사 임원이 3일 방미통위를 찾아 인앱결제 시정명령 이행을 약속했다.",
+        "구글플레이는 31일부터 외부결제를 허용하고 결제방식별 가격 비교를 지원한다.",
+        "방미통위는 10월 결제방식 강제 등에 시정명령과 과징금 429억원을 의결했다."
+      ],
+      "insight": "31일 전 앱 개발사 대상 외부결제 PG 연동 상품과 수수료 비교안을 준비.",
+      "importance": 3,
+      "why": [
+        "방미통위가 10월 결제 강제에 429억원 과징금과 시정명령을 내린 결과다.",
+        "앱 결제 시장이 PG사에 열려 웹·외부결제 연동 수요가 늘 수 있다."
+      ]
+    },
+    {
+      "id": "373c82372d4eb1486a8119a21e6d6f59828ff7be",
+      "title": "토스뱅크도 애플페이…현대카드·카카오뱅크와 경합, 승부처는 주거래 계좌",
+      "source": "블로터",
+      "publishedAt": "2026-12-03T14:25:11+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680358",
+      "category": "payment",
+      "summary": [
+        "토스뱅크가 체크카드에 애플페이를 붙여 지원 금융사가 3곳으로 늘었다.",
+        "카카오뱅크가 현대카드 단독 체제를 끝낸 지 17일 만이다.",
+        "외화통장 연계 체크카드로 해외에서도 환전·결제 수수료 없이 쓸 수 있다."
+      ],
+      "insight": "애플페이 NFC 결제 비중이 늘 때 가맹점 단말 지원 현황과 체크카드 승인 흐름을 점검.",
+      "importance": 3,
+      "why": [
+        "체크카드는 수수료율이 낮아 애플 비용 부담이 커 카드사 도입이 더뎠다.",
+        "인터넷은행이 주거래 계좌 확보를 위해 애플페이를 쓰면서 확산이 빨라질 수 있다."
+      ]
+    },
+    {
+      "id": "6b175dbb2be05bc9e58c0ac068952cc3ebb1aff0",
+      "title": "‘K-에이전트 결제’ 만든다…금융망 연동 공동 실증 착수",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-03T13:37:53+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ga2lmY1RQS3IyVW0zX09XV1BpWnhOV19xZC14MmFIdE9QRzNRZDJpY1BlUlh2ZGd3MGNpMXl1VENzZGF0ZG1iYmc4ZFl6ak5uT3hFLXN3?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "금융망과 연동한 K-에이전트 결제 공동 실증이 시작됐다.",
+        "iM뱅크도 이 AI 에이전트 결제 공동실증에 참여한다."
+      ],
+      "insight": "실증 참여 금융사 목록을 확인하고 PG 연동 규격 공개 시점에 맞춘 대응 일정을 세우기.",
+      "importance": 2
+    },
+    {
+      "id": "64c5d14ec23153fd6b1763f84ac5d6ec31e82544",
+      "title": "'상품 추천 넘어 결제까지'…G마켓, AI 에이전트 쇼핑 확대",
+      "source": "조세일보",
+      "publishedAt": "2026-12-03T11:26:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wNlZoTVZ2TFNmQXhDVTNSMGZkUnI4ajR5LVZDTWNYa0JGTXhDSEUyNDV4QVg0NzRQWjBUUTVtMVV0ZXAzeTZSTXg4RDJwLUEzUzRuYVo0cldpWHluUklPeGNlYUtqRkFRWjJiUU1jb1dkU1FB?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "G마켓이 상품 추천을 넘어 결제까지 하는 AI 에이전트 쇼핑을 확대한다."
+      ],
+      "insight": "G마켓·요기요 에이전트 결제가 기존 간편결제를 그대로 쓰는지, 별도 인증을 두는지 비교.",
+      "importance": 2
+    },
+    {
+      "id": "89f0898d26524569cf315fb3e47f630e9a051106",
+      "title": "쿠팡페이·11번가·배민, 영세가맹점 선불수수료 우대 없어(종합)",
+      "source": "연합뉴스",
+      "publishedAt": "2026-12-03T10:50:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tY3JMUnJ0Q3lfSm80Y2NXcVlsaGtyc1lQUGk4VFRYWVBKbjRGUHJEMkcxTEhWZWpXT0VZc2k5RFpCcTRaNHg1N2U4NExGLXpTME45eHpjd19JdkZTTVNXWdIBYEFVX3lxTE5tY3JMUnJ0Q3lfSm80Y2NXcVlsaGtyc1lQUGk4VFRYWVBKbjRGUHJEMkcxTEhWZWpXT0VZc2k5RFpCcTRaNHg1N2U4NExGLXpTME45eHpjd19JdkZTTVNXWQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "쿠팡페이·11번가·배민은 영세가맹점에 선불 수수료 우대를 주지 않았다.",
+        "간편결제 선불 수수료율은 1.68%로 직전 공시보다 0.06%p 내렸다."
+      ],
+      "insight": "우리 선불·간편결제 수수료를 공시 평균 1.68%와 영세가맹점 구간별로 비교해 점검.",
+      "importance": 3,
+      "why": [
+        "당국이 간편결제 수수료를 정기 공시해 사업자별 비교가 가능해졌다.",
+        "영세가맹점 우대가 없는 사업자에 수수료 인하 압박이 커질 수 있다."
+      ]
+    },
+    {
+      "id": "616d6d51af9160b93cfacba0411f9ab3a9dab8ca",
+      "title": "\"13월의 월급, 놓치는 돈 없게\"···뱅크샐러드, 연말정산 서비스 출시",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-03T10:38:42+09:00",
+      "link": "https://www.fnnews.com/news/202612030938154822",
+      "category": "market",
+      "summary": [
+        "뱅크샐러드가 연말정산 전부 돌려받기 서비스를 내놨다.",
+        "마이데이터와 홈택스 정보로 예상 환급액과 추가 공제 항목을 알려준다."
+      ],
+      "insight": "마이데이터 기반 환급 서비스가 환급금 입금 계좌·결제 혜택과 연결되는지 확인.",
+      "importance": 1
+    },
+    {
+      "id": "dac9fc31b760bd3d8580fe7e2915b45fee6508c8",
+      "title": "한·중·일·아세안, 디지털 결제망 연계 시동… 업비트·빗썸엔 ‘양날의 검’",
+      "source": "Chosunbiz",
+      "publishedAt": "2026-12-03T10:31:06+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hqVXNLeWoxMHpsdGdMenpHVGFWUFVGS0txTnRSNVZ5REdXU3FvVXVZUGxvZXo3cWNEdERUb1ZHd1p4bVhzZmZqaXR0U2hqcjJ6cnJtMzA0QUw1NWQxb1V2cVlMWllRYTExRF91ZkdiRWpOQW5aelh1RU4xLUxkUtIBlAFBVV95cUxOY2poSm9GRzRPTVJfb3BXMWZJNEJMT29rRFZuQkNnWktZMUVBcDFrSkJhVHVHMUNoWXg5N252bEVpWXViTlNTZFprSEdrYk1EVmlxVDBIXzI0a2p5TXM0UHVDWEo1OHF5MkJDMElvSE1Sa0JTS3IxQUpxaDl4bGdHV2loVjctQUJkZWllUzV6RWJuZjNG?oc=5",
+      "category": "settlement",
+      "summary": [
+        "한·중·일·아세안이 디지털 결제망 연계에 시동을 걸었다."
+      ],
+      "insight": "아세안 QR 결제망 연계 시 해외 가맹점 결제 지원 국가와 환전 구조를 미리 정리.",
+      "importance": 2
+    },
+    {
+      "id": "d2691c36d39b85e2a2510c4f0f9ab1220f396350",
+      "title": "무디스·한신평 “스테이블코인, 금융사 단기 충격 제한적”",
+      "source": "스트레이트뉴스",
+      "publishedAt": "2026-12-03T10:04:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LbVp3M1c5QXNGck5sWUFoOFE3a292VmV3QUlsck92emJpV0c0WjNuT2Jzc2NiTGREVnV5bXY0OXdpanQ1RzdXTzQ0d3lUb2sxWEpUTUtWX2NTYXRBRTB2cU04eHJCZm5pbVRmUTllMEpzZnPSAXdBVV95cUxPRTNDc2dnenBXbm1sMGlmWVNFY21qczFfOUkyNUV3QS05QjZGUXdIellrSEF5Z3ZNRlVWV21rb3gycEVYVWZOUG41NGY4ZERRNU9JR0lZMDc2TU40ZlROMjVVUGN5R1NWT3dSSVRUc0w5Nzc2a19Xbw?oc=5",
+      "category": "market",
+      "summary": [
+        "무디스와 한신평은 스테이블코인이 금융사에 주는 단기 충격이 제한적이라고 봤다."
+      ],
+      "insight": "스테이블코인 도입 검토 자료에 신평사의 단기 영향 평가를 근거로 인용할지 판단.",
+      "importance": 1
+    },
+    {
+      "id": "bda14abd3dbdbae4433177d526f4b212190791d0",
+      "title": "결제 인프라 기업 반코마트, 2027년 유로화 스테이블코인 도입 추진",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-03T09:58:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vLXFhMEgzQVVBRkdFM29DM2MwYkJaWTFDcFV5amdYLXU5QjdHTEpUOS1GcS1nTDh1VkxTNlpRSVd5M1lVT19IekV1eHRhUUxuMG1BQ1dlM0tuS1VQcl81bGsxaUlWN0FrWEFoZl9aLXNWSnM?oc=5",
+      "category": "settlement",
+      "summary": [
+        "결제 인프라 기업 반코마트가 2027년 유로화 스테이블코인 도입을 추진한다."
+      ],
+      "insight": "유럽 결제 인프라의 유로 스테이블코인 도입 사례를 원화 스테이블코인 정산 설계 참고로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "d6cb41ee14a5805b5995f288a57578c74c1d1ec2",
+      "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원",
+      "source": "전자신문",
+      "publishedAt": "2026-12-03T08:51:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXUDBlUVYzUjg3bWRNRUhvMUFISjdrOERQMkgwOHFkaGZtZDd5UGlvbHNuTW83a0JRNXVCQkdMX2NDVnhIY08zWGEyTTl6QQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "요기요가 오픈AI 닷츠와 연동해 에이전트로 음식 주문·결제를 지원한다."
+      ],
+      "insight": "오픈AI 에이전트 내 결제 시 결제창·인증이 어디서 뜨는지 요기요 흐름으로 확인.",
+      "importance": 2
+    }
+  ]
+}
