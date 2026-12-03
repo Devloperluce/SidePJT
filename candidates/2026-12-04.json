@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-04",
+  "window": {
+    "from": "2026-12-03T07:00:00+09:00",
+    "to": "2026-12-04T00:03:29+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "df00c4ceb003830572ed7149bc10a7f3f0579a41",
+      "title": "부산도시철도 전 역사서 '라인페이 대만'으로 승차권 결제",
+      "source": "Dosya Haber",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBualZNUmo5MG9QRzhFaEliRjJRbEIxbHZvWGIyRDNuY3FKMkMtcTF6YlZzTEJpVkx2RnRzUjF3Z0g3aWJCTy1ybFhxNGt3WFVjaXdFRjNZY0FnSnU0Zkk5Wkx1MS0?oc=5",
+      "publishedAt": "2026-12-03T20:22:25+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "84a35a6b9a5c1d7cf0f9da184ebcbd52616921b0",
+      "title": "[동향과 전망] 스테이블코인에도 국경이 생긴다…자메이카, 디지털 달러화에 제동",
+      "source": "www.climatepol.com",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xYU1CazZRMUo5TGY0SW1Yd2NvZ1RXTWFrV0VDZ2dBXzEzeDRJeVM5ZXFTUE1XZ01uajFka3BYYU5SQmluRVVGVGFCOVRhdkhyeFhvWTJITXFISWd4dGc4MzItS1otQjhiTnFnWA?oc=5",
+      "publishedAt": "2026-12-03T20:22:01+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "42f8551ab494814ad25317d4fafe21435e70eabe",
+      "title": "레디즈 오늘의 안경 , 대규모 막세일 성료…가맹점 평균 매출 192% 달성",
+      "source": "머니투데이",
+      "description": "안경원 프랜차이즈 전문기업 ㈜레디즈(대표 백진성)가 자사 브랜드 오늘의 안경 전국 가맹점을 대상으로 진행한 대규모 정기 프로모션 막세일 을 성공적으로 마무리하며 비수기 가맹점 매출 확대에 나섰다. 지난 11월 20일부터 25일까지 6일간 진행된 이번 행사는 고물가에 따른 소비심리 위축과 안경업계의 전통적인 비수기를 극복하고 가맹점의 실질적인 매출 증대를 지원하기 위해 기획됐다. 행사 기간 누진다초점렌즈를 포함한 안경 전 품목을 특별 할인가에 선보였으며, 콘택트렌즈 할인과 추가 증정 혜택을 제공해 소비자들의 호응을 얻었다. 특히 이번 프로모션은 가맹점의 실질적인 매출 상승으로 이어졌다. 행사 기간 전국 가맹점 평균 매출은 직전 대비 192%를 기록했으며, 신규 방문 고객 수도 153%를 달성했다. 핵심…",
+      "link": "https://www.mt.co.kr/industry/2026/12/03/2026120314373656220",
+      "publishedAt": "2026-12-03T19:15:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "7cedb68b274a261e088c51ac50340fad33d1378d",
+      "title": "결제 주도권 경쟁의 서막…카드와 스테이블코인 [결제의 미래①]",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5JQ1NtNG1iTm5rZ0pheF9mUXk4UVRLUnhCN0J0X0hnWGl1X3llOWN6dGd3cnk1M0Vjd0tJQ2ppb3l6RHpFVWFNbHE2dXFiNXNp?oc=5",
+      "publishedAt": "2026-12-03T18:38:33+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "c15a8313fd324795dde94ce34fc51d69bafeb53e",
+      "title": "스테이블코인 왜 쓰냐고? 리플 아태 총괄 “수출 대금 수초 만에 정산”",
+      "source": "미주중앙일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAwTS1GU3ktUEYxeDl4bzNmclI1NHBFMHV1eWFTby1WcFRKT3RReWdKa01TU0lRTGgyQUYzdnQyUU9xclY5OUxWU1MyR1ByNUFqNDl2cHl6ZGw4UXdKeXdJMk9n?oc=5",
+      "publishedAt": "2026-12-03T18:17:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "15d5828a18dfcef754f45a2561110cd8188047aa",
+      "title": "부산도시철도, 전국 최초 '라인페이 대만' 간편결제 서비스 제공",
+      "source": "뉴스1",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBkTldZUktvaElKNjFqMEwyOUhlcnJuZ0tVU254MzE2ZXJKTktwRFJKenhwcW5ueXY5ekI0ckhEVVJsX1lyWUV6R3ZubTAtcHg5QWVLQkNNcFJQaWtwdUVN?oc=5",
+      "publishedAt": "2026-12-03T18:10:14+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "695d8d36748dd4ac0f5d44ee03d972efe9b04bb9",
+      "title": "EA와 코다 파트너십, 아시아 및 중동 EA 앱에 25개 현지 결제 수단 추가",
+      "source": "지디넷코리아",
+      "description": "레드우드시티, 캘리포니아 2026년 12월 3일 /PRNewswire/ -- 글로벌 인터랙티브 엔터테인먼트 리더 일렉트로닉 아츠(Electronic Arts , EA)와 디지털 콘텐츠 수익화 및 유통 분야 글로벌 리더 코다(Coda) 가 파트너십을 확대해 아시아와 중동 9개 시장의 EA 앱(EA App)에 25개 현지 결제 수단을 도입함으로써, 플레이어들은 좋아하는 게임과 콘텐츠를 구매할 때 더 많은 선택권을 갖게 됐다. Coda EA 앱 은 게임 라이브러리, 추가 콘텐츠, 플레이어 서비스를 한곳에 모은 일렉트로닉 아츠의 PC 게임 플랫폼이다. 플레이어들은 이 플랫폼에서 EA 스포츠 FC™(EA SPORTS FC™), 배틀필드™(Battlefield™), 에이펙스 레전드™(Apex Legends™),…",
+      "link": "https://zdnet.co.kr/view/?no=20261203181004",
+      "publishedAt": "2026-12-03T18:10:04+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "23364e46fb0e9c06a14bd007c3a1fc28929e5125",
+      "title": "美 블프, AI에 결제까지 맡긴 손님 드물었다…\"소비자들은 쇼핑 즐긴다\"",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FbE9IOTZsU19GeXd6UlVHbG5sX0dBcEdXckVtV1NTbF85cm9BNHFSdUlzLTVEQUlxZTVQV0diZndxOWZSOXMyTVpjR1dCNF9UeWUzMFFsZmNuZWl3TzgxNkQ1LWM0LS1TNTAxX2tkZlA4M2NxUjdENdIBeEFVX3lxTE5FbE9IOTZsU19GeXd6UlVHbG5sX0dBcEdXckVtV1NTbF85cm9BNHFSdUlzLTVEQUlxZTVQV0diZndxOWZSOXMyTVpjR1dCNF9UeWUzMFFsZmNuZWl3TzgxNkQ1LWM0LS1TNTAxX2tkZlA4M2NxUjdENQ?oc=5",
+      "publishedAt": "2026-12-03T17:56:35+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "a93fb85190aba7ed73593fef1f71041b9990962b",
+      "title": "이동의즐거움, 피엠그로우와 전략적 제휴… ‘전기 모빌리티’ 결제·충전·배터리 관리 일원화",
+      "source": "공감신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5RWXgzMzdMNXV2WklVdkJuVHJSNHptUlBCTnhYSm5OXy1QQW14TzZzVkd3anlONWx0eHZia0NCcWxvWWJCUkJQLXFyTk4tYXRObzRTdmxfWkx2RWxBZXpTa28wSUdZQU5x?oc=5",
+      "publishedAt": "2026-12-03T17:55:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "5af4e6457d20cc9f020e62467a078e51b0769090",
+      "title": "\"200억 경품 당첨\" 회사 관뒀는데…모아둔 4000만원까지 다 날렸다",
+      "source": "머니투데이",
+      "description": "중국에서 200억원 상당의 경품에 당첨된 여성이 오히려 모아둔 돈을 모두 잃고 우울증까지 겪은 사연이 재조명되고 있다. 지난 1일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)는 2018년 중국 모바일 결제 플랫폼 알리페이가 진행한 경품 행사에서 유일한 당첨자로 선정된 톈진 출신 셰샤오단의 근황을 소개했다. 당시 26세였던 셰씨는 1억위안(약 198억원) 상당으로 알려진 경품의 주인공이 되면서 하루아침에 유명인이 됐다. 중국에서 행운을 상징하는 비단잉어에 빗대 중국의 행운의 잉어 라는 별명도 얻었다. 베이징 한 기업에서 IT(정보기술) 관련 업무를 하던 그는 평생 일하지 않아도 될 것이라는 생각에 직장을 그만두고 세계 여행을 준비했다....",
+      "link": "https://www.mt.co.kr/world/2026/12/03/2026120316160863882",
+      "publishedAt": "2026-12-03T17:23:39+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "19e50b79f014cf3e8030e43e4dd1f791ca98c808",
+      "title": "[D-BIZ 글로벌 뉴스] 포톤페이, 마스터카드와 손잡고 '주 7일 결제' 도입…아태 첫 파일럿 참여",
+      "source": "데일리비즈온",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9LR1lya0VRZEw2dDVSZU0zeTd5UEQyV2RiZnRUUWU3YkU4YlE3S2JTVDFkU1pWcXk3eEhTQm5NOTFHUHQ4blo3V0V6WFd2dE52ZEdKQ3M0dDVBWjlSb2ZucjRjY25jWUNvbE1wNg?oc=5",
+      "publishedAt": "2026-12-03T17:22:12+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "84947184e82ce2e480a4363b076f69f676f33e3e",
+      "title": "[국경없는 결제]헥토이노베이션·원스토어, 스테이블코인 해외 결제 실증",
+      "source": "전국뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBhVm1Sc1dyVDdkd1VPMlVWNkxZUlBCZ3hhY0NXZDhaanIyNjVfbmpfR2psdDdTM0N5dWk3Q0NTaC1zeHJ5RkR2a1dySjdJRG8tYUdwS2VQYnVxcDNwUHBpQjEtX1FLSk1WVTZGZ3JQX2o?oc=5",
+      "publishedAt": "2026-12-03T17:21:11+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "c97b4babfbb3be2b072a75a39c18657de977ff2e",
+      "title": "SC제일은행, 6일 금융거래 12시간 중단…전산시스템 점검",
+      "source": "파이낸셜뉴스",
+      "description": "SC제일은행이 전산시스템 개선 작업으로 오는 6일 0시부터 낮 12시까지 12시간 동안 일부 금융서비스를 중단한다. 3일 SC제일은행에 따르면 해당 시간에는 모바일·인터넷뱅킹과 은행 계좌를 통한 현금자동입출금기(ATM) 입출금, 계좌 연동 체크카드 결제 등이 제한된다. 다른 금융기관에서 SC제일은행 계좌로 송금하는 거래와 해당 계좌를 활용한 오픈뱅킹·마이데이터 서비스도 이용할 수 없다. 고객은 필요한 이체나 현금 인출 등을 서비스 중단 전에 처리하는 것이 좋다. 다만 SC제일 BC신용카드와 제휴 신용카드인 SC삼성·SC현대카드의 가맹점 결제는 정상적으로 이용할 수 있다. 다른 은행 ATM을 통한 단기카드대출(현금서비스)도 가능하다. coddy@fnnews.com 예병정 기자",
+      "link": "https://www.fnnews.com/news/202612031704307389",
+      "publishedAt": "2026-12-03T17:07:07+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "0cac0b04ed4ba21643b00c37032e68cb22695774",
+      "title": "간편결제 선불 수수료율 1.68%…직전 공시 대비 0.06%p ↓",
+      "source": "미디어펜",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9VUkVIc0xrSlBsd09tSDNlV2VLbnFGcGNyalVRdkpUU1NaLWdMaHk5bUtWQlpuMnRLUjdmQUkzWlNVWkpJLUl3RVI3VmtjME1yTl9TdtIBWEFVX3lxTE91Y0VIZ3RLV1JacXgtaERoNVoxaS1wc1BCaFNUZ2J4bVd5ck03Z0Q1bzdOR1ZYT0RWcTF0NWpXc080Rk9sYXNXaGJTSkIyZno3TlQ1LXpGNVI?oc=5",
+      "publishedAt": "2026-12-03T16:35:20+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "f2b2183eb3bd746e586b806f5cc6a6cb21c34b6d",
+      "title": "[부산소식]교통공사, '라인페이 대만' 결제서비스 등",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jUlpxVUdzQ3lZOGFTNHducndiODN6RUhRYUo5VkRISGhORzJKcWpNcHk2MHpRYUVmOGlMbDMxdGxYLUptWU5uRVZRVGEweUlfUGowbl9uWmQxMktab1NDRtIBeEFVX3lxTE5tNXdabk0zQnBENDFXUEZWM0dRM0xqV091T2lFdUZtdWNITmxybjhuTnZEN0VuNEpDOURxWU5VMnVMYTFtd2w4b2VQN0F2Yzg0YkJ5NzJGamtxMHhNeXVCWDNWM0dRWEtfcThOUVBUdUUtU2I4WTl2eQ?oc=5",
+      "publishedAt": "2026-12-03T16:28:19+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "103e9e710cb7fe106592a0541bfda5ecffee7053",
+      "title": "크로스허브, ‘코리아 핀테크 위크 2026’서 2개 부문 수상…글로벌 결제 기술력 인정",
+      "source": "beSUCCESS",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0M2NYVEJZMEl3Sm9IdVo3TUVYbFlGd0dkRzktRUtMSDFXLWpmN0s3TFV4NjBCRFF0aHJJOWJDT3puZ2pVNEE?oc=5",
+      "publishedAt": "2026-12-03T16:01:38+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "b84b0eace9ab7dc3f644a3560d407401e9432aab",
+      "title": "토스뱅크도 애플페이 된다…아이폰 이용자들 반길 소식 나왔다",
+      "source": "코리아데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OT3pzeVptLVdMU1ExVVN6TFZZejhYR2sxQzhhem5tclYzN2VibWxyb1VYZlNFNFc0Rl9EQVRJajdJV3dZSW9SaEJRRUNXR1BzdDl4d29jdEo5aElwMThHeGR3M2dHVjItejJ3Y0lSNm0?oc=5",
+      "publishedAt": "2026-12-03T15:59:44+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "47bb7ec0b0a7fbdcd8f62a2c444957b638b63fec",
+      "title": "포트원, AI 기반 ‘커머스 OS’ 기업으로 리브랜딩…결제·정산·재고 관리 통합",
+      "source": "바이라인네트워크",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBzYTBPQm1EUEYwQ0E3SVNBN1V6S1AxMWlyTndVUWF1YjNyQ1ZFUXZuTzVSOVEydVg4X2hpZjlMTDZwX05jUzFSMXRBc3ZpU3BfaUtjNw?oc=5",
+      "publishedAt": "2026-12-03T15:25:16+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "682a056ff827ca6138baf71f1cd6a90f93619392",
+      "title": "수호아이오·신한카드, 디지털자산 서비스 보안 역량 강화",
+      "source": "전자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5wdkhxWjg0X1dYSG1Ld3ZrRWNiNGI0cHRBRm9DZ3BUbWNwT3J2LUVOLTdDb3BUQUluZV8yYnBrMzgyZEVZZTBGWWNYdmZJZw?oc=5",
+      "publishedAt": "2026-12-03T15:04:35+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "6308edd3606252b71e3a3cdd951a23ece8c40f7b",
+      "title": "[The COIN 2026] 아톤, AI 금융거래 보안 해법 제시…권한 위임부터 양자보안까지",
+      "source": "전자신문",
+      "description": "핀테크 보안기업 아톤이 인공지능(AI) 에이전트 시대에 대응하는 차세대 금융보안 전략을 제시했다. AI가 고객을 대신해 결제와 송금 등을 수행하는 환경에서는 고객이 어디까지 거래를 허용했는지, 실제 누가 거래를 요청했는지 증명할 수 있어야 한다는 것이다. 임형수 아톤 이사는 3일 서울 코엑스에서 열린 'The COIN 2026'에서 △AI 에이전트 인증 및 권한 관리 △응용프로그램인터페이스(API) 요청 검증 △양자내성암호(PQC) 전환을 차세",
+      "link": "https://www.etnews.com/20261203000257",
+      "publishedAt": "2026-12-03T15:00:00+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "d479c24ffacd1232134043760a46061a0b44f707",
+      "title": "방미통위-구글 면담…“31일부터 외부결제 허용”",
+      "source": "전자신문",
+      "description": "구글 본사 임원이 방송미디어통신위원회를 찾아 인앱결제 강제 등에 대한 시정명령을 성실히 이행하겠다고 밝혔다. 방미통위는 윌슨 화이트 구글 글로벌 공공정책 총괄 부사장과 카라 베일리 안드로이드 생태계 전략 담당 부사장이 3일 정부과천청사를 찾아 김종철 방미통위원장과 면담했다고 밝혔다. 방미통위는 지난 10월 28일 구글의 특정 결제방식 강제와 앱 심사 부당 지연 등 전기통신사업법 위반 행위에 대해 시정명령과 과징금 429억원을 의결한 바 있다.",
+      "link": "https://www.etnews.com/20261203000327",
+      "publishedAt": "2026-12-03T14:40:34+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "908cb2d0cafedd5f271986313eef044aaa930392",
+      "title": "토스뱅크, 오늘부터 애플페이 지원…국내 세 번째",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크가 애플페이 서비스를 시작한다. 현대카드와 카카오뱅크에 이어 국내 금융사 중 세번째다. 3일 금융권에 따르면 토스뱅크는 이날 오후 1시 애플페이 결제 서비스를 출시할 계획이다. 토스뱅크 체크카드를 아이폰과 애플워치에 등록하면 온라인과 오프라인에서 결제할 수 있다. 특히 토스뱅크의 강점인 외화통장과 연계한 해외 결제에서 시너지가 기대된다. 고객은 외화통장과 연결된 체크카드를 애플페이에 등록하면 환전 및 해외 결제 수수료 부담 없이 실물 카드 없이도 결제할 수 있다. 지난 2023년 3월 현대카드가 국내에 처음으로 애플페이를 도입한 이후 카드사들의 추가 도입이 지지부진한 가운데 인터넷전문은행을 중심으로 애플페이 서비스가 확대되는 모습이다. 앞서 카카오뱅크는 지난 11월 16일부터 애플페이 서비",
+      "link": "https://www.fnnews.com/news/202612031110448485",
+      "publishedAt": "2026-12-03T14:35:26+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "373c82372d4eb1486a8119a21e6d6f59828ff7be",
+      "title": "토스뱅크도 애플페이…현대카드·카카오뱅크와 경합, 승부처는 주거래 계좌",
+      "source": "블로터",
+      "description": "토스뱅크가 체크카드에 애플페이를 도입해 국내 애플페이 지원 금융회사가 현대카드·카카오뱅크에 이어 3곳으로 늘었다. 카카오뱅크가 3년8개월간 이어진 현대카드 단독 체제를 끝낸 지 17일 만이다.새로 합류한 두 곳은 모두 체크카드를 주력으로 하는 인터넷은행이다. 체크카드는 가맹점 수수료율이 낮아 애플에 내는 비용을 결제 수익만으로 감당하기 어렵다. 토스뱅크 체크카드는 소액 결제 위주인 쓰임새와 20대가 가장 많은 고객층이 애플페이와 닮았다. 승부처 역시 결제 수수료가 아니라 주거래 계좌라는 평가다.3일 토스뱅크에 따르면 체크카드 고객은",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680358",
+      "publishedAt": "2026-12-03T14:25:11+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "0e3945130abe0e2400ca7810ee3814fd602e562d",
+      "title": "구글, 31일부터 앱 외부결제 허용…한국 정부 시정명령 따른다",
+      "source": "매일경제",
+      "description": "구글이 오는 31일부터 앱 마켓 ‘구글플레이’에서 외부결제를 허용한다. 또 사용자가 결제방식별 가격을 비교할 수 있도록 하고, 앱 개발사가 심사 진행 상황을 확인할 수 있도록 관련..",
+      "link": "https://www.mk.co.kr/news/stock/12225081",
+      "publishedAt": "2026-12-03T14:21:16+09:00",
+      "feed": "매일경제"
+    },
+    {
+      "id": "6b175dbb2be05bc9e58c0ac068952cc3ebb1aff0",
+      "title": "‘K-에이전트 결제’ 만든다…금융망 연동 공동 실증 착수",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Ga2lmY1RQS3IyVW0zX09XV1BpWnhOV19xZC14MmFIdE9QRzNRZDJpY1BlUlh2ZGd3MGNpMXl1VENzZGF0ZG1iYmc4ZFl6ak5uT3hFLXN3?oc=5",
+      "publishedAt": "2026-12-03T13:37:53+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "64c5d14ec23153fd6b1763f84ac5d6ec31e82544",
+      "title": "'상품 추천 넘어 결제까지'…G마켓, AI 에이전트 쇼핑 확대",
+      "source": "조세일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wNlZoTVZ2TFNmQXhDVTNSMGZkUnI4ajR5LVZDTWNYa0JGTXhDSEUyNDV4QVg0NzRQWjBUUTVtMVV0ZXAzeTZSTXg4RDJwLUEzUzRuYVo0cldpWHluUklPeGNlYUtqRkFRWjJiUU1jb1dkU1FB?oc=5",
+      "publishedAt": "2026-12-03T11:26:14+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "807ff58ef827086ca9d470fbe3b7328fc433461d",
+      "title": "국민은행, 금융결제원과 협약…AI 에이전트 결제 생태계 조성",
+      "source": "비즈월드",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBnUXpIX19WZ2hZTm96V0U1S2pmWHptM0JWUHdDQk95dGFHMVBYaGZvMHNqYk9pWnk5VkxQOGNnYndYWXVXUFY5Z0hUdTU4YXhRd1c3ZWIzODFmNXJBSGlKNlcwb3pkRllNdEIw?oc=5",
+      "publishedAt": "2026-12-03T11:11:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "89f0898d26524569cf315fb3e47f630e9a051106",
+      "title": "쿠팡페이·11번가·배민, 영세가맹점 선불수수료 우대 없어(종합)",
+      "source": "연합뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tY3JMUnJ0Q3lfSm80Y2NXcVlsaGtyc1lQUGk4VFRYWVBKbjRGUHJEMkcxTEhWZWpXT0VZc2k5RFpCcTRaNHg1N2U4NExGLXpTME45eHpjd19JdkZTTVNXWdIBYEFVX3lxTE5tY3JMUnJ0Q3lfSm80Y2NXcVlsaGtyc1lQUGk4VFRYWVBKbjRGUHJEMkcxTEhWZWpXT0VZc2k5RFpCcTRaNHg1N2U4NExGLXpTME45eHpjd19JdkZTTVNXWQ?oc=5",
+      "publishedAt": "2026-12-03T10:50:51+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "616d6d51af9160b93cfacba0411f9ab3a9dab8ca",
+      "title": "\"13월의 월급, 놓치는 돈 없게\"···뱅크샐러드, 연말정산 서비스 출시",
+      "source": "파이낸셜뉴스",
+      "description": "뱅크샐러드가 13월의 월급 '연말정산'에서 공제 혜택을 빠짐 없이 챙겨주는 서비스를 선보였다. 3일 업계에 따르면 뱅크샐러드는 빠뜨리는 공제 없이 환급받을 수 있는 기능을 갖춘 '연말정산 전부 돌려받기' 서비스를 출시했다. 해당 서비스는 고객 소득과 금융 정보를 기반으로 예상 환급액을 계산하고, 환급액을 키우기 위해 필요한 항목과 예상 추가 환급 금액을 알려준다. 근로소득자라면 누구나 이용할 수 있다. 연말정산은 근로자가 한 해 동안 납부한 소득세와 실제 내야 할 세금을 비교해 차액을 정산하는 절차다. 각종 소득·세액공제를 적용해 이미 낸 세금이 실제 부담할 세금보다 많으면 그만큼을 돌려받는다. 월급 외에 추가 수입이 생기는 효과가 있어 '13월의 월급'으로 불린다. 이용자는 마이데이터와 홈택스",
+      "link": "https://www.fnnews.com/news/202612030938154822",
+      "publishedAt": "2026-12-03T10:38:42+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "dac9fc31b760bd3d8580fe7e2915b45fee6508c8",
+      "title": "한·중·일·아세안, 디지털 결제망 연계 시동… 업비트·빗썸엔 ‘양날의 검’",
+      "source": "Chosunbiz",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hqVXNLeWoxMHpsdGdMenpHVGFWUFVGS0txTnRSNVZ5REdXU3FvVXVZUGxvZXo3cWNEdERUb1ZHd1p4bVhzZmZqaXR0U2hqcjJ6cnJtMzA0QUw1NWQxb1V2cVlMWllRYTExRF91ZkdiRWpOQW5aelh1RU4xLUxkUtIBlAFBVV95cUxOY2poSm9GRzRPTVJfb3BXMWZJNEJMT29rRFZuQkNnWktZMUVBcDFrSkJhVHVHMUNoWXg5N252bEVpWXViTlNTZFprSEdrYk1EVmlxVDBIXzI0a2p5TXM0UHVDWEo1OHF5MkJDMElvSE1Sa0JTS3IxQUpxaDl4bGdHV2loVjctQUJkZWllUzV6RWJuZjNG?oc=5",
+      "publishedAt": "2026-12-03T10:31:06+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "d2691c36d39b85e2a2510c4f0f9ab1220f396350",
+      "title": "무디스·한신평 “스테이블코인, 금융사 단기 충격 제한적”",
+      "source": "스트레이트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LbVp3M1c5QXNGck5sWUFoOFE3a292VmV3QUlsck92emJpV0c0WjNuT2Jzc2NiTGREVnV5bXY0OXdpanQ1RzdXTzQ0d3lUb2sxWEpUTUtWX2NTYXRBRTB2cU04eHJCZm5pbVRmUTllMEpzZnPSAXdBVV95cUxPRTNDc2dnenBXbm1sMGlmWVNFY21qczFfOUkyNUV3QS05QjZGUXdIellrSEF5Z3ZNRlVWV21rb3gycEVYVWZOUG41NGY4ZERRNU9JR0lZMDc2TU40ZlROMjVVUGN5R1NWT3dSSVRUc0w5Nzc2a19Xbw?oc=5",
+      "publishedAt": "2026-12-03T10:04:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "bda14abd3dbdbae4433177d526f4b212190791d0",
+      "title": "결제 인프라 기업 반코마트, 2027년 유로화 스테이블코인 도입 추진",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vLXFhMEgzQVVBRkdFM29DM2MwYkJaWTFDcFV5amdYLXU5QjdHTEpUOS1GcS1nTDh1VkxTNlpRSVd5M1lVT19IekV1eHRhUUxuMG1BQ1dlM0tuS1VQcl81bGsxaUlWN0FrWEFoZl9aLXNWSnM?oc=5",
+      "publishedAt": "2026-12-03T09:58:46+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f7f1b06b00858084e693e1305da884cc8e0975be",
+      "title": "iM뱅크, AI 에이전트 결제 공동실증 참여",
+      "source": "CNB뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE94Qm8yUmJRZEN1eDZPOGRzb1J0WHVqZmpuYUc1Q3dRTHFJVUhHdjNHWm0zbk5uYkFoS0g1d0hLcXkxNjY5SHVYVlZFNElLSmhJaXJrc21JNjM1UnhzWTdndWVXQzFWVm1JS1Aw?oc=5",
+      "publishedAt": "2026-12-03T09:39:14+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "0573bbf1f78e41873f2892a836bcc8b90af9c1bc",
+      "title": "“연말 일본여행이나 가볼까”…10만엔 환전 82만원대 ‘19년 만에 최저’",
+      "source": "매일경제",
+      "description": "원화 실질가치 급등, 엔화는 ‘바닥’ “연말 일본 여행객 환전 부담 줄어”엔화 약세가 지속하면서 일본 여행을 계획하는 국내 소비자들이 늘고 있다. 올해 하반기 들어 원화의 실질 가..",
+      "link": "https://www.mk.co.kr/news/economy/12224716",
+      "publishedAt": "2026-12-03T09:03:11+09:00",
+      "feed": "매일경제"
+    },
+    {
+      "id": "d6cb41ee14a5805b5995f288a57578c74c1d1ec2",
+      "title": "요기요, 오픈AI '닷츠' 연동…에이전트로 음식 주문·결제 지원",
+      "source": "전자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBXUDBlUVYzUjg3bWRNRUhvMUFISjdrOERQMkgwOHFkaGZtZDd5UGlvbHNuTW83a0JRNXVCQkdMX2NDVnhIY08zWGEyTTl6QQ?oc=5",
+      "publishedAt": "2026-12-03T08:51:02+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    }
+  ]
+}
