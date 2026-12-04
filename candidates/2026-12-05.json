@@ -2,11 +2,83 @@
   "date": "2026-12-05",
   "window": {
     "from": "2026-12-04T07:00:00+09:00",
-    "to": "2026-12-04T17:56:12+09:00"
+    "to": "2026-12-05T04:02:32+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "a23bc32a27e52c2f98999c67907ed1adf62a82c1",
+      "title": "\"실사용 준비 단계\" 게임계가 주목하는 스테이블코인",
+      "source": "게임플",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9HeGpqOUdibkdsQXBZYjd0MVRxQnNzNGhOdFlIR3ZQN21vX1FkMkk0cHNrVFdmTENyd3Etb2lwZmZJeFpGcHI3NGdDSE5EZlJrOVFUWldHbG5MUzN6c0pPUDZzcFZSOGRDOU9jMA?oc=5",
+      "publishedAt": "2026-12-05T02:54:06+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "0d91b8d713e0085d1c7466a9d52adc6ccaa96a08",
+      "title": "스트라이프, 스테이블코인 카드 운영 대행…발급사가 인터체인지 수익 100% 가져간다",
+      "source": "위키트리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nS09jWHpUQXY5NnV5dlhhTGFWMzBrOWZPR0dpUDFlRFUyd1VXWjVFeDRiQVVsamZmNGlVT3ctY0NERU5NTzRLMzRuOHlnRTJIQl9vcG1B?oc=5",
+      "publishedAt": "2026-12-05T01:28:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "8659301dcd863dc5bc42f565fe7e317e86f2fa82",
+      "title": "폴리곤 결제망에 베이스 USDC 붙었다…은행 자금까지",
+      "source": "코인리더스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZS0ZadWxqdkRfaXhNUE5qek16OE1sN3VOd3RUVmowd1NXaVZwQUlaaGZLcnRmdUNtaDVSZ2dUeFk4Ui01TTRaeDVn?oc=5",
+      "publishedAt": "2026-12-04T22:16:53+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f06d7ea9c74381b86b34e7fd065f73244b9022f0",
+      "title": "홈플러스익스프레스 \"딸기 500g 9900원·한우 등심 반값\"",
+      "source": "지디넷코리아",
+      "description": "홈플러스 익스프레스가 연말 홈파티 수요를 겨냥해 제철 딸기부터 한우, 연어, 간편식, 디저트까지 다양한 먹거리를 할인 판매한다. 홈플러스 익스프레스는 연말 장보기 물가 부담을 낮추기 위한 '베리베리 맛잇쇼' 행사를 오는 9일까지 진행한다고 4일 밝혔다. 행사 기간 KB국민·삼성·BC·롯데 등 4대 카드로 결제하면 딸기 전 품목을 각각 2000원 할인된 가격에 구매할 수 있다. 국내산 딸기(500g)는 1만1900원에서 2000원 할인한 9900원에 판매한다. 딸기맛 과자, 아이스크림, 요거트, 잼 등 가공식품도 할인 대상이다. 4대 카드로 행사 상품을 1만5000원 이상 구매하면 2000원을 할인해 준다. 소비자가 원하는 상품을 직접 선택하는 골라담기 행사도 마련했다. 오는 6일까지 부사와 시나노골드…",
+      "link": "https://zdnet.co.kr/view/?no=20261204201417",
+      "publishedAt": "2026-12-04T20:15:05+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "756d16182a52a24928285ef02ae782d8f827c5cf",
+      "title": "안전결제 전면 도입 후 사기 96% 줄인 번개장터…공정위원장 표창",
+      "source": "지디넷코리아",
+      "description": "번개장터가 안전결제 전면 도입과 정품 검수 서비스 운영 등 중고거래 환경 개선에 기여한 공로를 인정받아 공정거래위원장 표창을 받았다. 번개장터는 앱 내 모든 거래에 안전결제를 적용한 이후 일평균 사기 건수를 96% 줄였다. 번개장터는 지난 3일 서울 코엑스 마곡 르웨스트홀에서 열린 '제31회 소비자의 날' 기념식에서 공정거래위원장 표창을 받았다고 4일 밝혔다. 소비자의 날은 소비자 권익 증진에 대한 국민의 관심을 높이기 위해 지정된 법정 기념일이다. 공정거래위원회는 매년 기념식을 열고 소비자 보호에 기여한 유공자를 포상한다. 번개장터는 비대면 중고거래에서 계좌이체를 악용한 사기가 사회적 문제로 떠오르자 2024년 8월부터 판매자 유형이나 결제수단에 관계없이 앱 내 모든 거래에 에스크로 기반 안전결제를…",
+      "link": "https://zdnet.co.kr/view/?no=20261204190524",
+      "publishedAt": "2026-12-04T19:05:24+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "763c067dd6a4e343c94473413b73f45b2a19b6bb",
+      "title": "[단독] 쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
+      "source": "바이라인네트워크",
+      "description": "쿠팡이 내년 10월부터 직매입 상품의 대금 지급기한을 기존 최대 60일에서 35일로 단축한다. 대규모유통업법 개정에 따른 조치다. 이와 함께 협력사와 매월 공급가 등을 협의하도록 계약 조항을 정비하고, 협의 과정에 자동화 시스템을 도입한다.",
+      "link": "https://byline.network/2026/12/04_29218283/",
+      "publishedAt": "2026-12-04T18:51:28+09:00",
+      "feed": "바이라인네트워크"
+    },
+    {
+      "id": "fbdbde7845ede06a00163101c72cf7ff9a26102c",
+      "title": "디지털융합산업협회, 가상자산 과세·원화 스테이블코인 전략 논의",
+      "source": "한국금융신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcmRwak5qNEs5VzQ3MHMxa0pjYV9wOEwyTVBHSlBQZ3FCTWlaMHdUZUZHeEJUcGFINEhRNWIySzJjQ1hMZHVIVTRES2JENDBFVU5PMllUMXVuZUZla2dqN2d0aE12eGRnbDAzN3VHN2Nfak9CR0FSX0VjMFE?oc=5",
+      "publishedAt": "2026-12-04T18:18:51+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "3f6b6460aa48055eb8d1dc41b3857bdd11124603",
+      "title": "무단 결제·허위 후기...책임은 누가? ‘관리 사각지대’ 놓인 AI 대리거래",
+      "source": "서울경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1SkVXeHFGTXhpUjZ2cWtmcmZaNWtMRnZWNXJkTlByN0I3UzBNRHVtMHpKdVFVWmNkS1JQLVd0My1Nd3hiWXlDYm4wRWVuQTJ3RnfSAVNBVV95cUxOcVlXMTB5TmZfeVQ0d0RvWlF2MnNyTDVEaTl0QnlSNk1tQjBsMDVKaU4xcy1IQkFCNEpyWVRINXBFV3lJS3U1YURYX044ckZ0b0k2TQ?oc=5",
+      "publishedAt": "2026-12-04T18:04:33+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
     {
       "id": "79409f4fafe3ea10c721801504257780cd7a956d",
       "title": "토스證, 연금저축 600만원 입금하면 6만원 얹어준다",
@@ -15,15 +87,6 @@
       "link": "https://www.mt.co.kr/stock/2026/12/04/2026120417313774068",
       "publishedAt": "2026-12-04T17:34:22+09:00",
       "feed": "머니투데이"
-    },
-    {
-      "id": "2b1229e7986c2dfe1d6b90affaa9e7a349a1fef5",
-      "title": "디지털융합산업협회, 가상자산 과세·원화 스테이블코인 제도화 방안 모색",
-      "source": "폴리뉴스 Polinews",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5UQV9CbmZJZkhETDVyamx1ejdsTzQ0eDRvZmRuOEFuQ2xoQ3BpaXNtLTNlOFE1b1lMS2w0d08wSThyNF9wMlF5REllNW5iMWpQZVF6RENlSFE1a09pcV9KSGk5Vm1DUVhBWmtwX1dR?oc=5",
-      "publishedAt": "2026-12-04T17:20:07+09:00",
-      "feed": "키워드: 스테이블코인 결제"
     },
     {
       "id": "d72c8d58a50581b2fb62a8138513af2308e5c3dd",
@@ -78,6 +141,15 @@
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBBUnNaWkNaVTAzcU50YW5wUXJYcjRkVmF5azVlSkduenp1U0YyUzNVT0dfY1RxZEx4V05jLWh1UnJtSmxma3M5Q3FZNzU1VGxMeEZmcGNGSkZpUWRhZWtGNVVFRHVfZ0hyYi1pMURvZHBxOHNWcm5rSVlB?oc=5",
       "publishedAt": "2026-12-04T13:42:39+09:00",
       "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "8b4eb491f8941c583f8f05c00342c41bbe1de555",
+      "title": "[금융 이노베이션] AI가 결제하고 게임에 디지털화폐 접목…금융권, 결제 생태계 확장 가속",
+      "source": "코리아포스트 한글판",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE54SEFOX09OTUgzYUx6a2MtMEdVYzhZcXZsV1BENDVsWVVKWkotbWdwZGVJbWRUaGgxNFRiSlFTcHRlcUVSRkpEeTgyUXVCMFdELWtrMkExbUt5XzdBNGZCQkRmTDB3TkVBV2NDaTJR?oc=5",
+      "publishedAt": "2026-12-04T13:15:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "9203f1641cac774e124dbed19b0b9eb60889e885",
@@ -150,6 +222,15 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwZTIwRWZNWFRHVkh2bVRoblBIeVU3bm11YnpBbG1EV212aEcyb2g3OGZDZ2hqeHlpUlZ1bUNOTFpxNUdwdlhjWlhWeWdZMzZBQ2JkbEtQbHJFcnVaZHhoZGxXRdIBbEFVX3lxTE9fbGlNSlFMdXczUDNCdWZ0ZXVxX2NGLVhXRWJkRHpUcnZmWVBRYlRHQmFOU2UxX0czZTZHcHlicDBnaTE4QXFWRmVKck1tbkxUSTIwQ1RMR0gtY2hTUmdtN1BQRXQ4dktxdk50bQ?oc=5",
       "publishedAt": "2026-12-04T07:14:16+09:00",
       "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "f56a42b65bb25fd533d285c4dd36c74a4bb4fd84",
+      "title": "카드사, 스테이블코인 결제·환불까지 실증…분쟁 책임은 과제",
+      "source": "세계비즈",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBua2JLWFp4MHgwOUlra0lCVWtNOHJMS09sTnJsUEVuZmktWkc1T0xrMHNjNlRhSkdoNzFPLTQ3U3lmMG53b1ZxRUM3ZWFkSlliNFFRVng3VQ?oc=5",
+      "publishedAt": "2026-12-04T07:00:00+09:00",
+      "feed": "키워드: 정산 결제"
     }
   ]
 }
