@@ -1,0 +1,225 @@
+{
+  "date": "2026-12-05",
+  "window": {
+    "from": "2026-12-04T07:00:00+09:00",
+    "to": "2026-12-05T04:02:32+09:00"
+  },
+  "generatedAt": "2026-12-05T07:38:55+09:00",
+  "overview": {
+    "headline": "스테이블코인, 카드망·게임 결제로 실사용 시험",
+    "points": [
+      "스트라이프 카드 대행, 카드사 환불 실증, 카카오뱅크 게임 결제로 실사용이 구체화된다.",
+      "쿠팡 정산기한 35일 단축과 선불 수수료율 비교로 가맹점 비용 이슈가 커진다.",
+      "AI 대리거래 무단결제 책임 공백이 지적되며 에이전트 결제 규칙 마련이 과제다."
+    ]
+  },
+  "top3": [
+    "0d91b8d713e0085d1c7466a9d52adc6ccaa96a08",
+    "763c067dd6a4e343c94473413b73f45b2a19b6bb",
+    "f56a42b65bb25fd533d285c4dd36c74a4bb4fd84"
+  ],
+  "items": [
+    {
+      "id": "0d91b8d713e0085d1c7466a9d52adc6ccaa96a08",
+      "title": "스트라이프, 스테이블코인 카드 운영 대행…발급사가 인터체인지 수익 100% 가져간다",
+      "source": "위키트리",
+      "publishedAt": "2026-12-05T01:28:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5nS09jWHpUQXY5NnV5dlhhTGFWMzBrOWZPR0dpUDFlRFUyd1VXWjVFeDRiQVVsamZmNGlVT3ctY0NERU5NTzRLMzRuOHlnRTJIQl9vcG1B?oc=5",
+      "category": "payment",
+      "summary": [
+        "스트라이프가 스테이블코인 카드 운영을 대행하고, 인터체인지 수익은 발급사가 100% 가져가는 구조를 내놨다."
+      ],
+      "insight": "우리 카드·선불 상품의 인터체인지 배분율과 스트라이프 조건(100% 발급사)을 표로 비교.",
+      "importance": 3,
+      "why": [
+        "스테이블코인 결제가 카드망 위에서 쓰이려면 발급·운영 인프라가 필요하다.",
+        "발급 부담을 없앤 대행 모델이 나오면 카드형 스테이블코인 상품 진입 장벽이 낮아질 수 있다."
+      ]
+    },
+    {
+      "id": "8659301dcd863dc5bc42f565fe7e317e86f2fa82",
+      "title": "폴리곤 결제망에 베이스 USDC 붙었다…은행 자금까지",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-04T22:16:53+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZS0ZadWxqdkRfaXhNUE5qek16OE1sN3VOd3RUVmowd1NXaVZwQUlaaGZLcnRmdUNtaDVSZ2dUeFk4Ui01TTRaeDVn?oc=5",
+      "category": "settlement",
+      "summary": [
+        "폴리곤 결제망에 베이스 체인의 USDC가 연결돼 은행 자금까지 오갈 수 있게 됐다."
+      ],
+      "insight": "체인 간 USDC 이동 시 정산 시간·수수료가 해외 정산 경로 대비 얼마나 줄지 견적 비교.",
+      "importance": 2
+    },
+    {
+      "id": "756d16182a52a24928285ef02ae782d8f827c5cf",
+      "title": "안전결제 전면 도입 후 사기 96% 줄인 번개장터…공정위원장 표창",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-04T19:05:24+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261204190524",
+      "category": "payment",
+      "summary": [
+        "번개장터가 앱 내 모든 거래에 안전결제를 적용한 뒤 일평균 사기 건수를 96% 줄였다.",
+        "2024년 8월부터 판매자·결제수단과 관계없이 에스크로 기반 결제를 의무화했다.",
+        "이 공로로 3일 소비자의 날 기념식에서 공정위원장 표창을 받았다."
+      ],
+      "insight": "에스크로 전면 적용 시 구매확정 지연이 판매자 정산 주기에 주는 영향을 우리 정산 정책과 비교.",
+      "importance": 1
+    },
+    {
+      "id": "763c067dd6a4e343c94473413b73f45b2a19b6bb",
+      "title": "[단독] 쿠팡 납품가, 이제 매달 다시 정한다…정산기한도 단축",
+      "source": "바이라인네트워크",
+      "publishedAt": "2026-12-04T18:51:28+09:00",
+      "link": "https://byline.network/2026/12/04_29218283/",
+      "category": "settlement",
+      "summary": [
+        "쿠팡이 내년 10월부터 직매입 대금 지급기한을 최대 60일에서 35일로 줄인다.",
+        "대규모유통업법 개정에 따른 조치다.",
+        "협력사와 매월 공급가를 협의하도록 계약을 바꾸고 협의 자동화 시스템도 도입한다."
+      ],
+      "insight": "정산 35일 단축 시 셀러 선정산·정산대금 관리 상품 수요가 어떻게 바뀔지 시나리오 정리.",
+      "importance": 3,
+      "why": [
+        "대형 유통사의 긴 대금 지급기한이 납품업체 자금난 원인으로 지적돼 법이 개정됐다.",
+        "정산 주기가 짧아지면 선정산 대출 수요는 줄고 정산 자동화 수요는 늘 수 있다."
+      ]
+    },
+    {
+      "id": "fbdbde7845ede06a00163101c72cf7ff9a26102c",
+      "title": "디지털융합산업협회, 가상자산 과세·원화 스테이블코인 전략 논의",
+      "source": "한국금융신문",
+      "publishedAt": "2026-12-04T18:18:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBWcmRwak5qNEs5VzQ3MHMxa0pjYV9wOEwyTVBHSlBQZ3FCTWlaMHdUZUZHeEJUcGFINEhRNWIySzJjQ1hMZHVIVTRES2JENDBFVU5PMllUMXVuZUZla2dqN2d0aE12eGRnbDAzN3VHN2Nfak9CR0FSX0VjMFE?oc=5",
+      "category": "regulation",
+      "summary": [
+        "디지털융합산업협회가 가상자산 과세와 원화 스테이블코인 전략을 논의하는 자리를 열었다."
+      ],
+      "insight": "원화 스테이블코인 논의에서 결제·정산 사업자 역할이 어떻게 언급되는지 발표 자료 확인.",
+      "importance": 1
+    },
+    {
+      "id": "3f6b6460aa48055eb8d1dc41b3857bdd11124603",
+      "title": "무단 결제·허위 후기...책임은 누가? ‘관리 사각지대’ 놓인 AI 대리거래",
+      "source": "서울경제",
+      "publishedAt": "2026-12-04T18:04:33+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA1SkVXeHFGTXhpUjZ2cWtmcmZaNWtMRnZWNXJkTlByN0I3UzBNRHVtMHpKdVFVWmNkS1JQLVd0My1Nd3hiWXlDYm4wRWVuQTJ3RnfSAVNBVV95cUxOcVlXMTB5TmZfeVQ0d0RvWlF2MnNyTDVEaTl0QnlSNk1tQjBsMDVKaU4xcy1IQkFCNEpyWVRINXBFV3lJS3U1YURYX044ckZ0b0k2TQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 대리거래에서 무단 결제·허위 후기 발생 시 책임 주체가 정해지지 않아 관리 사각지대로 지적됐다."
+      ],
+      "insight": "에이전트 결제 도입 시 무단결제 분쟁 처리 주체와 환불 절차를 약관 초안에 명시.",
+      "importance": 2
+    },
+    {
+      "id": "d72c8d58a50581b2fb62a8138513af2308e5c3dd",
+      "title": "출석·퀴즈로 매일 접속···앱테크 앞세운 카드사 플랫폼 주도권 경쟁",
+      "source": "스마트비즈",
+      "publishedAt": "2026-12-04T16:51:23+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFUS1jdjZnVkdzdGRQQm1feTNTT3N1ZGpMMEhUYWlpSG93dTlnVXVlSDNHbFAyNGN1NWU0b0NRS2RrNThOcUJ4akswb255SDZWbGE3bUZaVUIxVFFKTlV5SFFhemNyOENjUE41OA?oc=5",
+      "category": "market",
+      "summary": [
+        "카드사들이 출석·퀴즈 같은 앱테크로 매일 접속을 유도하며 플랫폼 주도권을 다투고 있다."
+      ],
+      "insight": "카드사 앱테크 보상 단가와 우리 앱 리워드 정책을 비교해 일간 접속 유도 장치 점검.",
+      "importance": 1
+    },
+    {
+      "id": "227bf533573a56cba847f859b664338e4ee3cc71",
+      "title": "이나인페이, 해킹 사고 여파로 IPO 일정 연기할 듯…내년 1월 중 재개",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-04T16:49:38+09:00",
+      "link": "https://www.mt.co.kr/stock/2026/12/04/2026120416460354916",
+      "category": "settlement",
+      "summary": [
+        "해외송금업체 이나인페이가 해킹 사고 여파로 이달 말 코스닥 상장을 내년 1월로 미룰 전망이다.",
+        "지난달 27일 해킹으로 약 25억원 피해가 났고 9일 IPO 간담회를 취소했다.",
+        "금융감독원이 사고 경위와 피해 규모를 파악하고 있다."
+      ],
+      "insight": "해외송금 파트너사 선정 기준에 보안 사고 이력·피해 보상 체계 항목을 추가 검토.",
+      "importance": 2
+    },
+    {
+      "id": "d3ada872a2246b731e7b1e13870711474e412f95",
+      "title": "Visa가 그리는 차세대 결제 생태계의 전모는 무엇일까? AI, 스테이블코인, 신뢰가 뒷받침하는 새로운 시대",
+      "source": "ペイメントナビ",
+      "publishedAt": "2026-12-04T14:00:55+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mM1VxSWRjOWZvbUp3cm5aTjFlNS0tUDZkaDZGeWEwcEs0TXZoNFZMUDR2d0V5UzdMOEFPeFQyLU5UbEtxRGRxRjlyQ1Z4MHhzOHVLd3JEQnVwS2M?oc=5",
+      "category": "market",
+      "summary": [
+        "Visa가 AI·스테이블코인·신뢰를 축으로 한 차세대 결제 생태계 구상을 제시했다."
+      ],
+      "insight": "Visa의 AI·스테이블코인 로드맵 중 PG가 연동해야 할 API·토큰 규격이 있는지 확인.",
+      "importance": 1
+    },
+    {
+      "id": "38eb349e92cf06dd8329109c49b57918f201e22a",
+      "title": "[스테이블코인 승부수⑤] 카카오뱅크, 원화코인 첫 사용처로 '게임 결제' 낙점",
+      "source": "PRESS9",
+      "publishedAt": "2026-12-04T11:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8yaXFzVllEcXlLVlN1RWlkTllvT3U4cTVXbGljV09HRWhtdEVtaVhZYWEyMFRseGNQTl9QZ05MWXlIaW9CeUtSRlJxY1g1ZWRYZERnamNTdUJsTmZ1R2gyaG9Rdk9oQQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "카카오뱅크가 원화 스테이블코인의 첫 사용처로 게임 결제를 골랐다.",
+        "게임업계도 스테이블코인을 실사용 준비 단계로 보고 주목하고 있다."
+      ],
+      "insight": "게임 결제의 앱마켓·PG 수수료 대비 원화코인 결제 수수료 구조를 시나리오로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "311ca752f26546a4f6c37bdb2a7aa8da3cc06c48",
+      "title": "쿠콘, 글로벌 결제·스테이블코인 사업 확장…신사업으로 체질 개선-D B",
+      "source": "이데일리",
+      "publishedAt": "2026-12-04T08:23:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSmNlRmZVM1NNcEx2V3R6VmZvZGloQW9TVS0ycVFzMWhwam9vX0RvX1lyWEk4dFEySVBuOTk5bi1DRnVuQ2s4TFZROHZEVjN1dWUzeFlGWlZTYzhLblZSRGxMNXc0TXMtNXVDODRRVzFqd3g2VEo0RllFWHBXODQySg?oc=5",
+      "category": "market",
+      "summary": [
+        "DB증권은 쿠콘이 글로벌 결제·스테이블코인·AI 결제로 사업을 넓히며 체질을 바꾸고 있다고 평가했다."
+      ],
+      "insight": "쿠콘의 글로벌 결제·스테이블코인 서비스가 우리 해외 결제 연동 대안이 될지 상품 범위 확인.",
+      "importance": 2
+    },
+    {
+      "id": "e0fff027203eb432c1701f2bb71069068cf539c4",
+      "title": "AI가 가격 깎고 결제·배송 예약까지…해외 금융사 '벌써 여기'",
+      "source": "비즈워치",
+      "publishedAt": "2026-12-04T08:00:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB1b1h0UDZsbUh1T3ZEd3ZCcGFhVXZFTzdvLWVwSjJBcUpPU0hRQ0JrMEZObjc5cVhXNXR5Wjl0T3lZUmNFUmNHcmVncGxkTEVmNDBqb2pNX3B4N0Y5YmRhaWduZDBmdC1BQXA4?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "해외 금융사들은 AI가 가격 협상부터 결제·배송 예약까지 대신하는 서비스를 이미 내놓고 있다."
+      ],
+      "insight": "해외 금융사 에이전트 결제의 승인·한도 설계를 모아 국내 실증 과제와 차이 정리.",
+      "importance": 1
+    },
+    {
+      "id": "d3d7685d3a02ba7821d19a22150b3d9b141a5b59",
+      "title": "간편결제 3사 선불결제 수수료율 토스가 가장 높았다…카카오의 2.7배",
+      "source": "소셜밸류",
+      "publishedAt": "2026-12-04T07:14:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFAwZTIwRWZNWFRHVkh2bVRoblBIeVU3bm11YnpBbG1EV212aEcyb2g3OGZDZ2hqeHlpUlZ1bUNOTFpxNUdwdlhjWlhWeWdZMzZBQ2JkbEtQbHJFcnVaZHhoZGxXRdIBbEFVX3lxTE9fbGlNSlFMdXczUDNCdWZ0ZXVxX2NGLVhXRWJkRHpUcnZmWVBRYlRHQmFOU2UxX0czZTZHcHlicDBnaTE4QXFWRmVKck1tbkxUSTIwQ1RMR0gtY2hTUmdtN1BQRXQ4dktxdk50bQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "간편결제 3사 선불결제 수수료율은 토스가 가장 높았고 카카오페이의 2.7배였다."
+      ],
+      "insight": "공시된 토스·카카오·네이버 선불 수수료율과 우리 가맹점 수수료표를 업종별로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "f56a42b65bb25fd533d285c4dd36c74a4bb4fd84",
+      "title": "카드사, 스테이블코인 결제·환불까지 실증…분쟁 책임은 과제",
+      "source": "세계비즈",
+      "publishedAt": "2026-12-04T07:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBua2JLWFp4MHgwOUlra0lCVWtNOHJMS09sTnJsUEVuZmktWkc1T0xrMHNjNlRhSkdoNzFPLTQ3U3lmMG53b1ZxRUM3ZWFkSlliNFFRVng3VQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "카드사들이 스테이블코인 결제와 환불까지 실증에 나섰다.",
+        "다만 결제 분쟁이 생겼을 때 누가 책임질지는 과제로 남았다."
+      ],
+      "insight": "스테이블코인 결제 환불·차지백 시 책임 주체별 처리 흐름을 시나리오로 정리.",
+      "importance": 3,
+      "why": [
+        "원화 스테이블코인 제도화 논의가 이어지며 카드사도 결제망 활용을 시험하고 있다.",
+        "환불·분쟁 책임 기준이 정해지면 가맹점 결제 수단으로 확산 속도가 달라질 수 있다."
+      ]
+    }
+  ]
+}
