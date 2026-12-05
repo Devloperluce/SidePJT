@@ -2,11 +2,47 @@
   "date": "2026-12-06",
   "window": {
     "from": "2026-12-05T07:00:00+09:00",
-    "to": "2026-12-05T22:18:21+09:00"
+    "to": "2026-12-06T06:53:26+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "71ca8dfa086c2dc77a86f91c102683c6c746fc4e",
+      "title": "크라켄 모회사 페이워드, 미 신탁은행 조건부 인가 획득",
+      "source": "블록미디어",
+      "description": "디지털자산(가상자산) 거래소 크라켄의 모회사 페이워드(Payward)가 미국 연방 신탁은행 설립을 위한 조건부 인가를 획득했다. 기존 와이오밍주 특수목적 예금기관에 이어 연방 차원의 은행 인가를 확보해 기관과 개인 고객을 대상으로 디지털자산 수탁 서비스를 확대할 방침이다. 5일(현지시각) 더블록에 따르면 페이워드는 미국 통화감독청(OCC)으로부터 페이워드 내셔널 트러스트 컴퍼니(PNTC) 설립을 위한 조건부 승인을 받았다고 전날 발표했다. 페이워드는 지난 5월 인가를 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1175258?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-06T06:20:00+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "4ff3d9075d745481e86a9f92eb82c236257edf95",
+      "title": "BIS “달러 스테이블코인, 미 단기 국채 금리 낮추고 달러 강세 이끌어”",
+      "source": "블록미디어",
+      "description": "달러 기반 스테이블코인 수요가 미국 정부의 자금 조달 비용을 낮추고 달러 가치를 끌어올리는 것으로 나타났다. 스테이블코인 시장이 성장하면서 신흥국 통화정책과 미국 국채시장이 해외 디지털자산(가상자산) 규제 변화에도 영향을 받을 수 있다는 분석이 나왔다. 5일(현지시각) 코인데스크에 따르면 라샤드 아메드와 이냐키 알다소로 국제결제은행(BIS) 이코노미스트는 연구보고서를 통해 이 같은 분석 결과를 공개했다. 연구진은 2021년 1월부터 2026년 3월까지 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1175254?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-06T05:55:01+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "ddd705b4928cd38718af7653e473d222cae498b0",
+      "title": "[크립토리뷰] 아라코어, 브라질 블로쿠와 현지 결제망·스테이블코인 정산 연계 추진(12월1주차)",
+      "source": "더구루",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80LVA5OGFGbGFoa0ZkSnIzVnNCT2lBeEhhcEJMZ2R4S21ELWdwUUhJTVRYYWFxejFsczFpZ2dMbDNQWFZYYXFoXzd3WE1VbE94NjN4aWU5dWluSTBxcFl1cWtIcw?oc=5",
+      "publishedAt": "2026-12-06T00:00:24+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "f48fbef0e3a4f07ef449f5f96c1c22fe958854f1",
+      "title": "BC카드, 피클과 AI 에이전트 결제 실",
+      "source": "이투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pa3g4Um1wUVlsTHpxdmZBRVc4UnczNXpUcm8wc0xoVnJpeC1vM25wQ194MWpDQlUyck9MTGVPOWxpeThJN1Z3NXZ4R3I1TmdITW42b05hdkNIczZ2ckxyakpiSV9CRlVN?oc=5",
+      "publishedAt": "2026-12-05T21:30:36+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
     {
       "id": "55a1864eb81c4126b625b581eb1efa27c8b82ac0",
       "title": "김정현 배래 대표 \"시드구문 없는 지갑부터 관광객 스테이블코인 결제까지 하나로 잇는다\"",
@@ -53,6 +89,15 @@
       "feed": "키워드: 스테이블코인 결제"
     },
     {
+      "id": "7dc43a3d322f742452b9ef5f30059d6faf476fbc",
+      "title": "[카드뉴스] 핀테크 기업의 성장과 도전, 맞춤형으로 지원합니다.",
+      "source": "금융위원회",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGFKVTBTdGJ3M1JNMGlLdUlnN29jcGduUF9UVHRlcWxzNmdFdUNwazFOUjl6V21RQmJQZGJ4c010YlJDZTRuYlpwN0FJX3FKakZGOW9QZXMxRU9uMVdiWDhVNGFBTjlXUjRFajBSbU5TR3hXbDZTbXp6X1ZYTHktX2ROaHpFQQ?oc=5",
+      "publishedAt": "2026-12-05T12:30:41+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
       "id": "296a1ed64602dbc2fc88b1c600fc1a64fddc6b39",
       "title": "“스타벅스 다신 안간다더니, 더 갔다”…11월 결제액, 논란 전 수준 넘어 올해 최대",
       "source": "전자신문",
@@ -60,15 +105,6 @@
       "link": "https://www.etnews.com/20261205000055",
       "publishedAt": "2026-12-05T12:14:59+09:00",
       "feed": "전자신문"
-    },
-    {
-      "id": "85853dd9e1bd1bf4ca0e8f262d778ccffbd269e5",
-      "title": "[카드뉴스] 핀테크 기업의 성장과 도전, 맞춤형으로 지원합니다.",
-      "source": "금융위원회",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2dEcXJIMW5QRGUtc01jaDJoaWxxX0l2amI0M3J6RHBGRF9tQ2dlUkJhYUdjNjEzZWZ6UUFyd3BRM1ZndlRaQjdJdUdrR0FyZDdDNFZRM0VzU0RjaC1nMWNGc0ItTlduT1YxM0ZUWkRGUlpVbTk5eGt3TERwTWpMNnE2WkhTZw?oc=5",
-      "publishedAt": "2026-12-05T11:40:42+09:00",
-      "feed": "키워드: 금융위원회 핀테크"
     },
     {
       "id": "27522fd922cc5967f164eb6704107836cf9d2ed1",
