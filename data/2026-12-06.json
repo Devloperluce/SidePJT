@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-06",
+  "window": {
+    "from": "2026-12-05T07:00:00+09:00",
+    "to": "2026-12-06T06:53:26+09:00"
+  },
+  "generatedAt": "2026-12-06T07:38:47+09:00",
+  "overview": {
+    "headline": "AI 에이전트 결제, 한도·인증 설계로 좁혀진다",
+    "points": [
+      "BC카드 실증과 x402 USDC 결제로 에이전트 결제의 한도·인증 주체가 쟁점이다.",
+      "BIS 분석과 페이워드 은행 인가로 스테이블코인이 제도권 금융과 맞물린다.",
+      "선정산·토스뱅크 비이자 확대로 정산·결제가 수익원 경쟁의 중심이 된다."
+    ]
+  },
+  "top3": [
+    "f48fbef0e3a4f07ef449f5f96c1c22fe958854f1",
+    "71ca8dfa086c2dc77a86f91c102683c6c746fc4e",
+    "4ff3d9075d745481e86a9f92eb82c236257edf95"
+  ],
+  "items": [
+    {
+      "id": "71ca8dfa086c2dc77a86f91c102683c6c746fc4e",
+      "title": "크라켄 모회사 페이워드, 미 신탁은행 조건부 인가 획득",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-06T06:20:00+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1175258?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "크라켄 모회사 페이워드가 미 통화감독청(OCC)에서 연방 신탁은행 조건부 인가를 받았다.",
+        "와이오밍주 특수목적 예금기관에 이어 연방 차원 은행 인가를 확보한 것이다.",
+        "기관·개인 대상 디지털자산 수탁 서비스를 넓힐 계획이다."
+      ],
+      "insight": "가상자산 거래소가 은행 인가로 수탁·정산을 내재화하는 구조를 국내 VASP·은행 제휴 모델과 비교 정리.",
+      "importance": 2,
+      "why": [
+        "미국에서 가상자산 기업의 연방 은행 인가 신청이 잇따르고 있다.",
+        "거래소가 수탁·결제 인프라를 직접 갖추면 은행 중개 의존이 줄 수 있다."
+      ]
+    },
+    {
+      "id": "4ff3d9075d745481e86a9f92eb82c236257edf95",
+      "title": "BIS “달러 스테이블코인, 미 단기 국채 금리 낮추고 달러 강세 이끌어”",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-06T05:55:01+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1175254?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "BIS 이코노미스트들이 달러 스테이블코인 수요가 미 단기국채 금리를 낮춘다고 분석했다.",
+        "달러 강세를 이끌고 신흥국 통화정책에도 영향을 줄 수 있다고 봤다.",
+        "2021년 1월~2026년 3월 데이터를 분석한 연구보고서다."
+      ],
+      "insight": "원화 스테이블코인 준비자산 규정 논의에서 통화주권 논리가 어떻게 쓰일지 국내 법안 쟁점과 대조.",
+      "importance": 2,
+      "why": [
+        "달러 스테이블코인 발행사는 준비금을 미 단기국채로 대거 보유한다.",
+        "국제기구의 통화주권 우려가 원화 스테이블코인 규제 강도에 반영될 수 있다."
+      ]
+    },
+    {
+      "id": "ddd705b4928cd38718af7653e473d222cae498b0",
+      "title": "[크립토리뷰] 아라코어, 브라질 블로쿠와 현지 결제망·스테이블코인 정산 연계 추진(12월1주차)",
+      "source": "더구루",
+      "publishedAt": "2026-12-06T00:00:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE80LVA5OGFGbGFoa0ZkSnIzVnNCT2lBeEhhcEJMZ2R4S21ELWdwUUhJTVRYYWFxejFsczFpZ2dMbDNQWFZYYXFoXzd3WE1VbE94NjN4aWU5dWluSTBxcFl1cWtIcw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "아라코어가 브라질 블로쿠와 현지 결제망·스테이블코인 정산 연계를 추진한다."
+      ],
+      "insight": "브라질 Pix 등 현지 결제망과 스테이블코인 정산을 잇는 해외 가맹점 정산 경로 사례로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "f48fbef0e3a4f07ef449f5f96c1c22fe958854f1",
+      "title": "BC카드, 피클과 AI 에이전트 결제 실",
+      "source": "이투데이",
+      "publishedAt": "2026-12-05T21:30:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1Pa3g4Um1wUVlsTHpxdmZBRVc4UnczNXpUcm8wc0xoVnJpeC1vM25wQ194MWpDQlUyck9MTGVPOWxpeThJN1Z3NXZ4R3I1TmdITW42b05hdkNIczZ2ckxyakpiSV9CRlVN?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "BC카드가 피클과 AI 에이전트 결제 실증에 나섰다."
+      ],
+      "insight": "에이전트 결제 시 카드 인증·한도 위임을 어떻게 처리하는지 BC카드 실증 구조를 확인해 자사 API 요건과 비교.",
+      "importance": 3,
+      "why": [
+        "범금융권이 AI 에이전트 결제 공동 실증에 착수하며 카드사별 시도가 이어진다.",
+        "카드사가 에이전트 결제 인증 표준을 선점하면 PG의 역할이 재정의될 수 있다."
+      ]
+    },
+    {
+      "id": "55a1864eb81c4126b625b581eb1efa27c8b82ac0",
+      "title": "김정현 배래 대표 \"시드구문 없는 지갑부터 관광객 스테이블코인 결제까지 하나로 잇는다\"",
+      "source": "블록체인투데이",
+      "publishedAt": "2026-12-05T20:31:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aVmRKUlZIdXJKdDl3emMwWEpqZm5WbGZZS241WUl2enlVR2RQMlRGeTRUd2Uyai1lT2FFejg0dGRqM2V6NmtSYlk3TVZYc2JTRmZhZ2xYNXlDRjYwYlMyYmVncldxa3ZhMldWOXAyWko?oc=5",
+      "category": "payment",
+      "summary": [
+        "배래 김정현 대표가 시드구문 없는 지갑과 관광객 스테이블코인 결제를 하나로 잇겠다고 밝혔다."
+      ],
+      "insight": "외국인 관광객 결제 시 스테이블코인과 기존 해외카드·간편결제 수수료를 비교해 가맹점 제안 포인트 정리.",
+      "importance": 1
+    },
+    {
+      "id": "9965d941dafc6937cdcba85219cadfca123a6338",
+      "title": "정구태 인피닛블록 대표 \"토큰증권·스테이블코인, 2028년 결합\"…디지털에셋코리아서밋 키노트",
+      "source": "블록체인투데이",
+      "publishedAt": "2026-12-05T19:13:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zNmlNeEhrZ2ZTMmJORjFuVmtCSGhRQ1VkSERiVm9GRnM4ekhSQmxSdU9qaW1zcm9xdGJfQlFKb0RLZE9yOXhNTzNGX3kxenFfd1RDb2lwNEZKbzNsTzNEdW9yRm9zTWp4QmxZR0I4bjU?oc=5",
+      "category": "market",
+      "summary": [
+        "인피닛블록 정구태 대표가 토큰증권과 스테이블코인이 2028년 결합한다고 전망했다."
+      ],
+      "insight": "토큰증권 거래대금을 스테이블코인으로 결제하는 구조가 정산 일정에 미칠 영향을 메모.",
+      "importance": 1
+    },
+    {
+      "id": "bd0bab0904354cbb6a30d6889d21da62a65d4c23",
+      "title": "[IT타임스 주간브리핑] AI 에이전트가 결제·예약까지…산업 현장으로 확장하는 AI",
+      "source": "IT타임스",
+      "publishedAt": "2026-12-05T17:10:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZdGM1anFPeGlxQUx2RDZoSEgwMWJBSEFwU1oyRDh3YUw2WVRRZlpDV2lKcE5QT0MtNnc0aWl3dDdKeFdQMDc5R2x4WUQySG9LV2NjTkdieDB0ZGpDSVlRSUZoMzIwMm84?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "IT타임스 주간브리핑은 AI 에이전트가 결제·예약까지 산업 현장으로 확장한다고 정리했다."
+      ],
+      "insight": "이번 주 에이전트 결제 사례를 결제 대행·예약 단계별로 묶어 자사 지원 범위 표로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "d521847aa497b8a34e1b526d03872f37e029689e",
+      "title": "AI가 USDC로 데이터 결제…x402 한도는 운영자 몫",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-05T13:46:09+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OQWxEMkJPN3NfQWF5cG5xZG5JMnpHMHozelVkNlB6dmwyTml5b0hWSUhJT1RJc2Q2ZFRnZ2NjdmNNblBjb0FTQkln?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI가 x402로 USDC 데이터 결제를 하며 지출 한도는 운영자가 정해야 한다는 내용이다."
+      ],
+      "insight": "에이전트 결제의 건별·일별 한도를 누가 설정·변경하는지 자사 정책 초안에 항목으로 추가.",
+      "importance": 2
+    },
+    {
+      "id": "7dc43a3d322f742452b9ef5f30059d6faf476fbc",
+      "title": "[카드뉴스] 핀테크 기업의 성장과 도전, 맞춤형으로 지원합니다.",
+      "source": "금융위원회",
+      "publishedAt": "2026-12-05T12:30:41+09:00",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbGFKVTBTdGJ3M1JNMGlLdUlnN29jcGduUF9UVHRlcWxzNmdFdUNwazFOUjl6V21RQmJQZGJ4c010YlJDZTRuYlpwN0FJX3FKakZGOW9QZXMxRU9uMVdiWDhVNGFBTjlXUjRFajBSbU5TR3hXbDZTbXp6X1ZYTHktX2ROaHpFQQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "금융위원회가 핀테크 기업 성장 단계별 맞춤형 지원 방안을 카드뉴스로 안내했다."
+      ],
+      "insight": "금융위 핀테크 지원 프로그램 중 결제·정산 사업자가 신청할 수 있는 항목과 일정을 확인.",
+      "importance": 1
+    },
+    {
+      "id": "3e29240a32fbb7f52f3d16bd25d6f594805059bf",
+      "title": "[CEO&뉴스] 이은미號 토스뱅크, 적자 딛고 '천억 클럽' 눈앞",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-05T09:30:00+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=644866",
+      "category": "market",
+      "summary": [
+        "토스뱅크가 연간 순이익 1000억원 돌파를 앞두고 있다.",
+        "올해 3분기 만에 지난해 연간 실적을 넘어섰다.",
+        "외환·결제 등 비이자사업을 넓히고 스테이블코인·AI 사업에도 속도를 낸다."
+      ],
+      "insight": "토스뱅크 외환·결제 비이자사업이 토스페이먼츠와 어떤 상품으로 묶이는지 경쟁 대응 관점에서 점검.",
+      "importance": 2
+    },
+    {
+      "id": "4e4048a7590261dc207412aaa7123c83a22f4534",
+      "title": "어제 매출 165만원 바로 받았네… 핀테크 선정산, 자영업자 구한다",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-05T09:10:00+09:00",
+      "link": "https://www.mt.co.kr/finance/2026/12/05/2026120215203316358",
+      "category": "settlement",
+      "summary": [
+        "온라인 커머스 정산 기간이 최장 60일이라 소상공인이 대출에 기대는 경우가 많다.",
+        "데일리페이 등 핀테크가 매출 데이터로 판매대금을 앞당겨 주는 선정산을 제공한다.",
+        "업계는 선정산을 소상공인 포용금융 모델로 내세운다."
+      ],
+      "insight": "자사 정산 주기에 선정산을 붙일 때 수수료율과 연체 리스크 부담 주체를 경쟁사와 비교.",
+      "importance": 2
+    }
+  ]
+}
