@@ -2,11 +2,83 @@
   "date": "2026-12-06",
   "window": {
     "from": "2026-12-05T07:00:00+09:00",
-    "to": "2026-12-05T11:26:17+09:00"
+    "to": "2026-12-05T22:18:21+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "55a1864eb81c4126b625b581eb1efa27c8b82ac0",
+      "title": "김정현 배래 대표 \"시드구문 없는 지갑부터 관광객 스테이블코인 결제까지 하나로 잇는다\"",
+      "source": "블록체인투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9aVmRKUlZIdXJKdDl3emMwWEpqZm5WbGZZS241WUl2enlVR2RQMlRGeTRUd2Uyai1lT2FFejg0dGRqM2V6NmtSYlk3TVZYc2JTRmZhZ2xYNXlDRjYwYlMyYmVncldxa3ZhMldWOXAyWko?oc=5",
+      "publishedAt": "2026-12-05T20:31:13+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "9965d941dafc6937cdcba85219cadfca123a6338",
+      "title": "정구태 인피닛블록 대표 \"토큰증권·스테이블코인, 2028년 결합\"…디지털에셋코리아서밋 키노트",
+      "source": "블록체인투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zNmlNeEhrZ2ZTMmJORjFuVmtCSGhRQ1VkSERiVm9GRnM4ekhSQmxSdU9qaW1zcm9xdGJfQlFKb0RLZE9yOXhNTzNGX3kxenFfd1RDb2lwNEZKbzNsTzNEdW9yRm9zTWp4QmxZR0I4bjU?oc=5",
+      "publishedAt": "2026-12-05T19:13:34+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "932cdc50597e00360fa6b736af8f9a79bc0adbf6",
+      "title": "토스트 얼마나 잘구우면…조회수 1000만 찍은 알바생에 500만원 쐈다",
+      "source": "전자신문",
+      "description": "한 토스트 프랜차이즈 매장에서 촬영된 아르바이트생의 작업 영상이 유튜브에서 1000만 회 이상의 조회수를 기록하며 화제를 모았다. 영상의 인기가 브랜드 인지도를 높이는 효과로 이어지자 본사는 해당 직원에게 현금 500만원을 지급했다. 5일 이삭토스트에 따르면 같은 매장에서 4년째 근무 중인 아르바이트생 A씨는 지난달 25일 개인 유튜브 채널 '이순채'에 '이삭토스트 1인칭 알바생 시점'이라는 제목의 영상을 공개했다. 약 15분 분량의 영상에는",
+      "link": "https://www.etnews.com/20261205000104",
+      "publishedAt": "2026-12-05T17:46:35+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "bd0bab0904354cbb6a30d6889d21da62a65d4c23",
+      "title": "[IT타임스 주간브리핑] AI 에이전트가 결제·예약까지…산업 현장으로 확장하는 AI",
+      "source": "IT타임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5ZdGM1anFPeGlxQUx2RDZoSEgwMWJBSEFwU1oyRDh3YUw2WVRRZlpDV2lKcE5QT0MtNnc0aWl3dDdKeFdQMDc5R2x4WUQySG9LV2NjTkdieDB0ZGpDSVlRSUZoMzIwMm84?oc=5",
+      "publishedAt": "2026-12-05T17:10:58+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "d521847aa497b8a34e1b526d03872f37e029689e",
+      "title": "AI가 USDC로 데이터 결제…x402 한도는 운영자 몫",
+      "source": "코인리더스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5OQWxEMkJPN3NfQWF5cG5xZG5JMnpHMHozelVkNlB6dmwyTml5b0hWSUhJT1RJc2Q2ZFRnZ2NjdmNNblBjb0FTQkln?oc=5",
+      "publishedAt": "2026-12-05T13:46:09+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "296a1ed64602dbc2fc88b1c600fc1a64fddc6b39",
+      "title": "“스타벅스 다신 안간다더니, 더 갔다”…11월 결제액, 논란 전 수준 넘어 올해 최대",
+      "source": "전자신문",
+      "description": "스타벅스 코리아의 소비 회복세가 뚜렷해지고 있다. 지난 5월 마케팅 논란 이후 급감했던 카드 결제액이 11월 올해 최고 수준으로 올라서면서다. 겨울 e-프리퀀시와 인기 캐릭터 협업 상품이 고객 유입을 견인한 가운데 경쟁 브랜드와의 결제액 격차도 다시 확대됐다. 올해 2·3분기 연속 영업적자를 기록한 스타벅스가 4분기 흑자 전환에 성공할 수 있을지 관심이 쏠린다. 지난 4일 데이터 분석 플랫폼 아이지에이웍스의 모바일인덱스에 따르면 지난달 스타벅스",
+      "link": "https://www.etnews.com/20261205000055",
+      "publishedAt": "2026-12-05T12:14:59+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "85853dd9e1bd1bf4ca0e8f262d778ccffbd269e5",
+      "title": "[카드뉴스] 핀테크 기업의 성장과 도전, 맞춤형으로 지원합니다.",
+      "source": "금융위원회",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNN2dEcXJIMW5QRGUtc01jaDJoaWxxX0l2amI0M3J6RHBGRF9tQ2dlUkJhYUdjNjEzZWZ6UUFyd3BRM1ZndlRaQjdJdUdrR0FyZDdDNFZRM0VzU0RjaC1nMWNGc0ItTlduT1YxM0ZUWkRGUlpVbTk5eGt3TERwTWpMNnE2WkhTZw?oc=5",
+      "publishedAt": "2026-12-05T11:40:42+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "27522fd922cc5967f164eb6704107836cf9d2ed1",
+      "title": "카드뉴스 - 홍보자료 - 알림마당",
+      "source": "금융위원회",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnpZNUU0NjN0QWtqU1FJY0VPYkFUcU1fRkwtRHFQeWpqempIa3Q5T3JERklHZTFVV1pITjhOOEJ0SDd1eWhBeDBvaDhKS1RqQW5jVkxIMGpNTFhFM0ZadC1lcmhXUHB1TVQ2RE1sRTg3VTczNWxUVTVZY1JpYWY5QVFaZ1EzMzVvSlIyN0daVFpvT2VSMU1Rd0ZyU0tZZw?oc=5",
+      "publishedAt": "2026-12-05T11:31:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
     {
       "id": "46a153eff3925b6b68e15c8555a4e4a14b294a45",
       "title": "[AI 대리경제②] 결제까지 맡겼다…AI 쇼핑의 불안한 편리함",
@@ -51,6 +123,15 @@
       "link": "https://www.mt.co.kr/economy/2026/12/05/2026120418491483076",
       "publishedAt": "2026-12-05T08:01:00+09:00",
       "feed": "머니투데이"
+    },
+    {
+      "id": "4c74d9db360037ee456bcad2ae8a0cc9d2e894e3",
+      "title": "[카드뉴스] 핀테크 기업을 글로벌 유니콘으로",
+      "source": "금융위원회",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOYlRhY1VLbndGMHB1NTl0TEFoM1BzNXQtMDBLZ0cwemhNZkxucUNBQm03YmZyTzRPaV9uSG9CYjRKa3lCWkhHR3YwcU9hb1E4UVk3amRPWmo2dFV1T1VJcXJaWkF1c0FNSzAzckFKeGRXOXNjU0lnU1lOOTZqQV9ieGVwNDlvZw?oc=5",
+      "publishedAt": "2026-12-05T07:04:28+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
     }
   ]
 }
