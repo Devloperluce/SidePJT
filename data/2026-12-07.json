@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "from": "2026-12-06T07:00:00+09:00",
+    "to": "2026-12-07T06:51:30+09:00"
+  },
+  "generatedAt": "2026-12-07T07:38:26+09:00",
+  "overview": {
+    "headline": "간편결제, 단말기·AI 에이전트로 카드사 아성 넘본다",
+    "points": [
+      "네이버페이·토스 단말기 경쟁과 인터넷은행 애플페이로 카드사 구도가 흔들린다.",
+      "AI 에이전트 결제가 쇼핑·청구서·계좌로 갈리고 이커머스 대응도 나뉜다.",
+      "게임·면세 환급·기업 정산까지 스테이블코인 결제 쓰임새 논의가 넓어진다."
+    ]
+  },
+  "top3": [
+    "cf8d55c09e5aeb428e45b9cbe581d5e7aa64784e",
+    "8ffb48fbbc494645b5ff988cfd96a31c5822ceef",
+    "973e2274d5f8528e337b016ad38afebbdfb6e18d"
+  ],
+  "items": [
+    {
+      "id": "1148ea22f28d6af168000aac4995c87112f29949",
+      "title": "원화 코인 발행 논의 속도 …업계는 달러 코인 결제ㆍ정산 우선 검토",
+      "source": "이투데이",
+      "publishedAt": "2026-12-07T05:55:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE90el9oSy1GX2hnbGZaQldPWHRmNnIwUE81MW1HTzF3cjZnVmdnSTBPelBNbDdaM0NGUWN5ZG9NNU1lMnU5eDRVSjA2eGI1X1BYRDVJZA?oc=5",
+      "category": "settlement",
+      "summary": [
+        "원화 코인 발행 논의가 빨라지는 가운데 업계는 달러 코인 결제·정산을 먼저 검토하고 있다."
+      ],
+      "insight": "해외 가맹점 정산을 USDC로 받을 때와 원화 송금 때의 환전·수수료 비용을 비교해 둔다.",
+      "importance": 2
+    },
+    {
+      "id": "0bb1a7e7def3536f549a3008240a2609239b61d0",
+      "title": "[iM뱅크] 결식위기 아동 도시락·학용품 지원…금융권 AI 에이전트 결제 공동실증 참여·음성송금 서비스 출시",
+      "source": "웹이코노미",
+      "publishedAt": "2026-12-07T00:28:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBITFViZi1MdWtINXF6cERYRmwtLTcxMEloT3lTRzNtWkdVVzV6NTdRcUp0cFU0QkNBaFVoSkFydFdReGt3Nnhrb0VEUUFhUGx0VklVZjV2OWhtU0hoR0c1Wlh5SnhPVkNnUUFqSzVsSllhdw?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "iM뱅크가 금융권 AI 에이전트 결제 공동실증에 참여하고 음성송금 서비스를 출시했다."
+      ],
+      "insight": "음성송금의 본인확인·이체 확인 단계가 몇 번인지 자사 송금 흐름과 비교해 본다.",
+      "importance": 1
+    },
+    {
+      "id": "e2857bf3234c037be75f89492233e9e8db8572bc",
+      "title": "미 신용협동조합 스테이블코인 규정, 백악관 산하 심사 절차 들어가",
+      "source": "제민일보",
+      "publishedAt": "2026-12-06T20:14:38+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPXzdSVWxHTGtOSmxtYks4NG1mNk1Wdy1WWXNuNkJGV0JhbUlONmxHaFNBQUJjQXpGSHVjYjdOT2FQb1FOc0NTcmEtcU45djIzdlU4UEk2RDJac3JTcktnaWdsLVVrUQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "미국 신용협동조합의 스테이블코인 규정이 백악관 산하 심사 절차에 들어갔다."
+      ],
+      "insight": "미국 금융기관 유형별 스테이블코인 발행·취급 규정 진행 상황을 한 표로 정리해 둔다.",
+      "importance": 2
+    },
+    {
+      "id": "0bed9bd4cf8eb9edb887640b6febb941babadf5c",
+      "title": "카드 밀어내는 간편결제…네이버는 ‘기기’, 카카오는 ‘연결’",
+      "source": "아시아투데이",
+      "publishedAt": "2026-12-06T15:39:53+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FUnk1Y3dGRGpoUjBnRDJ0TndvQnFIRm5COE5zZWY1MDh2VFNPZGROdllwcHVXT2s2Y09SUTlHM1JBdVdlVUl6cVJZMzJING13UVRwR0tIcnMzbGpuMGZnVFRiVUxpU3dwTl9HSWtn?oc=5",
+      "category": "payment",
+      "summary": [
+        "간편결제가 카드 결제를 밀어내는 가운데 네이버는 단말기, 카카오는 연결을 전략으로 삼고 있다."
+      ],
+      "insight": "오프라인 가맹점 확보 방식을 단말기 보급형과 제휴 연결형으로 나눠 비용 구조를 비교한다.",
+      "importance": 2
+    },
+    {
+      "id": "6a6b1b1be56259975f1f112d41cc9a4cfdf9adf9",
+      "title": "KG파이낸셜 모빌카드, 대리운전 서비스 '모빌대리' 오픈",
+      "source": "블로터",
+      "publishedAt": "2026-12-06T15:08:50+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680556",
+      "category": "payment",
+      "summary": [
+        "KG파이낸셜이 선불카드 앱 모빌카드에 대리운전 서비스 모빌대리를 열었다.",
+        "핸들모빌리티와 제휴해 앱에서 호출하고 카드 잔액이나 등록 결제수단으로 낸다.",
+        "추천 요금과 알뜰 요금 중 이용자가 직접 고를 수 있다."
+      ],
+      "insight": "선불 잔액 사용처를 생활 서비스로 넓힐 때 충전 잔액 회전율이 오르는지 지표를 정한다.",
+      "importance": 1
+    },
+    {
+      "id": "cf8d55c09e5aeb428e45b9cbe581d5e7aa64784e",
+      "title": "결제 혁신 주도하는 핀테크…카드사 아성 넘본다",
+      "source": "전자신문",
+      "publishedAt": "2026-12-06T14:00:00+09:00",
+      "link": "https://www.etnews.com/20261204000218",
+      "category": "payment",
+      "summary": [
+        "핀테크와 인터넷은행이 국내 지급결제 혁신을 이끌고 있다.",
+        "가민페이, 인터넷은행 애플페이 연동, 네이버페이 3D카드 등이 잇따라 나왔다.",
+        "간편결제 규모가 대형 카드사 수준으로 커지며 카드사 중심 구도가 흔들린다."
+      ],
+      "insight": "애플페이를 붙인 인터넷은행 카드와 자사 결제수단의 가맹점 커버리지를 비교해 본다.",
+      "importance": 3,
+      "why": [
+        "대형 카드사의 애플페이 도입이 늦어지는 사이 인터넷은행이 빈틈을 파고들었다.",
+        "결제 주도권이 카드사에서 앱·기기 사업자로 옮겨갈 수 있다."
+      ]
+    },
+    {
+      "id": "f289ac4e8dbd131b299cc9f748a6058bed6dd3b2",
+      "title": "AI 에이전트 결제, 청구서·쇼핑·은행 계좌로 분화",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-06T13:41:43+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1zelEwVEMtNy1udjYxbW14NXdFb19BUWx2UDN5Zk1oRFBLZTFINTdJY1VnWkF1akVyMzNNUmFmSG0tMFJCMmJfeWphdEhUWjJYSVdzeHNB0gFWQVVfeXFMTXN6UTBUQy03LW52NjFtbXg1d0VvX0FRbHZQM3lmTWhEUEtlMUg1N0ljVWdaQXVqRXIzM01SYWZIbS0wUkIyYl95amF0SFRaMlhJV3N4c0E?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트 결제가 청구서·쇼핑·은행 계좌 결제로 갈라지고 있다."
+      ],
+      "insight": "세 유형 중 자사 PG가 먼저 지원할 영역과 필요한 인증·한도 조건을 정리한다.",
+      "importance": 2
+    },
+    {
+      "id": "244e86bb02ff3ed7508d241625e1c6bd766602ff",
+      "title": "[챗ICT]진화하는 게임 결제창…간편결제 넘어 스테이블코인으로",
+      "source": "비즈워치",
+      "publishedAt": "2026-12-06T12:00:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hY181STgzMWxnY2F6Sk1tSmZqbHhObW1udTdrNnRQelprNWJoTnM4X1kzR2JpWnFoWm5qNDN0SzYtNUw5R2ttbGQ3LXlZa2dLeXVpWDNsZzhwajEyQm8tWDVRQVRNa3A5dFE?oc=5",
+      "category": "payment",
+      "summary": [
+        "게임 결제창이 간편결제를 넘어 스테이블코인 결제까지 넓어지고 있다."
+      ],
+      "insight": "게임사 결제창에 스테이블코인을 붙일 때 환불·청약철회 처리 방식을 미리 따져본다.",
+      "importance": 2
+    },
+    {
+      "id": "14ef3f39445c8d14c16dfcde7038f8f7b95f81ec",
+      "title": "헥토파이낸셜, AI 에이전트 결제 표",
+      "source": "이투데이",
+      "publishedAt": "2026-12-06T10:54:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5TWN6WnoxX0ExNGJEMmY1OTlOQ3VXQTdXYzJRSllUSE5Wbk0zNDRyS3lQelRmSHotUE9qaVlIZTJwV19wQTRoOGE1ck9QckIzYV9KdU1GZ1lXZ1RGNEtoSzR6ZU5pRXR6?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "헥토파이낸셜이 AI 에이전트 결제 관련 소식을 내놨다."
+      ],
+      "insight": "PG사들의 AI 에이전트 결제 대응 현황을 헥토·BC카드 사례부터 정리해 둔다.",
+      "importance": 1
+    },
+    {
+      "id": "a24ffdb63f0df0868f7170fb47c535541ce4582f",
+      "title": "[인터뷰] 일본 국토교통상 \"면세 환급에 스테이블코인 활용\"",
+      "source": "디지털애셋",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xb0FaZm1tcU1haTNSdVZXVjl1QW0xbmRUbTZpcmNYWTNkRTlIUmxTdWVWVm9HdUlGZnh2aVY5blczc2FPV041VUJEb3pqQThuVmo0NlQwMkJhdkg4QUR6b0ZSajZTd1NjRVY3cHQyZXNKdw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "일본 국토교통상이 면세 환급에 스테이블코인을 쓰겠다고 밝혔다."
+      ],
+      "insight": "외국인 관광객 택스리펀드를 스테이블코인으로 줄 때 국내 규제상 막히는 지점을 점검한다.",
+      "importance": 2
+    },
+    {
+      "id": "8ffb48fbbc494645b5ff988cfd96a31c5822ceef",
+      "title": "AI가 상품 찾고 결제까지···이커머스 업계, 생존 전략 갈렸다",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645006",
+      "category": "ai_agent",
+      "summary": [
+        "외부 AI 에이전트를 두고 이커머스 업계 전략이 갈렸다.",
+        "쿠팡·네이버는 외부 AI 접근을 막고 G마켓·무신사는 판매 경로로 활용한다.",
+        "경쟁 무대가 자체 앱을 넘어 AI 에이전트 생태계로 넓어지고 있다."
+      ],
+      "insight": "G마켓·무신사처럼 외부 AI에 열린 가맹점이 쓸 에이전트 결제 연동 요건을 정리한다.",
+      "importance": 3,
+      "why": [
+        "AI가 상품 탐색부터 구매까지 대신하면서 플랫폼의 고객 접점이 흔들리고 있다.",
+        "외부 에이전트를 받는 가맹점부터 새 결제 인증 방식 수요가 생길 수 있다."
+      ]
+    },
+    {
+      "id": "973e2274d5f8528e337b016ad38afebbdfb6e18d",
+      "title": "네이버페이도 내년부터 단말기서 상시 '포인트 적립'…토스와 경쟁",
+      "source": "전자신문",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "link": "https://www.etnews.com/20261204000074",
+      "category": "payment",
+      "summary": [
+        "네이버페이가 내년부터 단말기 커넥트 결제에 상시 포인트 적립을 준다.",
+        "네이버 멤버십 고객 대상이며 단말기 결제 기본 적립은 처음이다.",
+        "얼굴결제 10% 적립 프로모션을 상시 혜택으로 넓혀 토스와 맞선다."
+      ],
+      "insight": "토스 단말기와 네이버 커넥트의 가맹점 조건·적립 혜택을 표로 비교해 둔다.",
+      "importance": 3,
+      "why": [
+        "토스가 먼저 깐 오프라인 단말기 시장에 네이버페이가 혜택으로 뛰어들었다.",
+        "단말기 경쟁이 가맹점 보급에서 이용자 혜택 경쟁으로 번질 수 있다."
+      ]
+    },
+    {
+      "id": "cfddca3d432800a419b0fb44a89b79ad2728ce3f",
+      "title": "70대 이상 87% 스마트폰 보유…간편결제·본인인증 20%대",
+      "source": "뉴시스",
+      "publishedAt": "2026-12-06T07:05:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuRHNOWWdXZGl5WXJsNFhkSDNzM19xSnpqelNlSnMxR3hXTkJGcmp5UEZBMG5iUkcyTkg1bTJjWE5YcFE0a0xMaFNSVXU4MjN6bE1fLWFUMVBobllUdUNuV9IBeEFVX3lxTFBWNG9tOGlJVUdnTV9QZlcxelVtTXNKV21TTTZfSXJuaEM3bVNveFYwbi1hSmc0eHlhcWZvV2NLTGFqaGJVLU94UTlxb1JyN0o5T3VMbTlRbDB5OGRYa2lYVFY3VXBFVVB3MVRuUDRnVXFtRHVrNUlWQg?oc=5",
+      "category": "market",
+      "summary": [
+        "70대 이상 87%가 스마트폰을 갖고 있지만 간편결제·본인인증 이용은 20%대다."
+      ],
+      "insight": "고령층 가입 이탈이 본인인증 단계에서 생기는지 자사 퍼널 데이터를 연령별로 본다.",
+      "importance": 1
+    }
+  ]
+}
