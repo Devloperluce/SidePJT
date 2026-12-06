@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "window": {
+    "from": "2026-12-06T07:00:00+09:00",
+    "to": "2026-12-06T12:14:11+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "244e86bb02ff3ed7508d241625e1c6bd766602ff",
+      "title": "[챗ICT]진화하는 게임 결제창…간편결제 넘어 스테이블코인으로",
+      "source": "비즈워치",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hY181STgzMWxnY2F6Sk1tSmZqbHhObW1udTdrNnRQelprNWJoTnM4X1kzR2JpWnFoWm5qNDN0SzYtNUw5R2ttbGQ3LXlZa2dLeXVpWDNsZzhwajEyQm8tWDVRQVRNa3A5dFE?oc=5",
+      "publishedAt": "2026-12-06T12:00:02+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "ae975e38c3919da0eea2bf1e53e1c6f0a92dfc20",
+      "title": "\"남은 연차로 미식여행 떠나요\"...현대그린푸드, 간편식 최대 15% 할인",
+      "source": "머니투데이",
+      "description": "현대백화점그룹 계열 종합식품기업 현대그린푸드가 오는 10일까지 공식 온라인몰 그리팅몰(www.greating.co.kr)에서 남은 연차로 떠나는 맞춤 미식여행 기획전을 진행한다고 6일 밝혔다. 이번 행사는 국내·외 여러 지역의 유명 음식을 찾아 떠나는 여행을 콘셉트로 했다. 한식부터 중화풍·베트남·멕시코 요리를 구현한 간편식 총 43종을 정상가 대비 5~15% 할인해 판매한다. 한식 간편식으론 저당 오삼불고기 , 달래 넣은 소고기 된장찌개 등을 선보인다. 중화·베트남식 간편식도 마련했다. 중화풍 제품인 상해식 해물누룽지탕 과 베트남식 샌드위치인 소불고기 반미샌드위치 등이 대표적이다....",
+      "link": "https://www.mt.co.kr/living/2026/12/06/2026120610392931532",
+      "publishedAt": "2026-12-06T10:45:44+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "a24ffdb63f0df0868f7170fb47c535541ce4582f",
+      "title": "[인터뷰] 일본 국토교통상 \"면세 환급에 스테이블코인 활용\"",
+      "source": "디지털애셋",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE0xb0FaZm1tcU1haTNSdVZXVjl1QW0xbmRUbTZpcmNYWTNkRTlIUmxTdWVWVm9HdUlGZnh2aVY5blczc2FPV041VUJEb3pqQThuVmo0NlQwMkJhdkg4QUR6b0ZSajZTd1NjRVY3cHQyZXNKdw?oc=5",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "8ffb48fbbc494645b5ff988cfd96a31c5822ceef",
+      "title": "AI가 상품 찾고 결제까지···이커머스 업계, 생존 전략 갈렸다",
+      "source": "서울파이낸스",
+      "description": "이커머스 업계가 외부 인공지능(AI) 에이전트의 등장을 두고 서로 다른 전략을 취하고 있다. 쿠팡과 네이버가 외부 AI의 접근을 제한하며 기존 고객 접점과 사업 구조 보호에 나선 반면, G마켓과 무신사 등은 이를 새로운 고객 유입 및 판매 경로로 활용하고 있다.AI가 상품 탐색부터 구매까지 대신하는 환경이 현실화하면서 이커머스 플랫폼의 경쟁 영역도 자체 앱과 웹을 넘어 AI 에이전트 생태계로 넓어지는 모습이다.6일 업계에 따르면 쿠팡과 네이버는 외부 AI 에이전트의 서비스 접근을 제한하는 조치를 잇달아",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645006",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "973e2274d5f8528e337b016ad38afebbdfb6e18d",
+      "title": "네이버페이도 내년부터 단말기서 상시 '포인트 적립'…토스와 경쟁",
+      "source": "전자신문",
+      "description": "네이버페이가 내년부터 오프라인 결제 단말기 커넥트에서 상시 포인트 적립을 제공하며 토스와 단말기 주도권을 둔 경쟁이 본격화한다. 업계에 따르면 네이버페이는 내년부터 네이버 멤버십을 가입한 고객이 커넥트에서 결제할 때 상시로 포인트를 적립해준다. 앞서 얼굴결제 '페이스사인'시 10% 포인트를 적립해주는 프로모션을 진행한 데 이어 처음으로 상시 혜택으로 확대한다. 네이버페이가 단말기 결제에 대해 포인트를 기본으로 적립해주는 것은 처음이다. 현재 단",
+      "link": "https://www.etnews.com/20261204000074",
+      "publishedAt": "2026-12-06T10:00:00+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "cfddca3d432800a419b0fb44a89b79ad2728ce3f",
+      "title": "70대 이상 87% 스마트폰 보유…간편결제·본인인증 20%대",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuRHNOWWdXZGl5WXJsNFhkSDNzM19xSnpqelNlSnMxR3hXTkJGcmp5UEZBMG5iUkcyTkg1bTJjWE5YcFE0a0xMaFNSVXU4MjN6bE1fLWFUMVBobllUdUNuV9IBeEFVX3lxTFBWNG9tOGlJVUdnTV9QZlcxelVtTXNKV21TTTZfSXJuaEM3bVNveFYwbi1hSmc0eHlhcWZvV2NLTGFqaGJVLU94UTlxb1JyN0o5T3VMbTlRbDB5OGRYa2lYVFY3VXBFVVB3MVRuUDRnVXFtRHVrNUlWQg?oc=5",
+      "publishedAt": "2026-12-06T07:05:00+09:00",
+      "feed": "키워드: 간편결제"
+    }
+  ]
+}
