@@ -2,11 +2,56 @@
   "date": "2026-12-07",
   "window": {
     "from": "2026-12-06T07:00:00+09:00",
-    "to": "2026-12-06T12:14:11+09:00"
+    "to": "2026-12-06T22:27:24+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "e2857bf3234c037be75f89492233e9e8db8572bc",
+      "title": "미 신용협동조합 스테이블코인 규정, 백악관 산하 심사 절차 들어가",
+      "source": "제민일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBPXzdSVWxHTGtOSmxtYks4NG1mNk1Wdy1WWXNuNkJGV0JhbUlONmxHaFNBQUJjQXpGSHVjYjdOT2FQb1FOc0NTcmEtcU45djIzdlU4UEk2RDJac3JTcktnaWdsLVVrUQ?oc=5",
+      "publishedAt": "2026-12-06T20:14:38+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "0bed9bd4cf8eb9edb887640b6febb941babadf5c",
+      "title": "카드 밀어내는 간편결제…네이버는 ‘기기’, 카카오는 ‘연결’",
+      "source": "아시아투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5FUnk1Y3dGRGpoUjBnRDJ0TndvQnFIRm5COE5zZWY1MDh2VFNPZGROdllwcHVXT2s2Y09SUTlHM1JBdVdlVUl6cVJZMzJING13UVRwR0tIcnMzbGpuMGZnVFRiVUxpU3dwTl9HSWtn?oc=5",
+      "publishedAt": "2026-12-06T15:39:53+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "6a6b1b1be56259975f1f112d41cc9a4cfdf9adf9",
+      "title": "KG파이낸셜 모빌카드, 대리운전 서비스 '모빌대리' 오픈",
+      "source": "블로터",
+      "description": "종합 디지털 금융기업 KG파이낸셜이 선불카드 플랫폼 '모빌카드'에 대리운전 서비스 '모빌대리'를 오픈했다.6일 KG파이낸셜에 따르면 모빌대리는 대리운전 전문기업인 핸들모빌리티와 제휴해 운영하는 서비스다. 모빌카드 앱에서 즉시 호출하고 모빌카드 잔액이나 등록된 결제수단으로 요금을 결제할 수 있다. 이용자는 상황에 따라 신속한 배차를 원할 경우 ‘추천 요금’을, 합리적인 요금을 원할 경우 ‘알뜰 요금’을 직접 선택해 이용할 수 있다.KG파이낸셜은 모빌대리 오픈을 기념해 출시 프로모션을 선보인다. 먼저 모빌대리 이용자가 모빌카드 잔액으로",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680556",
+      "publishedAt": "2026-12-06T15:08:50+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "c6f2ec14feadb7da92eed5225f110883ff7e725d",
+      "title": "크라켄 모회사 페이워드, 미국 국가 신탁은행 조건부 승인 획득",
+      "source": "디지털투데이",
+      "description": "암호화폐 거래소 크라켄 모회사 페이워드가 미국 통화감독청(OCC)으로부터 국가 신탁은행 설립 조건부 승인을 받았다고 더블록이 5일(현지시간) 보도했다.보도에 따르면 페이워드가 설립할 신탁은행 이름은 페이워드 내셔널 트러스트 컴퍼니(PNTC)로 디지털 자산을 맡아 관리하는 수탁 서비스를 주로 제공한다. 페이워드는 지난 5월 인가를 신청했다. PNTC는 은행 수준 디지털 자산 수탁·신탁 서비스를 원하는 기관과 개인 고객들을 대상으로 서비스를 제공할 예정이다. 사업을 시작하려면 OCC가 내건 나머지 요건들도 모",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720891",
+      "publishedAt": "2026-12-06T15:03:30+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "cf8d55c09e5aeb428e45b9cbe581d5e7aa64784e",
+      "title": "결제 혁신 주도하는 핀테크…카드사 아성 넘본다",
+      "source": "전자신문",
+      "description": "핀테크와 인터넷전문은행이 국내 지급결제 혁신을 주도하고 있다. 스마트워치를 활용한 가민페이부터 인터넷전문은행 애플페이 연동, 네이버페이 3D카드까지 새로운 서비스가 잇따라 등장하고 있다. 간편결제사의 결제 규모도 대형 카드사 수준으로 성장하면서 카드사가 주도해 온 지급결제 시장 경쟁 구도가 달라지고 있다. 6일 금융업계에 따르면, 인터넷전문은행이 지급결제 영역에서 경쟁력을 키우고 있다. 대형 카드사의 애플페이 도입이 지연되는 사이 인터넷전문은행",
+      "link": "https://www.etnews.com/20261204000218",
+      "publishedAt": "2026-12-06T14:00:00+09:00",
+      "feed": "전자신문"
+    },
     {
       "id": "244e86bb02ff3ed7508d241625e1c6bd766602ff",
       "title": "[챗ICT]진화하는 게임 결제창…간편결제 넘어 스테이블코인으로",
@@ -15,6 +60,33 @@
       "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1hY181STgzMWxnY2F6Sk1tSmZqbHhObW1udTdrNnRQelprNWJoTnM4X1kzR2JpWnFoWm5qNDN0SzYtNUw5R2ttbGQ3LXlZa2dLeXVpWDNsZzhwajEyQm8tWDVRQVRNa3A5dFE?oc=5",
       "publishedAt": "2026-12-06T12:00:02+09:00",
       "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "e16457fd652bf18d640caec26028b9ba4a0644bf",
+      "title": "\"물량 확보 위한 선결제\"…삼성SDI, 고객사 선수금 1兆 돌파",
+      "source": "블로터",
+      "description": "글로벌 빅테크와 완성차 업계가 배터리와 에너지저장장치(ESS) 물량을 미리 확보하기 위해 '선결제'에 나서면서 삼성SDI의 선수금 규모가 1조원을 넘어섰다. AI(인공지능) 데이터센터로 촉발된 전력 수요 급증으로 안정적인 물량 조달이 핵심 과제로 떠오르면서 주요 고객사들은 계약 대금을 미리 지불해 물량 선점에 속도를 내고 있다.삼성SDI의 올해 3분기 연결 기준 유동·비유동 선수금과 선수수익을 합산한 계약부채의 총액은 1조122억원이다. 지난해 말 7217억원과 비교해 9개월 만에 40.2% 증가했다. 계약부채는 기업이 고객사에 제",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680484",
+      "publishedAt": "2026-12-06T11:30:00+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "25ab5de09dcb7135b559b8b48309ae28f408afad",
+      "title": "[카드뉴스] 핀테크 기업을 글로벌 유니콘으로",
+      "source": "금융위원회",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUlFvMUFqeUZFMGJSbm5CWVpZNHp3dUd3MXVHdWgyTGkzQmJIR1h2RjhocUtyQXYzSEJxMVdma0ZIQkx2XzlJcXByN19xdGZLdUwzY0pvZzh5SVBPSm0wLVlpcDBWaUo2NGswUkNtSHU3Y3pWR3JFOUNLNFdjb3VDM3VERU1jQQ?oc=5",
+      "publishedAt": "2026-12-06T11:27:54+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "14ef3f39445c8d14c16dfcde7038f8f7b95f81ec",
+      "title": "헥토파이낸셜, AI 에이전트 결제 표",
+      "source": "이투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5TWN6WnoxX0ExNGJEMmY1OTlOQ3VXQTdXYzJRSllUSE5Wbk0zNDRyS3lQelRmSHotUE9qaVlIZTJwV19wQTRoOGE1ck9QckIzYV9KdU1GZ1lXZ1RGNEtoSzR6ZU5pRXR6?oc=5",
+      "publishedAt": "2026-12-06T10:54:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "ae975e38c3919da0eea2bf1e53e1c6f0a92dfc20",
