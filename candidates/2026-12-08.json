@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "from": "2026-12-07T07:00:00+09:00",
+    "to": "2026-12-07T12:29:02+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "26a20a3fbc00c18a161ce8339ac49bf0f596d687",
+      "title": "[오늘 이 종목] 글로벌 간편결제 쿠콘 · 토큰증권 · 스테이블코인 갤럭시아머니트리 주목",
+      "source": "머니투데이",
+      "description": "주가라는 숫자 이면에 숨겨진 재료와 실적, 차트를 분석해 기업의 숨은 가치를 발굴하는 <잠금해제: 언폴드>에 이재모 독립리서치 아리스 대표가 출연했다. 이 대표는 외국인 관광객 증가에 따른 글로벌 간편결제 수혜와 스테이블코인 인프라 선점이 기대되는 쿠콘, 토큰증권(STO) 제도화와 스테이블코인 결제·송금 사업 확장을 추진하는 갤럭시아머니트리를 집중 조명했다. 이번 방송에서는 단기 급락 이후 기술적 반등을 모색하는 국내 증시의 코스피 5,000선 안착 여부와 매수 타이밍이 화두로 제시됐다. AI 투자 수익성 우려와 외국인 매도 부담이 상존하는 만큼, 향후 외국인 수급과 반도체 주도주의 안정 여부를 확인하며 지수 추격보다는 2027년 수주· 실적· 신사업 중심의 종목 선별이 유효하다는 분석이다....",
+      "link": "https://www.mt.co.kr/stock/2026/12/07/2026120711177037018",
+      "publishedAt": "2026-12-07T11:52:24+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "d13755bba96c88f00d8b63a37791692b6853554a",
+      "title": "카드사·인뱅, 해외여행 수요 공략…환전부터 경비 정산까지 ‘트래블카드’ 경쟁 심화",
+      "source": "주간한국",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45TWppYzZ2a0dlRGVsRTVtOXpZQ2xJcGRINjItaFJGNTIydVo0dUh3c0VtMkFCcHNZOGIzMllNTExqM0JyRTh2cU9VMUhxQkNjNUZZVk5MYUkzRDNfTTB6M01ZOGJvOGpIdkJUcVBoelbSAXRBVV95cUxONk9zbEd1WnFMbUdkbU9VWHVWTHdGOGtDbl9vcVRMN2ozWlpkeEVKUE8tTHVNS1Y4eC1vWWRUdGNBMFJvbWUyLU9HcS1Jckc1cUtjV21xS0hjX05pS25MZGc2Y1lvU1QwaS1iUXNiclhEbnNyYg?oc=5",
+      "publishedAt": "2026-12-07T11:34:14+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "b524f85a9bac345b51af499b28591a6530575857",
+      "title": "이노인스트루먼트 사실상지배주주 가오페이 대표이사, 소유 주식 수량 14만8074주 감소",
+      "source": "디지털투데이",
+      "description": "통신기기 제조 업체 이노인스트루먼트(215790)의 사실상지배주주 가오페이 대표이사가 소유한 이노인스트루먼트 주식 수량이 14만8074주 감소했다고 7일 공시했다.소유상황에 따르면 직전 기준일인 2026년 4월 7일 주식 수는 18만5092주, 지분율은 0.46%였다. 이번 기준일인 2026년 12월 7일 주식 수는 3만7018주, 지분율은 0.46%다. 이번에 보고된 주식 수는 직전 대비 14만8074주 감소했다.세부변동내역을 보면 2026년 10월 13일 보통주가 14만8074주 감소했고, 최종 수",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721017",
+      "publishedAt": "2026-12-07T11:20:01+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "f5137e2fbc86d82367b4ed91ec0d20143992767e",
+      "title": "XRP 레저 기관 활용처 늘었지만…XRP 가격 반등은 '글쎄'",
+      "source": "디지털투데이",
+      "description": "XRP 레저(XRPL)가 기관 수탁과 토큰화, 스테이블코인 결제 등으로 활용 범위를 넓히고 있지만, 자체 대출 기능 도입 지연과 함께 XRP 가격도 뚜렷한 회복세를 보이지 못하고 있다. 6일(이하 현지시간) 블록체인 매체 유투데이에 따르면 XRPL의 자체 대출 프로토콜(XLS-66)은 XRP와 스테이블코인 보유자가 '볼트'라는 대출 풀에 자산을 예치해 이자를 받을 수 있도록 설계됐다. 예치와 대출은 XRPL에서 처리하고, 차입자의 신용평가는 외부 브로커가 맡는 방식이다.대출 수정안 'LendingProt",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=720997",
+      "publishedAt": "2026-12-07T10:53:29+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "fbcf7181f7baad4444f9a84408eb83af8c4bf476",
+      "title": "코그니전트, 호주 결제사 타이로에 3년간 AI 에이전트 구축",
+      "source": "AI 매터스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jaTNYXzV3QXZEdV9zOVZIaVNsbUxCc3NOekNiZUZoQnlLOW41OXlzd1JRT0dDVmhKVDlncWJRSXE2WDZXMC1ERG5LeElFNVpEeFlmdw?oc=5",
+      "publishedAt": "2026-12-07T10:40:10+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "8357fce7c4ff188464ec25f625b40343c4b5f3ba",
+      "title": "하나카드, 트래블로그에 여행·모임 경비 나누는 '모임N정산' 기능 도입",
+      "source": "스포츠한국",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5KZ2xHM0RsLUFUMzZyRWdWOFZpN3ptZnQzSElpQmZpRk81X080eHkzNlpjYkJPRkxqR2dicm9oYXlISUFMb3VmVW9FbF9SeDNDUjV5ZkpvanVuN2VDd0x6MjhSSl9FblNXM21KMElERWnSAXRBVV95cUxPV2Z6YklpOFVOX1UzVVBOcDN1bVFXZHhpRUJlN0lCXzBCTXpzdXMyTm1NTWVVWmZxYzkzTDJHRFBzc3NKMk1tUTFaSDI5c0piVm9VTU0tc0p5c2xCa2lqQWpUeHQyZUpJZHd5bUs0OUZDcVU0bw?oc=5",
+      "publishedAt": "2026-12-07T10:07:22+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "587122d1ce4f268e1ccd5bd57a26afd95c49bffd",
+      "title": "수호아이오·머니박스, 블록체인 기반 환전·해외송금 서비스 협력",
+      "source": "지디넷코리아",
+      "description": "블록체인 금융 인프라 기업 수호아이오와 환전 서비스 기업 머니박스가 온라인 환전·해외 고객 서비스망 구축 협력에 나섰다. 수호아이오와 머니박스는 지난 4일 서울 강남구 수호아이오 사옥에서 협약 기념행사를 진행했다고 7일 밝혔다. 머니박스는 온·오프라인 환전 서비스와 무인환전기 서비스를 운영하고 있다. 두 회사는 해외 고객을 위한 예약 편의 개선과 여행 관련 제휴 서비스 확대 방안을 모색한다. 이 과정에서 수호아이오는 예약·제휴 서비스 시스템 연동에 필요한 기술을 제공한다. 해외송금 분야에서는 머니박스레빗이 운영하는 소액해외송금 서비스 지원 통화와 지역 확대 방안을 논의한다. 수호아이오는 블록체인과 스테이블코인을 기반으로 한 송금 기술 자문과 개발을 맡고, 머니박스는 해외 제휴처 발굴 등을 협력한다. 박지수…",
+      "link": "https://zdnet.co.kr/view/?no=20261207095400",
+      "publishedAt": "2026-12-07T09:54:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "84848ec2004ec667e3862c078c761cb70c28f4e6",
+      "title": "결제는 각자, 정산은 한 번에…하나카드 '모임N정산' 출시",
+      "source": "파이낸셜포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBicUd3ZEtUSmZBbzhaWXVSbnVLdDcxcTlFYkpVVk1nQnFpVy15eWtiNk9IUmFLVURtWEdULWxxMDZ5WHJWX0R3UkoxNjVJcGlHMTJyVEtSQ2hsbUh6REZpeXA4WUY3NGQ2UDdBY1BTb3JSWEdU?oc=5",
+      "publishedAt": "2026-12-07T09:31:43+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "2b25e372feb833cd8df3bdd55a20fa9d5c7a89ab",
+      "title": "[유통브리핑] CU, 가맹점 2027년 상생안 마련 외",
+      "source": "서울파이낸스",
+      "description": "CU는 2027년 가맹점 상생지원안을 통해 점포당 연간 최대 828만원을 지원한다고 7일 밝혔다. 신상품 도입 지원금과 폐기 지원금을 유지하고, 상생협력펀드 금리 지원과 보험·법률 상담 등도 제공한다. 올해 간편식과 냉장 디저트 신상품 일매출은 전년 대비 35.8% 증가했다.내년부터는 정수기 필터 교체 비용도 본사가 부담한다. CU는 오는 18일까지 가맹점과 상생지원안 체결을 진행하며, 점포의 상품 경쟁력을 높이고 재고·폐기 부담을 줄여 수익성 개선을 지원할 계획이다.롯데마트, 한판 딸기 전용 운송 박스",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645059",
+      "publishedAt": "2026-12-07T09:14:57+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "229368c8b3cf96c56941eeb3a1e378fcdcd3b2c2",
+      "title": "해외 스테이블코인 국내 지점 발행 추진… 원화 정산망·역차별 논란 부상",
+      "source": "블록체인투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rcDFVd2pEWFpGUDdWWHpmN2NmYXByUlp5cjFSaDVfSUlkSTRBTmN2MmpzLWxIb1dsVURzcjZxRG9vOUVkeHk0WjVzUnZONDd5MUZSWThmLXlFWlBiZG5ManNpdGR0WWFtUkJFemdlNlI?oc=5",
+      "publishedAt": "2026-12-07T08:59:38+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "5cb15d0044e3f646bd5d6e36e7cccf34ec42c4e2",
+      "title": "카카오뱅크, 대출 성장 회복·스테이블코인 수혜 기대-하나證",
+      "source": "PRESS9",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14YTlHeHVxSW9hVTRqZ1BjdjlJMWtWVXVOSXNlUjR3bHB3Y2ZqdURVVmZaRVE2TDQzUFQzeFhrYnFoTG5sd2J1MURwRDY0MkJwSGdIWDU1TFdGRDdvYXV5V20tdVM?oc=5",
+      "publishedAt": "2026-12-07T08:26:03+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "64604a42acb69de867d467197e5092bdd710daff",
+      "title": "[기자수첩] 원화 스테이블코인, '어벤져스'처럼 뭉쳐야 산다",
+      "source": "매일일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YTmthTDJ1V0s1RFB4NHhSNERRdzNsSDBiQTYtNzFjOWxxVVhSdlFQdVRmamhBVGpNbzl3TVNpY0JDcEZsT3NSWjVibWtMVThpc0xiX3RWcnFCd1J0XzdNZUpWUTc?oc=5",
+      "publishedAt": "2026-12-07T08:00:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    }
+  ]
+}
