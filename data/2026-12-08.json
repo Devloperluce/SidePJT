@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-08",
+  "window": {
+    "from": "2026-12-07T07:00:00+09:00",
+    "to": "2026-12-08T00:15:44+09:00"
+  },
+  "generatedAt": "2026-12-08T07:38:52+09:00",
+  "overview": {
+    "headline": "정산자금 보호 시행 앞두고 스테이블코인 판 커진다",
+    "points": [
+      "17일 개정 전금법 시행을 앞두고 PG 정산자금 관리 기준 점검이 급해졌다.",
+      "영국 일정 확정, 해외 코인 국내 발행 논란, 신한카드 채용으로 스테이블코인 결제 준비가 넓어진다.",
+      "마이데이터 실행형 전환과 에이전틱 금융 신뢰 논의로 AI 대리 결제의 책임 설계가 쟁점이다."
+    ]
+  },
+  "top3": [
+    "d91d8d877b31a938dfeb849afa6a4ba2537751e5",
+    "bac190205cced1df66d4f79d65f02f9e137f385f",
+    "229368c8b3cf96c56941eeb3a1e378fcdcd3b2c2"
+  ],
+  "items": [
+    {
+      "id": "d91d8d877b31a938dfeb849afa6a4ba2537751e5",
+      "title": "[이슈+] 영국, 토큰화 로드맵에 날짜 박았다...스테이블코인 2027년 10월, 중앙은행 화폐 결제 2028년",
+      "source": "비즈트리뷴",
+      "publishedAt": "2026-12-07T19:22:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBOLS1RcGlBZWREeDdIUjRsZnFLWmp3TzVPUWdCakRJRXpHSGxsMjhiZWpZeElLdmxsTkNzZnhURF9uZWlEZ05FRWZRUFRSLUppN1o1cFlyWXBOYnpsbTJjYjhjRGZCSE95SGd3RjBYNzg?oc=5",
+      "category": "regulation",
+      "summary": [
+        "영국이 토큰화 로드맵에 스테이블코인 2027년 10월, 중앙은행 화폐 결제 2028년이라는 시점을 못 박았다."
+      ],
+      "insight": "영국 일정과 국내 원화 스테이블코인 입법 일정을 한 장 타임라인으로 놓고 해외 정산 연동 시점 가늠.",
+      "importance": 3,
+      "why": [
+        "영국은 스테이블코인과 토큰화 자산 규율을 단계적으로 정비해 왔다.",
+        "주요 금융시장이 도입 날짜를 정하면서 국경 간 정산 사업자의 준비 시계도 빨라질 수 있다."
+      ]
+    },
+    {
+      "id": "902e359abe62256d4db7fc5e0a9092c79597092a",
+      "title": "한·몽 스테이블코인 주간 브리핑 1207, 원화 스테이블코인 발행권 논쟁 본격화…",
+      "source": "얼리어답터뉴스",
+      "publishedAt": "2026-12-07T18:30:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XUEFqaTl0c3B5QzJaY2JRQUVjZ2hDZUVNMG1VcWFIT19iUWxYbUJmNFg1a3ZsT0Rtcmk0RmszQ0pjSXpNUXhxQTBR?oc=5",
+      "category": "regulation",
+      "summary": [
+        "한·몽 스테이블코인 주간 브리핑은 원화 스테이블코인 발행권 논쟁이 본격화했다고 정리했다."
+      ],
+      "insight": "은행 주도·비은행 허용 각 안에서 우리 결제 서비스가 발행사·유통사 중 어디에 설지 장단점 정리.",
+      "importance": 1
+    },
+    {
+      "id": "3c519744d986b31b26d4f636fdc1e4dcc8d2a01b",
+      "title": "은행과 핀테크, 누가 어떤 역할을 맡나",
+      "source": "얼리어답터뉴스",
+      "publishedAt": "2026-12-07T18:24:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5sU1Yyd01ldjJsd0JBM0FQallsOXlPcEtfOTJydHhRa1QwSFVvUmpjcmtVQ29MSkhkaExWcnZJTndUYWxBMWI4NkR3?oc=5",
+      "category": "market",
+      "summary": [
+        "은행과 핀테크가 각각 어떤 역할을 맡아야 하는지를 다룬 분석 기사가 나왔다."
+      ],
+      "insight": "은행 제휴가 필요한 기능(예치·발행)과 자체 운영 기능(결제 UX·정산)을 목록으로 나눠 제휴 협상 의제 정리.",
+      "importance": 1
+    },
+    {
+      "id": "7be25df25974a7888a792b2f5059ea4a3b01eb9e",
+      "title": "이페이와 에어파즈, 동남아시아 내 중국 항공사 인벤토리 확대 및 국경 간 정산 간소화 위해 파트너십 체결",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-07T18:10:03+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261207181003",
+      "category": "settlement",
+      "summary": [
+        "중국 결제사 이페이가 인도네시아 여행 플랫폼 에어파즈와 제휴했다.",
+        "중국 항공사 노선 판매를 늘리고 항공권 대금의 국경 간 정산을 단순화한다.",
+        "결제·정산 통화 불일치가 해외 OTA의 연동 장벽으로 꼽혔다."
+      ],
+      "insight": "해외 OTA 가맹점의 결제 통화와 정산 통화가 다를 때 우리 환전·정산 수수료 구조를 점검.",
+      "importance": 2
+    },
+    {
+      "id": "3463011c94a4dbba50126f5b4690cbe94d17b99f",
+      "title": "AI 결제 혁신 ‘사장님페이’, K-ESG 국회 재경위원장 표창 수상",
+      "source": "시사저널",
+      "publishedAt": "2026-12-07T16:44:41+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB5angxM3k4a205a1BRMHg0bE80aVdsRjI0QnVFQ1RCNjU4dnZCZzA3eTNBb0JVeDRhZzg3TTh0UjVXaEdKNVloT2R0VU9RVmU5dnd1QngweWdPZmlHeWM2UzcybVhNdURINFBIY3dXb9IBc0FVX3lxTE15YzNUMUZvRnlscGdpbzd0aEF3ZF9qNnA2OURPVFg1ZFdCa09tbHFNbkVWNWYxWUlSSWs1MDdmWDRxdnpqOGxSRVB2c2haWUE3RUZsa2QxRmhzcDNZMWNzRVgxM0ZwTUsxOXhTSWQ0R20xVlU?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 결제 서비스 '사장님페이'가 K-ESG 국회 재경위원장 표창을 받았다."
+      ],
+      "insight": "사장님페이가 내세우는 'AI 결제' 기능이 소상공인 정산 화면에서 무엇을 자동화하는지 확인.",
+      "importance": 1
+    },
+    {
+      "id": "dc602fef32378812332094e2502f35a41fb36d66",
+      "title": "\"마이데이터 실행형 서비스로…디지털 위임장·표준 API 제안\"",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-07T16:27:32+09:00",
+      "link": "https://www.fnnews.com/news/202612071556442954",
+      "category": "regulation",
+      "summary": [
+        "7일 국회 토론회에서 마이데이터를 AI 기반 실행형 서비스로 바꾸자는 제안이 나왔다.",
+        "금리인하요구·대환 판단을 대리하도록 디지털 위임장과 표준 API, 책임 체계를 갖추자는 내용이다.",
+        "토스는 계열사 간 정보 공유 제한이 수익화의 한계라고 지적했다."
+      ],
+      "insight": "대리 결제·송금에 필요한 위임 범위·실행 기록·책임 주체를 우리 에이전트 결제 설계안과 대조.",
+      "importance": 2
+    },
+    {
+      "id": "f5b789e6dbd5711468e43c56b3fcf6ce173fba46",
+      "title": "신한카드, 스테이블코인 결제 전문인력 뽑는다",
+      "source": "www.decenter.kr",
+      "publishedAt": "2026-12-07T16:12:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVGhsTDhQODZKRlFrYVM1YWpzYlpaZkFtZjQ1VjdkQjYyMWhxenRXZzR6bzN4dEZ1VjlsSU1jb2w0c1c4TjdlZFdObk14aVItMktlWjlueDJyRl9x?oc=5",
+      "category": "payment",
+      "summary": [
+        "신한카드가 스테이블코인 결제 전문인력 채용에 나섰다."
+      ],
+      "insight": "카드사가 스테이블코인 결제 조직을 꾸리는 만큼 가맹점 수납 연동을 누가 먼저 맡을지 경쟁 구도 점검.",
+      "importance": 2
+    },
+    {
+      "id": "a826b72037f5b6eb2f43970fc75087ddab963ccc",
+      "title": "[카드 Pick] 결제 기능 넘어 생활금융·데이터 서비스로",
+      "source": "라이센스뉴스",
+      "publishedAt": "2026-12-07T15:52:09+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBPeFltX2xkbW5BLU9udFROdDRGQjdra3Q3ZnFOWjhIWEM3bHJYa25hLWhmLU52OFlLRVd1eFl4eVU1VmlWSTN2eDlLQnk2TmdDcE5XZXZEM1lUUFRSdFJpOTNYTWxkbG9EWm9v?oc=5",
+      "category": "payment",
+      "summary": [
+        "카드사들이 결제 기능을 넘어 생활금융·데이터 서비스로 영역을 넓히고 있다."
+      ],
+      "insight": "카드사 앱의 결제 외 기능(자산관리·데이터 리포트)을 우리 앱 메뉴와 나란히 놓고 빈 곳 확인.",
+      "importance": 1
+    },
+    {
+      "id": "2278e2f54c3e8f074b65b2c3532081ae8fab5dfb",
+      "title": "하나카드, 트래블로그에 '모임N정산' 도입…여행·일상 지출 통합 관리",
+      "source": "m.thepowernews.co.kr",
+      "publishedAt": "2026-12-07T15:37:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzU2xtcVVieGdkQlhqekFuSzhjVzhzSXJSVHZmTjlKMzFmREJMNHplMmxYMXgyRUZLVGJkT3VSYW9WYlA4dW9ieFhnS0lOVHR6TEVoNTN2cFlXLXh3bUc1aFdYQ1NFbjA5blg4azlzd25tdV9DN2lYRmtsd0Y?oc=5",
+      "category": "payment",
+      "summary": [
+        "하나카드가 트래블로그에 결제는 각자, 정산은 한 번에 하는 '모임N정산'을 도입했다."
+      ],
+      "insight": "모임N정산의 정산 요청·송금 단계 수를 토스·카카오페이 더치페이와 비교해 마찰 구간 점검.",
+      "importance": 2
+    },
+    {
+      "id": "f5f4e69b6481affcc480571c836e7f921b996af9",
+      "title": "AI에게 내 계좌 맡길 수 있나?…에이전틱 금융 넘어야 하는 '신뢰의 벽'",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-07T15:06:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lT3RVWUp4YXpjYlh3X1FNejlLVGtpNGVXSU01WnY3MDQxRkwydVpiOFFTZjd4VkNsZnE1TDRPc1Jqblp4SGRnRHptUWVzNGtaTUV2RVBB?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI에 계좌를 맡기는 에이전틱 금융이 '신뢰의 벽'을 넘어야 한다는 분석이 나왔다."
+      ],
+      "insight": "에이전트 결제 시 한도·사후 취소·이용자 확인 단계를 어디에 둘지 신뢰 설계 체크리스트로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "bac190205cced1df66d4f79d65f02f9e137f385f",
+      "title": "티메프 미정산 사태 방지...개정 전자금융거래법 17일부터 시행",
+      "source": "한국공공정책신문",
+      "publishedAt": "2026-12-07T15:00:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE53eHpkcW1MX2FILU5PVlNIbHJkeU5JSWI5NGxKY1NtMUZ3TWZBb1ZPRHEwTjM4dno2T1VIUmlNZV9odEU?oc=5",
+      "category": "regulation",
+      "summary": [
+        "티메프 미정산 사태 재발을 막는 개정 전자금융거래법이 17일부터 시행된다."
+      ],
+      "insight": "17일 전까지 PG 정산자금 별도 관리·정산 주기 요건에 맞는지 우리 정산 흐름을 항목별로 점검.",
+      "importance": 3,
+      "why": [
+        "2024년 티몬·위메프 정산 지연으로 판매자 대금이 묶이며 PG 정산자금 보호가 쟁점이 됐다.",
+        "시행 이후 PG·플랫폼의 정산자금 관리 방식과 비용 구조가 바뀔 수 있다."
+      ]
+    },
+    {
+      "id": "5f02b108a0b10d3e69c0dce5c6b0985243112d96",
+      "title": "검색·쇼핑·결제까지 넘보는 글로벌 AI…네이버·카카오의 반격",
+      "source": "뉴스핌",
+      "publishedAt": "2026-12-07T14:14:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBwQksyc0pJNGRuWV9KdThwN0daVUVsSnZ6ZDBJWW1sSU5XSzQ4T3VtZEhVV3pfVXhSOWc0Tl9VR1FGNk9sb0VsT1VrSzBjTkdBRlJQQnhNLVZTcVRv?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "글로벌 AI가 검색·쇼핑·결제까지 넘보자 네이버·카카오가 반격에 나섰다."
+      ],
+      "insight": "AI 쇼핑 대화창 안에서 결제 단계로 넘어가는 방식을 네이버·카카오와 글로벌 AI별로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "d13755bba96c88f00d8b63a37791692b6853554a",
+      "title": "카드사·인뱅, 해외여행 수요 공략…환전부터 경비 정산까지 ‘트래블카드’ 경쟁 심화",
+      "source": "주간한국",
+      "publishedAt": "2026-12-07T11:34:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE45TWppYzZ2a0dlRGVsRTVtOXpZQ2xJcGRINjItaFJGNTIydVo0dUh3c0VtMkFCcHNZOGIzMllNTExqM0JyRTh2cU9VMUhxQkNjNUZZVk5MYUkzRDNfTTB6M01ZOGJvOGpIdkJUcVBoelbSAXRBVV95cUxONk9zbEd1WnFMbUdkbU9VWHVWTHdGOGtDbl9vcVRMN2ozWlpkeEVKUE8tTHVNS1Y4eC1vWWRUdGNBMFJvbWUyLU9HcS1Jckc1cUtjV21xS0hjX05pS25MZGc2Y1lvU1QwaS1iUXNiclhEbnNyYg?oc=5",
+      "category": "settlement",
+      "summary": [
+        "카드사와 인터넷은행이 환전부터 경비 정산까지 묶은 트래블카드 경쟁을 키우고 있다."
+      ],
+      "insight": "주요 트래블카드의 환전 수수료·충전 통화·정산 기능을 표로 만들어 우리 해외결제 상품과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "fbcf7181f7baad4444f9a84408eb83af8c4bf476",
+      "title": "코그니전트, 호주 결제사 타이로에 3년간 AI 에이전트 구축",
+      "source": "AI 매터스",
+      "publishedAt": "2026-12-07T10:40:10+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jaTNYXzV3QXZEdV9zOVZIaVNsbUxCc3NOekNiZUZoQnlLOW41OXlzd1JRT0dDVmhKVDlncWJRSXE2WDZXMC1ERG5LeElFNVpEeFlmdw?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "코그니전트가 호주 결제사 타이로에 3년간 AI 에이전트를 구축한다."
+      ],
+      "insight": "결제사 내부 운영(가맹점 지원·심사)에 AI 에이전트를 쓰는 사례로 우리 CS·심사 자동화 후보 업무 추리기.",
+      "importance": 2
+    },
+    {
+      "id": "1295b8276e1cef5046d94a9aa227c51a9f6e9513",
+      "title": "이롬넷, 코리아 핀테크 위크 참가…해외시장 맞춤형 결제 서비스 공개",
+      "source": "내외경제TV",
+      "publishedAt": "2026-12-07T09:57:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wTmdYckNDLURzMGJ2b0dfa21JLVhieFpmRFJySjFLZlVfWG5FTWtiZlhPVjFTVkdacjl4eXk4b1NnQi1LZ3R4R1gtdm5ENUJ4b3k1NDNxMzVVR0x2V3N0cmV3RW9uRVV3Zl9v?oc=5",
+      "category": "payment",
+      "summary": [
+        "이롬넷이 코리아 핀테크 위크에서 해외시장 맞춤형 결제 서비스를 공개했다."
+      ],
+      "insight": "이롬넷이 지원하는 해외 결제수단·국가 목록을 확인해 우리 해외 가맹점 커버리지와 비교.",
+      "importance": 1
+    },
+    {
+      "id": "587122d1ce4f268e1ccd5bd57a26afd95c49bffd",
+      "title": "수호아이오·머니박스, 블록체인 기반 환전·해외송금 서비스 협력",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-07T09:54:00+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261207095400",
+      "category": "settlement",
+      "summary": [
+        "수호아이오와 머니박스가 환전·해외송금 서비스 협력 협약을 맺었다.",
+        "머니박스레빗 소액해외송금의 지원 통화·지역 확대를 논의한다.",
+        "수호아이오는 블록체인·스테이블코인 송금 기술 자문과 개발을 맡는다."
+      ],
+      "insight": "스테이블코인 기반 소액해외송금이 기존 송금망 대비 수수료·도착 시간을 얼마나 줄이는지 비교 항목 정리.",
+      "importance": 2
+    },
+    {
+      "id": "229368c8b3cf96c56941eeb3a1e378fcdcd3b2c2",
+      "title": "해외 스테이블코인 국내 지점 발행 추진… 원화 정산망·역차별 논란 부상",
+      "source": "블록체인투데이",
+      "publishedAt": "2026-12-07T08:59:38+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5rcDFVd2pEWFpGUDdWWHpmN2NmYXByUlp5cjFSaDVfSUlkSTRBTmN2MmpzLWxIb1dsVURzcjZxRG9vOUVkeHk0WjVzUnZONDd5MUZSWThmLXlFWlBiZG5ManNpdGR0WWFtUkJFemdlNlI?oc=5",
+      "category": "regulation",
+      "summary": [
+        "해외 스테이블코인을 국내 지점에서 발행하는 방안이 추진되면서 원화 정산망 연결과 역차별 논란이 일고 있다."
+      ],
+      "insight": "해외 발행사 국내 지점이 원화 정산망에 붙을 경우 국내 발행사 대비 우리 가맹점 정산 비용 차이 시나리오 작성.",
+      "importance": 3,
+      "why": [
+        "원화 스테이블코인 입법 논의 속에 해외 발행사의 국내 진입 방식이 새 쟁점으로 떠올랐다.",
+        "해외 코인이 원화 정산망에 연결되면 국내 결제·정산 사업자의 경쟁 구도가 달라질 수 있다."
+      ]
+    },
+    {
+      "id": "64604a42acb69de867d467197e5092bdd710daff",
+      "title": "[기자수첩] 원화 스테이블코인, '어벤져스'처럼 뭉쳐야 산다",
+      "source": "매일일보",
+      "publishedAt": "2026-12-07T08:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5YTmthTDJ1V0s1RFB4NHhSNERRdzNsSDBiQTYtNzFjOWxxVVhSdlFQdVRmamhBVGpNbzl3TVNpY0JDcEZsT3NSWjVibWtMVThpc0xiX3RWcnFCd1J0XzdNZUpWUTc?oc=5",
+      "category": "regulation",
+      "summary": [
+        "원화 스테이블코인은 업계가 함께 뭉쳐야 성공한다는 기자 칼럼이 실렸다."
+      ],
+      "insight": "컨소시엄형 발행 구조가 될 경우 우리가 낼 수 있는 역할(가맹점망·정산 API)을 한 줄로 정의.",
+      "importance": 1
+    }
+  ]
+}
