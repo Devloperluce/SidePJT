@@ -2,11 +2,308 @@
   "date": "2026-12-09",
   "window": {
     "from": "2026-12-08T07:00:00+09:00",
-    "to": "2026-12-08T14:00:02+09:00"
+    "to": "2026-12-09T03:20:09+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "695c76405430b2cc4f2f7e5640fffddfdbafdc67",
+      "title": "2000만명 가입 삼성월렛 年 결제 100조원 첫 돌파",
+      "source": "조선일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQTR1UFpJVFJ3aF9jUGQ4dk5ZNTBWenp3X0cxWkRTNjRYTVVvem55bi1jUGpPTFRCWm9zOWlzUFhBb2ZvNXYxdlN2V2h6eVJrd2g0S1YtSVJVT1lBLWxsNFBNeUYwd2V5aWJ1bnhlRDhfR3BKX0t2UXhnLTltelpyM1BYaw?oc=5",
+      "publishedAt": "2026-12-09T00:31:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "5f09ce60c5b3f61a9422c23f49e7dffe65a9bda5",
+      "title": "쿠팡, 납품대금 정산주기 60일→35일로…소상공인 해외 진출 지원",
+      "source": "지디넷코리아",
+      "description": "쿠팡이 납품대금 정산 주기를 기존 60일에서 35일로 단축한다. 이는 대규모유통업법 개정에 따른 조치로, 연초 한 번 정하던 공급 물량과 가격도 앞으로는 매달 납품업체와 협의한다. 8일 쿠팡이 최근 로켓배송 협력사를 대상으로 배포한 ‘2027년 상품공급 개정 안내’에 따르면 쿠팡은 직매입 상품의 대금 지급기한을 상품 수령일로부터 최대 60일에서 35일로 줄인다. 해당 조치의 시행일은 내년 10월 14일로, 시행일부터 협력사는 납품대금을 35일 내 정산받을 수 있다. 또 쿠팡은 협력사와 매월 공급 상품, 공급가, 상품의 구성 및 운영 조건 등을 협의한다. 쿠팡은 “협력사 및 당사 경영 활동을 위한 예측 가능성을 부여하고 상호 유연하게 대응해 투명하고 공정한 거래 환경을 통해 지속가능한 성장파트너십을 함께…",
+      "link": "https://zdnet.co.kr/view/?no=20261208180519",
+      "publishedAt": "2026-12-08T21:05:59+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "9811a0dab57c705ee56b8213e95dc0863299c849",
+      "title": "경찰, NHN페이코·현대카드 개인정보 유출 사건 수사 착수",
+      "source": "머니투데이",
+      "description": "경찰이 NHN페이코 개인정보 유출사건과 현대카드 가맹점주 정보 유출사건에 대해 수사에 들어갔다. 경찰청 국가수사본부는 NHN페이코 개인정보 유출 사건에 대해 서울경찰청 사이버수사대에서 수사에 착수했다고 8일 밝혔다. NHN페이코에 따르면 지난달 29일 오전 5시25분쯤 NHN페이코가 이용하는 NHN클라우드 인프라 서비스에 외부 공격이 시작됐다. 공격자는 소프트웨어 취약점을 악용해 관리자 권한을 탈취하고 서버 관리 영역에 악성 프로그램을 설치했다. 이를 통해 지난 5일 오후 2~6시쯤 NHN페이코 서버에 저장된 개인정보가 외부로 유출됐으며, NHN페이코는 6일 오후 4시쯤 이를 인지했다. 해킹 사고의 여파로 NHN페이코의 개인회원 약 570만명과 가맹점 회원 약 36만명의 개인정보가 유출된 것으로…",
+      "link": "https://www.mt.co.kr/society/2026/12/08/2026120820020333925",
+      "publishedAt": "2026-12-08T20:34:34+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "5601784cdd48891b09caac629f5c6103699e1701",
+      "title": "비트코인 미결제약정 급감에 숏 스퀴즈 기대감…복병은 ‘고래 매도 압력’",
+      "source": "블록미디어",
+      "description": "세계 최대 디지털자산(가상자산) 거래소 바이낸스의 비트코인 파생상품 미결제약정이 40% 이상 감소하면서 숏스퀴즈(숏 포지션 청산에 따른 가격 급등)에 따른 추가 반등 가능성이 제기된다. 다만 고래 투자자들의 거래소 입금 비중이 여전히 높아 추세 전환을 낙관하기는 이르다는 분석도 나온다. 8일(현지시각) 디지털자산 시세 플랫폼 코인마켓캡에 따르면 지난 9월 하순 8만7000달러 선에서 거래되던 비트코인은 이달 초 4만2000달러 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1176107?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-08T20:30:03+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "bc205fa39031c9fd680ccd251210546853fe01c4",
+      "title": "카드사도 해킹 못 피했다… 현대카드, 가맹점주 정보 80여만건 유출",
+      "source": "머니투데이",
+      "description": "가맹점 이름·주소·전화번호 등 카드 결제정보 등 민감정보 조회는 없어 금융권 연쇄 해킹 공격에서 카드사 첫 사례 80여만건 현대카드 가맹점주 개인정보가 해킹 공격으로 유출됐다. 지난 9월부터 이어진 금융권 연쇄 해킹 공격에서 카드사 정보가 유출된 건 이번이 처음이다. 현대카드는 내부 조사 결과 가맹점주 개인정보 외부 유출이 있었던 것으로 파악됐다고 8일 밝혔다. 현대카드는 가맹점별 적립률 조회 페이지에서 대량의 정보 조회가 발생한 것을 관제 단계에서 발견한 후 관련 로그를 확인하는 과정에서 개인정보 유출 징후를 지난 6일 정오 포착했다....",
+      "link": "https://www.mt.co.kr/finance/2026/12/08/2026120819201419753",
+      "publishedAt": "2026-12-08T19:25:55+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "c8b08e18dbda49e599a75471d6849d2e713b6966",
+      "title": "결제액 100조 넘긴 삼성 월렛, '갤럭시 재구매'까지 겨냥",
+      "source": "블로터",
+      "description": "삼성전자가 연간 결제액 100조원을 넘긴 '삼성 월렛'의 서비스 범위를 넓히며 갤럭시 재구매까지 겨냥하고 있다. 2000만명의 월렛 가입자는 삼성전자가 갤럭시 신제품을 출시할 때 재구매를 기대할 수 있는 고객 기반이 됐다. 삼성전자는 결제뿐 아니라 금융·교통·인증 등 갤럭시에서 이용할 수 있는 생활 서비스를 확대하고 이용 실적에 따른 혜택도 강화하고 있다.8일 삼성전자에 따르면 올해 들어 이달 7일까지 삼성 월렛의 결제액은 100조원을 넘어섰다. 국내 간편결제 서비스 가운데 연간 결제액이 100조원을 돌파한 첫 사례다. 연간 결제액",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680761",
+      "publishedAt": "2026-12-08T19:16:21+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "c913968e794322bd93a8be7017f7b7d3417845be",
+      "title": "현대카드, 가맹점주 개인정보 80만건 유출…성명·연락처·주소까지 털렸다",
+      "source": "파이낸셜뉴스",
+      "description": "현대카드에서 가맹점주 약 80만명의 개인정보가 외부로 유출됐다. 이름과 휴대전화번호는 물론 자택 주소와 이메일 등 개인 식별이 가능한 정보까지 유출된 것으로 파악되면서 개인정보 관리 부실 논란이 예상된다. 현대카드는 관계 당국에 사고를 신고하고 피해 가능성이 있는 가맹점주에 대한 개별 안내와 보안 강화에 나섰다. 현대카드는 자체 조사 결과 가맹점주 개인정보가 외부로 유출된 사실을 확인했다고 8일 밝혔다. 사고가 발생한 곳은 일반 이용자도 별도 로그인 없이 접근할 수 있는 '가맹점별 적립률 조회' 페이지다. 해당 서비스에서는 가맹점명과 주소, 전화번호, 포인트 적립률 등을 검색할 수 있다. 현대카드는 해당 페이지에서 대량의 정보 조회가 이뤄진 사실을 관제 과정에서 발견하고 관련 접속 기록을 분석했다.",
+      "link": "https://www.fnnews.com/news/202612081838087898",
+      "publishedAt": "2026-12-08T18:43:51+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "ff274a617ae4dd8a22378c936d5fd8a0ac90598a",
+      "title": "‘간편결제’ 페이코, 606만건 유출…현대카드는 가맹점주 80만명 털려",
+      "source": "서울경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9Fei0xTUR2LURmdnlMenhxcWdEN2hCTHh2UGt3WHEwd0d1U0pibjFHbE5NSW5jSkMtZ2IzT3AtRVVmVS1WVV9fYmtyVUVQVHoyOGfSAVNBVV95cUxOVDRabmxJOThaTm80cmZBSWtVN2V4Y09BbWloa0FxNXJ4N3lmU3hnRE5wOWFKR0ZVaThFVHNTRUlrSEIwdlhjNjh6T2x5M3IzU0tYYw?oc=5",
+      "publishedAt": "2026-12-08T18:34:55+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "2c3379dc4b929f4a3973da7659ee738a746d17d2",
+      "title": "NHN, 클라우드·두레이 이어 페이코도 해킹···606만명 개인정보 유출",
+      "source": "서울파이낸스",
+      "description": "NHN의 간편결제 서비스 페이코에서 약 606만명의 개인정보가 유출됐다. 일부 회원의 주민등록번호와 신분증 사본까지 외부로 빠져나간 가운데 금융감독원이 사고 경위와 보안체계를 확인하기 위한 현장점검에 착수했다.NHN페이코는 지난 5일 발생한 보안 침해사고로 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출된 사실을 확인했다고 8일 밝혔다. 이번 침해는 최근 NHN 계열사에서 보안 침해사고가 이어지고 있는 가운데 발생했다. 지난달 업무용 협업 플랫폼 두레이에서 일부 고객사의 업무자료와 임직",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645288",
+      "publishedAt": "2026-12-08T18:21:47+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "17ceff35beb3db830787d3d79bdbf15054ce394b",
+      "title": "빈 공간과 재능의 만남…오투플러스, '위쉐어링' 결제·정산·환불 기능 개발",
+      "source": "전자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CRExwVnlTQ2xGbmhyMWlYUGIwVDA4MWUzZ21mRzRuRTVNQWtScEwyWXVpeUtNWWM3dVJFX3RFcWMteW5rVHUxVExsTVNnQQ?oc=5",
+      "publishedAt": "2026-12-08T17:56:23+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "e850fec78591749d223b3b82d95bd7a246f6e1ec",
+      "title": "원스토어 글로벌, 스테이블코인 결제 도입",
+      "source": "워크투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bFhVLThuUUVFYzdMUVlvNjVIc3pPRk1lb2hOLTVrTWZKZkNNVTVLSlVrYzllcFF4MXR2Y040Zm84WlpwenZTU2RyWnJSS0NZRm5VMDdpbURVRnIxMXpXeEdLMHd3TzR0YnR4Qw?oc=5",
+      "publishedAt": "2026-12-08T17:54:54+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "eae53a3b6c8d60f74b1b5943b63023b8c7148687",
+      "title": "카드사 신규 조달금리 4.4%까지 상승…내년 '차환 압박' 본격화",
+      "source": "블로터",
+      "description": "기준금리 인상에 따른 채권금리 상승으로 카드사의 조달 부담이 커지고 있다. 올해 신규 자금 조달에 적용되는 금리가 4%대까지 오른 가운데 내년부터 만기 물량의 차환 압박이 본격화될 전망이다. 민간소비 회복으로 신용판매 실적을 늘리더라도 각종 비용 부담이 누적되며 수익성 반등에 어려움을 겪을 것으로 예상된다.8일 나이스신용평가에 따르면 삼성·신한·KB국민·현대·하나·우리·롯데 등 7개 카드사의 3분기 가중평균 조달금리는 4.4%로 집계됐다. 카드사는 은행처럼 수신(예금) 기능이 없기 때문에 영업 등 회사 운영에 필요한 자금을 채권 발",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680719",
+      "publishedAt": "2026-12-08T17:44:08+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "6a56f65f3a33d05a84ea185e471e89c01cf5ba27",
+      "title": "AI가 꼽은 간편결제 1위 네이버페이 '91.9점'…카카오페이 23.1점 차로 제쳐",
+      "source": "더팩트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QckVNbUZNcm14Y3JMeDRhQ2d1eWhnZ0oxMVhPYlg4ZEY1Y3lMYmVpVlVXQXlmZFN5RHhPU1FWR2p0YzAzR01ha0t2NG1MVDlxNVpCbHk1TmxRQdIBVEFVX3lxTE9QQjNTT3ZOQTNuZUxwS3N1RXBFSE13UGZtV0dQeXJ3dkVTdXNaUmduZjI5X2FWX0dQN0lGNXlLdlRzMEkyMmVycjhrOUsxazVLem56Rg?oc=5",
+      "publishedAt": "2026-12-08T17:37:23+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "a550bf0801373734dcda31bb2e77d60237c2e1f3",
+      "title": "한국예탁결제원도 해킹 공격...자본시장 핵심 인프라까지 뚫리나",
+      "source": "디지털투데이",
+      "description": "국내 증권시장의 예탁·결제 업무를 담당하는 한국예탁결제원이 외부 해킹 공격을 받았다. 개별 증권사에 이어 한국거래소와 금융투자협회, 예탁결제원 등 자본시장 핵심 인프라 기관으로 해킹 공격이 확산하고 있다.8일 금융투자업계에 따르면 예탁결제원은 이날 비정상적인 외부 침입 정황을 포착하고 차단 및 대응에 나섰다.현재 실제 정보 유출 여부와 피해 범위 등을 확인하기 위한 정밀 점검을 진행하고 있다. 현재까지 직원 정보가 유출된 정황은 확인되지 않았다.예탁결제원은 주식과 채권 등 증권의 예탁·결제를 비롯해 주주",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721502",
+      "publishedAt": "2026-12-08T17:28:11+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "d28cc063cd070996ee49880e7c08ad2a0bf24395",
+      "title": "\"AI가 대신 결제하는 시대…빅테크·스테이블코인 잇는 가교 될 것\"",
+      "source": "한국경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBScjNELVJIWV9wOU1STFMyV1VTeV9sdC13eFFjRkdabjRoX3pwal9iV0ktYXhxMjNTRUVDQzUyMk9tOUZoRlVzUTdKZFhtQVQyV01YQXFrSGNvUQ?oc=5",
+      "publishedAt": "2026-12-08T17:06:42+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ed566982ff7cdefedd3f913b4d918ad402c04e14",
+      "title": "쿠콘, 외국인 결제 훈풍에 3분기 영업익 6.6%↑… 스테이블코인·AI 신사업 속도",
+      "source": "파이낸셜뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qQmJFTXlhVzNacWVwT3JRb08wR3F4RE1OM0RIMnFJckNwSGlGS2ZrZk9uandxemZidTh5Qy1yNVFBc3VNS3phSDJTbkh4Rmd0X0R5T2tJSHJCQQ?oc=5",
+      "publishedAt": "2026-12-08T17:05:38+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "7011253b4893a8bd0223080b7cad265d58d971ae",
+      "title": "딥브레인AI, AI영상 만들고 딥페이크도 잡는다…탐지 사업 B2B 확대",
+      "source": "블로터",
+      "description": "딥브레인AI가 인공지능(AI) 휴먼과 영상 생성 기술을 기반으로 딥페이크 탐지 사업을 확대하고 있다. 생성형 AI 기술 발전으로 합성 콘텐츠의 진위를 판별하기 어려워지자 신규 생성 모델에 대응할 수 있도록 탐지 체계를 고도화했다. 공공기관과 금융회사 등을 중심으로 딥페이크 대응 필요성이 커지는 가운데 기존 영상 생성 사업과의 기술적 시너지를 통해 새로운 수익원을 확보할 수 있을지 주목된다.8일 딥브레인AI에 따르면 회사는 새로운 AI 생성 모델과 합성 방식을 지속적으로 반영할 수 있는 딥페이크 탐지 모델 갱신 체계를 구축했다. 생성",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680724",
+      "publishedAt": "2026-12-08T17:01:29+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "0daa570a0bc40d722486c393b9d5ec7a5b99eac8",
+      "title": "쿠콘, 외국인 결제 늘며 외형 성장…AI 에이전트·해외 정산으로 체질 개선[핀테크 돋보기]",
+      "source": "한국금융신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Gdkt4UG5yWXNibXVjcHJGY1NUaFA0MG5EaE5YR0EtbzVhU291OGp3azNzTXVWSkpLNUJ1bDFicDQ1YWdoekl0OU9iclhmNHVsRWtzcjRSUUY0S3pxN3BhZUNyN3lydWV1a2RqbHlQOTFKZVlyazA1UUh0TWM?oc=5",
+      "publishedAt": "2026-12-08T16:55:43+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "2b2a652564932a88e983f07fa6781525e4e1e350",
+      "title": "서울시, 지자체 최초 예금토큰 도입… 가맹점 정산 하루로 단축",
+      "source": "천지일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wZ1hXc0gyRzR5MDFoOV9rc2QtZld0RzZzLTg1OTRKME9Ib1dmM1IyWWhDMDRoV0VKamJ5WkVXclNTellBb0ZQSnFyajM0V0hZcnVDdjVDU2UtYXBmZ2pQUGZJZTNiSkszbkE?oc=5",
+      "publishedAt": "2026-12-08T16:55:08+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "e270372633e0944b2dcd10f729cef39f4a826a8e",
+      "title": "국내 모바일 결제 시장 생태계 견인한 ‘삼성 월렛’…연간 결제 금액 ‘100조원’",
+      "source": "백세시대",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9xeUY0UGF1Nk9hTkZaS1BDN3YxbkZmXy1zTVYxSV9hcHNMRVRTendDYTlGemhUN1RJOHdSUUhpN3JheE9iN0ZZSldzU1pGalN3Z28yX3FRelhGcWhxcEhVd09ub0tpVG92YWJR?oc=5",
+      "publishedAt": "2026-12-08T16:48:26+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "849f8899abca4e1ed583a936335663a8ae21add0",
+      "title": "클라우드 뚫리자 간편결제까지…NHN페이코 606만 회원정보 유출",
+      "source": "리더스팩트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aeEZvUXdTWmtYRERiSGZ2MVlQOTVrUzhic0haekVWRUM2U1NfTmJVdjJOQ252Q1ptY2ljT0F1dUNjd0VvV2lNUl9ydWpidFFXallQVGJ5NndMWXNBRHkyZGR5R25CX0xRaVlIbXJvZUs?oc=5",
+      "publishedAt": "2026-12-08T16:22:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "b88d96a7261d139cb7aba0b357ebf90c2f50c8a4",
+      "title": "NHN페이코, 개인정보 유출 사고…결제정보는 미유출",
+      "source": "블로터",
+      "description": "NHN페이코에서 개인정보 유출 사고가 발생했다. 다만 현재까지 조사 결과 페이코 로그인 아이디·비밀번호·결제 비밀번호·카드 정보는 유출되지 않았다. 계좌번호·주민등록번호 등 주요 개인정보는 암호화된 상태로 유출됐으며 이를 해독하는 데 필요한 암호화 키는 유출되지 않은 것으로 확인됐다.8일 NHN페이코는 이달 5일 외부인의 비인가 접근·악성코드 설치로 보안 침해사고가 발생했다고 공지했다. NHN페이코는 6일 개인정보 유출 사실을 확인했다. 유출 대상은 개인회원 약 570만명과 가맹점회원 약 36만명이다. 유출된 정보는 회원 유형에 따",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680700",
+      "publishedAt": "2026-12-08T16:06:50+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "165813d2258349b8091e2c2071f60626783a06c8",
+      "title": "[블록체인 칼럼] 원화 스테이블코인, 이제는 '어디에 쓸까'를 물을 때〈하〉",
+      "source": "전자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QaWNlakxWMXg3LVl2MGlMUkI1QW5zZWRJeTAxYl80WjRZZ1RNd2ZPZUdPQUtZbmRPQkw4eFppMkZXd2xLeEVDdWRaOFBndw?oc=5",
+      "publishedAt": "2026-12-08T16:00:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ca8db3bcbb26a9e69bf5e0bc662a9b33b910e557",
+      "title": "[뉴스줌인]해외로 향하는 토스, 서비스 밑그림 그린다",
+      "source": "전자신문",
+      "description": "토스가 해외 법인을 잇달아 세우고 글로벌 금융사와 제휴를 넓히고 있다. 현지 법인이 서비스 준비를 맡고, 정산에 필요한 결제망은 외부 사업자와 협력하는 방식이다. 뱅킹서클과 협약은 토스 앱의 해외 진출뿐 아니라 토스페이먼츠의 해외 가맹점 정산, 토스뱅크의 외화 송금으로도 이어질 여지가 있다. 토스가 해외로 눈을 돌리는 배경에는 국내에서 키운 금융 플랫폼의 이용자 기반을 넓히려는 전략에 있다. 간편송금으로 출발한 토스는 결제·은행·증권으로 서비스",
+      "link": "https://www.etnews.com/20261208000305",
+      "publishedAt": "2026-12-08T16:00:00+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "7638fa0f871a89e625d289d7f496021322b224e7",
+      "title": "[단독]토스, 뱅킹서클 유럽·호주 결제망 쓴다",
+      "source": "전자신문",
+      "description": "토스가 글로벌 결제 인프라 기업 뱅킹서클과 손잡았다. 이번 협약으로 토스는 유럽연합(EU)과 영국, 호주 등 현지 결제망을 이용할 길을 열었다. 8일 본지 취재를 종합하면 토스는 최근 뱅킹서클과 협약을 맺었다. 뱅킹서클 관계자는 “한국 기업과 처음으로 협약을 맺게 돼 뱅킹서클 인프라가 한국까지 확장됐다”고 밝혔다. 뱅킹서클은 유럽연합, 영국, 호주 등 여러 나라 현지 결제망을 하나의 응용프로그램 인터페이스(API)로 연결한다. 토스도 이 결제망",
+      "link": "https://www.etnews.com/20261208000299",
+      "publishedAt": "2026-12-08T16:00:00+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "594838051251b0d2552102db797915410f5eb98d",
+      "title": "[보안 기고] 발행 키는 누가 쥐는가...원화 스테이블코인 시대, 진짜 보안 과제는 '키 거버넌스'",
+      "source": "데일리시큐",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82ZG56bVRuWWlkTkllSnA4VDYzR29WeE54UnNnYWxBaW0wZzltdjBfX2hJV0M0dU4wVTZWYVNQUWNnWkJjcTluSVM3c21hUzJvQWEyQjdSVzJDQzBZQ1Q0bjFjTlVEWDM5RWFTRA?oc=5",
+      "publishedAt": "2026-12-08T15:53:49+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "7e0bf3cf79def9584852b2e93e51c9083ae686dc",
+      "title": "비피엠지 자회사 아라코어, 루딕과 실물자산 토큰화·정산 인프라 협력",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB5RjM2bW9hVkxULWFkLW9nSHVvUF9OaVhqTmVZOXlnZldIZkp2QjlvNGR0TkNtNTVKaWpfRHdxVTktNl94YjFsVmMyMVF1MWJqdGpxTm93?oc=5",
+      "publishedAt": "2026-12-08T15:50:01+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "8929493c737cf6edfdb3e29c8ab4c8ea45e68607",
+      "title": "AI가 카드 결제하는 시대…비자·마스터는 '인증망 구축', 국내는 '제도 공백'",
+      "source": "위키리크스한국",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSWxNQjN6WFlBaHpqZXJmV0Z3eGlYckM0aGpYQ3lZYnp5aU96b3NFYmZDOG91TVhZRVJIMnRaTW5lSFZpRlBuNWVwUUdrUFViOEFlN2JmWGpUTHU3ckpxbU9SVFg3NzYzNGJ1VFNkNXY?oc=5",
+      "publishedAt": "2026-12-08T15:46:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "febe8d056c8e8b73996513a684c6eb05d86390c0",
+      "title": "한국예탁결제원, 해킹 공격 받아…“정보유출 여부 확인 중”",
+      "source": "전자신문",
+      "description": "금융권 전반에서 해킹으로 인한 고객 정보유출이 잇따르는 가운데 한국예탁결제원도 해킹 공격을 받았다. 해킹으로 인한 개인정보 유출 여부는 확인되지 않았다. 8일 업계에 따르면 예탁결제원은 이날 외부로부터 해킹 공격을 인지하고 정보 유출 여부를 확인하고 있다. 예탁결제원은 주식·채권 등 증권의 발행과 유통, 결제, 권리 행사 등을 지원하는 자본시장 핵심 인프라 기관이다. 증권 거래와 결제 시스템을 운영하고 해외주식 결제와 펀드 거래 인프라도 운영한",
+      "link": "https://www.etnews.com/20261208000382",
+      "publishedAt": "2026-12-08T15:35:20+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "082084f666c0d4540a79945ab0e46a2dc1e0665c",
+      "title": "[단독] 예탁결제원도 해킹 공격...\"고객 정보 유출\"",
+      "source": "파이낸셜뉴스",
+      "description": "한국예탁결제원이 사이버 공격(해킹)을 당했다. 직원 정보는 물론 고객 정보까지 유출된 정황이 드러났다. 은행권은 물론 금융회사 전반과 자본시장 핵심 인프라 기관마저 해킹에 노출되면서 금융소비자의 우려가 커지고 있다. 8일 예탁결제원은 외부 해킹 공격을 탐지해 대응에 나섰으나 정확한 정보 유출 여부와 피해 규모는 확인되지 않았다. 예탁결제원 관계자는 \"건수는 파악되지 않았으나 고객과 직원 정보가 유출됐다\"고 전했다. 예탁결제원은 주식·채권 등 증권의 발행과 유통, 결제, 권리 행사 등을 지원하는 자본시장 핵심 인프라 기관이다. 증권사나 은행처럼 금융상품을 직접 판매하지는 않지만 증권 거래와 결제 시스템을 운영한다. 투자자의 주식을 직접 보관·관리하고, 전자증권 등록과 배당·이자",
+      "link": "https://www.fnnews.com/news/202612081417344549",
+      "publishedAt": "2026-12-08T15:07:22+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "db269b91395a0aaadd6e9768137bae75dd546614",
+      "title": "홈플러스 전단채 비대위, 하나증권에 '선지급·후정산' 공개 의견서 제출",
+      "source": "서울파이낸스",
+      "description": "홈플러스 물품구매전단채 투자자들이 하나증권에 선지급·후정산 방식의 피해구제를 재차 촉구하고 나섰다. 하나증권이 법률적 문제를 이유로 선지급에 난색을 표하자 이를 반박하는 공개 의견서를 마련했다.8일 홈플러스 물품구매전단채피해자 비상대책위원회(비대위)는 오는 9일 하나증권 앞에서 수요집회를 열고 사적 화해 및 선지급·후정산 방식의 법률적 정당성에 관한 공개 의견서를 제출할 예정이라고 전했다.비대위에 따르면 하나증권 소비자보호실장은 지난 1일 비대위와의 통화에서 사내 변호사의 법률검토 결과를 토대로 손실액",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645243",
+      "publishedAt": "2026-12-08T15:01:09+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "ca1b7d931a87a8cc7e78bca232bf463ba4734133",
+      "title": "페이코 개인정보 606만명 유출…일부 주민등록번호·신분증도 포함",
+      "source": "파이낸셜뉴스",
+      "description": "간편결제 서비스 페이코에서 약 606만명의 개인정보가 유출되는 사고가 발생했다. 일부 회원의 주민등록번호와 신분증 사본까지 외부로 빠져나간 것으로 확인돼 2차 피해 우려가 커지고 있다. NHN페이코는 외부인의 비인가 접근으로 개인정보 침해 사고가 발생했다고 8일 밝혔다. 유출 대상은 개인회원 약 570만명과 가맹점회원 약 36만명이다. 이번 사고는 지난달 29일 공격자가 페이코가 사용하는 인프라 서비스의 소프트웨어 취약점을 악용해 관리자 권한을 확보하면서 시작됐다. 이후 서버 관리 영역에 악성 프로그램을 설치했으며, 이달 5일 오후 저장된 개인정보가 외부로 유출됐다. 유출 정보에는 이름과 주소, 휴대전화번호, 계좌번호 등이 포함됐다. 일부 회원의 주민등록번호와 신분증 이미지도 유출 대상에 들어갔다. 연계정",
+      "link": "https://www.fnnews.com/news/202612081432024755",
+      "publishedAt": "2026-12-08T14:38:26+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "791e132fb760761e5dfc52b3ef9b56f4d4ae179e",
+      "title": "NHN페이코 해킹…개인회원 570만명 정보 유출",
+      "source": "전자신문",
+      "description": "NHN페이코 개인회원 약 570만명과 가맹점회원 약 36만명의 개인정보가 유출됐다. NHN페이코는 지난 6일 외부인의 비인가 접근을 인지한 뒤 조사에 착수했으며, 고객 개인정보가 외부로 유출된 사실을 확인했다고 8일 밝혔다. 회사 조사 결과 공격자는 지난달 29일부터 소프트웨어 취약점을 이용해 관리자 권한을 탈취하고 서버에 악성 프로그램을 설치했다. 개인정보가 외부로 유출된 시점은 이달 5일로 파악됐다. 유출 항목에는 생년월일과 성별, 국적,",
+      "link": "https://www.etnews.com/20261208000294",
+      "publishedAt": "2026-12-08T14:10:47+09:00",
+      "feed": "전자신문"
+    },
     {
       "id": "100ecbefc965d9923b5a09de5549395684b6ed44",
       "title": "카드 단말기 그대로, 결제는 휴대전화로…삼성 월렛 100조 돌파 쾌겅",
@@ -26,6 +323,15 @@
       "feed": "디지털투데이"
     },
     {
+      "id": "ec1f804a3033706b6c846c2079ec6e827a029cc5",
+      "title": "비피엠지 美 자회사 아라코어, 루딕과 맞손... RWA·기관용 결제 인프라 협력",
+      "source": "시장경제신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80MHJ4S195QXhna1dxd2pWZWlnUVFkZnRpWUwxRHNQMDJlaHpGalk3ZEE5QTAzNzRBcmRjWXhmQlNyLXI5T0NNanA2SG1xcFlGUTVPTl9GWnBmLVpYZkZGc2h1aU4tcW56V1JCcUtpRTg?oc=5",
+      "publishedAt": "2026-12-08T13:51:01+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
       "id": "6991c16cee846bbb658443e3d0cfb2832f7c8de8",
       "title": "어쎈드, ‘제9회 핀테크 아이디어 공모전’ 대상",
       "source": "와우테일",
@@ -33,15 +339,6 @@
       "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HTzFCRmlWNmdiU3cxN19wX0FPRFlnM0g3dml0OHpuS201am9WdzZBQnR2ZlFyOTlqWkNPUlRrTlBWVzhoS3BESDhQZGZCdmc?oc=5",
       "publishedAt": "2026-12-08T13:45:54+09:00",
       "feed": "키워드: 금융위원회 핀테크"
-    },
-    {
-      "id": "9729a5248bd71074a1a827d20493b58f0eac4ffa",
-      "title": "원스토어 글로벌, USDT·USDC 결제 도입…게임 결제 수단 확대",
-      "source": "이지경제",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43Tmxua2ItWEVXTjJ0c1oxdG9feEJsSlRVUlVEcWRQQzRHdXJKZXAyM0ctd0l1cWtkalJ2d05Db2xoQjJNczE0RmowTTJqRU1HWVlERzZ1ZS1NZ1hZdVo3b2pvelFkcC1OZWhDUlF3?oc=5",
-      "publishedAt": "2026-12-08T13:38:54+09:00",
-      "feed": "키워드: 스테이블코인 결제"
     },
     {
       "id": "df3b9c2fc5a8af71286486065015788a6bea7324",
@@ -53,24 +350,6 @@
       "feed": "키워드: AI 에이전트 결제"
     },
     {
-      "id": "c0cf5cef3ca53aa83bb65bd2652f76d71c1c2a42",
-      "title": "원스토어 글로벌, DCS와 맞손…스테이블코인으로 게임·아이템 산다",
-      "source": "뉴스1",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12VG5uOTdlcGZsaHBkRUNoaDVYZWpyXzhEN3FXUm9jVFJxcXNYak9HTkM3OTJPcnhxM1hxR0pkU2trYncybFpHUjZLTkVnQUlqalFxZXZvekVmby1GYjZDaQ?oc=5",
-      "publishedAt": "2026-12-08T13:22:55+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "8c8e649e5915a5d66ab2e9dfccc9444ac32380a0",
-      "title": "서울시·한국은행, 서울페이+에 '예금토큰' 적용 실증…가맹점 정산 하루로",
-      "source": "포커스경제",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51R1FXX2R4LWhUc2hGYlpwSTltVkZ6MUJVMFNISC0wU2d6OHc2bi1FLWxfMnV5Nnd3Z1Z1dXZ2OEstaW1CaFdhbTBEOUJMdU13Vy1EblpYbjNyV1JnQm9uWWRqR1N2YVBLSDk3aWRR?oc=5",
-      "publishedAt": "2026-12-08T13:00:01+09:00",
-      "feed": "키워드: 정산 결제"
-    },
-    {
       "id": "454114b0f218f705c505b30b05176ca850d37118",
       "title": "서울페이+와 예금토큰 결합…가맹점 정산 빨라진다 : 기업·산업",
       "source": "재경일보",
@@ -80,24 +359,6 @@
       "feed": "키워드: 정산 결제"
     },
     {
-      "id": "cfdf063aabaccd8ce15fdd43cc65afb66ca5c4e0",
-      "title": "원스토어, 글로벌 앱마켓에 스테이블코인 결제 도입",
-      "source": "NSP통신",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5SXFvWVMwdEt4dUwtNjdIZW5ReXB3SGJ3V0RzUHBFbVNMMjdZX1FYRnZ3NFktazdnQU1xaFlsLVExeWZkTFJIdFNXTm5ZeEJzOW8ySGdBZmVHcHVBWnhEVw?oc=5",
-      "publishedAt": "2026-12-08T12:49:36+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "4d965bc5581d4ee5971d556f8dae9f8a48ca3c25",
-      "title": "삼성 월렛, 결제액 100조원 시대 열었다… 가입자 2000만명 넘어",
-      "source": "Korea IT Times",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5faXIwb1lfQTNkRVlLOUF5WHB4R0wyVDVkb25EWVNJU0tpQzczNWxweXk5T0RLWFk4eWV1bzR1VHB3TENrdE1oZlJaSHZUeXJMMEUxZWNkM1NhNmxQOHYxQzhCMWJpaUdpTWRYaUNraw?oc=5",
-      "publishedAt": "2026-12-08T12:46:24+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
       "id": "d441a047d04c91eedf60228cbd7b80209a6acd70",
       "title": "[자영업 리포트] 최장 7일 걸리던 카드·배달 정산, 익일 지급 도입… 소상공인 570여 단체 맞손",
       "source": "퍼블릭뉴스통신",
@@ -105,177 +366,6 @@
       "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XWjJadUFZMTFzZFM5emRIT3FGX1pvTXdfVE95ZkQ4akIxR2FYVGN1ZDdiaW5aN3NTYzRMZG5fU1Z2b1VsSXNMWEZxUFExUnJqSThHNWpiTS1JV3FiY1U4bmpCanJKaGdiVE5F?oc=5",
       "publishedAt": "2026-12-08T12:17:24+09:00",
       "feed": "키워드: 정산 결제"
-    },
-    {
-      "id": "d04ba9f6270f223e96ea7804a0203f64b4a41400",
-      "title": "미 국무부 해외 결제 시스템 해킹 피해...2주째 가동 중단",
-      "source": "디지털투데이",
-      "description": "미국 국무부가 해외 결제에 쓰는 시스템이 해킹 공격을 받아 가동을 멈췄다고 CNBC가 7일(현지시간) 보도했다.보도에 따르면 국무부는 2주 전 침입을 당한 뒤 '보안 HTTP 인터넷 파일 전송 시스템(SHIFTS)'을 중단했다. 미국 대사관들은 이 시스템으로 해외 근무 외교관과 직원들 주거비, 교통비, 학비, 급여를 처리해 왔다.CNBC는 관련 내용에 정통한 소식통 2명을 인용해 이같이 전했다.국무부 관계자들은 취약점을 패치하는 한편 현지 업체들에 집세와 학비 등을 지급할 다른 방법을 찾고 있다고 CNBC",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721391",
-      "publishedAt": "2026-12-08T12:17:06+09:00",
-      "feed": "디지털투데이"
-    },
-    {
-      "id": "e0b539fb1765b4401260f82e3f43e017eb125268",
-      "title": "천위페이·왕즈이도 후보였는데, 안세영 올해의 선수 4연패에 中도 인정 \"수상 경쟁 일찌감치 끝났다\"... \"혼자 두 개의 큰 상 독차지\"",
-      "source": "머니투데이",
-      "description": "한국 배드민턴 여제 안세영(24·삼성생명)의 역사적인 올해의 선수상 4연패에 경쟁국 중국에서도 찬사를 보냈다. 중국 매체 펑파이신문은 8일(한국시간) 안세영의 올해의 선수상 수상과 관련해 \"거의 의문의 여지가 없었다\"고 전했다. 앞서 안세영은 지난 7일 중국 항저우에서 열린 2026 세계배드민턴연맹(BWF) 갈라 어워즈에서 올해의 여자단식 선수상을 받았다. 이로써 2023년부터 올해까지 4년 연속 수상의 위업을 달성했다. 남자단식의 두 전설 린단(중국)과 리총웨이(말레이시아)도 이루지 못한 대기록이다. 두 선수는 각각 3년 연속 올해의 선수상을 받은 바 있다. 안세영은 지난해 이들과 어깨를 나란히 한 데 이어 올해 새로운 역사를 써냈다....",
-      "link": "https://www.mt.co.kr/sports/2026/12/08/2026120811064465893",
-      "publishedAt": "2026-12-08T12:16:02+09:00",
-      "feed": "머니투데이"
-    },
-    {
-      "id": "509e4907b323fe461b8ef02fd87c618b01494aac",
-      "title": "콰이 네트워크, AI 에이전트 전용 작업증명 결제 'x402 Work' 공개",
-      "source": "IT타임스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ldk54eDd0YTlyWFM0Q2NGcDE5TWw4djJCM3RPcHotNUN4empBZnVJbTlvLUhVdzV3RVAwRHNwaVBtbHVTVVVtcTFYRHNOQlZzVm5UNFFMSVpkZnpQalFxS1ZtSHJaSUd6?oc=5",
-      "publishedAt": "2026-12-08T12:10:28+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "31e0ca44022277a557c52999b9d1a777d8d7d903",
-      "title": "서울페이+ 가맹점 정산, 예금토큰으로 D+1 추진",
-      "source": "미디어이슈",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CRWpNTGs4ZWNjZWJVRUlNNUdCNFlZeWRqUUotZVJtQm5weHRGalNqemxodXhPdjIxSkZCUm1aSkh2QzBuVGNhVg?oc=5",
-      "publishedAt": "2026-12-08T12:02:00+09:00",
-      "feed": "키워드: 정산 결제"
-    },
-    {
-      "id": "4a2fa5033541719c2e5a2106ec6e1673d656b99f",
-      "title": "“모바일 결제 대중화 앞장”…삼성 월렛, 연간 결제 금액 ‘사상 첫’ 100조원 돌파",
-      "source": "CEO스코어데일리",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xc215eV9YX2dPOXljOWxmbGVtVFdpcVlGQTVUVzdaYXhBZDFKZTI4RWRKUGZQUkdTLThXSC1qSnVOZkgyYXVaOGk1WWhYMXJoWEFTUmxzdF9rV2c4NTRJVWhmVl9jZkpJ?oc=5",
-      "publishedAt": "2026-12-08T11:49:55+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
-      "id": "41b788b14b53445f55f6583723c775e32de24062",
-      "title": "비피엠지 '아라코어' 루딕과 실물자산 토큰화 협력… 스테이블코인 정산·PoC 추진 협의",
-      "source": "게임포커스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yVnZoSGV1UFdDQ1JFQzBzcmhMeUZsS05KRmNhMWJyd1BFV1JyS2o5NDZhNXJ6QlNqWTV0Rzd3OEdkT2lEeEJQcnlVMDg4R2Q5QzE5dGJqdjdiWWtYNEgxeQ?oc=5",
-      "publishedAt": "2026-12-08T11:31:20+09:00",
-      "feed": "키워드: 정산 결제"
-    },
-    {
-      "id": "62792128e7daf2c352b079b93d7de60405912bab",
-      "title": "아라코어, 중동 디지털 자산 결제 시장도 공략...현지 파트너십 확장",
-      "source": "디지털투데이",
-      "description": "비피엠지(BPMG) 미국 자회사 아라코어(ARACORE)가 아시아와 미국에 이어 중동 디지털 자산 결제 시장 공략을 위해 현지 업체와 협력을 확대하고 있다.아라코어는 튀르키예, 아랍에미리트(UAE), 사우디아라비아 등에 사업 기반을 둔 디지털 금융 인프라 기업 루딕(Rudiq)과 실물자산 토큰화(RWA) 및 기관용 디지털자산 결제·정산 인프라 협력을 위한 업무협약(MOU)을 체결했다고 8일 밝혔다.양사는 이번 협력을 통해 실물자산을 디지털 토큰으로 발행·유통하는 과정에서 필요한 자산관리 및 결제·정산 기술",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721379",
-      "publishedAt": "2026-12-08T11:29:13+09:00",
-      "feed": "키워드: 정산 결제"
-    },
-    {
-      "id": "c10fa3bb4e129e8eedc748d31b7dcdeeb1d72813",
-      "title": "XRP아시아 대표 \"XRPL 기반 AI 결제, 5개월 새 16배↑\"",
-      "source": "디지털애셋",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91N3ZLX3JqblRJVDkxQmRrVTczZjVjMTg4NGdIYnVoY3VGVnQ4MnZhNmJoeEt4WXgxRGN1b1BYYUN3MnlEdjJqSFhWZWxFT2E1ZENJUWd5RXB2c0VSbHZuVWJWM3JnN2FlNWlhNDlhRndEdw?oc=5",
-      "publishedAt": "2026-12-08T11:28:20+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "5e6beda26fff34f86ad569f6d00c31a2042e4fad",
-      "title": "다날, 몽골 결제시장 진출 추진…페이코인 거래소 상장·USDC 송금 협력",
-      "source": "디지털투데이",
-      "description": "다날이 몽골 금융·핀테크 지주사 아드그룹(Ard Group)과 협력해 디지털자산 결제사업 확대에 나선다. 페이코인(PCI)의 몽골 거래소 상장과 현지 결제 서비스 확대를 추진하고, 달러 스테이블코인 USDC를 활용한 한국·몽골 간 송금·정산망도 구축할 계획이다.다날은 아드그룹과 몽골 결제시장 진출 및 크로스보더 결제·정산 사업 확대를 추진한다고 8일 밝혔다. 이번 협력은 몽골에서 열린 '인베스터 네이션'과 '울란바토르 블록체인 위크'에서 공개됐다.양사는 몽골 디지털자산 거래소 아이닥스(IDAX)에 페이코",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721320",
-      "publishedAt": "2026-12-08T11:26:10+09:00",
-      "feed": "디지털투데이"
-    },
-    {
-      "id": "6c051f1b36fd6be29930636c35435ea6c29863c7",
-      "title": "원스토어, 해외 게임 결제에 USDT·USDC 지원…DCS와 협력",
-      "source": "디지털투데이",
-      "description": "원스토어가 해외 앱마켓에 달러 연동 스테이블코인 결제를 추가하며 글로벌 게임 결제 수단을 확대했다.원스토어는 싱가포르 금융그룹 DCS와 협력해 해외 앱마켓 '원스토어 글로벌'에 스테이블코인 결제 기능을 도입했다고 8일 밝혔다.이에 따라 이용자는 기존 결제 방식 외에 테더(USDT)와 USD코인(USDC)을 사용해 게임이나 게임 내 아이템을 구매할 수 있다. 결제는 DCS가 운영하는 '디씨에스페이(DCSPay)'를 통해 이뤄진다.이번 결제 시스템은 개발사가 별도의 가상자산 결제 인프라를 구축하지 않아도 사",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721370",
-      "publishedAt": "2026-12-08T11:23:49+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "87a181e949bcd9571a0d7ef0fb7ffe4348d3c957",
-      "title": "금융사 앱을 열지 않는다…687조원 흔드는 'AI발 머니무브'",
-      "source": "지디넷코리아",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0dFlGQ2lmU0NQQ0hpQjJrR0xOYV9kNEFUcE13Y3JZQWpubXlRaVlFbDN4M0JRSTRzV0UxMmxPZ0djS0h3V2ZvYjY0clF1Rmx3OGw1ck13?oc=5",
-      "publishedAt": "2026-12-08T11:10:43+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "948174fdc205f487530b6478076978d6e484cc7a",
-      "title": "[게임스테이션] '파레이돌리아' AGF 참가·원스토어 '코인 결제'·'포나' 새 시즌·'패오엑2' 사전 캠페인·네오위즈 '오색오감'",
-      "source": "뉴스웍스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WaUVTZ0ZkR0dDal94aHA5TnpPQ05RNHltUmVGQ2tRSzRDSk0wTHNjbXVPcVRoRUQtNW5NQUtGUzFKdk1GNmJEb3dlUzlfZDZOZTNqNmk3LW14aG9saXoyYU90QS13ZldWQk0tTmdKWdIBc0FVX3lxTE43NUgwdDhYdWcwcDg0ZkdOamhpQndrempPNnVpeUgxNzFEdHowZXNaZkdJR0xfOGw1NGVUT2wtVW5rd2pNSEh5YUtkMzdvYUVzbTdBVUpjN2ZvU2h5d1hGcDBKdHdLbFdUZExwMjdKMjA2U1k?oc=5",
-      "publishedAt": "2026-12-08T11:06:00+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "abb1b670ed61467beee63fda7d30bd12d7ad4714",
-      "title": "2000만명 쓰는 삼성 월렛, 사상 첫 '年100조원 결제'",
-      "source": "경제타임스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBweVF3VGhoTUtLODVJM3NlUWswNVhxbnczN2dTemZKNkJpcURSdUI0OUdxUXZiMzVyemNZNmJWV29PM25IYjRuWG83Y3Q1NHNMQVpJ?oc=5",
-      "publishedAt": "2026-12-08T11:03:30+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
-      "id": "2662c76a57661f50ad5bcf1d37527b53f20a8430",
-      "title": "이롬넷, '코리아 핀테크 위크 2026' 참가...페이버스 가맹점 맞춤 결제 기능 소개",
-      "source": "하이뉴스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLZ0hvTmdsZmVlV0Vfd2J4cXVJWEdhVW11LUphakFQbnh6MTNZa1ZCS19tWHd6d2g0dGNDVkJWSWJPZ3pJVlBzbXlhZ1ljUlloemdRS3NRU2JkYVpoRlNza3UwMUVOWnZFb2M1angxckpHb2ZYV2c?oc=5",
-      "publishedAt": "2026-12-08T10:54:43+09:00",
-      "feed": "키워드: 금융위원회 핀테크"
-    },
-    {
-      "id": "7b4cb60105f219ae83b3629229f1fa655f169be5",
-      "title": "다날, 몽골 아드그룹과 가상자산 결제 추진",
-      "source": "디지털애셋",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WMldBVmRqMEc2Vmt2VHd6elJvVXh3azllYTZLek1aN2FUZEFucHEtTUZxZkItckExMFJmSHVsQ251cWJYTVZidm5HUVVvSlJ5UWltNlo3aTNSSGptaVowUVFMUTBFbUhSV1VnclZvbWJPZw?oc=5",
-      "publishedAt": "2026-12-08T10:30:00+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "c4a6ad3e53ffd38562635b42c4f249b40017d449",
-      "title": "“여행자보험 찾아 결제까지”…은행 앱 속 AI 비서가 달라진다",
-      "source": "매일경제",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uYVRyaEpYc1p2Z2dTRDRpYTduZXZGWTdkM1lvQ3BXTW5VMFI2Y1FjQXJFZlJaMFpabEk1d2xWWHE0OHFEV1ZkOVByU1NjMV82d05oNA?oc=5",
-      "publishedAt": "2026-12-08T09:42:51+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "df91e6e515d39a66a4496c23a7bb405aaf94b091",
-      "title": "삼성전자, 삼성 월렛 결제액 100조원 돌파…디지털 생활 플랫폼으로 진화",
-      "source": "한국면세뉴스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WMWlXN2JEbmU4QUpQbUxFMHZ3RkFMOC01VHlBOXJYZjZiV3FtSW9jQXU0eXVXRno1TlkyYTh1bmxFM0Rfd2NjUXlkMzZkRTRDVkFtOThPNjlkakxqVm9zZXplUU9JSERMM1E?oc=5",
-      "publishedAt": "2026-12-08T09:37:49+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
-      "id": "1dcee3acb02da96091d14e10fc7c911dec939e61",
-      "title": "삼성 월렛, 국내 간편결제 최초 연간 결제액 100조원 돌파",
-      "source": "서울파이낸스",
-      "description": "삼성전자의 통합 디지털 지갑 서비스 '삼성 월렛'의 연간 누적 결제 금액이 100조원을 넘어섰다. 국내 간편결제 서비스 가운데 연간 결제 규모가 100조원에 도달한 것은 이번이 처음이라고 삼성전자는 설명했다.삼성전자는 올해 12월 7일까지 삼성 월렛의 누적 결제 금액이 100조원을 돌파했다고 8일 밝혔다. 지난해 연간 결제액 96조원을 이미 넘어선 규모다. 삼성 월렛 가입자 수도 지난달 2000만명을 넘어섰다.한국은행에 따르면 국내 간편결제 시장은 2016년 약 23조5000억원에서 지난해 약 403조원",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645211",
-      "publishedAt": "2026-12-08T09:25:15+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
-      "id": "3b3b4fb82e001f5616ddcc4775fb62d83a61f453",
-      "title": "美 국무부, 해킹에 글로벌 결제망 가동 중단…해외 공관 송금 차질",
-      "source": "블록미디어",
-      "description": "미국 국무부가 해킹 피해를 입은 글로벌 결제 시스템의 운영을 중단했다. 전 세계 해외 공관의 운영비와 외교관 급여 등을 처리하는 핵심 금융 인프라가 마비되면서 국무부는 대체 지급 수단을 마련하는 한편 보안 취약점을 보완하는 작업에 착수했다. 7일(현지시각) NBC뉴스 등 외신에 따르면 미 국무부는 약 2주 전 발생한 사이버 침해 사고 이후 ‘시큐어 HTTP 인터넷 [...]",
-      "link": "https://www.blockmedia.co.kr/archives/1176020?utm_source=general&utm_medium=rss",
-      "publishedAt": "2026-12-08T08:51:38+09:00",
-      "feed": "블록미디어"
     }
   ]
 }
