@@ -9,6 +9,7 @@
  *   node scripts/build-brief.js --candidates FILE [--merge]    # 후보 저장 (--merge: 기존 파일에 누적)
  *   node scripts/build-brief.js --assemble SUMS --candidates FILE   # 요약 JSON을 검증·조립해 data/에 저장
  *   node scripts/build-brief.js [--limit N]                    # API 키로 수집+요약+저장 한 번에
+ *   node scripts/build-brief.js --reindex                      # data/index.json 다시 만들기
  *   공통: --date YYYY-MM-DD (기본: 오늘, KST)
  *
  * 출처
@@ -423,8 +424,21 @@ function save({ items, overview, generatedAt, date, window }) {
     .map((f) => f.slice(0, 10))
     .sort()
     .reverse();
-  fs.writeFileSync(path.join(DATA_DIR, "index.json"), JSON.stringify({ dates }, null, 2) + "\n");
+  writeIndex(dates);
   return file;
+}
+
+/** data/index.json: 날짜 목록 + 호마다 흐름 제목·기사 수 (지난 호 모아보기용) */
+function writeIndex(dates) {
+  const issues = dates.map((date) => {
+    try {
+      const d = JSON.parse(fs.readFileSync(path.join(DATA_DIR, `${date}.json`), "utf8"));
+      return { date, headline: d.overview?.headline || "", count: (d.items || []).length };
+    } catch {
+      return { date, headline: "", count: 0 };
+    }
+  });
+  fs.writeFileSync(path.join(DATA_DIR, "index.json"), JSON.stringify({ dates, issues }, null, 2) + "\n");
 }
 
 const publicItem = (c, s) => ({
@@ -483,6 +497,12 @@ function assemble(candFile, sumFile) {
 
 // ───────── 실행 ─────────
 async function main() {
+  if (args.includes("--reindex")) {
+    const dates = fs.readdirSync(DATA_DIR).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f)).map((f) => f.slice(0, 10)).sort().reverse();
+    writeIndex(dates);
+    console.log(`index.json 갱신 (${dates.length}호)`);
+    return;
+  }
   if (args.includes("--assemble")) {
     assemble(argVal("--candidates"), argVal("--assemble"));
     return;

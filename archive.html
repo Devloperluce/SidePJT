@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>지난 호 모아보기 — Pay Brief</title>
+<meta name="description" content="Pay Brief 지난 호를 그날의 결제·핀테크 흐름 제목으로 모아 봅니다.">
+<meta property="og:title" content="지난 호 모아보기 — Pay Brief">
+<meta property="og:image" content="https://briefpage-tau.vercel.app/og.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23FBE38A'/%3E%3Ctext x='16' y='22' font-family='Arial' font-weight='800' font-size='16' text-anchor='middle' fill='%231b1b19'%3EPB%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root {
+    --bg: #ffffff;
+    --soft: #f7f7f4;
+    --line: #e8e8e3;
+    --text: #1b1b19;
+    --body: #34342f;
+    --muted: #6e6e68;
+    --accent: #FBE38A;
+    --accent-deep: #e9c94a;
+    --accent-ink: #5c4a00;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif; font-size: 16px; line-height: 1.6; word-break: keep-all; overflow-wrap: anywhere; }
+  a { color: inherit; }
+  a:focus-visible, button:focus-visible, summary:focus-visible { outline: 2px solid var(--accent-deep); outline-offset: 2px; border-radius: 4px; }
+  .col { max-width: 720px; margin: 0 auto; padding: 0 22px; }
+  .mast { border-bottom: 2px solid var(--text); }
+  .mast .col { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; padding-top: 30px; padding-bottom: 16px; }
+  .logo { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
+  .logo a { text-decoration: none; }
+  .logo span { background: linear-gradient(transparent 60%, var(--accent) 60%); padding: 0 3px; }
+  .back { font-size: 14px; text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; }
+  .back:hover { border-color: var(--text); }
+  main.col { padding-top: 28px; padding-bottom: 56px; }
+  h1.t { margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; }
+  .stat { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
+  .topics { display: flex; gap: 8px; flex-wrap: wrap; margin: 18px 0 4px; padding: 0; list-style: none; }
+  .topics button { font: inherit; font-size: 14px; cursor: pointer; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--bg); color: var(--text); }
+  .topics button:hover { border-color: var(--text); }
+  .topics button[aria-pressed="true"] { background: #fff8dc; border-color: var(--accent-deep); color: var(--accent-ink); }
+  .topics .n { color: var(--muted); margin-left: 4px; }
+  .week { margin-top: 26px; }
+  .week h2, .week summary { font-size: 14px; font-weight: 700; color: var(--muted); margin: 0 0 4px; }
+  .week summary { cursor: pointer; list-style: none; padding: 4px 0; }
+  .week summary::-webkit-details-marker { display: none; }
+  .week summary::after { content: " · 펼치기"; font-weight: 500; }
+  details[open] > summary::after { content: " · 접기"; }
+  ol { list-style: none; margin: 0; padding: 0; }
+  li a { display: flex; align-items: baseline; gap: 14px; padding: 12px 0; border-top: 1px solid var(--line); text-decoration: none; }
+  li a:hover .hl { text-decoration: underline; text-underline-offset: 3px; }
+  .dt { flex: none; width: 112px; font-size: 13px; color: var(--muted); }
+  .hl { flex: 1; font-size: 16px; font-weight: 600; letter-spacing: -0.01em; }
+  .cnt { flex: none; font-size: 13px; color: var(--muted); }
+  .empty { padding: 24px 0; color: var(--muted); }
+  footer { border-top: 1px solid var(--line); padding: 24px 0 48px; color: var(--muted); font-size: 13px; }
+  @media (max-width: 520px) {
+    .col { padding: 0 18px; }
+    .logo { font-size: 26px; }
+    li a { flex-wrap: wrap; gap: 2px 10px; }
+    .dt { width: auto; }
+    .hl { flex-basis: 100%; order: 3; }
+  }
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="col">
+    <p class="logo"><a href="./"><span>Pay Brief</span></a></p>
+    <a class="back" href="./">오늘 호 보기</a>
+  </div>
+</header>
+
+<main class="col">
+  <h1 class="t">지난 호 모아보기</h1>
+  <p class="stat" id="stat">불러오는 중입니다.</p>
+  <ul class="topics" id="topics" aria-label="자주 나온 주제로 거르기"></ul>
+  <div id="list"></div>
+</main>
+
+<footer>
+  <div class="col">
+    <p>기사 원문의 저작권은 각 언론사에 있습니다. 이 페이지는 제목·링크와 자체 요약만 싣습니다. · 개인 포트폴리오 프로젝트</p>
+  </div>
+</footer>
+
+<script>
+// 흐름 제목에 자주 나오는 주제. 제목에 걸리는 호 수를 세어 많이 나온 순으로 보여 준다
+const TOPICS = [
+  { name: "스테이블코인", re: /스테이블코인|원화 ?코인|코인/ },
+  { name: "AI 대리결제", re: /AI|에이전트/ },
+  { name: "국경 간 결제", re: /국경|해외|QR|글로벌/ },
+  { name: "규제·제도", re: /정부안|입법|시행|규제|법안|당국|한도/ },
+  { name: "카드사", re: /카드/ },
+  { name: "애플페이", re: /애플페이/ },
+  { name: "선불·충전", re: /선불|충전/ },
+  { name: "보안", re: /보안|해킹/ },
+];
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const wd = (d) => "일월화수목금토"[new Date(d + "T00:00:00Z").getUTCDay()];
+const md = (d) => { const [, m, day] = d.split("-").map(Number); return `${m}월 ${day}일`; };
+function weekStart(d) {
+  const t = new Date(d + "T00:00:00Z");
+  t.setUTCDate(t.getUTCDate() - ((t.getUTCDay() + 6) % 7)); // 월요일 시작
+  return t.toISOString().slice(0, 10);
+}
+function weekLabel(ws) {
+  const e = new Date(ws + "T00:00:00Z");
+  e.setUTCDate(e.getUTCDate() + 6);
+  return `${md(ws)} – ${md(e.toISOString().slice(0, 10))}`;
+}
+
+let all = [];
+let active = null;
+
+function render() {
+  const topic = TOPICS.find((t) => t.name === active);
+  const shown = topic ? all.filter((x) => topic.re.test(x.headline)) : all;
+  const weeks = [];
+  for (const x of shown) {
+    const ws = weekStart(x.date);
+    if (!weeks.length || weeks[weeks.length - 1].ws !== ws) weeks.push({ ws, items: [] });
+    weeks[weeks.length - 1].items.push(x);
+  }
+  const row = (x) => `<li><a href="./?date=${x.date}"><span class="dt">${md(x.date)} ${wd(x.date)} · ${x.no}호</span><span class="hl">${esc(x.headline || "흐름 제목 없음")}</span><span class="cnt">${x.count ? x.count + "건" : ""}</span></a></li>`;
+  $("list").innerHTML = weeks.length
+    ? weeks.map((w, i) => {
+        const body = `<ol>${w.items.map(row).join("")}</ol>`;
+        // 주제를 고르지 않았을 때는 최근 2주만 펼쳐 둔다
+        return topic || i < 2
+          ? `<section class="week"><h2>${weekLabel(w.ws)}</h2>${body}</section>`
+          : `<details class="week"><summary>${weekLabel(w.ws)} · ${w.items.length}호</summary>${body}</details>`;
+      }).join("")
+    : `<p class="empty">이 주제가 흐름 제목에 나온 호가 없습니다.</p>`;
+}
+
+(async () => {
+  let idx;
+  try {
+    idx = await (await fetch("data/index.json", { cache: "no-cache" })).json();
+  } catch {
+    idx = { dates: [] };
+  }
+  const dates = idx.dates || [];
+  let issues = idx.issues;
+  if (!issues) {
+    // 예전 형식(dates만 있는 index.json)이면 각 호 파일에서 직접 읽는다
+    issues = await Promise.all(dates.map(async (date) => {
+      try {
+        const d = await (await fetch(`data/${date}.json`)).json();
+        return { date, headline: d.overview?.headline || "", count: (d.items || []).length };
+      } catch {
+        return { date, headline: "", count: 0 };
+      }
+    }));
+  }
+  all = issues.map((x) => ({ ...x, no: dates.length - dates.indexOf(x.date) }));
+  if (!all.length) {
+    $("stat").textContent = "아직 발행한 호가 없습니다.";
+    return;
+  }
+  const total = all.reduce((a, x) => a + (x.count || 0), 0);
+  $("stat").textContent = `${md(all[all.length - 1].date)} 창간 · ${all.length}호 발행 · 기사 ${total.toLocaleString()}건`;
+
+  const counts = TOPICS.map((t) => ({ name: t.name, n: all.filter((x) => t.re.test(x.headline)).length }))
+    .filter((t) => t.n >= 2)
+    .sort((a, b) => b.n - a.n)
+    .slice(0, 5);
+  $("topics").innerHTML = counts.map((t) => `<li><button type="button" aria-pressed="false" data-t="${esc(t.name)}">${esc(t.name)}<span class="n">${t.n}</span></button></li>`).join("");
+  $("topics").addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (!b) return;
+    active = active === b.dataset.t ? null : b.dataset.t;
+    $("topics").querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", String(x.dataset.t === active)));
+    render();
+  });
+  render();
+})();
+</script>
+</body>
+</html>

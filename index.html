@@ -47,7 +47,13 @@
   .logo { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -0.03em; line-height: 1.1; }
   .logo span { background: linear-gradient(transparent 60%, var(--accent) 60%); padding: 0 3px; }
   .issue { margin: 6px 0 0; color: var(--muted); font-size: 14px; }
-  .picker { font-size: 14px; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  .arch { font-size: 14px; text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 6px 12px; white-space: nowrap; }
+  .arch:hover { border-color: var(--text); }
+  .inav { display: flex; justify-content: space-between; gap: 16px; margin: 20px 0 0; padding-top: 16px; border-top: 1px solid var(--line); font-size: 14px; }
+  .inav a { text-decoration: none; color: var(--text); max-width: 48%; }
+  .inav a:hover span { text-decoration: underline; text-underline-offset: 3px; }
+  .inav small { display: block; color: var(--muted); font-size: 12px; }
+  .inav .newer { text-align: right; margin-left: auto; }
   select {
     font: inherit; color: var(--text); background: var(--bg);
     border: 1px solid var(--line); border-radius: 8px; padding: 6px 30px 6px 10px;
@@ -147,9 +153,7 @@
       <h1 class="logo"><span>Pay Brief</span></h1>
       <p class="issue" id="issue">결제·핀테크 데일리 브리프</p>
     </div>
-    <label class="picker">지난 호
-      <select id="date" aria-label="브리프 날짜 선택"></select>
-    </label>
+    <a class="arch" id="arch" href="archive.html">지난 호 모아보기</a>
   </div>
 </header>
 
@@ -179,11 +183,16 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const safeUrl = (u) => /^https?:\/\//i.test(u || "") ? u : "#";
 
 let dates = [];
+let issues = [];
 
 function fmtDate(d) {
   const [y, m, day] = d.split("-").map(Number);
   const wd = "일월화수목금토"[new Date(Date.UTC(y, m - 1, day)).getUTCDay()];
   return `${y}년 ${m}월 ${day}일 ${wd}요일`;
+}
+function fmtShort(d) {
+  const [, m, day] = d.split("-").map(Number);
+  return `${m}월 ${day}일 · 제${dates.length - dates.indexOf(d)}호`;
 }
 function kst(iso) {
   const d = new Date(iso);
@@ -263,7 +272,11 @@ function render(brief) {
           </div>`).join("")}
       </section>`;
   }
+  const i = dates.indexOf(brief.date);
+  const older = issues[i + 1], newer = issues[i - 1];
+  const navLink = (x, cls, dir) => x ? `<a class="${cls}" href="?date=${x.date}"><small>${dir} ${esc(fmtShort(x.date))}</small><span>${esc(x.headline || fmtDate(x.date))}</span></a>` : "";
   html += `<p class="next">${esc(windowLine)} 다음 호는 매일 아침 7시 40분쯤 올라옵니다.</p>`;
+  html += `<nav class="inav" aria-label="다른 호">${navLink(older, "older", "← 이전 호")}${navLink(newer, "newer", "다음 호 →")}</nav>`;
   $("content").innerHTML = html;
 }
 
@@ -282,19 +295,20 @@ async function load(date) {
   }
 }
 
-$("date").addEventListener("change", (e) => { load(e.target.value); window.scrollTo(0, 0); });
 
 (async () => {
-  try { dates = (await getJSON("data/index.json")).dates || []; } catch {}
+  try {
+    const idx = await getJSON("data/index.json");
+    dates = idx.dates || [];
+    issues = idx.issues || dates.map((date) => ({ date, headline: "", count: 0 }));
+  } catch {}
   if (!dates.length) {
     $("content").innerHTML = `<p class="empty">첫 브리프는 다음 날 아침 07시 이후에 올라옵니다.</p>`;
-    $("date").disabled = true;
     return;
   }
-  $("date").innerHTML = dates.map((d, i) => `<option value="${d}">${fmtDate(d)} · 제${dates.length - i}호</option>`).join("");
+  $("arch").textContent = `지난 호 ${dates.length}개`;
   const want = new URLSearchParams(location.search).get("date");
   const start = dates.includes(want) ? want : (want && [...dates].reverse().find((d) => d > want)) || dates[0];
-  $("date").value = start;
   const todayKst = new Date(Date.now() + 9 * 3600e3).toISOString().slice(0, 10);
   const hourKst = new Date(Date.now() + 9 * 3600e3).getUTCHours();
   if (start === dates[0] && dates[0] < todayKst && hourKst >= 9) {
