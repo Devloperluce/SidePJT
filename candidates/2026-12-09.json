@@ -1,0 +1,281 @@
+{
+  "date": "2026-12-09",
+  "window": {
+    "from": "2026-12-08T07:00:00+09:00",
+    "to": "2026-12-08T14:00:02+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "100ecbefc965d9923b5a09de5549395684b6ed44",
+      "title": "카드 단말기 그대로, 결제는 휴대전화로…삼성 월렛 100조 돌파 쾌겅",
+      "source": "경기신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5MZXNyZkF4N0FHYXd1ZmcxRVhxWHdUeW5fZEZrUUR2cGViT2prZ2lmc25uMkljNmp4TXZJTTZOMUZRakJ3UXVQbWpOXy1nOEh1cER6OFRfMlFYQ0lYalNGaS1B?oc=5",
+      "publishedAt": "2026-12-08T13:52:36+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "7042ba1ff930ff2cd9aa324667a3da49ffc40fe8",
+      "title": "창펑 자오 \"한 달간 비트코인 거의 매일 샀다…스테이블코인 모두 소진\"",
+      "source": "디지털투데이",
+      "description": "바이낸스 창업자 창펑자오(CZ)가 최근 한 달간 비트코인을 거의 매일 현물로 매수했다고 밝혔다. 양자컴퓨터발 암호 해독 우려로 비트코인 가격이 급락하는 동안에도 매도나 레버리지 거래 없이 보유량을 늘렸다는 설명이다. 스테이블코인 잔고를 거의 소진할 정도로 매수에 나섰다는 점도 공개했다.8일(현지시간) 블록체인 매체 코인포스트에 따르면, CZ는 소셜미디어 엑스(구 트위터)를 통해 지난 한 달가량 비트코인을 꾸준히 사들였다고 밝혔다. 그는 매수 과정에서 매도는 하지 않았으며 레버리지도 사용하지 않았다고 강조",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721399",
+      "publishedAt": "2026-12-08T13:52:15+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "6991c16cee846bbb658443e3d0cfb2832f7c8de8",
+      "title": "어쎈드, ‘제9회 핀테크 아이디어 공모전’ 대상",
+      "source": "와우테일",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HTzFCRmlWNmdiU3cxN19wX0FPRFlnM0g3dml0OHpuS201am9WdzZBQnR2ZlFyOTlqWkNPUlRrTlBWVzhoS3BESDhQZGZCdmc?oc=5",
+      "publishedAt": "2026-12-08T13:45:54+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "9729a5248bd71074a1a827d20493b58f0eac4ffa",
+      "title": "원스토어 글로벌, USDT·USDC 결제 도입…게임 결제 수단 확대",
+      "source": "이지경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE43Tmxua2ItWEVXTjJ0c1oxdG9feEJsSlRVUlVEcWRQQzRHdXJKZXAyM0ctd0l1cWtkalJ2d05Db2xoQjJNczE0RmowTTJqRU1HWVlERzZ1ZS1NZ1hZdVo3b2pvelFkcC1OZWhDUlF3?oc=5",
+      "publishedAt": "2026-12-08T13:38:54+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "df3b9c2fc5a8af71286486065015788a6bea7324",
+      "title": "AI 에이전트는 은행 및 결제 수익에 1,600억 달러 규모의 영향을 미칠 수 있습니다.",
+      "source": "Vietnam.vn",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVzVpdC03ZkZIOWpPSkN3LXNEajEtUmhzY0pyT0NwSXFzTm9DaFZuQlo5S0NXUm1EMGlPT1F1VXhuc2xJOG13SVFTaXdZaEx3Q01TT2xOeGtlODN4Y25nZFZ3S2lsMkc5amY5a3VyZlNLcS1rLWNPbjZSS3NYTnZUNTRXWFhzX2RueFBqdFJISlBXQWUzZUt2azU1a3o3b1pz?oc=5",
+      "publishedAt": "2026-12-08T13:35:40+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "c0cf5cef3ca53aa83bb65bd2652f76d71c1c2a42",
+      "title": "원스토어 글로벌, DCS와 맞손…스테이블코인으로 게임·아이템 산다",
+      "source": "뉴스1",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE12VG5uOTdlcGZsaHBkRUNoaDVYZWpyXzhEN3FXUm9jVFJxcXNYak9HTkM3OTJPcnhxM1hxR0pkU2trYncybFpHUjZLTkVnQUlqalFxZXZvekVmby1GYjZDaQ?oc=5",
+      "publishedAt": "2026-12-08T13:22:55+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "8c8e649e5915a5d66ab2e9dfccc9444ac32380a0",
+      "title": "서울시·한국은행, 서울페이+에 '예금토큰' 적용 실증…가맹점 정산 하루로",
+      "source": "포커스경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE51R1FXX2R4LWhUc2hGYlpwSTltVkZ6MUJVMFNISC0wU2d6OHc2bi1FLWxfMnV5Nnd3Z1Z1dXZ2OEstaW1CaFdhbTBEOUJMdU13Vy1EblpYbjNyV1JnQm9uWWRqR1N2YVBLSDk3aWRR?oc=5",
+      "publishedAt": "2026-12-08T13:00:01+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "454114b0f218f705c505b30b05176ca850d37118",
+      "title": "서울페이+와 예금토큰 결합…가맹점 정산 빨라진다 : 기업·산업",
+      "source": "재경일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE15aW5LaC1mZDdDUjRLZTJoVmRreUZsSTVDNGxRaFVra2p5MUdZeFlOdnphclVEdExJZDhmNDE1OW9MZUYtM1ZaZzRzWQ?oc=5",
+      "publishedAt": "2026-12-08T13:00:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "cfdf063aabaccd8ce15fdd43cc65afb66ca5c4e0",
+      "title": "원스토어, 글로벌 앱마켓에 스테이블코인 결제 도입",
+      "source": "NSP통신",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5SXFvWVMwdEt4dUwtNjdIZW5ReXB3SGJ3V0RzUHBFbVNMMjdZX1FYRnZ3NFktazdnQU1xaFlsLVExeWZkTFJIdFNXTm5ZeEJzOW8ySGdBZmVHcHVBWnhEVw?oc=5",
+      "publishedAt": "2026-12-08T12:49:36+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "4d965bc5581d4ee5971d556f8dae9f8a48ca3c25",
+      "title": "삼성 월렛, 결제액 100조원 시대 열었다… 가입자 2000만명 넘어",
+      "source": "Korea IT Times",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5faXIwb1lfQTNkRVlLOUF5WHB4R0wyVDVkb25EWVNJU0tpQzczNWxweXk5T0RLWFk4eWV1bzR1VHB3TENrdE1oZlJaSHZUeXJMMEUxZWNkM1NhNmxQOHYxQzhCMWJpaUdpTWRYaUNraw?oc=5",
+      "publishedAt": "2026-12-08T12:46:24+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "d441a047d04c91eedf60228cbd7b80209a6acd70",
+      "title": "[자영업 리포트] 최장 7일 걸리던 카드·배달 정산, 익일 지급 도입… 소상공인 570여 단체 맞손",
+      "source": "퍼블릭뉴스통신",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XWjJadUFZMTFzZFM5emRIT3FGX1pvTXdfVE95ZkQ4akIxR2FYVGN1ZDdiaW5aN3NTYzRMZG5fU1Z2b1VsSXNMWEZxUFExUnJqSThHNWpiTS1JV3FiY1U4bmpCanJKaGdiVE5F?oc=5",
+      "publishedAt": "2026-12-08T12:17:24+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "d04ba9f6270f223e96ea7804a0203f64b4a41400",
+      "title": "미 국무부 해외 결제 시스템 해킹 피해...2주째 가동 중단",
+      "source": "디지털투데이",
+      "description": "미국 국무부가 해외 결제에 쓰는 시스템이 해킹 공격을 받아 가동을 멈췄다고 CNBC가 7일(현지시간) 보도했다.보도에 따르면 국무부는 2주 전 침입을 당한 뒤 '보안 HTTP 인터넷 파일 전송 시스템(SHIFTS)'을 중단했다. 미국 대사관들은 이 시스템으로 해외 근무 외교관과 직원들 주거비, 교통비, 학비, 급여를 처리해 왔다.CNBC는 관련 내용에 정통한 소식통 2명을 인용해 이같이 전했다.국무부 관계자들은 취약점을 패치하는 한편 현지 업체들에 집세와 학비 등을 지급할 다른 방법을 찾고 있다고 CNBC",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721391",
+      "publishedAt": "2026-12-08T12:17:06+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "e0b539fb1765b4401260f82e3f43e017eb125268",
+      "title": "천위페이·왕즈이도 후보였는데, 안세영 올해의 선수 4연패에 中도 인정 \"수상 경쟁 일찌감치 끝났다\"... \"혼자 두 개의 큰 상 독차지\"",
+      "source": "머니투데이",
+      "description": "한국 배드민턴 여제 안세영(24·삼성생명)의 역사적인 올해의 선수상 4연패에 경쟁국 중국에서도 찬사를 보냈다. 중국 매체 펑파이신문은 8일(한국시간) 안세영의 올해의 선수상 수상과 관련해 \"거의 의문의 여지가 없었다\"고 전했다. 앞서 안세영은 지난 7일 중국 항저우에서 열린 2026 세계배드민턴연맹(BWF) 갈라 어워즈에서 올해의 여자단식 선수상을 받았다. 이로써 2023년부터 올해까지 4년 연속 수상의 위업을 달성했다. 남자단식의 두 전설 린단(중국)과 리총웨이(말레이시아)도 이루지 못한 대기록이다. 두 선수는 각각 3년 연속 올해의 선수상을 받은 바 있다. 안세영은 지난해 이들과 어깨를 나란히 한 데 이어 올해 새로운 역사를 써냈다....",
+      "link": "https://www.mt.co.kr/sports/2026/12/08/2026120811064465893",
+      "publishedAt": "2026-12-08T12:16:02+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "509e4907b323fe461b8ef02fd87c618b01494aac",
+      "title": "콰이 네트워크, AI 에이전트 전용 작업증명 결제 'x402 Work' 공개",
+      "source": "IT타임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ldk54eDd0YTlyWFM0Q2NGcDE5TWw4djJCM3RPcHotNUN4empBZnVJbTlvLUhVdzV3RVAwRHNwaVBtbHVTVVVtcTFYRHNOQlZzVm5UNFFMSVpkZnpQalFxS1ZtSHJaSUd6?oc=5",
+      "publishedAt": "2026-12-08T12:10:28+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "31e0ca44022277a557c52999b9d1a777d8d7d903",
+      "title": "서울페이+ 가맹점 정산, 예금토큰으로 D+1 추진",
+      "source": "미디어이슈",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9CRWpNTGs4ZWNjZWJVRUlNNUdCNFlZeWRqUUotZVJtQm5weHRGalNqemxodXhPdjIxSkZCUm1aSkh2QzBuVGNhVg?oc=5",
+      "publishedAt": "2026-12-08T12:02:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "4a2fa5033541719c2e5a2106ec6e1673d656b99f",
+      "title": "“모바일 결제 대중화 앞장”…삼성 월렛, 연간 결제 금액 ‘사상 첫’ 100조원 돌파",
+      "source": "CEO스코어데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9xc215eV9YX2dPOXljOWxmbGVtVFdpcVlGQTVUVzdaYXhBZDFKZTI4RWRKUGZQUkdTLThXSC1qSnVOZkgyYXVaOGk1WWhYMXJoWEFTUmxzdF9rV2c4NTRJVWhmVl9jZkpJ?oc=5",
+      "publishedAt": "2026-12-08T11:49:55+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "41b788b14b53445f55f6583723c775e32de24062",
+      "title": "비피엠지 '아라코어' 루딕과 실물자산 토큰화 협력… 스테이블코인 정산·PoC 추진 협의",
+      "source": "게임포커스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yVnZoSGV1UFdDQ1JFQzBzcmhMeUZsS05KRmNhMWJyd1BFV1JyS2o5NDZhNXJ6QlNqWTV0Rzd3OEdkT2lEeEJQcnlVMDg4R2Q5QzE5dGJqdjdiWWtYNEgxeQ?oc=5",
+      "publishedAt": "2026-12-08T11:31:20+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "62792128e7daf2c352b079b93d7de60405912bab",
+      "title": "아라코어, 중동 디지털 자산 결제 시장도 공략...현지 파트너십 확장",
+      "source": "디지털투데이",
+      "description": "비피엠지(BPMG) 미국 자회사 아라코어(ARACORE)가 아시아와 미국에 이어 중동 디지털 자산 결제 시장 공략을 위해 현지 업체와 협력을 확대하고 있다.아라코어는 튀르키예, 아랍에미리트(UAE), 사우디아라비아 등에 사업 기반을 둔 디지털 금융 인프라 기업 루딕(Rudiq)과 실물자산 토큰화(RWA) 및 기관용 디지털자산 결제·정산 인프라 협력을 위한 업무협약(MOU)을 체결했다고 8일 밝혔다.양사는 이번 협력을 통해 실물자산을 디지털 토큰으로 발행·유통하는 과정에서 필요한 자산관리 및 결제·정산 기술",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721379",
+      "publishedAt": "2026-12-08T11:29:13+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "c10fa3bb4e129e8eedc748d31b7dcdeeb1d72813",
+      "title": "XRP아시아 대표 \"XRPL 기반 AI 결제, 5개월 새 16배↑\"",
+      "source": "디지털애셋",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91N3ZLX3JqblRJVDkxQmRrVTczZjVjMTg4NGdIYnVoY3VGVnQ4MnZhNmJoeEt4WXgxRGN1b1BYYUN3MnlEdjJqSFhWZWxFT2E1ZENJUWd5RXB2c0VSbHZuVWJWM3JnN2FlNWlhNDlhRndEdw?oc=5",
+      "publishedAt": "2026-12-08T11:28:20+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "5e6beda26fff34f86ad569f6d00c31a2042e4fad",
+      "title": "다날, 몽골 결제시장 진출 추진…페이코인 거래소 상장·USDC 송금 협력",
+      "source": "디지털투데이",
+      "description": "다날이 몽골 금융·핀테크 지주사 아드그룹(Ard Group)과 협력해 디지털자산 결제사업 확대에 나선다. 페이코인(PCI)의 몽골 거래소 상장과 현지 결제 서비스 확대를 추진하고, 달러 스테이블코인 USDC를 활용한 한국·몽골 간 송금·정산망도 구축할 계획이다.다날은 아드그룹과 몽골 결제시장 진출 및 크로스보더 결제·정산 사업 확대를 추진한다고 8일 밝혔다. 이번 협력은 몽골에서 열린 '인베스터 네이션'과 '울란바토르 블록체인 위크'에서 공개됐다.양사는 몽골 디지털자산 거래소 아이닥스(IDAX)에 페이코",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721320",
+      "publishedAt": "2026-12-08T11:26:10+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "6c051f1b36fd6be29930636c35435ea6c29863c7",
+      "title": "원스토어, 해외 게임 결제에 USDT·USDC 지원…DCS와 협력",
+      "source": "디지털투데이",
+      "description": "원스토어가 해외 앱마켓에 달러 연동 스테이블코인 결제를 추가하며 글로벌 게임 결제 수단을 확대했다.원스토어는 싱가포르 금융그룹 DCS와 협력해 해외 앱마켓 '원스토어 글로벌'에 스테이블코인 결제 기능을 도입했다고 8일 밝혔다.이에 따라 이용자는 기존 결제 방식 외에 테더(USDT)와 USD코인(USDC)을 사용해 게임이나 게임 내 아이템을 구매할 수 있다. 결제는 DCS가 운영하는 '디씨에스페이(DCSPay)'를 통해 이뤄진다.이번 결제 시스템은 개발사가 별도의 가상자산 결제 인프라를 구축하지 않아도 사",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721370",
+      "publishedAt": "2026-12-08T11:23:49+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "87a181e949bcd9571a0d7ef0fb7ffe4348d3c957",
+      "title": "금융사 앱을 열지 않는다…687조원 흔드는 'AI발 머니무브'",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0dFlGQ2lmU0NQQ0hpQjJrR0xOYV9kNEFUcE13Y3JZQWpubXlRaVlFbDN4M0JRSTRzV0UxMmxPZ0djS0h3V2ZvYjY0clF1Rmx3OGw1ck13?oc=5",
+      "publishedAt": "2026-12-08T11:10:43+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "948174fdc205f487530b6478076978d6e484cc7a",
+      "title": "[게임스테이션] '파레이돌리아' AGF 참가·원스토어 '코인 결제'·'포나' 새 시즌·'패오엑2' 사전 캠페인·네오위즈 '오색오감'",
+      "source": "뉴스웍스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9WaUVTZ0ZkR0dDal94aHA5TnpPQ05RNHltUmVGQ2tRSzRDSk0wTHNjbXVPcVRoRUQtNW5NQUtGUzFKdk1GNmJEb3dlUzlfZDZOZTNqNmk3LW14aG9saXoyYU90QS13ZldWQk0tTmdKWdIBc0FVX3lxTE43NUgwdDhYdWcwcDg0ZkdOamhpQndrempPNnVpeUgxNzFEdHowZXNaZkdJR0xfOGw1NGVUT2wtVW5rd2pNSEh5YUtkMzdvYUVzbTdBVUpjN2ZvU2h5d1hGcDBKdHdLbFdUZExwMjdKMjA2U1k?oc=5",
+      "publishedAt": "2026-12-08T11:06:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "abb1b670ed61467beee63fda7d30bd12d7ad4714",
+      "title": "2000만명 쓰는 삼성 월렛, 사상 첫 '年100조원 결제'",
+      "source": "경제타임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBweVF3VGhoTUtLODVJM3NlUWswNVhxbnczN2dTemZKNkJpcURSdUI0OUdxUXZiMzVyemNZNmJWV29PM25IYjRuWG83Y3Q1NHNMQVpJ?oc=5",
+      "publishedAt": "2026-12-08T11:03:30+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "2662c76a57661f50ad5bcf1d37527b53f20a8430",
+      "title": "이롬넷, '코리아 핀테크 위크 2026' 참가...페이버스 가맹점 맞춤 결제 기능 소개",
+      "source": "하이뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBLZ0hvTmdsZmVlV0Vfd2J4cXVJWEdhVW11LUphakFQbnh6MTNZa1ZCS19tWHd6d2g0dGNDVkJWSWJPZ3pJVlBzbXlhZ1ljUlloemdRS3NRU2JkYVpoRlNza3UwMUVOWnZFb2M1angxckpHb2ZYV2c?oc=5",
+      "publishedAt": "2026-12-08T10:54:43+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "7b4cb60105f219ae83b3629229f1fa655f169be5",
+      "title": "다날, 몽골 아드그룹과 가상자산 결제 추진",
+      "source": "디지털애셋",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5WMldBVmRqMEc2Vmt2VHd6elJvVXh3azllYTZLek1aN2FUZEFucHEtTUZxZkItckExMFJmSHVsQ251cWJYTVZidm5HUVVvSlJ5UWltNlo3aTNSSGptaVowUVFMUTBFbUhSV1VnclZvbWJPZw?oc=5",
+      "publishedAt": "2026-12-08T10:30:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c4a6ad3e53ffd38562635b42c4f249b40017d449",
+      "title": "“여행자보험 찾아 결제까지”…은행 앱 속 AI 비서가 달라진다",
+      "source": "매일경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uYVRyaEpYc1p2Z2dTRDRpYTduZXZGWTdkM1lvQ3BXTW5VMFI2Y1FjQXJFZlJaMFpabEk1d2xWWHE0OHFEV1ZkOVByU1NjMV82d05oNA?oc=5",
+      "publishedAt": "2026-12-08T09:42:51+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "df91e6e515d39a66a4496c23a7bb405aaf94b091",
+      "title": "삼성전자, 삼성 월렛 결제액 100조원 돌파…디지털 생활 플랫폼으로 진화",
+      "source": "한국면세뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5WMWlXN2JEbmU4QUpQbUxFMHZ3RkFMOC01VHlBOXJYZjZiV3FtSW9jQXU0eXVXRno1TlkyYTh1bmxFM0Rfd2NjUXlkMzZkRTRDVkFtOThPNjlkakxqVm9zZXplUU9JSERMM1E?oc=5",
+      "publishedAt": "2026-12-08T09:37:49+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "1dcee3acb02da96091d14e10fc7c911dec939e61",
+      "title": "삼성 월렛, 국내 간편결제 최초 연간 결제액 100조원 돌파",
+      "source": "서울파이낸스",
+      "description": "삼성전자의 통합 디지털 지갑 서비스 '삼성 월렛'의 연간 누적 결제 금액이 100조원을 넘어섰다. 국내 간편결제 서비스 가운데 연간 결제 규모가 100조원에 도달한 것은 이번이 처음이라고 삼성전자는 설명했다.삼성전자는 올해 12월 7일까지 삼성 월렛의 누적 결제 금액이 100조원을 돌파했다고 8일 밝혔다. 지난해 연간 결제액 96조원을 이미 넘어선 규모다. 삼성 월렛 가입자 수도 지난달 2000만명을 넘어섰다.한국은행에 따르면 국내 간편결제 시장은 2016년 약 23조5000억원에서 지난해 약 403조원",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645211",
+      "publishedAt": "2026-12-08T09:25:15+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "3b3b4fb82e001f5616ddcc4775fb62d83a61f453",
+      "title": "美 국무부, 해킹에 글로벌 결제망 가동 중단…해외 공관 송금 차질",
+      "source": "블록미디어",
+      "description": "미국 국무부가 해킹 피해를 입은 글로벌 결제 시스템의 운영을 중단했다. 전 세계 해외 공관의 운영비와 외교관 급여 등을 처리하는 핵심 금융 인프라가 마비되면서 국무부는 대체 지급 수단을 마련하는 한편 보안 취약점을 보완하는 작업에 착수했다. 7일(현지시각) NBC뉴스 등 외신에 따르면 미 국무부는 약 2주 전 발생한 사이버 침해 사고 이후 ‘시큐어 HTTP 인터넷 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1176020?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-08T08:51:38+09:00",
+      "feed": "블록미디어"
+    }
+  ]
+}
