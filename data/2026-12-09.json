@@ -1,0 +1,282 @@
+{
+  "date": "2026-12-09",
+  "window": {
+    "from": "2026-12-08T07:00:00+09:00",
+    "to": "2026-12-09T03:20:09+09:00"
+  },
+  "generatedAt": "2026-12-09T07:39:05+09:00",
+  "overview": {
+    "headline": "페이코 606만 유출, 정산 단축 경쟁도 본격화",
+    "points": [
+      "페이코·현대카드 유출로 결제사 회원·가맹점 정보 보호가 다시 쟁점이 됐다.",
+      "쿠팡 35일, 서울시 예금토큰, 카드·배달 익일 지급으로 정산 단축이 이어진다.",
+      "토스 해외 결제망 제휴와 AI 결제 인증 논의로 결제 범위가 넓어진다."
+    ]
+  },
+  "top3": [
+    "5f09ce60c5b3f61a9422c23f49e7dffe65a9bda5",
+    "7638fa0f871a89e625d289d7f496021322b224e7",
+    "ca1b7d931a87a8cc7e78bca232bf463ba4734133"
+  ],
+  "items": [
+    {
+      "id": "5f09ce60c5b3f61a9422c23f49e7dffe65a9bda5",
+      "title": "쿠팡, 납품대금 정산주기 60일→35일로…소상공인 해외 진출 지원",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-08T21:05:59+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261208180519",
+      "category": "settlement",
+      "summary": [
+        "쿠팡이 직매입 납품대금 지급기한을 최대 60일에서 35일로 줄인다.",
+        "대규모유통업법 개정에 따른 조치로 시행일은 내년 10월 14일이다.",
+        "공급 물량·가격도 연 1회가 아니라 매달 협력사와 협의한다."
+      ],
+      "insight": "정산 35일 단축 시 협력사 선정산·운전자금 상품 수요가 어떻게 바뀔지 시나리오 정리.",
+      "importance": 3,
+      "why": [
+        "대규모유통업법 개정으로 유통사의 대금 지급기한이 짧아졌다.",
+        "대형 플랫폼 정산 주기가 줄면 선정산 대출 시장 규모가 줄 수 있다."
+      ]
+    },
+    {
+      "id": "c8b08e18dbda49e599a75471d6849d2e713b6966",
+      "title": "결제액 100조 넘긴 삼성 월렛, '갤럭시 재구매'까지 겨냥",
+      "source": "블로터",
+      "publishedAt": "2026-12-08T19:16:21+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680761",
+      "category": "payment",
+      "summary": [
+        "삼성 월렛 결제액이 올해 1~12월 7일 기준 100조원을 넘어 국내 간편결제 첫 사례가 됐다.",
+        "가입자는 2000만명이며 기존 카드 단말기에서 휴대폰으로 결제할 수 있다.",
+        "삼성은 금융·교통·인증으로 서비스를 넓혀 갤럭시 재구매까지 노린다."
+      ],
+      "insight": "삼성월렛 결제·교통·인증 혜택 구조를 우리 간편결제 리워드와 항목별로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "c913968e794322bd93a8be7017f7b7d3417845be",
+      "title": "현대카드, 가맹점주 개인정보 80만건 유출…성명·연락처·주소까지 털렸다",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-08T18:43:51+09:00",
+      "link": "https://www.fnnews.com/news/202612081838087898",
+      "category": "payment",
+      "summary": [
+        "현대카드 가맹점주 약 80만명의 이름·휴대폰번호·주소·이메일이 유출됐다.",
+        "로그인 없이 접근 가능한 '가맹점별 적립률 조회' 페이지에서 대량 조회가 발생했다.",
+        "현대카드는 당국에 신고하고 가맹점주에게 개별 안내를 시작했다."
+      ],
+      "insight": "비로그인 가맹점 조회 페이지가 있다면 조회 횟수 제한·노출 항목을 오늘 점검.",
+      "importance": 2
+    },
+    {
+      "id": "17ceff35beb3db830787d3d79bdbf15054ce394b",
+      "title": "빈 공간과 재능의 만남…오투플러스, '위쉐어링' 결제·정산·환불 기능 개발",
+      "source": "전자신문",
+      "publishedAt": "2026-12-08T17:56:23+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5CRExwVnlTQ2xGbmhyMWlYUGIwVDA4MWUzZ21mRzRuRTVNQWtScEwyWXVpeUtNWWM3dVJFX3RFcWMteW5rVHUxVExsTVNnQQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "오투플러스가 공간·재능 공유 플랫폼 '위쉐어링'에 결제·정산·환불 기능을 개발했다."
+      ],
+      "insight": "공유 플랫폼형 가맹점의 결제·정산·환불 연동 요구를 PG 지원 범위와 대조.",
+      "importance": 1
+    },
+    {
+      "id": "e850fec78591749d223b3b82d95bd7a246f6e1ec",
+      "title": "원스토어 글로벌, 스테이블코인 결제 도입",
+      "source": "워크투데이",
+      "publishedAt": "2026-12-08T17:54:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4bFhVLThuUUVFYzdMUVlvNjVIc3pPRk1lb2hOLTVrTWZKZkNNVTVLSlVrYzllcFF4MXR2Y040Zm84WlpwenZTU2RyWnJSS0NZRm5VMDdpbURVRnIxMXpXeEdLMHd3TzR0YnR4Qw?oc=5",
+      "category": "payment",
+      "summary": [
+        "원스토어 글로벌이 스테이블코인 결제를 도입했다."
+      ],
+      "insight": "앱마켓 스테이블코인 결제의 정산 통화·환전 시점을 카드 결제와 비교해 정리.",
+      "importance": 2
+    },
+    {
+      "id": "eae53a3b6c8d60f74b1b5943b63023b8c7148687",
+      "title": "카드사 신규 조달금리 4.4%까지 상승…내년 '차환 압박' 본격화",
+      "source": "블로터",
+      "publishedAt": "2026-12-08T17:44:08+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680719",
+      "category": "market",
+      "summary": [
+        "7개 카드사의 3분기 가중평균 조달금리가 4.4%로 올랐다.",
+        "카드사는 수신 기능이 없어 채권으로 자금을 조달한다.",
+        "내년부터 만기 물량 차환 부담이 커질 전망이다."
+      ],
+      "insight": "카드사 조달비용 상승이 PG 제휴 프로모션·무이자할부 축소로 이어질지 제휴사별 확인.",
+      "importance": 1
+    },
+    {
+      "id": "6a56f65f3a33d05a84ea185e471e89c01cf5ba27",
+      "title": "AI가 꼽은 간편결제 1위 네이버페이 '91.9점'…카카오페이 23.1점 차로 제쳐",
+      "source": "더팩트",
+      "publishedAt": "2026-12-08T17:37:23+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9QckVNbUZNcm14Y3JMeDRhQ2d1eWhnZ0oxMVhPYlg4ZEY1Y3lMYmVpVlVXQXlmZFN5RHhPU1FWR2p0YzAzR01ha0t2NG1MVDlxNVpCbHk1TmxRQdIBVEFVX3lxTE9QQjNTT3ZOQTNuZUxwS3N1RXBFSE13UGZtV0dQeXJ3dkVTdXNaUmduZjI5X2FWX0dQN0lGNXlLdlRzMEkyMmVycjhrOUsxazVLem56Rg?oc=5",
+      "category": "market",
+      "summary": [
+        "AI 평가에서 간편결제 1위는 네이버페이(91.9점)로 카카오페이를 23.1점 앞섰다."
+      ],
+      "insight": "평가 항목을 확인해 우리 결제 서비스가 AI 검색 답변에 어떻게 노출되는지 점검.",
+      "importance": 1
+    },
+    {
+      "id": "d28cc063cd070996ee49880e7c08ad2a0bf24395",
+      "title": "\"AI가 대신 결제하는 시대…빅테크·스테이블코인 잇는 가교 될 것\"",
+      "source": "한국경제",
+      "publishedAt": "2026-12-08T17:06:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBScjNELVJIWV9wOU1STFMyV1VTeV9sdC13eFFjRkdabjRoX3pwal9iV0ktYXhxMjNTRUVDQzUyMk9tOUZoRlVzUTdKZFhtQVQyV01YQXFrSGNvUQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 대리 결제가 빅테크와 스테이블코인을 잇는 가교가 될 것이라는 전망이 나왔다."
+      ],
+      "insight": "AI 에이전트 결제에서 PG가 맡을 역할(인증·정산·분쟁)을 단계별로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "ed566982ff7cdefedd3f913b4d918ad402c04e14",
+      "title": "쿠콘, 외국인 결제 훈풍에 3분기 영업익 6.6%↑… 스테이블코인·AI 신사업 속도",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-08T17:05:38+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9qQmJFTXlhVzNacWVwT3JRb08wR3F4RE1OM0RIMnFJckNwSGlGS2ZrZk9uandxemZidTh5Qy1yNVFBc3VNS3phSDJTbkh4Rmd0X0R5T2tJSHJCQQ?oc=5",
+      "category": "market",
+      "summary": [
+        "쿠콘이 외국인 결제 증가로 3분기 영업이익이 6.6% 늘었다.",
+        "스테이블코인·AI 에이전트·해외 정산 신사업에 속도를 낸다."
+      ],
+      "insight": "쿠콘의 외국인 결제·해외 정산 API를 우리 외국인 결제 라인업과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "2b2a652564932a88e983f07fa6781525e4e1e350",
+      "title": "서울시, 지자체 최초 예금토큰 도입… 가맹점 정산 하루로 단축",
+      "source": "천지일보",
+      "publishedAt": "2026-12-08T16:55:08+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wZ1hXc0gyRzR5MDFoOV9rc2QtZld0RzZzLTg1OTRKME9Ib1dmM1IyWWhDMDRoV0VKamJ5WkVXclNTellBb0ZQSnFyajM0V0hZcnVDdjVDU2UtYXBmZ2pQUGZJZTNiSkszbkE?oc=5",
+      "category": "settlement",
+      "summary": [
+        "서울시가 지자체 최초로 서울페이+에 예금토큰을 결합해 가맹점 정산을 하루로 줄인다."
+      ],
+      "insight": "예금토큰 정산 시 가맹점 입금 시점·수수료를 기존 제로페이 정산과 비교표로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "165813d2258349b8091e2c2071f60626783a06c8",
+      "title": "[블록체인 칼럼] 원화 스테이블코인, 이제는 '어디에 쓸까'를 물을 때〈하〉",
+      "source": "전자신문",
+      "publishedAt": "2026-12-08T16:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9QaWNlakxWMXg3LVl2MGlMUkI1QW5zZWRJeTAxYl80WjRZZ1RNd2ZPZUdPQUtZbmRPQkw4eFppMkZXd2xLeEVDdWRaOFBndw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "원화 스테이블코인의 실제 사용처를 따져야 한다는 칼럼이 나왔다."
+      ],
+      "insight": "원화 스테이블코인을 붙일 결제 시나리오(해외 정산·B2B 대금) 우선순위를 정리.",
+      "importance": 1
+    },
+    {
+      "id": "7638fa0f871a89e625d289d7f496021322b224e7",
+      "title": "[단독]토스, 뱅킹서클 유럽·호주 결제망 쓴다",
+      "source": "전자신문",
+      "publishedAt": "2026-12-08T16:00:00+09:00",
+      "link": "https://www.etnews.com/20261208000299",
+      "category": "settlement",
+      "summary": [
+        "토스가 글로벌 결제 인프라 기업 뱅킹서클과 협약을 맺었다.",
+        "뱅킹서클은 EU·영국·호주 현지 결제망을 API 하나로 연결한다.",
+        "뱅킹서클이 한국 기업과 협약한 것은 처음이다."
+      ],
+      "insight": "토스페이먼츠 해외 가맹점 정산 확대에 대비해 우리 해외 정산 파트너·커버 국가를 비교.",
+      "importance": 3,
+      "why": [
+        "토스는 국내 이용자 기반을 해외로 넓히려 현지 법인을 잇달아 세우고 있다.",
+        "국내 PG가 해외 결제망을 직접 쓰면 해외 가맹점 정산 경쟁이 커질 수 있다."
+      ]
+    },
+    {
+      "id": "8929493c737cf6edfdb3e29c8ab4c8ea45e68607",
+      "title": "AI가 카드 결제하는 시대…비자·마스터는 '인증망 구축', 국내는 '제도 공백'",
+      "source": "위키리크스한국",
+      "publishedAt": "2026-12-08T15:46:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iSWxNQjN6WFlBaHpqZXJmV0Z3eGlYckM0aGpYQ3lZYnp5aU96b3NFYmZDOG91TVhZRVJIMnRaTW5lSFZpRlBuNWVwUUdrUFViOEFlN2JmWGpUTHU3ckpxbU9SVFg3NzYzNGJ1VFNkNXY?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "비자·마스터는 AI 카드 결제용 인증망을 구축하는데 국내는 제도가 비어 있다는 지적이 나왔다."
+      ],
+      "insight": "비자·마스터 에이전트 인증 방식을 정리해 국내 카드 인증 흐름과 차이를 표로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "ca1b7d931a87a8cc7e78bca232bf463ba4734133",
+      "title": "페이코 개인정보 606만명 유출…일부 주민등록번호·신분증도 포함",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-08T14:38:26+09:00",
+      "link": "https://www.fnnews.com/news/202612081432024755",
+      "category": "payment",
+      "summary": [
+        "페이코 개인회원 570만명·가맹점회원 36만명 등 606만명 정보가 유출됐다.",
+        "이름·주소·계좌번호에 일부 주민등록번호·신분증 이미지도 포함됐다.",
+        "결제정보는 유출되지 않았고 경찰이 수사에 착수했다."
+      ],
+      "insight": "신분증 사본·주민번호 보관 위치와 암호화·보존기간을 우리 시스템에서 오늘 점검.",
+      "importance": 3,
+      "why": [
+        "NHN 클라우드·두레이에 이어 같은 계열 인프라를 쓰는 페이코까지 뚫렸다.",
+        "간편결제사의 클라우드 의존 보안 체계에 대한 당국 점검이 강화될 수 있다."
+      ]
+    },
+    {
+      "id": "ec1f804a3033706b6c846c2079ec6e827a029cc5",
+      "title": "비피엠지 美 자회사 아라코어, 루딕과 맞손... RWA·기관용 결제 인프라 협력",
+      "source": "시장경제신문",
+      "publishedAt": "2026-12-08T13:51:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE80MHJ4S195QXhna1dxd2pWZWlnUVFkZnRpWUwxRHNQMDJlaHpGalk3ZEE5QTAzNzRBcmRjWXhmQlNyLXI5T0NNanA2SG1xcFlGUTVPTl9GWnBmLVpYZkZGc2h1aU4tcW56V1JCcUtpRTg?oc=5",
+      "category": "settlement",
+      "summary": [
+        "비피엠지 미국 자회사 아라코어가 루딕과 실물자산 토큰화·기관용 결제 인프라 협력을 맺었다."
+      ],
+      "insight": "RWA 토큰 정산이 기관 B2B 대금 정산에 쓰일 수 있는지 사례를 모아 정리.",
+      "importance": 1
+    },
+    {
+      "id": "6991c16cee846bbb658443e3d0cfb2832f7c8de8",
+      "title": "어쎈드, ‘제9회 핀테크 아이디어 공모전’ 대상",
+      "source": "와우테일",
+      "publishedAt": "2026-12-08T13:45:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5HTzFCRmlWNmdiU3cxN19wX0FPRFlnM0g3dml0OHpuS201am9WdzZBQnR2ZlFyOTlqWkNPUlRrTlBWVzhoS3BESDhQZGZCdmc?oc=5",
+      "category": "market",
+      "summary": [
+        "어쎈드가 제9회 핀테크 아이디어 공모전에서 대상을 받았다."
+      ],
+      "insight": "수상 아이디어가 결제·정산 영역인지 확인해 제휴 후보 목록에 반영.",
+      "importance": 1
+    },
+    {
+      "id": "df3b9c2fc5a8af71286486065015788a6bea7324",
+      "title": "AI 에이전트는 은행 및 결제 수익에 1,600억 달러 규모의 영향을 미칠 수 있습니다.",
+      "source": "Vietnam.vn",
+      "publishedAt": "2026-12-08T13:35:40+09:00",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVzVpdC03ZkZIOWpPSkN3LXNEajEtUmhzY0pyT0NwSXFzTm9DaFZuQlo5S0NXUm1EMGlPT1F1VXhuc2xJOG13SVFTaXdZaEx3Q01TT2xOeGtlODN4Y25nZFZ3S2lsMkc5amY5a3VyZlNLcS1rLWNPbjZSS3NYTnZUNTRXWFhzX2RueFBqdFJISlBXQWUzZUt2azU1a3o3b1pz?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트가 은행·결제 수익 1600억달러에 영향을 줄 수 있다는 분석이 나왔다."
+      ],
+      "insight": "에이전트 결제로 줄어들 수 있는 수익원(수수료·노출 광고)을 우리 매출 구조에서 표시.",
+      "importance": 1
+    },
+    {
+      "id": "d441a047d04c91eedf60228cbd7b80209a6acd70",
+      "title": "[자영업 리포트] 최장 7일 걸리던 카드·배달 정산, 익일 지급 도입… 소상공인 570여 단체 맞손",
+      "source": "퍼블릭뉴스통신",
+      "publishedAt": "2026-12-08T12:17:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XWjJadUFZMTFzZFM5emRIT3FGX1pvTXdfVE95ZkQ4akIxR2FYVGN1ZDdiaW5aN3NTYzRMZG5fU1Z2b1VsSXNMWEZxUFExUnJqSThHNWpiTS1JV3FiY1U4bmpCanJKaGdiVE5F?oc=5",
+      "category": "settlement",
+      "summary": [
+        "최장 7일 걸리던 카드·배달 정산에 익일 지급이 도입되고 소상공인 570여 단체가 손을 잡았다."
+      ],
+      "insight": "익일 지급이 표준이 될 때 우리 가맹점 정산 주기·선정산 수수료 경쟁력을 재점검.",
+      "importance": 2
+    }
+  ]
+}
