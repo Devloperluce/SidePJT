@@ -1,0 +1,256 @@
+{
+  "date": "2026-12-10",
+  "window": {
+    "from": "2026-12-09T07:00:00+09:00",
+    "to": "2026-12-10T05:52:54+09:00"
+  },
+  "generatedAt": "2026-12-10T07:38:43+09:00",
+  "overview": {
+    "headline": "스테이블코인, 발행보다 결제·정산 실사용으로",
+    "points": [
+      "스테이블코인 결제액은 45% 늘고 유로·영국·원화 코인 논의도 이어진다.",
+      "네이버·토스 수수료 경쟁과 최소 충전 손질로 간편결제 수익 구조가 흔들린다.",
+      "AI 대리 결제는 1% 미만이지만 책임·식별 기준 마련이 과제로 떠올랐다."
+    ]
+  },
+  "top3": [
+    "3ddddf65d3c05ee9a78c7191ddacf2a0858de15f",
+    "0bb97480d0504e50e740e5756517ac4765733f1a",
+    "5eb2c95f0ff9ee624e6e642710386559f183da04"
+  ],
+  "items": [
+    {
+      "id": "5eb2c95f0ff9ee624e6e642710386559f183da04",
+      "title": "공급량은 제자리, 결제액은 증가…스테이블코인 역할 바뀌나",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-10T00:10:00+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721754",
+      "category": "settlement",
+      "summary": [
+        "올해 첫 9개월 스테이블코인 공급은 0.4% 늘어난 약 3050억달러에 그쳤다.",
+        "같은 기간 결제 거래액은 45% 늘어난 4820억달러로 집계됐다.",
+        "활용처가 코인 매매에서 국경 간 송금·기업 결제로 넓어지고 있다."
+      ],
+      "insight": "자사 해외송금·B2B 정산 건 중 스테이블코인으로 대체 가능한 구간과 비용 차이를 추려볼 것.",
+      "importance": 2,
+      "why": [
+        "은행 해외송금은 국내 이체보다 느리고 비싸 대체 수단 수요가 있었다.",
+        "발행량 경쟁보다 실제 결제 처리량이 사업자 평가 기준이 될 수 있다."
+      ]
+    },
+    {
+      "id": "de8456d21ecfdc2e43f8c43aa0a6e961baac3758",
+      "title": "앵커리지디지털, 스테이블코인 발행 추진…ADI와 파트너십",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-10T00:04:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EX1ZCNXhmRUdRdGJZZGFBTS0wQmRyMGdpaHFpVWJuRjR2R0dVM3VsZE1fYTE5MjRnU0liQjlsSmpxM0M2bWpYRVR2enh1T2hB?oc=5",
+      "category": "market",
+      "summary": [
+        "앵커리지디지털이 ADI와 손잡고 스테이블코인 발행을 추진한다."
+      ],
+      "insight": "은행·수탁사 발행 스테이블코인의 결제 연동 조건(API·상환 절차)을 메모해 둘 것.",
+      "importance": 1
+    },
+    {
+      "id": "8b4319891128a7a05e24b1df0723434f66c3fbf5",
+      "title": "USDC·EURC 영국 증권 결제 후보로…‘개별 승인’",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-09T22:18:41+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUU3lkXzRYclRXeTdtZ01UekI2ODhyT1dJeUVVbmtUTmFOSENoc3ppanFNam1FOEJYWWpSZTdTdnNCR1JiS3E0a0J3?oc=5",
+      "category": "regulation",
+      "summary": [
+        "서클의 USDC·EURC가 영국 증권 결제 수단 후보로 거론된다.",
+        "승인은 개별 심사 방식으로 이뤄진다."
+      ],
+      "insight": "증권 결제에 스테이블코인을 허용하는 해외 사례를 원화 스테이블코인 논의와 비교해 정리.",
+      "importance": 2
+    },
+    {
+      "id": "3ddddf65d3c05ee9a78c7191ddacf2a0858de15f",
+      "title": "결제 시장 노리는 네이버·토스, 카드·VAN사와 수십조원 수수료 경쟁",
+      "source": "Chosunbiz",
+      "publishedAt": "2026-12-09T21:14:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMzk4SVRPSzVPVkFSSmVfWXRFQTIwdExUS0l0RFhMclJNYkhwUkNPdHh1SFNwb0RzNGJYd0xNOWdwNFp0UjlqS2pJN2N4M1hFN1d6TWplRDlvOHhZbU1maEFqaVNhc0IyNF9hQXRpNXRRVi1NQnZmZWZLbnl1UU1VTtIBlAFBVV95cUxOWGcwQm9aTmlTcHVZcFVUQnZBbVB5bHJ4cHM1Ui03U0lsWjZpMWpuY2FoelFtOGlaUVd3TFNLeUFSU0IyNkstWWFycVdxUlZzUDhWWGNNb2dQUHpBX3RjRU5nSDlCeEJCOWtfWnNxbWRsQnhHN1NDaTJZeGJtdWVKT2JlQ0FLTHNGR1FhaWlLWjg0a1kx?oc=5",
+      "category": "market",
+      "summary": [
+        "네이버·토스가 결제 시장 공략에 나서며 카드사·VAN사와 수수료 경쟁을 벌이고 있다.",
+        "걸린 수수료 규모는 수십조원으로 거론된다."
+      ],
+      "insight": "네이버페이·토스페이의 가맹점 수수료와 VAN 대체 범위를 자사 요율표와 나란히 비교.",
+      "importance": 3,
+      "why": [
+        "간편결제사가 온라인을 넘어 오프라인 단말·승인 영역까지 넓혀 왔다.",
+        "카드사·VAN사 중심의 수수료 배분 구조가 재편될 수 있다."
+      ]
+    },
+    {
+      "id": "71a3485f65b07a9d50c251ae9d4e796a27297f74",
+      "title": "리플이 꼽은 기관 도입의 다음 물결…기업 재무·스테이블코인 주목",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-09T20:00:00+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721708",
+      "category": "market",
+      "summary": [
+        "리플이 기관 디지털자산 도입의 다음 동력으로 기업 재무와 스테이블코인을 꼽았다.",
+        "리플 CFO는 골드만삭스 금융서비스 콘퍼런스에서 BNY멜론·제로해시 임원과 논의했다."
+      ],
+      "insight": "기업 고객 자금관리(재무) 흐름에 스테이블코인 정산을 붙일 수요가 있는지 영업팀에 확인.",
+      "importance": 1
+    },
+    {
+      "id": "369c2d6166712d3dd35f27fe571a40c323a402d5",
+      "title": "[단독]상품권 테더 결제…동대문 뚫은 달러코인",
+      "source": "서울경제",
+      "publishedAt": "2026-12-09T17:48:58+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHZXQ0ZmctQkk3Ujg5SVoyY2hYc0xPWkJ0OG9NdFRYTDYzYkkwSVpjY2xPTzROdGwweXRnOTFLZ3RvOTJZZjVvZlZNY1Y4Q3BJakHSAVNBVV95cUxPVU4yR0hPV1g0SW84ZkxRWnBZTFdtbXVVVE9sSlpjT0RiRWxVdy01UXU0ajV1NDU4ZG9QUERub2ZwdTBNZDR6dXpRaU1BcG00dHdxQQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "동대문 상권에서 상품권 구매 등에 테더(USDT) 결제가 쓰이고 있다."
+      ],
+      "insight": "국내 오프라인에서 달러 코인이 쓰이는 거래 유형과 원화 정산 경로를 파악해 리스크 점검.",
+      "importance": 2
+    },
+    {
+      "id": "99be29d9d38d0c2ce0f22c6234e02d781f6776cd",
+      "title": "AI비서 ‘피클’ 등장에…은행 상담 제한·카드사 식별 난감",
+      "source": "아시아투데이",
+      "publishedAt": "2026-12-09T17:23:30+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RNVlQd2Z2NXBQN0dDVVpzRzBEM1VfdXpfbER3YWVPVC1KeWJqUnNGcC1XSENLTS1kdjdaZDUzOHRvRnlranRJVkt1c2cyQ1VzZXFPcDVmNUcyZGhmQ01NWWZoYm43dHlURDBEdWR3?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI비서 '피클'이 등장하자 은행은 상담을 제한하고 카드사는 이용자 식별에 어려움을 겪고 있다."
+      ],
+      "insight": "AI 비서가 대신 접속할 때 자사 본인확인·이상거래 탐지가 어떻게 판단하는지 시나리오 점검.",
+      "importance": 2
+    },
+    {
+      "id": "0bb97480d0504e50e740e5756517ac4765733f1a",
+      "title": "1000원 결제에 1만원 자동충전…간편결제 ‘최소 충전’ 손질 나서",
+      "source": "브릿지경제",
+      "publishedAt": "2026-12-09T15:40:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PNWNEaW4xbkVtVDRnM2pFY2RNM3RibmM4cFRCZjZ6U04yel9qV3pad2YxX1NiMXZnVzl4cmNlSUZfRmh6YzZZY0pqSUV0Mm9oVE9lMzdwOEtqUQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "1000원을 결제해도 1만원이 자동충전되는 간편결제 '최소 충전' 방식에 손질이 추진된다."
+      ],
+      "insight": "자사 선불 자동충전의 최소 단위·환불 조건을 점검하고 결제액만큼 충전하는 안의 영향 추정.",
+      "importance": 3,
+      "why": [
+        "선불 충전금이 쌓일수록 이용자 자금 보호 문제가 계속 지적돼 왔다.",
+        "충전 단위가 줄면 선불 잔액과 충전 수수료 기반 수익이 줄 수 있다."
+      ]
+    },
+    {
+      "id": "9bddbaeb5f3bbbc80125fc5323b691c16fd64120",
+      "title": "AI 환각이 유발한 오송금, 누구 책임인가…법적 백지 상태에 놓인 에이전틱 금융",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-09T14:51:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zNVVSX0R6dFN5Z1ZRejYxZUViYmhKREx0LVhjTEVIZ2kyekN1M2tHdXFmY3Y2VUUyaEhXRW1EUjAtLTBtSXBWZjYzelpMMlNUWWZKTGlR?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 환각으로 생긴 오송금의 책임을 누가 질지 법적 기준이 없는 상태다.",
+        "AI가 대신 예약·결제하는 서비스에서도 책임 공백이 지적된다."
+      ],
+      "insight": "에이전트 결제 약관에 오결제 시 책임 주체·취소 절차를 어떻게 넣을지 초안 작성.",
+      "importance": 2
+    },
+    {
+      "id": "83ffe6e71aa9f94a3c1f342a53037e3dc67b1cfc",
+      "title": "유럽 컨소시엄 퀴발라스, 이더리움서 유로 스테이블코인 첫 발행",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-09T11:34:04+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721675",
+      "category": "settlement",
+      "summary": [
+        "유럽 은행 컨소시엄 퀴발라스가 이더리움에서 유로 스테이블코인 'EURqi' 발행을 시작했다.",
+        "일부 파트너사에 먼저 공급하고 2027년 초 상장으로 유통을 넓힌다."
+      ],
+      "insight": "은행 컨소시엄형 발행 모델을 국내 은행권 원화 코인 논의와 비교해 참여 구조 정리.",
+      "importance": 2
+    },
+    {
+      "id": "9b20d6852cb26aa009202a48a7a6dc546be2dbf1",
+      "title": "핀테크, 혁신보다 보안이 먼저…투자 우선순위 변화",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-09T10:58:00+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721649",
+      "category": "market",
+      "summary": [
+        "AI 기반 사이버 공격 우려로 금융사가 신규 서비스보다 보안에 투자를 돌리고 있다.",
+        "HSBC는 연말까지 비필수 기술 변경을 멈추고 인력을 보안에 집중한다."
+      ],
+      "insight": "연말 코드 동결 기간과 보안 점검 일정을 정해 신규 기능 출시 일정에 반영.",
+      "importance": 1
+    },
+    {
+      "id": "c4d2b8f04d4d6aff9182bc5aea4e89ad8eb5b8bb",
+      "title": "요기요, 최대 5개 가게 메뉴 한 번에 결제…통합 장바구니 개편",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-09T10:50:07+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261209104914",
+      "category": "payment",
+      "summary": [
+        "요기요가 최대 5개 가게 메뉴를 한 번에 결제하는 기능을 추가했다.",
+        "배달·포장이 섞여도 통합 결제되며 할인·포인트는 가게별로 적용된다."
+      ],
+      "insight": "한 번 결제를 여러 가맹점으로 나눠 정산하는 분할 정산·부분취소 처리 방식을 점검.",
+      "importance": 2
+    },
+    {
+      "id": "c0bcf787bde89fc2262929097271645554b76c31",
+      "title": "이나인페이, 보안사고 여파에 IPO 일정 내년 1월로 연기",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-09T10:38:49+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645333",
+      "category": "market",
+      "summary": [
+        "해외송금업체 이나인페이가 보안사고로 상장 공모를 내년 1월로 미뤘다.",
+        "운영자금 비정상 이체와 고객 개인정보 유출이 확인됐다.",
+        "수요예측은 1월 8~14일, 청약은 19~20일로 바뀌었다."
+      ],
+      "insight": "자금관리 시스템의 이체 승인 단계와 이상 이체 탐지 기준을 송금사 사고 사례에 비춰 점검.",
+      "importance": 2
+    },
+    {
+      "id": "bd49636251f94aef33d842c71ca86be0a7fbba5e",
+      "title": "[쇼핑·소비] AI 대리 결제 1% 미만…‘마지막 버튼’은 사람이 눌렀다",
+      "source": "코인리더스",
+      "publishedAt": "2026-12-09T10:02:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hUm9jNW5FYW15d0Z5N0s1QWJjdWZTUEtjeG12WWhQX19wdzh0VURxZkRZU2tnWE8wQmg4c2VWU1dlamJMRTFPMS1R?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "쇼핑에서 AI가 대신 결제한 비중은 1% 미만에 그쳤다.",
+        "AI로 상품을 찾더라도 마지막 결제는 사람이 직접 했다."
+      ],
+      "insight": "에이전트 결제보다 AI 탐색 후 결제 전환 구간(간편결제 버튼 노출)을 먼저 개선할지 검토.",
+      "importance": 2
+    },
+    {
+      "id": "0637fefb7f533a9eeccef7a36e0ca40c4f1ede4f",
+      "title": "원화 스테이블코인 발행 논의 본격화…업계, 달러 코인 결제·정산 인프라 선점 나선다",
+      "source": "www.thedailyeconomy.kr",
+      "publishedAt": "2026-12-09T09:31:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BckRXdUhxMzl5d1BJeV9JdWFCTm1mRWtHY29MZ183SEhFd0RCN3o2c2JuRk1QS2IxVVZIYnljcHNfS2tUWDdDZm1KNEJSOWxjQmJhMW1Lbnh2TE1Zb1FZaFh5NENLQ3NCT0d1MVdoV2c?oc=5",
+      "category": "settlement",
+      "summary": [
+        "원화 스테이블코인 발행 논의가 본격화되고 있다.",
+        "업계는 달러 코인 결제·정산 인프라 선점에 나섰다."
+      ],
+      "insight": "원화·달러 스테이블코인 정산을 붙일 경우 가맹점 정산 주기·환전 비용 변화를 시나리오로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "f55ae42ce5ceea2e22d0d17828b368f235ec561f",
+      "title": "AI가 쇼핑하고 결제까지 OK…日서 AI 전용 선불카드 등장",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-09T09:11:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tZG1Ma3l4WkhidGNJSTE3dVZfdDR2UmY5OEYwWVBJc3JoTndYbk9GdGRCcnRpY1RZVzZ6ckRxQjU2UEJURHFuTGhRNFN2eVNTOFNLT3hHazFIcUpSeUVRcE1DVng3N0hrVWs5Y1hndm84MFk?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "일본에서 AI가 쇼핑·결제에 쓰는 AI 전용 선불카드가 나왔다."
+      ],
+      "insight": "AI 전용 선불 한도카드를 자사 선불·가상카드 기능으로 구현할 수 있는지 요건 정리.",
+      "importance": 2
+    }
+  ]
+}
