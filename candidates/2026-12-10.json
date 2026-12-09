@@ -2,11 +2,200 @@
   "date": "2026-12-10",
   "window": {
     "from": "2026-12-09T07:00:00+09:00",
-    "to": "2026-12-09T13:46:32+09:00"
+    "to": "2026-12-10T05:52:54+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "f4f4a6fdf7cb6608f69c6b6a772f3f141f798de7",
+      "title": "스테이블코인, 2026년 고전…월가·AI 에이전트가 새 성장 동력 될 가능성",
+      "source": "CoinDesk",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRU5QaWg4dnlOTkZaMTRYM1lQZVllWlc1cHc1dFR2WE1sTGp0U3RlSmR4NjV3bkkxMWtfendrcWctcVZ4VW1WdW1kVUpseVk0d1BlRC0yUjBRakd0R1VKUWIyendfNmFiVURRbVgzcExpdHd2TDNsVjJKUmpDYkk2bmFhckwxa2VvVGl3ZHNTeW5VUGtUOFpod0pkU1ZCTHU1eFFRUDNtaWtHcjNPOWNfVWZtSUZQVVlmd3VCbzJyUXdyS1Z1blZNakFNMk9USWc0UXVENHI1Yw?oc=5",
+      "publishedAt": "2026-12-10T02:14:15+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "e67c643334663499d1fd24552e0b4ed9a7ed3d28",
+      "title": "HIFI CEO “공급 감소가 결제 수요 약화 뜻하진 않아”",
+      "source": "토큰포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wMVRsLV9ONFJMZlloQmpqMmxOWXV3M0FHQnpaU0tKYTEtVlNGXzdJekFyajdXM2JqTTltMENhMlhwWG5hc0gzT1FMOFNGbjdadkd3VlBmRzBSQkRIakFWctIBZkFVX3lxTE5vRU1ra3JJYklTQTRPYTRvYjJHQ2R2NGtFbkVYdDB2YjBYQXlPODFwbkhObHJ1TEI1N0psWkpUSTdmeWg2bVFyeC1CRnN2V0hYRjhEdjVLM09sM0JPT1d6VUp3RlRmQQ?oc=5",
+      "publishedAt": "2026-12-10T02:05:08+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c4cf2ff18bd7b2188c21d0dda3d989a8f31838b8",
+      "title": "솔라나(SOL), AI 시대 새로운 결제 인프라 부상할까…스테이블코인과의 결합 주목",
+      "source": "CBC뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5JY1d6SWQxNExQUkppUy1hdlZaa1dtbi1JVlhhempqemhlR01FYV9qUlB2Sk9zR2VsZnZJcWZWRWRqX1c4Rzc4SUIyMmNPTnIybmJFQVFadUt2SWRudGEzZG1PYUsxaWtH?oc=5",
+      "publishedAt": "2026-12-10T01:05:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "5eb2c95f0ff9ee624e6e642710386559f183da04",
+      "title": "공급량은 제자리, 결제액은 증가…스테이블코인 역할 바뀌나",
+      "source": "디지털투데이",
+      "description": "스테이블코인 공급 증가세가 둔화한 가운데 결제에 쓰인 금액은 대폭 늘어난 것으로 집계됐다. 9일(현지시간) 블록체인 매체 유투데이는 암호화폐를 사고팔 때 주로 쓰이던 스테이블코인의 활용 범위가 국경 간 송금과 기업 결제로 넓어지고 있다고 전했다. 올해 첫 9개월간 스테이블코인 공급량은 0.4% 늘어난 약 3050억달러에 그쳤다. 반면 같은 기간 결제 거래액은 45% 증가한 4820억달러를 기록했다.스테이블코인 결제 수요는 국경 간 거래에서 늘고 있다. 해외 송금은 국내 은행 이체보다 처리 시간이 길고 수",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721754",
+      "publishedAt": "2026-12-10T00:10:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "de8456d21ecfdc2e43f8c43aa0a6e961baac3758",
+      "title": "앵커리지디지털, 스테이블코인 발행 추진…ADI와 파트너십",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EX1ZCNXhmRUdRdGJZZGFBTS0wQmRyMGdpaHFpVWJuRjR2R0dVM3VsZE1fYTE5MjRnU0liQjlsSmpxM0M2bWpYRVR2enh1T2hB?oc=5",
+      "publishedAt": "2026-12-10T00:04:02+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "8b4319891128a7a05e24b1df0723434f66c3fbf5",
+      "title": "USDC·EURC 영국 증권 결제 후보로…‘개별 승인’",
+      "source": "코인리더스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBUU3lkXzRYclRXeTdtZ01UekI2ODhyT1dJeUVVbmtUTmFOSENoc3ppanFNam1FOEJYWWpSZTdTdnNCR1JiS3E0a0J3?oc=5",
+      "publishedAt": "2026-12-09T22:18:41+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "3ddddf65d3c05ee9a78c7191ddacf2a0858de15f",
+      "title": "결제 시장 노리는 네이버·토스, 카드·VAN사와 수십조원 수수료 경쟁",
+      "source": "Chosunbiz",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMzk4SVRPSzVPVkFSSmVfWXRFQTIwdExUS0l0RFhMclJNYkhwUkNPdHh1SFNwb0RzNGJYd0xNOWdwNFp0UjlqS2pJN2N4M1hFN1d6TWplRDlvOHhZbU1maEFqaVNhc0IyNF9hQXRpNXRRVi1NQnZmZWZLbnl1UU1VTtIBlAFBVV95cUxOWGcwQm9aTmlTcHVZcFVUQnZBbVB5bHJ4cHM1Ui03U0lsWjZpMWpuY2FoelFtOGlaUVd3TFNLeUFSU0IyNkstWWFycVdxUlZzUDhWWGNNb2dQUHpBX3RjRU5nSDlCeEJCOWtfWnNxbWRsQnhHN1NDaTJZeGJtdWVKT2JlQ0FLTHNGR1FhaWlLWjg0a1kx?oc=5",
+      "publishedAt": "2026-12-09T21:14:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "fa54693b153b0457cf48baa9e24113c033f488f5",
+      "title": "핀테크 뜻과 주요 기업 5곳, 핀테크 관련주 추천 종목의 이유 4가지",
+      "source": "한국공공정책신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE1KaDFxTWdRbjN6UWdIV1dtM0ZoU2EwajVZZHk5SXlnQTdlOVVMc2tTdWNHVlpNSjRCZGcyMFZPN3BuN3M?oc=5",
+      "publishedAt": "2026-12-09T20:02:59+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "71a3485f65b07a9d50c251ae9d4e796a27297f74",
+      "title": "리플이 꼽은 기관 도입의 다음 물결…기업 재무·스테이블코인 주목",
+      "source": "디지털투데이",
+      "description": "리플이 기관의 디지털 자산 도입을 이끌 다음 동력으로 기업 재무 부문과 스테이블코인을 지목했다. 기존 금융권의 대규모 자금 흐름을 블록체인으로 연결하는 것이 향후 시장 확산의 핵심 기회라는 분석이다.8일(이하 현지시간) 유투데이에 따르면 리플은 7일부터 9일까지 열린 골드만삭스 2026 금융서비스 콘퍼런스의 첫 '디지털 자산의 날' 행사에 참여했다. 존 빌리치(Jon Bilich) 리플 최고재무책임자(CFO)는 캐럴린 와인버그 BNY멜론 임원, 에드워드 우드퍼드 제로해시 최고경영자(CEO)와 함께 '",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721708",
+      "publishedAt": "2026-12-09T20:00:00+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "3ed7e328b5d86badb65cb3f22613281a06736626",
+      "title": "‘간편결제 앱’서 개인정보 유출 “또 털렸나” 커지는 소비자 불안",
+      "source": "경남신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WWjFiU3NzM1IyY1YweFktUDl4ZWdlcm1taHRGdU5LSzc4elFIMlZXVjRUcldBZzZRTUpUWDNXUnpuRklJTFd2Q2l3VlBkdWM2WDlnSmtEcllNUQ?oc=5",
+      "publishedAt": "2026-12-09T19:01:16+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "369c2d6166712d3dd35f27fe571a40c323a402d5",
+      "title": "[단독]상품권 테더 결제…동대문 뚫은 달러코인",
+      "source": "서울경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBHZXQ0ZmctQkk3Ujg5SVoyY2hYc0xPWkJ0OG9NdFRYTDYzYkkwSVpjY2xPTzROdGwweXRnOTFLZ3RvOTJZZjVvZlZNY1Y4Q3BJakHSAVNBVV95cUxPVU4yR0hPV1g0SW84ZkxRWnBZTFdtbXVVVE9sSlpjT0RiRWxVdy01UXU0ajV1NDU4ZG9QUERub2ZwdTBNZDR6dXpRaU1BcG00dHdxQQ?oc=5",
+      "publishedAt": "2026-12-09T17:48:58+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "43c06a4d241a09f54dce423b30925ff398f1ba70",
+      "title": "페이코 덮친 해킹, 한게임은 안전할까…NHN, 계열사 전수조사",
+      "source": "블로터",
+      "description": "NHN클라우드의 광주 데이터센터에서 시작된 침해사고가 판교 리전으로 번져 NHN페이코의 대규모 개인정보 유출로 이어지면서 NHN의 다른 계열사와 서비스에도 영향이 미쳤을지 관심이 쏠린다. NHN이 자회사 피해 여부를 조사 중인 가운데 한게임 등 게임 서비스의 운영 인프라가 사고가 발생한 클라우드 환경과 어떻게 분리돼 있는지도 주목된다.9일 업계에 따르면 NHN클라우드의 데이터센터 침해사고로 결제 계열사인 NHN페이코에서 개인정보 유출이 발생했으나 한게임 등 게임 부문에서는 현재까지 피해가 확인되지 않은 것으로 파악됐다.NHN 관계자",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680817",
+      "publishedAt": "2026-12-09T17:41:31+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "99be29d9d38d0c2ce0f22c6234e02d781f6776cd",
+      "title": "AI비서 ‘피클’ 등장에…은행 상담 제한·카드사 식별 난감",
+      "source": "아시아투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RNVlQd2Z2NXBQN0dDVVpzRzBEM1VfdXpfbER3YWVPVC1KeWJqUnNGcC1XSENLTS1kdjdaZDUzOHRvRnlranRJVkt1c2cyQ1VzZXFPcDVmNUcyZGhmQ01NWWZoYm43dHlURDBEdWR3?oc=5",
+      "publishedAt": "2026-12-09T17:23:30+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "90947667b5745b1a02a6ef38337f2b2cd5ff466f",
+      "title": "이삭토스트 영상 대박에…이삭엔지니어링 돌연 상한가 “이것이 국장”",
+      "source": "매일경제",
+      "description": "제조자동화공급 이삭엔지니어링 호재성 공시 없는데 장중 상한가 ‘2500만 조회수 영상 덕’ 분석도 종토방에선 “이순채덕분에 익절”코스닥 상장사 이삭엔지니어링이 9일 장중 상한가를 ..",
+      "link": "https://www.mk.co.kr/news/stock/12229994",
+      "publishedAt": "2026-12-09T16:08:11+09:00",
+      "feed": "매일경제"
+    },
+    {
+      "id": "ef6838528b338625424522cec4925345130ec49e",
+      "title": "[톺아보기] 카카오뱅크 독주 속 케이뱅크·토스뱅크 2위 '각축전'",
+      "source": "서울파이낸스",
+      "description": "국내 1호 인터넷전문은행으로 출범한 케이뱅크(케뱅)의 입지가 좁아지고 있다. 초기 비대면 금융 혁신을 주도했지만, 카카오뱅크(카뱅)에 크게 뒤쳐졌을 뿐 아니라 업계 막내 격인 토스뱅크(토뱅)에 2위 자리마저 위협받는 처지가 됐다.초기 자본 확충 차질로 성장의 적기를 놓쳤을 뿐만 아니라 독자적인 플랫폼과 수익 기반을 확보하는 데도 속도를 내지 못한 영향이다. 기업금융과 디지털자산으로 사업 전환을 시도하고 있지만, 실적 개선으로 이어질지는 미지수다.일각에선 준공공기관 성격의 KT 중심 지배구조와 조직문화가",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645361",
+      "publishedAt": "2026-12-09T15:56:33+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "b18355dc1709c0605b16998fdf4bd09031184d74",
+      "title": "07화 AI로 찾고 결제는 직접, 블랙프라이데이의 숫자",
+      "source": "브런치",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mUm9LWlZZUW9yQjZVNkpmbDlFeHIxeDhKTVc4UEtEUEt4OFpOU2pPSGM2QlZjUzQ1OU5BMnRrZUdDTlFvOHdLXzNrQmluZHljOFE?oc=5",
+      "publishedAt": "2026-12-09T15:50:23+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "3f65d6c5d87c329b9f35d597bdb62099982d3e9e",
+      "title": "쿠콘, AI·글로벌페이·정산·월렛 중심 신사업 확대 ··· 글로벌 시장 공략 가속",
+      "source": "데이터넷",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QdktoZmtORFgtNUQ0VGtPYnJ3Zk9rM0QxcFh5ZVh4Rk5SUEdEQlZ2RXZJbHZqeXNYdTdIMm9ueFZOb1dUY2lQeDRjbmljTUxXVmZpeWdLc1QxdXBrdmZjLURFRW5vWk1xMS1zNA?oc=5",
+      "publishedAt": "2026-12-09T15:40:31+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "0bb97480d0504e50e740e5756517ac4765733f1a",
+      "title": "1000원 결제에 1만원 자동충전…간편결제 ‘최소 충전’ 손질 나서",
+      "source": "브릿지경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5PNWNEaW4xbkVtVDRnM2pFY2RNM3RibmM4cFRCZjZ6U04yel9qV3pad2YxX1NiMXZnVzl4cmNlSUZfRmh6YzZZY0pqSUV0Mm9oVE9lMzdwOEtqUQ?oc=5",
+      "publishedAt": "2026-12-09T15:40:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "9bddbaeb5f3bbbc80125fc5323b691c16fd64120",
+      "title": "AI 환각이 유발한 오송금, 누구 책임인가…법적 백지 상태에 놓인 에이전틱 금융",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9zNVVSX0R6dFN5Z1ZRejYxZUViYmhKREx0LVhjTEVIZ2kyekN1M2tHdXFmY3Y2VUUyaEhXRW1EUjAtLTBtSXBWZjYzelpMMlNUWWZKTGlR?oc=5",
+      "publishedAt": "2026-12-09T14:51:36+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "41b79bf8c1f60378339d0ca40652ed8e01da7cd3",
+      "title": "어쎈드, ‘코리아 핀테크 위크 2026’ 핀테크 아이디어 공모전 대상 수상",
+      "source": "beSUCCESS",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5GQXM5RjJlZW1fSzlLUHl6c0lmZm5YdXFHRjgxNi1jNzIzYUswNmFJZ1I1ZzZieWNYeEV4djNIX19NWl9YNlE?oc=5",
+      "publishedAt": "2026-12-09T14:21:24+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "62e55a16a32d2405ff99dac88e868d0e358e058d",
+      "title": "해킹도 벅찬데 AI 에이전트 결제까지 확산…카드사 보안 대응 과제는",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5uM1BMRmM4YXQxV3ZYemM1T3FZNTdXdmh3NXVnRUtzd1NXQ2JoNUIxdlMwaFkyZ1R2bUtRSHlWLUZ5clpOcWFCYUsyU2VzXy1oajlCeURXM1EtcldkNDJ5WNIBeEFVX3lxTE1RRjgxVURwYzl2Sm9LLTBGVEp3TE1sMFNKUzFJN2lKakZYQldoV1JUeGFGMGFNNDhTVlViMUgzSWZVaGtHZC00X1B5TmZTY1RyYXQ2Zm1wbTdzel9tazhTVmpiTlhBaWhZYUlrR3Nxa1VvMFFNUEFCcg?oc=5",
+      "publishedAt": "2026-12-09T13:53:17+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
     {
       "id": "7a161c92ae93778d47a6d4a280dc865b2e513054",
       "title": "\"이게 국장이지\"…이삭토스트 알바생 인기에 이름만 닮은 기업 상한가",
@@ -15,6 +204,15 @@
       "link": "https://www.mt.co.kr/stock/2026/12/09/2026120912551095102",
       "publishedAt": "2026-12-09T13:42:37+09:00",
       "feed": "머니투데이"
+    },
+    {
+      "id": "efe83c803685dd7c17fcab6ac18f3e78b9dc9f5d",
+      "title": "[가격에 숨겨진 비밀-10] 현금으로는 아까운데 카드로는 쉽게 긁는 이유",
+      "source": "전국뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE55WmkwQkd4T1hQbFNPRWs1N1ZpRkNoZUU2X1h1MWM4WUxnaUpRZ3M2UWVIWjRRUFRKVnA0U24zcGxSa0l2RWVPd2JZMlo2QVV0R0ZFczdrcnN1YXhLcWtjZW1rSWVXUUlHTmp2bzJuY0s?oc=5",
+      "publishedAt": "2026-12-09T11:45:00+09:00",
+      "feed": "키워드: 간편결제"
     },
     {
       "id": "4fedb10cd5bdf999e645cb46e716cf86cf630108",
@@ -44,6 +242,15 @@
       "feed": "디지털투데이"
     },
     {
+      "id": "cffad1f2e658c397560f50f8939f1540c57fa91b",
+      "title": "'삼성 월렛' 연간 결제 금액 100조원 돌파…국내 간편결제 최초",
+      "source": "머니투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPNU1ab1RhYVhEbjZfc19mdF9tTUs2LXdDdzMzTUNaMzNwbmhyTVRQQ25YZWxvbHd5aUcySF9fM3FFQ014WmdTZ083T2V6UE9lV1E4NHpub3oyNzFqYWYxYnlXTmxyRm_SAWxBVV95cUxNSXdPS1NiZ3MxX2lMLVBiUy1xRzlFNlVobE5nSGMzeXFzQU4wT0VKdnd2MFAwamJlNVg0MlVTSFJkaXBtcTczNTRfUTFKeThmcVl3R3pTc3hpSE44X2NQczVDMmRLLVpwZkcwekU?oc=5",
+      "publishedAt": "2026-12-09T11:27:25+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
       "id": "7b12be593cacd9d8c7cff50ef0b51f1091424b51",
       "title": "삼성 월렛 올해 결제액 100조원 돌파…지난해 전체 96조원 웃돌아",
       "source": "데일리팝",
@@ -60,15 +267,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721666",
       "publishedAt": "2026-12-09T11:20:51+09:00",
       "feed": "디지털투데이"
-    },
-    {
-      "id": "7ebdbd0e4d09f76a6f14ca81b562f5f184f0dd25",
-      "title": "결제 시장 노리는 네이버·토스, 카드·VAN사와 수십조원 수수료 경쟁",
-      "source": "Chosunbiz",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMzk4SVRPSzVPVkFSSmVfWXRFQTIwdExUS0l0RFhMclJNYkhwUkNPdHh1SFNwb0RzNGJYd0xNOWdwNFp0UjlqS2pJN2N4M1hFN1d6TWplRDlvOHhZbU1maEFqaVNhc0IyNF9hQXRpNXRRVi1NQnZmZWZLbnl1UU1VTg?oc=5",
-      "publishedAt": "2026-12-09T11:03:00+09:00",
-      "feed": "키워드: 간편결제"
     },
     {
       "id": "9b20d6852cb26aa009202a48a7a6dc546be2dbf1",
@@ -107,12 +305,30 @@
       "feed": "서울파이낸스"
     },
     {
+      "id": "bd49636251f94aef33d842c71ca86be0a7fbba5e",
+      "title": "[쇼핑·소비] AI 대리 결제 1% 미만…‘마지막 버튼’은 사람이 눌렀다",
+      "source": "코인리더스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5hUm9jNW5FYW15d0Z5N0s1QWJjdWZTUEtjeG12WWhQX19wdzh0VURxZkRZU2tnWE8wQmg4c2VWU1dlamJMRTFPMS1R?oc=5",
+      "publishedAt": "2026-12-09T10:02:16+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
       "id": "2638946526b87b28cdb1788b4ecacf0ace24210b",
       "title": "비피엠지 자회사 아라코어, 루딕과 RWA·정산 인프라 협력 MOU",
       "source": "머니투데이",
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBoalRDOGYwQXBBSllmcGpCcnpoblBkX29tTml3Q1UwYXNCelJCVkFULVFyQWJ5Z2NpRlFtRmVVR3JvbWZ5ZFZPXzFDbUxaNDJ5QXhvWHo1S0J0WlZDal9QaE4zelNGTzFW0gFuQVVfeXFMTnVIZjd4MzZJYUExWXlzb1lEc1pvbVdRY2tSelA5VVMwZmdscFA4bWtIQUxJRkEzZkREX1hsbVJUcVNtdjVpVmUySEtnUlJISTRZV0NnN19Vc2FuTGY1dktnMmNGTzhKTTItMFMxTmc?oc=5",
       "publishedAt": "2026-12-09T09:37:03+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "0637fefb7f533a9eeccef7a36e0ca40c4f1ede4f",
+      "title": "원화 스테이블코인 발행 논의 본격화…업계, 달러 코인 결제·정산 인프라 선점 나선다",
+      "source": "www.thedailyeconomy.kr",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BckRXdUhxMzl5d1BJeV9JdWFCTm1mRWtHY29MZ183SEhFd0RCN3o2c2JuRk1QS2IxVVZIYnljcHNfS2tUWDdDZm1KNEJSOWxjQmJhMW1Lbnh2TE1Zb1FZaFh5NENLQ3NCT0d1MVdoV2c?oc=5",
+      "publishedAt": "2026-12-09T09:31:27+09:00",
       "feed": "키워드: 정산 결제"
     },
     {
@@ -141,24 +357,6 @@
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5tZG1Ma3l4WkhidGNJSTE3dVZfdDR2UmY5OEYwWVBJc3JoTndYbk9GdGRCcnRpY1RZVzZ6ckRxQjU2UEJURHFuTGhRNFN2eVNTOFNLT3hHazFIcUpSeUVRcE1DVng3N0hrVWs5Y1hndm84MFk?oc=5",
       "publishedAt": "2026-12-09T09:11:22+09:00",
       "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "d1462ad697441511a0b6970c25f0e2d7874e5ed7",
-      "title": "어쎈드, 제9회 핀테크 아이디어 공모전 대상 수상",
-      "source": "벤처타임즈",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE92REN3MXAwNjlNLVJRRGNyZE5EdGlrY0g4NDFKVjFkX1owQ2lCQzdUYjNSdTRGeXhrWEtScXB2WDlSQWMtdFhuRm5zalo2UGlqdzVqazhLU210a0tPNmZwaktBb2tCZw?oc=5",
-      "publishedAt": "2026-12-09T09:00:00+09:00",
-      "feed": "키워드: 금융위원회 핀테크"
-    },
-    {
-      "id": "27f85fef013a41e0de8dd07b7eda50973c0b8c2d",
-      "title": "영국, 디지털 증권 결제수단으로 서클 ‘USDC·EURC’ 승인",
-      "source": "블록체인투데이",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9wNF9xR3FBNnBMV0VFdWhaN0twb1pzZ2Mxa2lVQWpXd2hvY2JfRnZaSFVZOEtfUWNZM3N5ZXpYYk9xMEd1SlBoXzBEQ2swWUlsMUstcHBzYVRSYzhvSDd2c2hjb1pjLWdFeGRWdzJvWEM?oc=5",
-      "publishedAt": "2026-12-09T08:51:28+09:00",
-      "feed": "키워드: 스테이블코인 결제"
     },
     {
       "id": "ace24f9d5a000ccb66cf8220280f216753d608d7",
