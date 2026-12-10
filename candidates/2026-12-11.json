@@ -1,0 +1,263 @@
+{
+  "date": "2026-12-11",
+  "window": {
+    "from": "2026-12-10T07:00:00+09:00",
+    "to": "2026-12-10T19:23:04+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "7e9f9e2e4625f74603c1933162faa659f35e8292",
+      "title": "AI로 이상거래 포착·피해 보상 지원...토스뱅크, 금융감독원장상 수상",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크가 보이스피싱 예방에 기여한 공로를 인정받아 금융감독원장상을 받았다. 자체 인공지능(AI)을 활용한 이상거래탐지시스템(FDS)과 안면인식을 통한 인증체계로 자금세탁 적발과 의심거래 차단하는 등 성과를 인정받았다. 10일 금융권에 따르면 토스뱅크는 지난 9일 금융감독원이 개최한 '제1회 민생금융범죄 피해예방 및 적발 유공자 시상식'에서 기관으로는 유일하게 보이스피싱 예방 우수사례 부문 금융감독원장상을 수상했다. 토스뱅크 자체 집계에 따르면 올해 상반기 금융사기계좌 수는 전년 동기 대비 50.7% 줄어들었다. 토스뱅크는 의심 거래를 초기에 탐지하고 차단하는 체계를 구축해 왔다. 먼저 자체 AI 기술을 활용해 이상거래탐지시스템 기능을 강화했다. 금융사기에 악용될 가능성이 큰 거래를 탐지하고 차단한다.",
+      "link": "https://www.fnnews.com/news/202612101606189960",
+      "publishedAt": "2026-12-10T18:29:00+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "9bf9aa8f66332190e2a5eda0b39c0755e2219a31",
+      "title": "\"싼 달걀 찾아줘\" 요청에 덜컥 카드 결제…AI 비서 통제권·환급 기준 세워야",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZ1dMU3pwdzBHaDJCdGZ2bGFwX19WTTdqZVlBRDBweEJtR0hWNU1pR0s3akF4RXdJWUdjSkhkVk9BZE5lc1NSSmRMd2xJblhUZmthbU1WQ0Z2WFV5dmVGTtIBeEFVX3lxTE1LVE1zem4tTlBCOEtVbjhDSk5MME1lZTN6ZGdZVGlybjJ0Z2RxTGxWZ1JpQlRuT25WT2p1YS1NQ0ZWVktGNUd3OVU0Y3JYa1lSaG83Z29vZjFsQ0NZaXUyaG1JcDAyeUVGb0t4cDY0a3hJZ19JYmg0Yg?oc=5",
+      "publishedAt": "2026-12-10T17:58:36+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "558e577d532e20fdc3eb5419cb17b0b81f42aa9f",
+      "title": "[내 정보 27원] G마켓 감사보고서에 없는 '개인정보 준비금'",
+      "source": "블로터",
+      "description": "G마켓의 감사보고서에는 소비자 돈을 지키기 위한 법정 장치가 금액까지 빼곡히 적혀 있다. 선불충전금·정산대금 신탁 591억원, 전자금융사고 대비 법정적립금 43억원, 소비자결제대금 신탁 30억원이다. 그런데 개인정보 유출에 대비해 쌓았다는 배상 준비금은 어디에도 없다. G마켓은 주요 유통·이커머스 기업 가운데 유일하게 배상책임보험 대신 사내 준비금으로 법정 의무를 이행하고 있다. 적법한 방식이지만, 사고가 났을 때 그 돈이 실제로 있는지 외부에서 확인할 방법은 없다.10일 유통·보험업계에 따르면 쿠팡·11번가·G마켓·SSG닷컴·컬리",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680925",
+      "publishedAt": "2026-12-10T17:40:26+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "ce822060c647e66b303fcd5a3823fc6672258689",
+      "title": "미 FDIC, 은행 자회사 스테이블코인 발행 규칙 최종안 10일 심의",
+      "source": "제민일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSkJ4aG5odjNzb2N3c29QdGliM2lsMFdNUVpXOTlzQ2o2M2JEbmxidkl6cWd3dkFMYVlwU2EwTXM3Q1B2Z2xMblJQdGd2MjhuR3VKZVJJTXNIRzhQbU9qOFZla0pSUQ?oc=5",
+      "publishedAt": "2026-12-10T17:28:01+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "3fb5e37db4fab77209e5008b3175ddbd0116a6f5",
+      "title": "쿠콘, AI 데이터·글로벌 결제 신사업 확대…3분기 매출 16.9%↑",
+      "source": "국제뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0RW4xWTNSTTFNVE9OVmV5dklPTlp6Ty1DX2Y2b1MyMTE2UjYtZjYxLXJDRVFTVHlXV0dpQ1dmVU1BX0xXbmF5Sml4LXExSUJwOG03YktqQV9Oekk4Rzdacmt5dFptWF9uQ3N1V2xR?oc=5",
+      "publishedAt": "2026-12-10T17:15:31+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "d228ec73d60af6f77dbfcda3aaa8de00c38fac89",
+      "title": "알바생 영상 홀린 듯 보더니 주문도 폭주…이삭토스트, 전 매장에 홍삼 쐈다",
+      "source": "머니투데이",
+      "description": "아르바이트생이 토스트를 만드는 모습을 1인칭 시점으로 촬영한 영상이 화제를 모으면서 이삭토스트 주문량이 급증했다. 이삭토스트 본사는 바쁜 매장 직원들을 격려하기 위해 깜짝 선물을 준비했다. 10일 사회관계망(SNS)과 온라인 커뮤니티 등에 따르면 이삭토스트 본사는 최근 전국 800여개 가맹점에 응원 메시지를 담은 홍삼 세트를 발송했다. 이번 주문 대란은 지난달 25일 유튜브 채널 이순채 에 올라온 영상에서 시작됐다. 이삭토스트 1인칭 알바생 시점 이라는 제목의 영상에는 능숙한 손놀림으로 토스트를 만들고 손님까지 응대하는 아르바이트생 A씨 모습이 담겼다....",
+      "link": "https://www.mt.co.kr/society/2026/12/10/2026121016173679709",
+      "publishedAt": "2026-12-10T17:08:30+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "ba3b775948f3667b8cfd3ac08be7b78b6786d1e9",
+      "title": "더존비즈온, ERP에 비자 결제 기술 접목…기업 금융 사업 확대",
+      "source": "지디넷코리아",
+      "description": "더존비즈온이 글로벌 결제 기술 기업 비자(Visa)와 손잡고 기업 결제 및 디지털 금융 사업 확대에 나선다. 전사적자원관리(ERP) 시스템 안에서 기업 간 결제부터 정산, 자금관리까지 처리할 수 있는 환경을 마련하고 결제 단계의 보안도 강화한다는 목표다. 더존비즈온은 비자와 B2B 결제 및 임베디드 금융 솔루션 협력을 위한 업무협약(MOU)을 체결했다고 10일 밝혔다. 협약식은 이날 서울 중구 더존을지타워 거버넌스챔버에서 열렸다. 지용구 더존비즈온 공동대표 사장과 방영선 부사장, 쿠날 채터지 비자 코리아·몽골 사장 등 양사 주요 관계자가 참석했다. 이번 협약에 따라 양사는 비자의 기업 결제 및 임베디드 금융 역량을 더존비즈온의 ERP와 경영관리, 디지털 금융 플랫폼에 접목하는 방안을 모색한다. 임베디드…",
+      "link": "https://zdnet.co.kr/view/?no=20261210164858",
+      "publishedAt": "2026-12-10T16:50:54+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "55a68e15f47e6c34f25cdc7a307c7f28a8df86bb",
+      "title": "메타 AI 비서 ‘뮤즈’ 손잡은 유통 9개사, 결제는 안 내줬다",
+      "source": "마이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QYW9hUHBHdEN0ekVMZWhmaVg2amNJNkpiWEE2MGcxLTFPM09USFRLX3VJcHRMMXRyZEs2NVhtX3Jjc0pIQ0tIcUhxbFhoTnRKYmVmRDNyS2lLb3Z3ZHk4Yw?oc=5",
+      "publishedAt": "2026-12-10T15:54:24+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "64df3e817d3b7e5249a61c4a9c21a0829321778e",
+      "title": "KG파이낸셜, USDC 발행사 서클 파트너 합류…스테이블코인 결제·정산 사업 추진",
+      "source": "문화일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qbFRWQUxpbjFkdzk4ei1QQlJmaVl1S1RHY1pHeG9EV3FFb19uZkJsbS1FSGdFMmFrMW9Db0hUWi1kMlNmTXdCZmhwNHFNVU5O?oc=5",
+      "publishedAt": "2026-12-10T15:36:19+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "523cf6823c40f35ae94bff047c1cf92deb65dc19",
+      "title": "누구나 내려받는 中 AI 키미, 美 클로드와 해킹 능력 맞먹었다…'중국판 미토스' 등장",
+      "source": "디지털투데이",
+      "description": "중국 인공지능(AI) 스타트업 문샷 AI의 오픈웨이트 모델이 사이버 공격 역량 평가에서 미국 선두권 모델과 비슷한 성능을 기록했다. 모델을 내려받아 수정하고 독립적으로 운용할 수 있는 오픈웨이트 방식이라는 점에서 AI 기술 확산에 따른 사이버보안 위험도 커지고 있다는 우려가 나온다.9일(현지시간) 홍콩 사우스차이나모닝포스트(SCMP)에 따르면, 영국 AI 보안 연구기관 AI 시큐리티 인스티튜트는 문샷 AI의 '키미 K3.1 프로'가 모의 컴퓨터 네트워크 공격 평가에서 앤트로픽의 '클로드 미토스 5'와 맞",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721939",
+      "publishedAt": "2026-12-10T15:18:33+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "50d08c138e27a9b2a1da19d99532ea9aadba13e3",
+      "title": "수협은행 직원의 끈질긴 '송금 거부' 고객 3억 피해 막았다",
+      "source": "파이낸셜뉴스",
+      "description": "Sh수협은행 직원이 약 2주간의 끈질긴 설득으로 고객의 3억원 규모 금융사기 추가 피해를 막았다. 10일 금융권에 따르면 수협은행 루원시티지점 차지현 대리는 지난 9일 금융감독원이 개최한 '제1회 민생 금융범죄 피해예방 및 적발 유공자 시상식'에서 보이스피싱 대응 우수사례 포상을 받았다. 금감원은 보이스피싱 피해 예방과 범인 검거에 기여한 금융회사 등을 포상해 금융권 전반의 대응 역량을 높이고 모범사례를 확산하기 위해 올해 처음으로 포상 제도를 마련했다. 개인 부문에서 우수사례 포상을 받은 차 대리는 약 3억원의 금융사기 추가 피해를 예방한 공로를 인정받았다. 이번 사례는 지난 5월 수협은행 이상금융거래탐지시스템(FDS)이 한 고객의 의심 거래를 포착하고 관련 정황을 루원시티지점에 전달하면서 시작됐다. 내",
+      "link": "https://www.fnnews.com/news/202612101354017228",
+      "publishedAt": "2026-12-10T14:53:14+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "c6cddaa994fa4646cc70d23943263b348b5a8617",
+      "title": "더존비즈온, 비자와 B2B 결제·임베디드 금융 협력 추진",
+      "source": "디지털투데이",
+      "description": "더존비즈은 비자(Visa)와 기업용 결제 시장 공략을 위해 손을 잡았다.더존비즈온은 비자와 기업 간(B2B) 결제 및 임베디드 금융 솔루션 협력을 위한 업무협약(MOU)을 체결했다고 10일 밝혔다.양사는 이번 협력으로 비자 기업 결제·임베디드 금융 역량을 더존비즈온 ERP와 경영관리, 디지털 금융 플랫폼에 접목하는 방안을 모색한다. 결제 자동화와 임베디드 금융, 운전자본 최적화, 가상·디지털 결제, 거래 가시성 확보, 결제 상태 추적, 정산·대사 기능 등 관련해 협력하기로 했다.양사는 공동 실무협의체를 꾸",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721966",
+      "publishedAt": "2026-12-10T14:46:13+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "6307d3435ce297216272267e0ae27fccc8ecca81",
+      "title": "[로펌ON] 엘케이파트너스, 페이코 개인정보 유출 손해배상 공동소송",
+      "source": "블로터",
+      "description": "로펌 소식을 전달합니다. 법무법인(유) 엘케이파트너스가 NHN페이코의 개인정보 유출 사고에 관한 민사 손해배상 공동소송을 추진한다. 엘케이파트너스는 사고 당시 개인정보 보호조치와 사고 인지 후 통지 조치의 적절성 등을 확인할 계획이다. 10일 엘케이파트너스는 전날부터 페이코 개인정보 유출 사고와 관련해 손해배상 공동소송 참여 신청을 받고 있다고 밝혔다.엘케이파트너스는 페이코를 상대로 개인정보 보호법 제39조 제1항에 따른 손해배상과 제39조의2에 따른 법정손해배상 중 이 사건에 적합한 청구 방식을 검토하고 있다. 엘케이파트너스 관계",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=680951",
+      "publishedAt": "2026-12-10T14:37:47+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "bc6b3fbdeb55c24a4bc57c007eeaabbb13442798",
+      "title": "스테이블코인 법제화 속도…국내외 결제망 선점 경쟁 본격화",
+      "source": "뉴스토마토",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TUEQ1M3hEUHRzOXVYNmNwZml0cFM0LU1OdFF5bmhiMXZoWWtiOW5xOXdOdUpiYU9mLWxxNldwN1ZxQnBwTE1LQmZybE9wNGd2a01QWWZEcHJUYkxmOUtiRQ?oc=5",
+      "publishedAt": "2026-12-10T14:36:35+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "123686e53bc6b71dcba302340b3e710e064dcae7",
+      "title": "[단독] 신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확대",
+      "source": "전자신문",
+      "description": "신세계백화점 매장에서 '애플페이' 결제가 가능해졌다. 애플페이를 연결해 이용할 수 있는 카드가 현대카드에서 카카오뱅크·토스뱅크 체크카드로 늘어난 데 이어 결제처까지 확대되며 수용 범위가 넓어지고 있다. 10일 업계에 따르면 신세계백화점은 이달 8일부터 주요 지점에 근거리무선통신(NFC) 단말기를 설치하고 애플페이 결제를 지원하기 시작한 것으로 확인됐다. 애플페이 결제를 지원하는 지점은 신세계백화점 본점, 강남점, 센텀시티점 세 곳이다. 이로써",
+      "link": "https://www.etnews.com/20261210000367",
+      "publishedAt": "2026-12-10T14:27:14+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "f71c80d7c4e39fd8a18fd044f1aba8bd8e1a38ec",
+      "title": "해커 지갑으로 전락한 중소 PG사…2차 영세 기업 도미노 파산 위기",
+      "source": "전자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9XTFB5NFE3QTlTY0hYVTlQYnNLcTZwLVJyR2ZPdlpnemJGMTh3Z19iZzg5ekk2X2VmbEVsbkQzMTJwY2xuZGRwUG1MRGwxZw?oc=5",
+      "publishedAt": "2026-12-10T14:10:00+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "0e42f3a5042216cda93f39ced011b44a8441bb7d",
+      "title": "심버스랩스, AI 결제·양자내성(PQC) 보안 핵심기술 ‘보안 볼트’ 특허 출원",
+      "source": "블록체인투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05SExtX2FrME0zVXVOY1JtSXRMeG1KT1RvVm85Z0VraTNfQjQydVlUYmtaNTRNRV80SExYZGx1NDVXNE5BZGwyZUJKSXA3WW5SQ2hsaVlmeklFRzlMelpOYk9nRGZTMVpfVDNQekFRdkc?oc=5",
+      "publishedAt": "2026-12-10T14:04:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "be355bf6628a12587c05b3c3ad17095f48083a4b",
+      "title": "서민금융부터 고용·복지까지···토스, 공공 지원 연결고리 된다",
+      "source": "파이낸셜뉴스",
+      "description": "토스(운영사 비바리퍼블리카) 등 핀테크 5개사가 서민금융진흥원(서금원)과 손잡고 서민금융·고용·복지 지원제도의 접근성을 높인다. 민간 플랫폼의 고객 접점을 활용해 정보 부족이나 복잡한 절차로 필요한 지원을 받지 못하는 금융취약계층을 줄이겠다는 취지다. 10일 토스에 따르면 지난 9일 서울 중구 서금원에서 핀테크 5개사와 서금원 간 '비금융서비스 협력 활성화 업무협약'이 체결됐다. 체결식에는 정제용 서금원 부원장과 정건효 토스 금융사업부문 부사장을 비롯해 네이버페이, 카카오뱅크, 카카오페이, 핀다 등의 관계자들이 참석했다. 이번 협약은 민간 플랫폼을 공공 지원제도의 전달 창구로 활용하는 데 초점을 맞췄다. 핀테크사의 폭넓은 이용자 기반을 토대로 서민금융과 고용·복지 등 각종 지원제도의",
+      "link": "https://www.fnnews.com/news/202612101050541086",
+      "publishedAt": "2026-12-10T14:01:41+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "77119b48527c421551ff6ecf73f92c0f1dff41f3",
+      "title": "최근 두 달간 핀테크 40곳 해킹 피해…60억원 무단이체",
+      "source": "한국경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE12Y0YzVXFnby1nb2M4eXNJOER0WUJNbkJRakpLLVlCdVJRU1BVWU9JemFaVnQ0VnFNby1VX3NaWTZ3YXJhQnVFbHlHWmp4ek12Si1FQ0p0ZU94Zw?oc=5",
+      "publishedAt": "2026-12-10T14:00:03+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "233a140dc005304c03fd4a301ad3429904f7fef3",
+      "title": "금융위, 핀테크 해킹 막는다…중소업체 웹서비스 24시간 무상 관제",
+      "source": "전자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GMmYwUzB1eUJYdk5LbElTOFdUWkVlaGJUZFdyTDlCR0c2NVphMmRyS0hORWZNWEJ1S2FvTGllNVhRQ2szNnBxWW5iV1FVQQ?oc=5",
+      "publishedAt": "2026-12-10T14:00:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "1e84c11aa8848a88c39046f5da27dd15cbcc6587",
+      "title": "프랭클린 템플턴, AI 에이전트 결제에 블록체인 구상",
+      "source": "토큰포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wODFKU2R3bjNnYWtnX1l4cDlvcXEzRU5UZGpOMm95Unk3OTQ3UVhveklnNUpzekprWTZNXzNKYXhTVUI4bHBZN1ZjLUJJOVE30gFWQVVfeXFMTXNhRm42S1FESXFVbnIyaXlSZWdpRHRKZlR0S05QVDdwaFVUR0xvalhCLVR1YlhnMTVvSXF1MzB6U3pWdFp5ZE11MzhQV212dGJXb0NlRWc?oc=5",
+      "publishedAt": "2026-12-10T11:43:08+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "e569688c285f28367259b8ed470002126cb0822f",
+      "title": "에이루트, ‘구글 클라우드’ 협력 기반 디지털 결제 시장 공략",
+      "source": "서울경제TV",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80QlRSVlhmZDhQVlpCelVKS1RCdHRsUW1ZUndpWEItQlIwWUp1Yy1jTGF3cEtxTk9zNFVmSFVkazlZeGx0bzdiR09xMVZEeTV4YmRZV1BSc1NCYkdERG93T2JWQUU?oc=5",
+      "publishedAt": "2026-12-10T11:18:15+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "fddb5f002573aad0da2985f303f3517f1e352df7",
+      "title": "ECB 총재 \"디지털 유로, 스테이블코인보다 효율적인 수단\"",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRdjJkTUgxdW9pdUF5aXlRYUhGOTE3VklyVHNuTE0zTTZzSW5tMGMzaDk0eWtHYVdUa1hvUTB3MTcyUnZOc0NwNklBRmt6el9IVGZDMElySko1WVM0WXNsVlN4X1NRS2d6OHlTbnZqTURsSTQ?oc=5",
+      "publishedAt": "2026-12-10T10:36:47+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ea54a284e5235269de120f187486169b881edd03",
+      "title": "간편로그인·간편결제 넘어 ‘간편물류’ 시대로…네이버, 내년 서울 전역 자정 주문 새벽배송 완비",
+      "source": "더페어",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBzQVcwYmlPSXcwcTR5cDFJMTZYbXJMajItZjNLaExqVXVaRTJCM0VOS2psNE1GbEhHYUxGTmRSZ1hKTy1yaTdfUTVpZkhqOXZDTmZJRW0wclpDQlM5NmtfdHo4Y055T2hDdVc5Q25EOHHSAXRBVV95cUxQRUJmV2lJZGM2d1gwTTBKdTBoZ19iSk51ckJ0WmM3TENDdEp1X294M21KNWp6ZExiQkFNVGJ6V0VraFd3MGRtb3lnUkdfS1BuUHNBX0Q3NDRMTDBQSHJYNU5McFBORmFZS0lHZ0JvWWx1SEdTZw?oc=5",
+      "publishedAt": "2026-12-10T10:00:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "a535c39f3fedfdfa073f2b533f06bb3f190edcfc",
+      "title": "다날, 스테이블코인 결제시장 진출 본격화…수익성 개선은 과제",
+      "source": "thedailyeconomy.kr",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFByRjJoTXRKc2xKcUJBZmI4R3FrdnM0cnRYby1kd1hsSTgxNVlSMUlMRXQ0aU9EMmtwSS1DRFY3aUMtQmxRZ05LeVJyVS10eTFYZF9ra0EwclF1TWJXN1VzRVhkSlEzbGxUMTNSTHJRT2Y?oc=5",
+      "publishedAt": "2026-12-10T09:43:52+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "869c20f3cb3a4fdadc3112babac5339e702aeb0a",
+      "title": "스테이블코인 결제 승부수 띄운 다날…신사업 투자 비용에 단기 이익은 주춤",
+      "source": "블록체인투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tb2JlWkNCUF9OVkh4VGtMWG0xSzQ3SnhKZTBfa3g4bUFXWUduOWxacXlwY1lhYS1qZ2IzZU9odldLXy1BVFl6SGx6ZXFISU9YOXZrbjVqNGFDSTZoQktOUzdlWEFrSEx3X0Y3c3ZMaVM?oc=5",
+      "publishedAt": "2026-12-10T08:55:47+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "e3ee513571559009b0884ebc0d59ddbd567110c3",
+      "title": "한국IR협의회 \"다날, 스테이블코인 결제시장 진출 준비⋯실질적인 수익 창출이 관건\"",
+      "source": "이투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuUmpLSE81Zzh5OENOSnFKYUloaF9aNGFMTTRuWGNzU1NQdFBZSllDSy1TRlNBOEFnY25CSGpNSjZtY2ExRkVTVmkwYXpXWVZVNXp1bw?oc=5",
+      "publishedAt": "2026-12-10T08:16:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f9dd5fdfb2865c68885ddccbdc87e07af7dc0af3",
+      "title": "[대한민국 핀테크 25년사 · 제10장] 500건의 실험 — 혁신금융서비스",
+      "source": "핀테크투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zcURfbXFtTWVwZC15OVduWXZqa0Y0VldibUpjMEs4ZW9kVXl3M0hzeFA2MnhTcGp5Q0tNM1dZeVhTLV9BbDAxS20zdXhJUGM2TGFiSjBmd3FEOHVWRnRoRUNrZVJXV3ZJME9oNTdoUdIBc0FVX3lxTE1GaXB0TjJoU1NYNmRzemZtWTlNaFYza2w1eF9hbnVxUkMxRktNdl9PREo3Rk9IVERMS1JQZVF2QjBNanRDTGNxakJSNFVnWnFKa2VwQ1hBMm5fb1AwbWhuZmlERVJZNG1QWFhOdm9fcHFJXzQ?oc=5",
+      "publishedAt": "2026-12-10T07:00:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    }
+  ]
+}
