@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-11",
+  "window": {
+    "from": "2026-12-10T07:00:00+09:00",
+    "to": "2026-12-10T19:23:04+09:00"
+  },
+  "generatedAt": "2026-12-11T07:38:45+09:00",
+  "overview": {
+    "headline": "스테이블코인 결제 준비 속, 중소 핀테크 보안 비상",
+    "points": [
+      "미국 FDIC 규칙·KG파이낸셜·다날까지 스테이블코인 결제 준비가 국내외로 번진다.",
+      "핀테크 40곳 해킹에 금융위가 중소업체 무상 관제로 대응에 나섰다.",
+      "AI 비서 결제를 두고 유통사는 결제 접점을 지키고 환급 기준 논의가 시작됐다."
+    ]
+  },
+  "top3": [
+    "ce822060c647e66b303fcd5a3823fc6672258689",
+    "123686e53bc6b71dcba302340b3e710e064dcae7",
+    "233a140dc005304c03fd4a301ad3429904f7fef3"
+  ],
+  "items": [
+    {
+      "id": "9bf9aa8f66332190e2a5eda0b39c0755e2219a31",
+      "title": "\"싼 달걀 찾아줘\" 요청에 덜컥 카드 결제…AI 비서 통제권·환급 기준 세워야",
+      "source": "뉴시스",
+      "publishedAt": "2026-12-10T17:58:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PZ1dMU3pwdzBHaDJCdGZ2bGFwX19WTTdqZVlBRDBweEJtR0hWNU1pR0s3akF4RXdJWUdjSkhkVk9BZE5lc1NSSmRMd2xJblhUZmthbU1WQ0Z2WFV5dmVGTtIBeEFVX3lxTE1LVE1zem4tTlBCOEtVbjhDSk5MME1lZTN6ZGdZVGlybjJ0Z2RxTGxWZ1JpQlRuT25WT2p1YS1NQ0ZWVktGNUd3OVU0Y3JYa1lSaG83Z29vZjFsQ0NZaXUyaG1JcDAyeUVGb0t4cDY0a3hJZ19JYmg0Yg?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 비서가 '싼 달걀 찾아줘' 요청에 바로 카드 결제까지 해버리는 사례로 통제권·환급 기준 논의가 나왔다."
+      ],
+      "insight": "에이전트 결제 시 사용자 최종 승인 단계와 오결제 환불 책임 주체를 정책 초안으로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "ce822060c647e66b303fcd5a3823fc6672258689",
+      "title": "미 FDIC, 은행 자회사 스테이블코인 발행 규칙 최종안 10일 심의",
+      "source": "제민일보",
+      "publishedAt": "2026-12-10T17:28:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUSkJ4aG5odjNzb2N3c29QdGliM2lsMFdNUVpXOTlzQ2o2M2JEbmxidkl6cWd3dkFMYVlwU2EwTXM3Q1B2Z2xMblJQdGd2MjhuR3VKZVJJTXNIRzhQbU9qOFZla0pSUQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "미국 연방예금보험공사(FDIC)가 은행 자회사의 스테이블코인 발행 규칙 최종안을 10일 심의한다."
+      ],
+      "insight": "미국 은행 발행 스테이블코인 요건을 국내 원화 스테이블코인 법안의 발행 주체 논의와 비교표로 정리.",
+      "importance": 3,
+      "why": [
+        "미국은 스테이블코인 법 시행을 앞두고 감독기관별 세부 규칙을 정하는 중이다.",
+        "은행 계열 발행 길이 열리면 국내 은행 중심 발행 논의에도 참고 사례가 될 수 있다."
+      ]
+    },
+    {
+      "id": "3fb5e37db4fab77209e5008b3175ddbd0116a6f5",
+      "title": "쿠콘, AI 데이터·글로벌 결제 신사업 확대…3분기 매출 16.9%↑",
+      "source": "국제뉴스",
+      "publishedAt": "2026-12-10T17:15:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0RW4xWTNSTTFNVE9OVmV5dklPTlp6Ty1DX2Y2b1MyMTE2UjYtZjYxLXJDRVFTVHlXV0dpQ1dmVU1BX0xXbmF5Sml4LXExSUJwOG03YktqQV9Oekk4Rzdacmt5dFptWF9uQ3N1V2xR?oc=5",
+      "category": "market",
+      "summary": [
+        "쿠콘이 AI 데이터·글로벌 결제 신사업을 키우며 3분기 매출이 16.9% 늘었다."
+      ],
+      "insight": "쿠콘 글로벌 결제 서비스의 지원 국가·통화를 자사 해외결제 연동 범위와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "55a68e15f47e6c34f25cdc7a307c7f28a8df86bb",
+      "title": "메타 AI 비서 ‘뮤즈’ 손잡은 유통 9개사, 결제는 안 내줬다",
+      "source": "마이데일리",
+      "publishedAt": "2026-12-10T15:54:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QYW9hUHBHdEN0ekVMZWhmaVg2amNJNkpiWEE2MGcxLTFPM09USFRLX3VJcHRMMXRyZEs2NVhtX3Jjc0pIQ0tIcUhxbFhoTnRKYmVmRDNyS2lLb3Z3ZHk4Yw?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "메타 AI 비서 '뮤즈'와 손잡은 유통 9개사가 결제 기능은 메타에 내주지 않았다."
+      ],
+      "insight": "유통사가 결제 접점을 지키려는 이유를 정리하고 에이전트에 결제 API를 열 조건을 검토.",
+      "importance": 2
+    },
+    {
+      "id": "64df3e817d3b7e5249a61c4a9c21a0829321778e",
+      "title": "KG파이낸셜, USDC 발행사 서클 파트너 합류…스테이블코인 결제·정산 사업 추진",
+      "source": "문화일보",
+      "publishedAt": "2026-12-10T15:36:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1qbFRWQUxpbjFkdzk4ei1QQlJmaVl1S1RHY1pHeG9EV3FFb19uZkJsbS1FSGdFMmFrMW9Db0hUWi1kMlNmTXdCZmhwNHFNVU5O?oc=5",
+      "category": "settlement",
+      "summary": [
+        "KG파이낸셜이 USDC 발행사 서클의 파트너로 합류해 스테이블코인 결제·정산 사업을 추진한다."
+      ],
+      "insight": "KG이니시스 가맹점에 USDC 정산이 붙을 경우 자사 PG의 대응 일정을 시나리오로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "c6cddaa994fa4646cc70d23943263b348b5a8617",
+      "title": "더존비즈온, 비자와 B2B 결제·임베디드 금융 협력 추진",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-10T14:46:13+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=721966",
+      "category": "payment",
+      "summary": [
+        "더존비즈온이 비자와 B2B 결제·임베디드 금융 협력 MOU를 10일 맺었다.",
+        "비자의 기업결제 역량을 더존 ERP·경영관리·디지털 금융 플랫폼에 붙이는 방안을 찾는다.",
+        "결제 자동화, 가상카드 결제, 결제 상태 추적, 정산·대사 기능이 협력 범위다."
+      ],
+      "insight": "ERP 안에서 결제·대사가 끝나는 구조라면 자사 B2B 정산 API가 ERP 연동을 지원하는지 점검.",
+      "importance": 2
+    },
+    {
+      "id": "123686e53bc6b71dcba302340b3e710e064dcae7",
+      "title": "[단독] 신세계백화점에서도 애플페이 쓴다…인뱅 연동에 결제처까지 확대",
+      "source": "전자신문",
+      "publishedAt": "2026-12-10T14:27:14+09:00",
+      "link": "https://www.etnews.com/20261210000367",
+      "category": "payment",
+      "summary": [
+        "신세계백화점이 8일부터 본점·강남점·센텀시티점에 NFC 단말기를 깔고 애플페이 결제를 시작했다.",
+        "애플페이 연결 카드가 현대카드에서 카카오뱅크·토스뱅크 체크카드로 늘어난 데 이어 결제처도 넓어졌다."
+      ],
+      "insight": "대형 유통 가맹점의 NFC 단말 교체 현황을 정리하고 자사 오프라인 결제의 NFC 지원 일정을 점검.",
+      "importance": 3,
+      "why": [
+        "애플페이는 NFC 단말 보급이 더뎌 국내 사용처 확대가 늦었다.",
+        "대형 백화점 도입으로 NFC 단말 교체가 빨라지면 오프라인 간편결제 경쟁 구도가 바뀔 수 있다."
+      ]
+    },
+    {
+      "id": "be355bf6628a12587c05b3c3ad17095f48083a4b",
+      "title": "서민금융부터 고용·복지까지···토스, 공공 지원 연결고리 된다",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-10T14:01:41+09:00",
+      "link": "https://www.fnnews.com/news/202612101050541086",
+      "category": "market",
+      "summary": [
+        "토스·네이버페이·카카오페이·카카오뱅크·핀다 5개사가 9일 서민금융진흥원과 비금융서비스 협력 협약을 맺었다.",
+        "핀테크 앱을 서민금융·고용·복지 지원제도의 안내 창구로 쓰는 것이 목표다."
+      ],
+      "insight": "공공 지원제도 안내 메뉴가 앱 체류·신규 유입에 주는 효과를 경쟁사 사례로 확인.",
+      "importance": 1
+    },
+    {
+      "id": "233a140dc005304c03fd4a301ad3429904f7fef3",
+      "title": "금융위, 핀테크 해킹 막는다…중소업체 웹서비스 24시간 무상 관제",
+      "source": "전자신문",
+      "publishedAt": "2026-12-10T14:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GMmYwUzB1eUJYdk5LbElTOFdUWkVlaGJUZFdyTDlCR0c2NVphMmRyS0hORWZNWEJ1S2FvTGllNVhRQ2szNnBxWW5iV1FVQQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "금융위원회가 핀테크 해킹을 막기 위해 중소업체 웹서비스를 24시간 무상 관제한다.",
+        "최근 두 달간 핀테크 40곳이 해킹돼 60억원이 무단 이체됐다.",
+        "해킹당한 중소 PG사 탓에 영세 하위 기업이 연쇄 파산 위기라는 보도도 나왔다."
+      ],
+      "insight": "무상 관제 신청 대상·범위를 확인하고 자사 출금·이체 API의 이상거래 한도 설정을 재점검.",
+      "importance": 3,
+      "why": [
+        "중소 핀테크·PG를 노린 해킹으로 무단 이체 피해가 잇따르고 있다.",
+        "보안 투자 여력이 약한 중소 PG의 리스크가 하위 가맹점으로 번지며 보안 규제 강화로 이어질 수 있다."
+      ]
+    },
+    {
+      "id": "1e84c11aa8848a88c39046f5da27dd15cbcc6587",
+      "title": "프랭클린 템플턴, AI 에이전트 결제에 블록체인 구상",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-10T11:43:08+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wODFKU2R3bjNnYWtnX1l4cDlvcXEzRU5UZGpOMm95Unk3OTQ3UVhveklnNUpzekprWTZNXzNKYXhTVUI4bHBZN1ZjLUJJOVE30gFWQVVfeXFMTXNhRm42S1FESXFVbnIyaXlSZWdpRHRKZlR0S05QVDdwaFVUR0xvalhCLVR1YlhnMTVvSXF1MzB6U3pWdFp5ZE11MzhQV212dGJXb0NlRWc?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "프랭클린 템플턴이 AI 에이전트 결제에 블록체인을 활용하는 구상을 내놨다."
+      ],
+      "insight": "카드망 기반과 블록체인 기반 에이전트 결제의 수수료·정산 속도 차이를 비교표로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "e569688c285f28367259b8ed470002126cb0822f",
+      "title": "에이루트, ‘구글 클라우드’ 협력 기반 디지털 결제 시장 공략",
+      "source": "서울경제TV",
+      "publishedAt": "2026-12-10T11:18:15+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE80QlRSVlhmZDhQVlpCelVKS1RCdHRsUW1ZUndpWEItQlIwWUp1Yy1jTGF3cEtxTk9zNFVmSFVkazlZeGx0bzdiR09xMVZEeTV4YmRZV1BSc1NCYkdERG93T2JWQUU?oc=5",
+      "category": "market",
+      "summary": [
+        "에이루트가 구글 클라우드와 협력해 디지털 결제 시장을 공략한다."
+      ],
+      "insight": "에이루트의 결제 서비스 범위를 확인해 자사 가맹점 영업 대상과 겹치는지 점검.",
+      "importance": 1
+    },
+    {
+      "id": "fddb5f002573aad0da2985f303f3517f1e352df7",
+      "title": "ECB 총재 \"디지털 유로, 스테이블코인보다 효율적인 수단\"",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-10T10:36:47+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBRdjJkTUgxdW9pdUF5aXlRYUhGOTE3VklyVHNuTE0zTTZzSW5tMGMzaDk0eWtHYVdUa1hvUTB3MTcyUnZOc0NwNklBRmt6el9IVGZDMElySko1WVM0WXNsVlN4X1NRS2d6OHlTbnZqTURsSTQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "유럽중앙은행 총재가 디지털 유로가 스테이블코인보다 효율적인 수단이라고 말했다."
+      ],
+      "insight": "CBDC와 스테이블코인 결제의 가맹점 정산 구조 차이를 한 장으로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "e3ee513571559009b0884ebc0d59ddbd567110c3",
+      "title": "한국IR협의회 \"다날, 스테이블코인 결제시장 진출 준비⋯실질적인 수익 창출이 관건\"",
+      "source": "이투데이",
+      "publishedAt": "2026-12-10T08:16:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBuUmpLSE81Zzh5OENOSnFKYUloaF9aNGFMTTRuWGNzU1NQdFBZSllDSy1TRlNBOEFnY25CSGpNSjZtY2ExRkVTVmkwYXpXWVZVNXp1bw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "한국IR협의회가 다날이 스테이블코인 결제시장 진출을 준비 중이며 실제 수익 창출이 관건이라고 분석했다.",
+        "신사업 투자 비용 탓에 다날의 단기 이익은 주춤한 상태다."
+      ],
+      "insight": "스테이블코인 결제 도입 시 초기 투자 대비 수수료 수익 손익분기 시점을 추정해 볼 것.",
+      "importance": 2
+    },
+    {
+      "id": "f9dd5fdfb2865c68885ddccbdc87e07af7dc0af3",
+      "title": "[대한민국 핀테크 25년사 · 제10장] 500건의 실험 — 혁신금융서비스",
+      "source": "핀테크투데이",
+      "publishedAt": "2026-12-10T07:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zcURfbXFtTWVwZC15OVduWXZqa0Y0VldibUpjMEs4ZW9kVXl3M0hzeFA2MnhTcGp5Q0tNM1dZeVhTLV9BbDAxS20zdXhJUGM2TGFiSjBmd3FEOHVWRnRoRUNrZVJXV3ZJME9oNTdoUdIBc0FVX3lxTE1GaXB0TjJoU1NYNmRzemZtWTlNaFYza2w1eF9hbnVxUkMxRktNdl9PREo3Rk9IVERMS1JQZVF2QjBNanRDTGNxakJSNFVnWnFKa2VwQ1hBMm5fb1AwbWhuZmlERVJZNG1QWFhOdm9fcHFJXzQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "핀테크 25년사 연재가 500건에 이른 혁신금융서비스 실험을 다뤘다."
+      ],
+      "insight": "자사 기획 중인 기능 중 혁신금융서비스 지정이 필요한 항목을 목록으로 추려볼 것.",
+      "importance": 1
+    }
+  ]
+}
