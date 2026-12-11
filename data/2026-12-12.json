@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-12",
+  "window": {
+    "from": "2026-12-11T07:00:00+09:00",
+    "to": "2026-12-11T14:51:35+09:00"
+  },
+  "generatedAt": "2026-12-12T07:38:40+09:00",
+  "overview": {
+    "headline": "스테이블코인, 해외 송금·수취 실사용으로 번진다",
+    "points": [
+      "스트라이프·문페이·머니그램이 스테이블코인 송금과 현금화 경로를 넓혔다.",
+      "EU 디지털 유로 합의로 CBDC와 스테이블코인 경쟁 구도가 선명해졌다.",
+      "스타벅스 네이버페이 개방과 카드사 애플페이 관망으로 오프라인 결제가 흔들린다."
+    ]
+  },
+  "top3": [
+    "4c1cbc3858d9e1a133a181d4abcd2dc5fc8ffadc",
+    "9c012cf231b9eb00b33859d2f423e08da56d01e3",
+    "695a387e704e68aec4b7a3108c6c0faef531ca6e"
+  ],
+  "items": [
+    {
+      "id": "48323e198736c701a9ae0ef68c9fe65cf69763b4",
+      "title": "신한·KB국민카드, '애플페이' 관망…확장·비용 두고 저울질",
+      "source": "블로터",
+      "publishedAt": "2026-12-11T14:17:33+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681089",
+      "category": "payment",
+      "summary": [
+        "신한·KB국민카드가 금감원에 애플페이 약관을 낸 뒤 후속 절차를 멈췄다.",
+        "현대카드에 이어 인터넷은행들이 합류하며 애플페이 판이 커지는 중이다.",
+        "대형 카드사는 회원 확장 효과와 수수료 부담을 두고 저울질하고 있다."
+      ],
+      "insight": "애플페이 수수료를 내고도 회원이 늘어날지, 카드사별 아이폰 이용자 비중으로 손익을 추정.",
+      "importance": 2
+    },
+    {
+      "id": "d80dd40a0af56c0cd73a45b1b3198e9e1eb3bdad",
+      "title": "하루 1.2조 시장 잡아라…판 커지는 간편결제 전쟁",
+      "source": "오피니언뉴스",
+      "publishedAt": "2026-12-11T14:13:50+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1XVVBMTHAyVFEzX1F5RGRQckVDRUhTOFl1dlhIV2F6cEl0dTlVRl9lMmZHZjl3ZzdXbTdGaUxYbHQtXzFQODdMd193NVhCMl9MWjB1XzNUdDdES2FOSHFySm9xaGY3M2kxS01iU3EyOXk2Zw?oc=5",
+      "category": "market",
+      "summary": [
+        "하루 1.2조원 규모로 커진 간편결제 시장을 두고 경쟁이 치열해지고 있다."
+      ],
+      "insight": "하루 1.2조원 중 자사 점유 구간을 페이사별 거래액 공시와 맞춰 확인.",
+      "importance": 1
+    },
+    {
+      "id": "1d3b17a9151fbcde84db19380c845e11120d9b5c",
+      "title": "문페이, 메타마스크에 은행이체망 연결…스테이블코인 수취 지원",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-11T14:13:27+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261211141327",
+      "category": "settlement",
+      "summary": [
+        "문페이가 메타마스크에 미국·브라질 현지 은행이체 수취 기능을 8일 출시했다.",
+        "급여·거래대금을 '메타마스크 머니'로 받으면 달러 스테이블코인 mUSD로 자동 전환된다.",
+        "별도 온램프 없이 받은 돈을 결제·거래에 바로 쓸 수 있다."
+      ],
+      "insight": "은행이체 입금을 스테이블코인으로 자동 전환하는 구조를 국내 해외송금 수취 흐름과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "4c1cbc3858d9e1a133a181d4abcd2dc5fc8ffadc",
+      "title": "결제기업 스트라이프, 스테이블코인 잔액을 현지 계좌로…51개 통화 지원",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-11T14:01:00+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722129",
+      "category": "settlement",
+      "summary": [
+        "스트라이프가 스테이블코인 잔액으로 송금 가능한 통화를 9개에서 51개로 늘렸다.",
+        "기업은 '스트라이프 트레저리'의 USDC·OUSD를 송금 재원으로 쓴다.",
+        "스트라이프가 현지 통화로 환전해 수취인 은행 계좌에 넣어 준다."
+      ],
+      "insight": "해외 셀러 정산을 USDC 재원으로 돌릴 때 환전·송금 수수료가 기존 대비 얼마인지 비교표 작성.",
+      "importance": 3,
+      "why": [
+        "스테이블코인을 국경 간 지급 재원으로 쓰려는 결제사 실험이 늘고 있다.",
+        "글로벌 PG가 스테이블코인 기반 해외 정산을 기본 기능으로 만들 수 있다."
+      ]
+    },
+    {
+      "id": "e16c3738292c549dcb77e575761d3ddd6006daba",
+      "title": "\"환전 수수료 '0원', 지갑 열렸다\"…인뱅 외화예금의 경쟁력",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-11T13:28:34+09:00",
+      "link": "https://www.fnnews.com/news/202612101533502078",
+      "category": "settlement",
+      "summary": [
+        "토스뱅크·카카오뱅크 외화예수금이 9월 말 13억2000만달러로 1년 새 163% 늘었다.",
+        "증가액의 약 90%가 토스뱅크에서 나왔고 케이뱅크는 상품이 없다.",
+        "외화통장에 결제·송금 기능을 붙이며 환전 수수료 0원 경쟁이 붙었다."
+      ],
+      "insight": "외화통장 연계 해외결제 시 환전 수수료·환율 우대 조건을 토스뱅크와 항목별 비교.",
+      "importance": 2
+    },
+    {
+      "id": "8b0b7d02bb56e8510645f1c4a022e9f8a7af9951",
+      "title": "블프 쇼핑도 AI 에이전트가… 결제창 트래픽 77% 급증",
+      "source": "디지털 인사이트 DIGITAL iNSIGHT",
+      "publishedAt": "2026-12-11T13:09:56+09:00",
+      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPcDJJOU81QUVmTTRVaDJkS1BBb0VHQkl6NjNFMHp0blFXcndtRzI0QWQwMXpUdU85WTRRRmlJVzVzWktKbnlzT3ROMXVtM1NTa19xempnbTBwdnpJbjVIR2hFWU1LajZaRGJ3X0cxZ043ZGRVT2tuaVUzeXBJX1gyQTVJb041T1RWeDJhY1RFZXo2Q0dOMDkzbW9lUjRDb0VCdDdCR1JWLURPMzlHVzNHbE52TWFVVzhoR2dnMEF0YWx5c1ZFMm1NVFpoRG9yU1BlTEJCYlNPZVJ3eUdBbGFUXzR0amFqZmhjMktGeG1uQ1lHTlp1cDZnQmF2TEx4SjRyUU9GVXpHbDFoYVR6d3IwQUQ4NHMwUlE2VDhqdV82UQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "블랙프라이데이 기간 AI 에이전트를 통한 결제창 트래픽이 77% 급증했다."
+      ],
+      "insight": "자사 결제창 로그에서 봇·에이전트 유입을 구분하는 기준과 인증 정책 점검.",
+      "importance": 2
+    },
+    {
+      "id": "9c012cf231b9eb00b33859d2f423e08da56d01e3",
+      "title": "유럽연합, 디지털 유로 법안 합의…'현금 결제 불가' 안내문 금지",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-11T11:50:20+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722114",
+      "category": "regulation",
+      "summary": [
+        "EU 이사회와 유럽의회가 디지털 유로 법안에 정치적 합의를 이뤘다.",
+        "디지털 유로 발행·유통과 현금 사용 보장 규정을 묶은 '단일통화 패키지'다.",
+        "소비자는 은행 계좌에서 디지털 유로 지갑으로 돈을 옮길 수 있다."
+      ],
+      "insight": "디지털 유로 지갑 충전·결제 흐름을 정리해 유럽 가맹점 결제수단 추가 시 영향 검토.",
+      "importance": 3,
+      "why": [
+        "유럽은 미국 카드망과 달러 스테이블코인 의존을 줄이려 CBDC를 추진해 왔다.",
+        "유로존 가맹점 결제수단 구성이 바뀌어 해외결제 PG의 연동 과제가 생길 수 있다."
+      ]
+    },
+    {
+      "id": "695a387e704e68aec4b7a3108c6c0faef531ca6e",
+      "title": "스타벅스, 네이버페이 QR 결제 도입…8000원 이상 결제 시 결제액의 20% 적립",
+      "source": "핀포인트뉴스",
+      "publishedAt": "2026-12-11T11:44:52+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CYjlkd1lTN29GZnpMZVFrUGVSUWZiT3BYcC1CbkVWTGdWNEdKd0MyTWZKV0JQNW5WUURMMThJOUd1blAwSXV5ZjBKYmdnQ2FkRXVIeUVQcXp6VC1BTWpGcWdxMHh2VVp3eHg1UTZxZVd3VGvSAXdBVV95cUxOeXotcGk2RzZIc1gyQ2FOWktXck4xVV8tRHpqUkQ1aEdnNUQxVGhUR3RKTFY2QTk4ZlRtU0Rrb3NFbjJhc1JJRWlqUDVVR3k4NVBZX0dPMHllUlU1MlZKUkU3NXNEZlpyS1ZEYWJWYUNZMWxRVXpZMA?oc=5",
+      "category": "payment",
+      "summary": [
+        "스타벅스코리아가 매장 결제에 네이버페이 QR을 도입했다.",
+        "8000원 이상 결제하면 결제액의 20%를 적립해 준다.",
+        "2·3분기 연속 적자 속에 외부 페이 개방에 속도를 내는 모습이다."
+      ],
+      "insight": "스타벅스 사례처럼 자체 페이 가맹점이 외부 QR을 열 때 적립 비용 분담 구조를 정리.",
+      "importance": 3,
+      "why": [
+        "스타벅스는 자체 선불카드·사이렌오더로 결제를 묶어 두던 대표 가맹점이다.",
+        "폐쇄형 결제를 쓰던 대형 가맹점이 빅테크 페이에 문을 열면 오프라인 경쟁이 커질 수 있다."
+      ]
+    },
+    {
+      "id": "167a8963393a8dcc5879bb4efb150d6972c38874",
+      "title": "리플 RLUSD, 시총 4조원 돌파…2027년 XRP 레저 '메인 달러' 노린다",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-11T11:06:09+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722103",
+      "category": "settlement",
+      "summary": [
+        "리플의 달러 스테이블코인 RLUSD 시가총액이 30억달러를 넘었다.",
+        "리플은 2027년 고객 결제를 XRP 레저로 옮길 계획이다.",
+        "대출 기능과 연계해 RLUSD를 네트워크 핵심 달러 자산으로 키운다."
+      ],
+      "insight": "해외송금 파트너가 RLUSD 결제망으로 옮길 경우 정산 통화·시차 변화를 확인.",
+      "importance": 2
+    },
+    {
+      "id": "1ae3edcd84206be266cdd2ea8948176c308ff038",
+      "title": "카르다노, x402 메인넷 정산 가동…AI 에이전트 결제 확장",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-11T10:29:15+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722085",
+      "category": "ai_agent",
+      "summary": [
+        "카르다노가 메인넷에서 x402 결제 정산을 시작했다.",
+        "온라인 서비스 운영자는 몇 줄의 코드로 ADA 결제를 받을 수 있다.",
+        "재단 퍼실리테이터가 검증·정산하며 자금을 직접 보관하지 않는다."
+      ],
+      "insight": "x402 지원 체인이 늘어나는 만큼 에이전트 소액결제 API 연동 우선순위 재점검.",
+      "importance": 2
+    },
+    {
+      "id": "35581adfd59931486f1cbbf502ff879a879ebfbc",
+      "title": "iM뱅크, 네이버페이와 대구 소상공인에 100억원 규모 금융지원",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-11T10:06:33+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722047",
+      "category": "market",
+      "summary": [
+        "iM뱅크와 네이버페이가 대구신용보증재단에 각각 5억원, 3억원을 출연한다.",
+        "재단은 이를 재원으로 100억원 규모 협약보증을 공급한다.",
+        "iM뱅크가 보증서를 기반으로 대구 소상공인에게 대출한다."
+      ],
+      "insight": "네이버페이 가맹점 데이터가 보증 대상 선정에 쓰이는지 확인해 가맹점 금융 연계 아이디어 정리.",
+      "importance": 1
+    },
+    {
+      "id": "a1eda3f516cb758a32b6c582f64c3110453f0055",
+      "title": "결제기업 머니그램, USDC 활용처 넓힌다…150개국에서 현금 인출",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-11T09:21:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LWGVHMGxXZXRGaS1NNGlLcXhGMXktd0J6SGVTeGJqNERnWkhkMlJqVDN5dzRPRS10RnRDUFhHakZuRk56bHVPNndKYXg2RDN3OW91ZWJ3cGl3WHNhTGt5M3JWTXY1aHVncDk1by1QTDVNXzA?oc=5",
+      "category": "settlement",
+      "summary": [
+        "머니그램이 150개국에서 USDC를 현금으로 인출할 수 있게 한다."
+      ],
+      "insight": "스테이블코인 수취인의 현금화 경로로 머니그램 망을 쓸 때 수수료 수준 확인.",
+      "importance": 2
+    },
+    {
+      "id": "10d58b486b305e221676fad79f61d028a34120e6",
+      "title": "美 유통업계, AI 쇼핑시대 결제·사기 책임기준 만든다[글로벌AI브리핑]",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-11T08:27:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nZE5PeC1fRW10RjRjY0NDWGVRdndoQW9IdlpOWmZPUWdURGpSNUFrWEMxb0pxRUUwTUx4NFdqZFdvcllNVWtIQWFPQTRNSXlYNjY0VHkydDh0UQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "미국 유통업계가 AI 쇼핑 결제의 사기 책임 기준을 만들기로 했다."
+      ],
+      "insight": "AI가 대신 결제한 건의 차지백 책임 주체를 약관에 어떻게 넣을지 초안 작성.",
+      "importance": 2
+    }
+  ]
+}
