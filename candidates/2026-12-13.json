@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "window": {
+    "from": "2026-12-12T07:00:00+09:00",
+    "to": "2026-12-12T08:26:18+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "55cd711f8d9309e6fee1e07a1c84068895597f96",
+      "title": "커지는 AI 에이전트 장벽, \"성능은 가장 아래\"… 승부처는 이것",
+      "source": "머니투데이",
+      "description": "AI 에이전트 피클 계기로 외부 접근 차단하는 사례 늘어 이승건 토스 대표 \"AI 성능은 가장 아래… 일상 거래와 사용 갖고 있어야\" 쇼핑·결제·보상까지, 소비자 접점 유지하는 게 관건 AI 에이전트 상용화에 대비해 쇼핑·결제 등 고객 접점을 유지하려는 핀테크 경쟁이 치열하다. 최근 피클 사례처럼 외부 AI 접근 자체를 차단하는 경향이 늘어나는데 에이전트가 고객을 대신해 상품을 찾고도 끝내 주문을 마치지 못할 수 있는 것이다. 장보기나 예약처럼 소비자 서비스를 직접 제공하고, 결제까지 갖춘 핀테크 플랫폼이 AI 에이전트 경쟁에서 유리한 고지를 차지할 전망이다....",
+      "link": "https://www.mt.co.kr/finance/2026/12/12/2026120814535337676",
+      "publishedAt": "2026-12-12T08:10:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "efe0b20ceb010cb2cfc65a91aa0b355bbb4c8186",
+      "title": "나스닥·뉴욕증권거래소, 토큰화 주식 결제 시점 갈린다",
+      "source": "토큰포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBbFlWMXNKbkdQZ2pKeUZGRndUQnMyeFNEM3VCdHMzSlZzRlgtOFYzUTRZazN2RGtVVG9ZeXItX0dETGFFT1llZUNFbEpvcEZFXzVzOUNB0gFbQVVfeXFMTlJvdzE5T0ZFVnhpckI3ZjJ2ZUp0Q2pEWmJnYkFlSnNkQk92blBPSUxfTTRhSzc4Tko3bS0zd3NrT0h2SUdIRjFZZUdObVZ5VkJoTkptWE5saEhXSQ?oc=5",
+      "publishedAt": "2026-12-12T07:31:47+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "7d3ffd173937b93c482dc2c3d7ac88ef8020752d",
+      "title": "문페이, 메타마스크와 맞손...美·브라질서 스테이블코인 월급 지원",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tb2EzbHQ2VUx0QU40b0I4YWJNQzVRLUNsME84ZzBEdUhIMHcyWUtQWTZiS1V5QUIwblNjUENWSkNUOUZQazZUcUlNcU42QXVM?oc=5",
+      "publishedAt": "2026-12-12T07:15:03+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    }
+  ]
+}
