@@ -1,0 +1,175 @@
+{
+  "date": "2026-12-13",
+  "window": {
+    "from": "2026-12-12T07:00:00+09:00",
+    "to": "2026-12-12T23:45:33+09:00"
+  },
+  "generatedAt": "2026-12-13T07:38:20+09:00",
+  "overview": {
+    "headline": "애플페이 확산·PG 해킹, 결제 인프라 흔들린다",
+    "points": [
+      "삼성월렛 100조 돌파 속 인뱅발 애플페이 확산으로 모바일 지갑 수수료 구도가 흔들린다.",
+      "나이스정보통신까지 한 달 새 대형 PG 네 곳이 해킹돼 업권 보안 점검 압박이 커진다.",
+      "서울 예금토큰·포항 G-토큰 등 지자체가 토큰 기반 즉시정산 실험에 나선다."
+    ]
+  },
+  "top3": [
+    "7ac6605f81d36df16131a1bf8c18bf6450d5d6fa",
+    "b4d9d1a251960f8ce76597c283e90562395f6c90",
+    "f12c93d824259ae7fed1446aa16d0e6e3810ad2a"
+  ],
+  "items": [
+    {
+      "id": "89094ea216b03de7de3a169ba6ef16af754618cb",
+      "title": "AI 에이전트 비트코인 결제할까…브라이언 암스트롱 주장 vs 코인베이스 데이터",
+      "source": "BeInCrypto",
+      "publishedAt": "2026-12-12T20:50:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OMFFQSDlTbkhJaVYzWFFrYjRJdDA4RUZXVDVqNktFTWpncTE3NGhZTUNQZkRaVVN2MGxFcjN5N2V0RnRIRVQxZVZQQWJZcS13UkYzSHNkX3JvUzRvekxCX1IxSWVabVlyYllYXzlpRF81R0ZnWEdn?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트가 비트코인으로 결제할지를 두고 브라이언 암스트롱 주장과 코인베이스 데이터가 엇갈린다."
+      ],
+      "insight": "에이전트 결제 실험에서 실제 쓰이는 수단이 BTC인지 스테이블코인인지 x402 등 사례로 확인.",
+      "importance": 1
+    },
+    {
+      "id": "a9e73eda9559cd23225b09cd989f0e34da86336f",
+      "title": "메시, 아우렉스 인수해 브라질 법인 설립…스테이블코인과 픽스 연결",
+      "source": "제민일보",
+      "publishedAt": "2026-12-12T15:20:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNDN4MnRCc1JxQzQ0S3JoOUliMjEwVWhadjBtaFhfeW1UOXZJTWtLUmdqcWpISFVWbmlMandRN3BJTUtmN1ZIM2xjOG9DajBWd1Nqdjc2UmNoaTR0SlFPZU9HalNqdw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "메시가 아우렉스를 인수해 브라질 법인을 세우고 스테이블코인과 픽스를 연결한다."
+      ],
+      "insight": "브라질 Pix와 스테이블코인을 잇는 사업자가 늘고 있는지, 우리 브라질 정산 경로 후보에 추가 검토.",
+      "importance": 1
+    },
+    {
+      "id": "7ac6605f81d36df16131a1bf8c18bf6450d5d6fa",
+      "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+      "source": "전자신문",
+      "publishedAt": "2026-12-12T14:17:46+09:00",
+      "link": "https://www.etnews.com/20261212000034",
+      "category": "payment",
+      "summary": [
+        "나이스정보통신 '머니플러스' 서비스가 10일 해킹돼 가맹점 정보가 유출됐다.",
+        "지난달 NHN KCP·웰컴페이먼츠·KIS정보통신에 이은 PG사 해킹이다.",
+        "중소에 이어 대형 PG까지 뚫리며 결제업권 보안 우려가 커지고 있다."
+      ],
+      "insight": "우리 가맹점 관리·부가서비스 페이지의 외부 노출 범위와 가맹점 정보 암호화 여부를 오늘 점검표로 확인.",
+      "importance": 3,
+      "why": [
+        "한 달 새 대형 PG 네 곳이 잇따라 해킹당해 업권 전반의 취약점이 드러났다.",
+        "당국이 PG 보안 기준이나 점검을 강화하면 가맹점 온보딩·부가서비스 운영 비용이 늘 수 있다."
+      ]
+    },
+    {
+      "id": "e35dd08a98f41f0765e9b403ab502958abee4008",
+      "title": "포항 소상공인, G-토큰 도입되면 결제 즉시 대금 받는다",
+      "source": "경북신문",
+      "publishedAt": "2026-12-12T13:15:25+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYURCTDBSNkFqWEluWXUyeU55NVhpZWs5Ulh6TGR4eHF5TFRCaFJ1SW9IREZ4SnpTQnhLVFBaNnVJSEZnZXJRSmlPdGI3THFiTVcwSkFwdnI?oc=5",
+      "category": "settlement",
+      "summary": [
+        "포항시는 G-토큰을 도입하면 소상공인이 결제 즉시 대금을 받게 된다고 밝혔다."
+      ],
+      "insight": "서울 예금토큰·포항 G-토큰처럼 즉시정산을 내세운 지자체 사업 목록과 참여 사업자를 정리.",
+      "importance": 2
+    },
+    {
+      "id": "6c7385757f1d217228a9346bc57602994ed0c1ca",
+      "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+      "source": "연합뉴스",
+      "publishedAt": "2026-12-12T13:00:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IRmk4NkswMnZrRXVfUi01Z1o0RHFYLU1Ob2ptcExPRzNjcXZFS3YzWGNsWXRUeDRWdHh0MjdYWTh3c0dfR3d1X29FOHFrdTFOYVJqd3lIUndEN1HSAWBBVV95cUxQZkhkaUR6T0x3RHR6cnhwSHJYczFsU1ZoUFV3R3hjUEdpV3lTbC1tUUZTUE1qWUdfWVFrQlVqVUZ2M3dHOVd3OXhqWUQweVVKVUhvSjEybVk3TmNZSmstanQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "디지털자산기본법 제도화를 앞두고 핀테크·은행·증권사가 가상자산 사업 준비에 나서고 있다."
+      ],
+      "insight": "디지털자산기본법 초안에서 결제·지급 관련 조항과 인가 요건을 뽑아 우리 사업 해당 여부 체크.",
+      "importance": 2
+    },
+    {
+      "id": "ca9cdb763a1931dcc37cc5fca795722a9ffc284c",
+      "title": "우리카드, 배민 품고 PLCC 라인업 강화…일상 결제 수요 '공략'",
+      "source": "블로터",
+      "publishedAt": "2026-12-12T13:00:00+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681173",
+      "category": "market",
+      "summary": [
+        "우리카드가 우아한형제들과 손잡고 내년 초 배민 PLCC를 출시한다.",
+        "단일 카드사 독점이던 PLCC 시장이 다중 제휴로 바뀌는 흐름에 맞춘 것이다.",
+        "배달이라는 생활 밀착형 결제 수요를 흡수하려는 전략이다."
+      ],
+      "insight": "배민 결제에서 PLCC 전용 혜택이 붙을 때 배민페이·간편결제 선택 비중이 어떻게 바뀔지 시나리오 작성.",
+      "importance": 2
+    },
+    {
+      "id": "b4d9d1a251960f8ce76597c283e90562395f6c90",
+      "title": "[마켓+] 삼성월렛 100조 자축했지만···인뱅發 애플페이 확산에 고심",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-12T09:30:00+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645614",
+      "category": "payment",
+      "summary": [
+        "삼성월렛 연간 결제액이 100조원을 넘어섰다.",
+        "카카오뱅크에 이어 토스뱅크도 애플페이를 도입해 삼성의 강자 지위가 흔들릴 수 있다.",
+        "카드사는 삼성 수수료 무료 정책 변화를 우려해 관망하지만 인뱅은 이 제약에서 자유롭다."
+      ],
+      "insight": "인뱅 체크카드 기반 애플페이 결제 비중이 우리 가맹점 결제수단 믹스에 어떻게 잡히는지 월별로 집계.",
+      "importance": 3,
+      "why": [
+        "애플페이는 카드사 수수료 부담 때문에 확산이 더뎠고, 인뱅이 그 빈틈을 먼저 채우고 있다.",
+        "모바일 지갑 수수료 구조가 재협상되면 카드사·PG의 결제 원가가 바뀔 수 있다."
+      ]
+    },
+    {
+      "id": "3a79f59d6471e90d341da76b38cfb2ea32db37dc",
+      "title": "NYSE, 토큰화 주식 플랫폼 청산 브로커로 클리어스트리트 선정",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-12T08:36:16+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722224",
+      "category": "settlement",
+      "summary": [
+        "클리어스트리트가 NYSE 계열 토큰화 주식 대체거래소의 청산 브로커로 선정됐다.",
+        "아발란체 기반 원장으로 토큰화 주식과 스테이블코인 거래를 즉시 결제한다.",
+        "나스닥과 NYSE는 토큰화 주식 결제 시점을 서로 다르게 가져간다."
+      ],
+      "insight": "증권·대금 동시결제(DvP) 방식이 커머스 에스크로·즉시정산에 적용 가능한지 구조 비교.",
+      "importance": 1
+    },
+    {
+      "id": "55cd711f8d9309e6fee1e07a1c84068895597f96",
+      "title": "커지는 AI 에이전트 장벽, \"성능은 가장 아래\"… 승부처는 이것",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-12T08:10:00+09:00",
+      "link": "https://www.mt.co.kr/finance/2026/12/12/2026120814535337676",
+      "category": "ai_agent",
+      "summary": [
+        "피클 사례처럼 외부 AI 에이전트 접근을 막는 서비스가 늘고 있다.",
+        "이승건 토스 대표는 AI 성능보다 일상 거래와 사용처 확보가 중요하다고 말했다.",
+        "쇼핑·결제·보상까지 갖춘 핀테크가 에이전트 경쟁에서 유리할 것이란 전망이다."
+      ],
+      "insight": "외부 AI 에이전트가 우리 결제창에 접근할 때 허용·차단·본인확인 중 어떤 정책을 둘지 선택지 정리.",
+      "importance": 2
+    },
+    {
+      "id": "f12c93d824259ae7fed1446aa16d0e6e3810ad2a",
+      "title": "지역사랑상품권 정산에 예금토큰 활용하는 서울시…지자체 첫 실증",
+      "source": "헤럴드경제",
+      "publishedAt": "2026-12-12T07:45:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GLV9kaVhGN3R2MHRtZDJSQ003X21wM08wQVBxaW16UE5OYkVlNlE2bW82SHdsT05oZ2NBbU5OWFZCQW12VHl4VXVlaXFyV1NSeDdhSEVn?oc=5",
+      "category": "settlement",
+      "summary": [
+        "서울시가 지자체 처음으로 지역사랑상품권 정산에 예금토큰을 활용하는 실증에 나선다."
+      ],
+      "insight": "예금토큰 정산 시 가맹점 입금 주기(D+N)가 얼마나 줄어드는지, 현재 상품권 정산 흐름과 단계별로 비교.",
+      "importance": 3,
+      "why": [
+        "한국은행 예금토큰 실험이 결제 테스트를 넘어 공공 정산 영역으로 넓어지고 있다.",
+        "지자체 상품권 정산이 토큰으로 바뀌면 기존 정산 대행사·PG의 역할이 줄 수 있다."
+      ]
+    }
+  ]
+}
