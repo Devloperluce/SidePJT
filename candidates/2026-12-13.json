@@ -2,11 +2,119 @@
   "date": "2026-12-13",
   "window": {
     "from": "2026-12-12T07:00:00+09:00",
-    "to": "2026-12-12T08:26:18+09:00"
+    "to": "2026-12-12T23:45:33+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "89094ea216b03de7de3a169ba6ef16af754618cb",
+      "title": "AI 에이전트 비트코인 결제할까…브라이언 암스트롱 주장 vs 코인베이스 데이터",
+      "source": "BeInCrypto",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9OMFFQSDlTbkhJaVYzWFFrYjRJdDA4RUZXVDVqNktFTWpncTE3NGhZTUNQZkRaVVN2MGxFcjN5N2V0RnRIRVQxZVZQQWJZcS13UkYzSHNkX3JvUzRvekxCX1IxSWVabVlyYllYXzlpRF81R0ZnWEdn?oc=5",
+      "publishedAt": "2026-12-12T20:50:51+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "3e82c7c2ab05d8787922bb944adda6df22ed858f",
+      "title": "안세영이 지배했던 시즌, 마지막 우승은 中의 몫... 천위페이도 놀란 결승행 \"나 자신도 의외, 큰 기대 없었다\"",
+      "source": "머니투데이",
+      "description": "한국 배드민턴 여제 안세영(24·삼성생명)이 지배했던 시즌, 마지막 대회 여자단식 우승은 중국의 몫이 됐다. 중국의 천위페이(세계 4위)는 12일(한국시간) 중국 항저우 올림픽 스포츠센터 체육관에서 열린 2026 세계배드민턴연맹(BWF) 월드투어 파이널스 여자단식 준결승에서 미야자키 도모카(일본·세계 8위)를 2-1(21-12, 10-21, 21-11)로 꺾었다. 이로써 천위페이는 2019년 대회 이후 7년 만에 파이널스 결승에 진출했다. 앞서 열린 또 다른 준결승에서는 중국의 왕즈이(세계 3위)가 일본의 야마구치 아카네(세계 2위)를 2-0으로 제압했다....",
+      "link": "https://www.mt.co.kr/sports/2026/12/12/2026121218325248597",
+      "publishedAt": "2026-12-12T19:15:31+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "18cba13e4b662db8f471cc60dfd97026af91a2ac",
+      "title": "핀테크·은행·증권사, 디지털자산기본법 제도화 앞두고 가상자산 사업 준비",
+      "source": "www.entv.kr",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE14b0VmZ0xwRUsyX0VPcElVckJZY1JSdDdtdHBKbjc3UFdVeFRnelU4bl95SXVXdGczdURNUm5zUlRuTGRGNjkwYmRleVhwXy1oeExHaG84UjVzeWJrWWF3b1pYVzY?oc=5",
+      "publishedAt": "2026-12-12T17:50:14+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "a9e73eda9559cd23225b09cd989f0e34da86336f",
+      "title": "메시, 아우렉스 인수해 브라질 법인 설립…스테이블코인과 픽스 연결",
+      "source": "제민일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1DNDN4MnRCc1JxQzQ0S3JoOUliMjEwVWhadjBtaFhfeW1UOXZJTWtLUmdqcWpISFVWbmlMandRN3BJTUtmN1ZIM2xjOG9DajBWd1Nqdjc2UmNoaTR0SlFPZU9HalNqdw?oc=5",
+      "publishedAt": "2026-12-12T15:20:34+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c674153a0b42ddea1a0dac3ccd58943ea5b875bb",
+      "title": "[마켓] 삼성월렛 결제 100조…인터넷은행은 애플페이 도입",
+      "source": "자본시장뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKdkNYekVma1BzaDc5YTlDXzdmZ2JoenRORGNxSHVhX2x5RHFuN2cwUlNRem4wYXZyN05yU19HaTZJTzIzOVY1Wk1YR1Q5c3h3ZENfb0RPRHVCWkJyRDYydWNKek1Ca2c?oc=5",
+      "publishedAt": "2026-12-12T15:00:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "7ac6605f81d36df16131a1bf8c18bf6450d5d6fa",
+      "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+      "source": "전자신문",
+      "description": "국내 대형 전자지급결제대행(PG) 업체인 나이스정보통신에서 해킹으로 인한 정보 유출 사고가 발생했다. 지난달 NHN KCP, 웰컴페이먼츠, KIS정보통신에 이어 나이스정보통신까지 해킹 피해를 입었다. 중소 PG사뿐 아니라 대형 결제업체에서도 잇따라 해킹 사고가 발생하면서 결제업권 전반으로 보안 우려가 커지고 있다. 12일 본지 취재를 종합하면, 나이스정보통신은 지난 10일 '머니플러스' 서비스를 대상으로 한 해킹 공격으로 가맹점 정보가 유출된",
+      "link": "https://www.etnews.com/20261212000034",
+      "publishedAt": "2026-12-12T14:17:46+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "e35dd08a98f41f0765e9b403ab502958abee4008",
+      "title": "포항 소상공인, G-토큰 도입되면 결제 즉시 대금 받는다",
+      "source": "경북신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfYURCTDBSNkFqWEluWXUyeU55NVhpZWs5Ulh6TGR4eHF5TFRCaFJ1SW9IREZ4SnpTQnhLVFBaNnVJSEZnZXJRSmlPdGI3THFiTVcwSkFwdnI?oc=5",
+      "publishedAt": "2026-12-12T13:15:25+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "6c7385757f1d217228a9346bc57602994ed0c1ca",
+      "title": "[코인프리즘] 가상자산 시장에 눈 돌리는 핀테크·은행·증권사",
+      "source": "연합뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5IRmk4NkswMnZrRXVfUi01Z1o0RHFYLU1Ob2ptcExPRzNjcXZFS3YzWGNsWXRUeDRWdHh0MjdYWTh3c0dfR3d1X29FOHFrdTFOYVJqd3lIUndEN1HSAWBBVV95cUxQZkhkaUR6T0x3RHR6cnhwSHJYczFsU1ZoUFV3R3hjUEdpV3lTbC1tUUZTUE1qWUdfWVFrQlVqVUZ2M3dHOVd3OXhqWUQweVVKVUhvSjEybVk3TmNZSmstanQ?oc=5",
+      "publishedAt": "2026-12-12T13:00:01+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ca9cdb763a1931dcc37cc5fca795722a9ffc284c",
+      "title": "우리카드, 배민 품고 PLCC 라인업 강화…일상 결제 수요 '공략'",
+      "source": "블로터",
+      "description": "우리카드가 상업자표시신용카드(PLCC) 시장 내 우량 브랜드로 꼽히는 배달의민족(배민)을 새 파트너로 확보했다. 과거 특정 카드사의 독점 체제로 운영되던 PLCC 시장이 다중 제휴로 전환되는 흐름에 맞춰 포트폴리오를 확대하는 모습이다. 대표적인 생활 밀착형 업종의 결제 수요를 흡수하며 본업 성장성을 높여나갈 것으로 기대된다.12일 우리카드에 따르면 배달의민족 운영사인 우아한형제들과 협력해 내년 초 PLCC 상품을 출시할 예정이다. PLCC는 카드사가 제휴한 기업의 브랜드를 플레이트 전면에 표시하고 특화된 혜택을 제공하는 상품이다.",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681173",
+      "publishedAt": "2026-12-12T13:00:00+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "0381caa3e55ef5a33e04ad3b974ffad2b4b84587",
+      "title": "스타벅스, 네이버페이 QR 결제 도입…간편결제 제휴 확대",
+      "source": "더퍼블릭",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE01LVpiQ0tOTVU5eEYyVzNOa2pQcUdPUlpnc1JvY0FjRGZFcHF4M3N5cVlrV0tFelQ4Tkx1bEtpVTNiWVhGZ2ZHWWgyb2tkX0Nkb0ZNNHBXbHhkT2ZlejV5eGxpZkY1OENLblByc1dxTdIBb0FVX3lxTE01LVpiQ0tOTVU5eEYyVzNOa2pQcUdPUlpnc1JvY0FjRGZFcHF4M3N5cVlrV0tFelQ4Tkx1bEtpVTNiWVhGZ2ZHWWgyb2tkX0Nkb0ZNNHBXbHhkT2ZlejV5eGxpZkY1OENLblByc1dxTQ?oc=5",
+      "publishedAt": "2026-12-12T09:57:52+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "b4d9d1a251960f8ce76597c283e90562395f6c90",
+      "title": "[마켓+] 삼성월렛 100조 자축했지만···인뱅發 애플페이 확산에 고심",
+      "source": "서울파이낸스",
+      "description": "삼성전자의 간편결제 서비스인 삼성월렛이 연간 결제액 100조원 돌파하며 국내 간편결제 시장에서 새로운 이정표를 세웠다. 하지만 카카오뱅크에 이어 토스뱅크도 애플페이를 도입하면서 모바일 결제시장에서 '절대 강자'의 지위가 균열이 생길 수 있는 상황이다. 카드사들의 경우 애플페이 도입시 그간 삼성의 수수료 무료정책이 뒤바뀔 수 있어서 눈치를 볼 수밖에 없는 반면 인터넷은행은 이런 제약으로부터 자유롭기 때문에 삼성의 고민 역시 커질 수밖에 없다.12일 금융권과 정보기술(IT) 업계에 따르면 삼성전자는 지난 8",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645614",
+      "publishedAt": "2026-12-12T09:30:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "3a79f59d6471e90d341da76b38cfb2ea32db37dc",
+      "title": "NYSE, 토큰화 주식 플랫폼 청산 브로커로 클리어스트리트 선정",
+      "source": "디지털투데이",
+      "description": "자본시장 기술 기업 클리어스트리트가 뉴욕증권거래소(NYSE) 토큰화 주식 플랫폼 청산 브로커로 선정됐다.더블록 최근 보도에 따르면 클리어스트리트는 NYSE 계열 토큰화 주식 대체거래소(ATS)에서 청산 업무를 맡는다. 클리어스트리트는 아발란체 기반 결제 원장을 활용해 이 거래소에서 이뤄지는 토큰화 주식과 스테이블코인 거래를 즉시 결제한다. 증권을 넘기는 일과 대금을 치르는 일을 동시에 처리하는 방식이다.클리어스트리트는 가상자산 현물 시장에 익숙한 사용자들에게 즉시 결제를 제공할 계획이다. 사용자들은 24시",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722224",
+      "publishedAt": "2026-12-12T08:36:16+09:00",
+      "feed": "디지털투데이"
+    },
     {
       "id": "55cd711f8d9309e6fee1e07a1c84068895597f96",
       "title": "커지는 AI 에이전트 장벽, \"성능은 가장 아래\"… 승부처는 이것",
@@ -15,6 +123,15 @@
       "link": "https://www.mt.co.kr/finance/2026/12/12/2026120814535337676",
       "publishedAt": "2026-12-12T08:10:00+09:00",
       "feed": "머니투데이"
+    },
+    {
+      "id": "f12c93d824259ae7fed1446aa16d0e6e3810ad2a",
+      "title": "지역사랑상품권 정산에 예금토큰 활용하는 서울시…지자체 첫 실증",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1GLV9kaVhGN3R2MHRtZDJSQ003X21wM08wQVBxaW16UE5OYkVlNlE2bW82SHdsT05oZ2NBbU5OWFZCQW12VHl4VXVlaXFyV1NSeDdhSEVn?oc=5",
+      "publishedAt": "2026-12-12T07:45:00+09:00",
+      "feed": "키워드: 정산 결제"
     },
     {
       "id": "efe0b20ceb010cb2cfc65a91aa0b355bbb4c8186",
