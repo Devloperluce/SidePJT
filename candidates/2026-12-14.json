@@ -1,0 +1,74 @@
+{
+  "date": "2026-12-14",
+  "window": {
+    "from": "2026-12-13T07:00:00+09:00",
+    "to": "2026-12-13T15:25:13+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "40ea16321c0850312b9410f9b21df3f3e6b0b000",
+      "title": "[단독] 쿠팡페이, 중고거래 시장 넘본다…간편결제 영토 확장",
+      "source": "파이낸셜뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBveEd4S0pRMm5xN0JrMFJFRWtMVGFtWVlSMlNRbkwzOUhkYWNWeUU5MTJ6TkhQdkhfYUpyNFhmOWdaNEt5UXlPOWhYd1d5R09XVExreTk0amd0QQ?oc=5",
+      "publishedAt": "2026-12-13T14:18:04+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "a02840b9488aee3e8a150e71dfb9330279bbb24b",
+      "title": "NHN페이코 해킹 후폭풍…카페24·메이크샵 신규 신청 중단",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazMtUFFFbGNORVo0bHQ2ZlZfNlFaVGxDaHFWdlo2d3lTTVo4SHpiR2lSR2lON2NveXl2T2dSNXNRbEhlRkpCdHE0WU9XNGRVZGp3eEwzR0w3YkxSNGRPQUQxOUUwQTdwWDNWOTdUWGdkQ0ZBZjBTbWVJWHFvU3FsNg?oc=5",
+      "publishedAt": "2026-12-13T14:04:20+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "bb61c970d71098f2238d079b7e74734664adb891",
+      "title": "외국인, 원화계좌 없이 韓주식 투자…야간 외환거래 인센 검토",
+      "source": "머니투데이",
+      "description": "정부가 해외 투자자들이 국내에 원화 현금계좌를 개설하지 않고도 환전·결제를 거쳐 국내 주식에 투자할 수 있는지 실거래를 통해 점검한다. 야간 외환시장의 유동성을 확대하기 위해 야간거래에 인센티브를 제공하는 방안도 검토한다. 재정경제부는 지난 11일 문지성 재경부 국제경제관리관 주재로 제4차 글로벌 핵심 투자자 협의체 화상회의를 열고 국내 주식투자 환경 개선 방안을 논의했다고 13일 밝혔다. 이날 회의에는 블랙록·뱅가드·아문디 등 글로벌 자산운용사와 씨티·BNY멜론 등 수탁은행, JP모건·골드만삭스 등 증권사가 참여했다. 주식 매매부터 환전·결제까지 투자 전 과정에서의 애로사항을 파악하기 위해서다....",
+      "link": "https://www.mt.co.kr/economy/2026/12/13/2026121310425523644",
+      "publishedAt": "2026-12-13T12:00:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "843511445baf926c0bc78105150ce81955b37225",
+      "title": "택배비 냈는데 \"홍콩서 270만원 결제\"...달라진 스미싱 수법",
+      "source": "머니투데이",
+      "description": "택배 재배송비 4000원을 결제하려다 사기범이 설정한 해외 가맹점에서 270만원이 결제되는 등 택배와 교통범칙금 납부를 사칭한 스미싱 피해가 잇따르고 있다. 소액결제를 빌미로 카드정보 입력이나 앱카드 본인인증을 유도한 뒤 고액의 해외결제를 일으키는 수법이다. 금융감독원은 연말연시를 맞아 스미싱 피해가 늘어날 것으로 우려된다며 13일 소비자경보 주의 를 발령했다. 기존 스미싱이 악성 애플리케이션(앱)을 설치하도록 유도해 개인정보를 탈취하거나 휴대전화를 원격 제어하는 방식이었다면 최근에는 소비자가 가짜 결제창에 카드정보를 직접 입력하도록 유도하는 것이 특징이다....",
+      "link": "https://www.mt.co.kr/finance/2026/12/13/2026121309345927903",
+      "publishedAt": "2026-12-13T12:00:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "e51a7fc89b26983bdb9e20a651d10c571d129ca4",
+      "title": "경북도, 소상공인 결제수수료 없앤다… G-토큰 도입 추진",
+      "source": "한국일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFByWVpLNF9Pd2NWM1BHQXlQZ2RHMkZJcFZndWhWZ19LTTl1V0N4TEV1ekNvelpZVWItSmk4TnhLN0N4c0Vjb240bkNzbjdQNmZVeXQ4ZkdWbFd4Xzlkam5KMlNSY3VpMEhlaE1qQzR30gFzQVVfeXFMTVM4VUdEQmVQVXlHM01DOFZkRTZoTkJYeXZkREFURDJEYkp3MVljRTdLQjhqeTU0RllSTTZTN282bU5NWllMaHdfVjNXbjA1X1NyZ3RySlJUbjVhYUszdWpOQTh5b0E0VkNqM2xHTFBIWENUNA?oc=5",
+      "publishedAt": "2026-12-13T11:40:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "537eeccb7069d3870293d7dcd79e648362e5115a",
+      "title": "결제수수료 없애고 즉시 정산까지…경북 'G-토큰' 실험 시작",
+      "source": "reporternside.com",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKdFhONXJzNTh5UW5RVlVNNXFMZU9QdDhiMGdQamtqemxfaW84Y3ZLV0R6YmNEWlo5QllFMl94am5LR2EyTW1jTGxtSEpBWXNnaXJzRldhZzJUdTBhQVFqRUY5d2QydWNwaDFlMDZIYjByZw?oc=5",
+      "publishedAt": "2026-12-13T09:58:40+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "7f2d8593028e0374da92b971b8f51f3dad4b8e86",
+      "title": "소상공인 결제수수료 0원…경북도, 'G-토큰' 인프라 구축한다",
+      "source": "연합뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Lb0NyMnFodURQYnlKSkp6OXh6MzRobHFSU05sRVFNTl9pZmF3QWlPWE0za0hMemRQa2JPeElhY0ZwOGFZdmF2WFVyeDBSWnR3bkJEZmhJVjFMalXSAWBBVV95cUxPbXB0OWtTV1FkVkl6T2o5VnNTZWdDdFV5SjlhRjdJZVQ2WWZjRzBzVnRDNzR3VTItUlFOZ2VLSVlmckkzSF9uRThDQUJ1UjVRWTRTeU0wTWxIZmJFSVZFUUY?oc=5",
+      "publishedAt": "2026-12-13T08:50:36+09:00",
+      "feed": "키워드: 정산 결제"
+    }
+  ]
+}
