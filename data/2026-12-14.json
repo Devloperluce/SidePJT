@@ -1,0 +1,104 @@
+{
+  "date": "2026-12-14",
+  "window": {
+    "from": "2026-12-13T07:00:00+09:00",
+    "to": "2026-12-13T15:25:13+09:00"
+  },
+  "generatedAt": "2026-12-14T07:38:19+09:00",
+  "overview": {
+    "headline": "결제 판이 넓어지고, 보안이 입점 조건이 된다",
+    "points": [
+      "쿠팡페이는 중고거래로, 정부는 외국인 환전·결제 경로로 결제 영역을 넓히고 있다.",
+      "페이코 신규 입점 중단과 금감원 스미싱 경보로 결제 보안이 사업 리스크로 번졌다.",
+      "경북 G-토큰이 수수료 0원·즉시 정산을 내세워 카드 결제 대체 실험에 나선다."
+    ]
+  },
+  "top3": [
+    "40ea16321c0850312b9410f9b21df3f3e6b0b000",
+    "a02840b9488aee3e8a150e71dfb9330279bbb24b",
+    "bb61c970d71098f2238d079b7e74734664adb891"
+  ],
+  "items": [
+    {
+      "id": "40ea16321c0850312b9410f9b21df3f3e6b0b000",
+      "title": "[단독] 쿠팡페이, 중고거래 시장 넘본다…간편결제 영토 확장",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-13T14:18:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBveEd4S0pRMm5xN0JrMFJFRWtMVGFtWVlSMlNRbkwzOUhkYWNWeUU5MTJ6TkhQdkhfYUpyNFhmOWdaNEt5UXlPOWhYd1d5R09XVExreTk0amd0QQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "쿠팡페이가 중고거래 시장으로 간편결제 사용처 확장을 추진한다."
+      ],
+      "insight": "중고거래 안전결제(에스크로) 수수료·정산 주기를 네이버페이·토스와 비교해 쿠팡페이 진입 시 차별점 정리.",
+      "importance": 3,
+      "why": [
+        "중고거래는 개인 간 거래라 대금 보호용 안전결제 수요가 큰 시장이다.",
+        "쿠팡 회원 기반이 개인 간 결제로 넘어오면 기존 간편결제의 중고 시장 점유가 흔들릴 수 있다."
+      ]
+    },
+    {
+      "id": "a02840b9488aee3e8a150e71dfb9330279bbb24b",
+      "title": "NHN페이코 해킹 후폭풍…카페24·메이크샵 신규 신청 중단",
+      "source": "이데일리",
+      "publishedAt": "2026-12-13T14:04:20+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPazMtUFFFbGNORVo0bHQ2ZlZfNlFaVGxDaHFWdlo2d3lTTVo4SHpiR2lSR2lON2NveXl2T2dSNXNRbEhlRkpCdHE0WU9XNGRVZGp3eEwzR0w3YkxSNGRPQUQxOUUwQTdwWDNWOTdUWGdkQ0ZBZjBTbWVJWHFvU3FsNg?oc=5",
+      "category": "market",
+      "summary": [
+        "NHN페이코 해킹 여파로 카페24·메이크샵이 페이코 신규 신청을 중단했다."
+      ],
+      "insight": "쇼핑몰 호스팅사 결제수단 입점 시 요구하는 보안 인증·사고 대응 조항을 자사 기준과 대조해 점검.",
+      "importance": 3,
+      "why": [
+        "페이코는 이달 초 606만명 개인정보 유출이 드러났고 PG사 해킹도 잇따랐다.",
+        "호스팅사가 보안 사고를 이유로 결제수단 입점을 막기 시작하면 보안 수준이 가맹점 확보의 조건이 될 수 있다."
+      ]
+    },
+    {
+      "id": "bb61c970d71098f2238d079b7e74734664adb891",
+      "title": "외국인, 원화계좌 없이 韓주식 투자…야간 외환거래 인센 검토",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-13T12:00:00+09:00",
+      "link": "https://www.mt.co.kr/economy/2026/12/13/2026121310425523644",
+      "category": "settlement",
+      "summary": [
+        "정부가 외국인이 원화 현금계좌 없이 환전·결제를 거쳐 국내 주식에 투자할 수 있는지 실거래로 점검한다.",
+        "야간 외환시장 유동성을 키우려 야간거래 인센티브도 검토한다.",
+        "재경부는 11일 블랙록·씨티·JP모건 등이 참여한 투자자 협의체 회의에서 이를 논의했다."
+      ],
+      "insight": "원화계좌 없는 환전·결제 구조가 열리면 외국인 대상 원화 결제·정산 대행 수요가 생길지 시나리오 정리.",
+      "importance": 3,
+      "why": [
+        "외국인 투자자는 그동안 원화계좌 개설과 환전 시간 제약을 투자 걸림돌로 꼽아 왔다.",
+        "계좌 없는 환전·결제가 허용되면 외환 정산 경로가 다양해져 외환·정산 사업자에게 기회가 될 수 있다."
+      ]
+    },
+    {
+      "id": "843511445baf926c0bc78105150ce81955b37225",
+      "title": "택배비 냈는데 \"홍콩서 270만원 결제\"...달라진 스미싱 수법",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-13T12:00:00+09:00",
+      "link": "https://www.mt.co.kr/finance/2026/12/13/2026121309345927903",
+      "category": "regulation",
+      "summary": [
+        "택배 재배송비 4000원 결제를 미끼로 해외 가맹점에서 270만원이 결제되는 스미싱 피해가 나왔다.",
+        "가짜 결제창에 카드정보를 넣거나 앱카드 인증을 하게 한 뒤 고액 해외결제를 일으키는 수법이다.",
+        "금감원은 13일 연말연시 스미싱 소비자경보 '주의'를 발령했다."
+      ],
+      "insight": "소액 국내결제 직후 고액 해외결제가 이어지는 패턴을 자사 FDS 탐지 룰에 넣었는지 확인.",
+      "importance": 1
+    },
+    {
+      "id": "7f2d8593028e0374da92b971b8f51f3dad4b8e86",
+      "title": "소상공인 결제수수료 0원…경북도, 'G-토큰' 인프라 구축한다",
+      "source": "연합뉴스",
+      "publishedAt": "2026-12-13T08:50:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Lb0NyMnFodURQYnlKSkp6OXh6MzRobHFSU05sRVFNTl9pZmF3QWlPWE0za0hMemRQa2JPeElhY0ZwOGFZdmF2WFVyeDBSWnR3bkJEZmhJVjFMalXSAWBBVV95cUxPbXB0OWtTV1FkVkl6T2o5VnNTZWdDdFV5SjlhRjdJZVQ2WWZjRzBzVnRDNzR3VTItUlFOZ2VLSVlmckkzSF9uRThDQUJ1UjVRWTRTeU0wTWxIZmJFSVZFUUY?oc=5",
+      "category": "settlement",
+      "summary": [
+        "경북도가 소상공인 결제수수료 0원과 즉시 정산을 내건 G-토큰 인프라를 구축한다."
+      ],
+      "insight": "G-토큰 가맹점이 늘면 경북 지역 카드·PG 수수료 매출이 얼마나 빠질지 가맹점 수 기준으로 추산.",
+      "importance": 2
+    }
+  ]
+}
