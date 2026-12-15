@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-16",
+  "window": {
+    "from": "2026-12-15T07:00:00+09:00",
+    "to": "2026-12-15T20:25:21+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "dee58f267a102fb910932959df786d8e5c7e8fc5",
+      "title": "공소청, 지인 사진 딥페이크 제작·유포한 전직 경찰관…징역 7년 구형",
+      "source": "머니투데이",
+      "description": "지인들의 사진으로 성적 허위 영상물(딥페이크)을 제작·유포하고 아동·청소년 성 착취물 등을 소지한 혐의로 재판에 넘겨진 전직 경찰관에게 공소청이 징역 7년을 내려달라고 법원에 요청했다. 15일 법조계에 따르면 부산지법 형사6부(임성철 부장판사)는 전날 아동·청소년의 성보호에 관한 법률 위반(성 착취물 소지 등)과 성폭력처벌법 위반 등 혐의로 기소된 A씨(20대·남)에 대한 첫 공판을 열었다. 공소청은 이날 A씨에게 징역 7년을 구형하고 성폭력 치료프로그램 이수와 신상정보 공개·고지, 아동·청소년 및 장애인 관련 기관에 각 7년간 취업제한 명령을 내려달라고 재판부에 요청했다....",
+      "link": "https://www.mt.co.kr/society/2026/12/15/2026121520123846739",
+      "publishedAt": "2026-12-15T20:18:15+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "2147ab75e2f0083fc832ced678fbda23c7c900dd",
+      "title": "메타 AI 뮤즈 카카오페이 결제 연동…수일 내 적용",
+      "source": "재경일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB3YjRlaVAyVF9HMS1Dd05NenlsdUJhbnhFeVY1NEdpSThNcHFzN2tBMUhMRmFKX21SbWhqYzJ3Umw4bkhWMXhaWmRnQQ?oc=5",
+      "publishedAt": "2026-12-15T20:09:39+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "e7e8cfede68289a667ff6dfba04ad6a74a0e3cc0",
+      "title": "KG이니시스, 보통주 1주당 770원 결산 현금배당 결정",
+      "source": "디지털투데이",
+      "description": "온라인 전자결제(PG) 서비스 기업 KG이니시스(035600)가 보통주 1주당 770원의 결산 현금배당을 결정했다고 15일 공시했다. 보통주 시가배당률은 8.2%, 배당금총액은 204억9624만원이며 종류주식에 대한 배당은 없고 차등배당에는 해당하지 않는 것으로 기재됐다.배당기준일은 2026년 12월 31일이다. 배당금지급 예정일자와 주주총회 예정일자는 기재되지 않았으며, 배당금은 상법 제464조의2에 의거해 주주총회일로부터 1개월 이내에 지급될 예정이고 주주총회 예정일자는 미정으로 명시됐다.승인기관은",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722861",
+      "publishedAt": "2026-12-15T19:38:13+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "45821b009657a7b4998d386b6bb12294a3449915",
+      "title": "KG이니시스, 70억7244만원 규모 자기주식 소각 결정",
+      "source": "디지털투데이",
+      "description": "온라인 전자결제(PG) 서비스 기업 KG이니시스(035600)가 기취득 자기주식 보통주 73만5946주를 소각하기로 결정했다고 15일 공시했다.소각예정금액은 70억7244만원으로 기재됐다. 이 금액은 이사회결의일 전일 종가 9610원을 기준으로 산정됐다고 명시됐다. 1주당 가액은 500원이며, 현재 발행주식총수는 보통주 2755만4434주로 보고됐다. 종류주식 소각분은 없다.소각할 주식은 이미 취득한 자기주식으로 기재됐으며, 소각 예정일은 2027년 3월 24일이다. 소각 예정일은 관계기관과의 협의 등",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722855",
+      "publishedAt": "2026-12-15T19:38:06+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "0801a887b920b35983aaae196aa9731c56a45a96",
+      "title": "리슬립, 잔류세제 제거 4X 초고농축 섬유청결제 초도 물량 완판",
+      "source": "머니투데이",
+      "description": "프리미엄 슬립&리추얼 브랜드 리슬립은 지난 10월 출시한 섬유청결제 잔류세제 제거 4X 초고농축 섬유청결제 가 출시 직후 초도 물량이 완판됐다고 밝혔다. 세탁 후 섬유에 남을 수 있는 세제 잔여물(잔류세제)을 마지막 헹굼 단계에서 관리하는 제품으로, 유튜브 채널 Mrs.뉴저지 손태영 과의 협업 콘텐츠를 계기로 입소문을 탔다. 리슬립은 제품 출시와 함께 유튜브 채널 Mrs.뉴저지 손태영 과의 협업 콘텐츠를 공개하고, 일상적인 세탁 과정에 잔류세제 관리를 더하는 제품의 사용 맥락을 소개했다. 이후 연예인과 유튜버들 사이에서 사용 후기가 이어지며 눈길을 끌었다....",
+      "link": "https://www.mt.co.kr/industry/2026/12/15/2026121509423483711",
+      "publishedAt": "2026-12-15T19:23:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "87adda299955851f757430d5496ea0f9bc9d1cd0",
+      "title": "카카오페이, 메타 AI 결제 파트너 낙점…애프터마켓서 11% 급등",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSHJxS0tlRlJHUDdvVzM3emphYkdDaXZkeXdKc05vTkphRDZkYXltTWF0cXA2Y2VPSmlBeTkwSlBEUUVYODhWNjhTUTVOTXFJbXpuTkhBS3VpRl83UU1USTJmVTlhUzN1aUtzZFlGRWlxSHdWQzF5Q3lWcVE4TDJHRw?oc=5",
+      "publishedAt": "2026-12-15T19:01:27+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "2011482334685e72a65a54a5e5da30386f0cea3e",
+      "title": "메타 AI 에이전트 ‘뮤즈’에 카카오페이 심는다…‘상품 선택부터 결제까지 한 번에’",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLdlJkc0NSSjYzcS1JcktqRlJVVkJYYktTM2pnQ0EwUVRGWVJtT3V5enpLUFlTM3J1Qm5qSTRkNVNveXNrZnZVT3pPWElZZEl5eGt6bEF3?oc=5",
+      "publishedAt": "2026-12-15T18:51:46+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "1a5c6ebb55a5aaaefe52bcfb7110bd2d14fd7b38",
+      "title": "[DQN] NHN KCP·KG이니시스 매출 순위 역전…다날 성장 부진 적자 지속 [2026 3분기 PG사 리그테이블]",
+      "source": "한국금융신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YTUhYdlJJR3pSYVVCMmxUZ3hrdVBzdE8yd2xsRzlDOGp3a0Fza3V3ZmVDa2s5WmUtMS0yTkhpa0cxY2RCMlMweVJrZFY1cHBqSXltQUgxUVFmOFp1djc5Y0JpZG9YWkVXNFloV19iOUFZNzlDcDNTSVZ1SUo?oc=5",
+      "publishedAt": "2026-12-15T18:25:17+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "be30eea8e3f9f149c76463b66c37da9dbedece2f",
+      "title": "메타, 개인 AI 에이전트 ‘뮤즈’에 카카오페이 결제 연동… 한국 이용자 쇼핑 편의 높인다",
+      "source": "매드타임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xTXBrc0VmMHl2cXoxM3Y0dTMwV0M5N1hubzlxY2pId1BCa205WHh4WThlVkhGQWlkclQyYVgtRXZTTnNiOU1mT1ZvRTNrSTk0ejBER3NsTlU3X1FhbWFxRnN1anNCOVBFOFlyTQ?oc=5",
+      "publishedAt": "2026-12-15T18:12:57+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "0e7b2690b191cf76138467d1cf340c9928d7d507",
+      "title": "[금융풀이] PG사 정산자금 60% 은행·보험사에 맡긴다…17일 시행",
+      "source": "뉴스저널리즘",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBmTXh5R29yTVNDQl9RQ2pwNmxfWUwwUTVTLWZxYUNvSDZ2VGM0blc5WFA1S1pHaWxNMmtmTGhkaWY4VXJvOVNsbWxTT2h6aTVoTGl1ako1NXhDU2lqTk5rWi1DMzZIeXJrV2JZ?oc=5",
+      "publishedAt": "2026-12-15T17:50:04+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "7a206667e3553c394ba1735cea23cce88433ef55",
+      "title": "\"카카오페이로 결제할까요”… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+      "source": "지디넷코리아",
+      "description": "카카오페이가 메타(Meta)의 개인용 인공지능(AI) 에이전트 ‘뮤즈(Muse)’에 결제 서비스 연동을 추진한다. 15일 업계에 따르면 카카오페이는 지난 10일 국내에 공식 출시된 메타의 개인용 AI 에이전트 뮤즈에 결제 서비스를 제공하는 방안을 논의하고 있다. 국내 간편결제 서비스 가운데 뮤즈의 공식 결제수단으로 연동이 추진되는 곳은 카카오페이가 유일하다. 카카오페이 관계자는 \"메타 ‘뮤즈’에 카카오페이 결제 연동을 논의 중\"이라면서 \"상품 탐색과 결제 수단 추천, 결제창 호출은 AI 에이전트가 수행하고, 결제 실행은 사용자가 직접 승인하는 AI 에이전트 연동형 일반결제 서비스로 준비하고 있다\"고 설명했다. 다만, 구체적인 내용은 밝히지 않았다. 메타가 선보인 뮤즈는 단순 질의응답을 넘어 웹 검색과…",
+      "link": "https://zdnet.co.kr/view/?no=20261215172102",
+      "publishedAt": "2026-12-15T17:34:31+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "a2b1eb224ad08293351345719fdb94535741fb55",
+      "title": "대북송금 수사 박상용 검사 면직 의결…\"한 사람 대 국가권력 전체 싸움\"",
+      "source": "머니투데이",
+      "description": "쌍방울그룹의 대북송금 사건을 수사한 박상용 인천지방공소청 부부장검사가 법무부로부터 면직 처분을 받았다. 면직은 박 검사에게 적용되는 검사징계법상 해임에 이어 두 번째로 무거운 징계다. 면직 처분이 집행되면 검사 신분을 잃게 된다. 15일 법조계에 따르면 박 검사는 이날 법무부로부터 면직 처분의 징계의결서를 통보받았다. 법무부 검사징계위원회는 지난 10일 박 검사의 소명을 들은 뒤 면직을 의결했다. 이번 징계는 지난 4월6일 법무부가 박 검사의 직무를 정지한 지 8개월 만에 나온 결론이다. 검사징계법상 면직은 법무부 장관의 제청으로 대통령이 집행한다. 앞서 대검찰청(현 공소청)은 지난 5월 박 검사에게 정직 2개월을 청구했다....",
+      "link": "https://www.mt.co.kr/society/2026/12/15/2026121516583526093",
+      "publishedAt": "2026-12-15T17:17:49+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "158179d79b3441c8fe463f5e160f131da3e948fe",
+      "title": "PG사 정산자금 외부관리 의무화…자본금 요건 상향",
+      "source": "포인트데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QWXBIenpfTl80NjNLV09iNTRqMnhwVm95azZpbWw1UWdDMVVlME90d19qZHY5ZVRkbDJtN1BPb2l5Q29wRlVpdXktYXFUSU0xaG1TU3doZEtuVGdON0w5Y3lzcmRwOXdwWjdZNGFHV3E?oc=5",
+      "publishedAt": "2026-12-15T17:01:37+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "2369656710cba5e07cba85a7021bb572a17af062",
+      "title": "PG사, 17일부터 판매자 정산자금 60% 외부관리…2028년 12월 전액 보호",
+      "source": "THE NEWS",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50bXBHYkpIUEdQdUdReWRxXzlzWmZQVmQzUDFfWnNvcG9ENzRlWFYzczFxVEVQekVsbTZuYTZtTXFwUThzVWpIUTJia0M0Mk9vOC1mZ1pRaFZuaGpwTjdCLUNhY2RCMnRXeXlR0gFvQVVfeXFMUFZqYjZ3d3Y4Z3B3VlppZXl3dFV0cmgzRmxWRF95NmRUT0ItX19TSFlIM2ZzLXBEckF3QmJsVVY2MktCX3k1dXdISmM2Tmd4MTRSeDBfTjRiV2R4SmRvVFVjZU1sT1hWS2pHbmpXb0dR?oc=5",
+      "publishedAt": "2026-12-15T17:00:00+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "79f5a8314b01df87c8585a312cbd62773624b295",
+      "title": "[단독]카카오페이, 메타 AI 에이전트 '뮤즈'에 결제 연동",
+      "source": "전자신문",
+      "description": "카카오페이가 메타의 개인용 인공지능(AI) 에이전트 '뮤즈'에 결제 서비스를 연동한다. 온라인 쇼핑몰과 오프라인 매장을 넘어 AI 에이전트로 결제 접점을 확대하는 것이다. AI가 상품 탐색부터 주문까지 수행하는 소비 환경 변화에 맞춰 카카오페이도 결제 채널 다변화에 나섰다. 15일 본지 취재를 종합하면, 카카오페이는 국내에 공식 출시된 메타의 개인용 AI 에이전트 뮤즈에 결제 서비스를 제공한다. 국내 결제 서비스 가운데 뮤즈에 공식 결제수단으로",
+      "link": "https://www.etnews.com/20261215000399",
+      "publishedAt": "2026-12-15T16:46:47+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "1cbb3bf8d824f2b13950f058ca4991cae76bcfa4",
+      "title": "[NHN KCP 10년]㊤ 페이코 우군서 그룹 핵심 축…게임 넘은 결제",
+      "source": "블로터",
+      "description": "페이코의 결제 시스템을 구축한 NHN KCP가 애플·벤츠 등 글로벌 기업의 국내 결제까지 맡으며 NHN의 외형 성장을 이끈 10년을 짚어봅니다.NHN의 성장을 이끄는 주축이 게임에서 결제로 옮겨왔다. 2014년 인수한 전자결제대행(PG) 계열사 NHN KCP가 10년간 매출을 5배 넘게 키우면서 결제·광고 사업이 그룹 전체 매출의 절반 이상을 차지하게 됐다.비결은 '적과의 동침'이다. NHN KCP는 그룹 간편결제 서비스 '페이코'의 결제 시스템을 구축한 데 이어 경쟁 서비스인 네이버페이·카카오페이까지 결제창에 끌어들였다. 소비자가",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681370",
+      "publishedAt": "2026-12-15T16:41:14+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "a55013753d3feddb029cd7550aed31914acfce4d",
+      "title": "알토스벤처스, 30주년 다큐 공개…토스·배민·크래프톤·로블록스 창업자 출연",
+      "source": "블로터",
+      "description": "벤처캐피탈(VC) 알토스벤처스가 창립 30주년을 맞아 다큐멘터리 '끝나지 않는 게임(The Infinite Game)'을 공개했다고 15일 밝혔다.다큐멘터리는 14일 오후 6시 EO 한국 유튜브 채널에서 처음 공개됐다. 알토스벤처스가 EO와 함께 제작했고 임지윤 감독이 연출을 맡았다. 1996년 미국 캘리포니아주 멘로파크에서 출발한 알토스벤처스가 30년간 무엇을 증명하려 했고 창업가들과 어떤 시간을 보냈는지를 담았다.다큐멘터리에는 알토스벤처스가 투자한 국내외 창업가들이 출연한다. 이승건 비바리퍼블리카(토스) 대표는 회사에 한 달 치",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681446",
+      "publishedAt": "2026-12-15T16:31:12+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "080cc2c19357c88db867d62139adf1fae018f6ed",
+      "title": "PG사 정산대금 60% 외부관리 의무화…파산해도 판매자 우선 지급",
+      "source": "미디어펜",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnV3hXTm1YSDRyZ2p6cjJ5a1licTh0by1pTl9uMnBJQWRYSTRZbzhSVlpVZ2NCc2tlUFVKTjU3WG9VaHp0enJwaE14dnNQQWxRM0JQbdIBWEFVX3lxTE94LVRBcVF3UG5nTlB5ZHJFVW93QjVXT3c2dUkyQVdSOVpaSVVnOF92VGFEQVRNTXhzMV94WFhjdWoxeTNYc0RhUHdGVXpJWEVURktEZ2U1dk0?oc=5",
+      "publishedAt": "2026-12-15T16:28:48+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "c275ef9f517b934bd2a4e4d15a66eba5310e3a30",
+      "title": "'제2의 티메프' 막는다…PG 정산대금 외부관리 17일부터 시행",
+      "source": "공감신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1uUmRGaVA4bFRpMV9jZDVhNUF3YmdKYnk4NTA2Tk5DVl9aS0FwRjc3MFZxUmlFR3o2QklfUVpObEUxNUMxdmFWcUlfa0JPbTRYd0V0a0FvdVpBMFB3Q29rNzMtb2J0b0ow?oc=5",
+      "publishedAt": "2026-12-15T16:23:17+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "8fccea4271b2134551ef2c2a7bc8c92bde8f5d39",
+      "title": "외국인 관광객 스테이블코인으로 쇼핑·세금 환급 한번에…파이어페이 상용화 추진",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjFkbVNmaWhVaTQwanR6VzlNdVdhNkU4emdKT1RFM1lFckxabmpjQ3pBM2FRNHFTM1FWdTZPMTNsSzZ1SXplU19ENDFfWlhoNjNOVERCaWxjV2VISjAxWEFfNUdUSDQ4SDBBTnhDTnJXT2haRFQ1MUxIajNpeWdjag?oc=5",
+      "publishedAt": "2026-12-15T15:51:35+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "01790482f3e2deaa66c2cbd1195e06809a459efc",
+      "title": "우리카드, 간편결제에 생활업종 중복 할인…최대 20% 혜택",
+      "source": "뉴스웍스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFB3WnhXYUtJUWpEbXZBUUFFeU9FbU1STkNmNVNiMTJQdHY4akZIdWszWmJlLUVBQ0FnaEZNLXNUc3QyVnk4ZzdHRXBMajQ1WEhKZUxSUS0tMmhid0lKeXhDb2dWWFh4dFcwNVdwQTFna9IBc0FVX3lxTE93Tm1hT3BBZXhBdHF1MGw2X2xBYWlFMEhDajd1YlFMazQ2eHNacHg0VU1UWkFkc0MxS3ZGU0M2VkFtdVpnMDI0NGVqWjVWYzk0X1I0aTVOX2ctZFZjZjJadGh0TUFMNG83U2pCb0dzV1JxaDQ?oc=5",
+      "publishedAt": "2026-12-15T15:49:41+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "3874f2ac4484662b3d15671eede1a65cf091e392",
+      "title": "美 OCC, 지니어스법 시행 앞두고 스테이블코인 인∙허가 개시",
+      "source": "이투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fNlhBTUVhTnpTX3ZVV2hzaVZvQ1M0bUVma0N5bGgxV1lUNTNHUU4zODJYeHZEZ2Rva3hNOHpvbktVYUZ1aURLdnpyQV9adEtGdDZDTA?oc=5",
+      "publishedAt": "2026-12-15T15:10:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "96b995cd0bee2d1e4160c85360b46a3f0e7ce361",
+      "title": "PG사 정산대금 외부관리 모레 시행‥\"60%에서 시작해 2028년 전액\"",
+      "source": "MBC 뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVFp0VWdxTXJCTy02QmVHcVd3VlNscmxOOWJ1Q0R4bUIzSzA4X1lYNjQ0NGxNN2xoWDZ0cUM1VWtybUtwZWpmdlFkYnRMLXJqYlE3MnUxM0tGOUZJRThZNG4xajRsaU8wd3k5SEZMeGtOeFE5dHfSAXZBVV95cUxPMlJMSDA2cW5uSWdWdEVQMng4Q1o5UEVVenpWVkdSaVhETjlIaG8wTlFBVUNZaUpMd040RUxzMUZqaGxIalBGbTduUlFIY2puQ193OFhoX3M5UjB2QnpnOUhVdF92cy1OZmZOU2Q3SGRJMHgxaTR3?oc=5",
+      "publishedAt": "2026-12-15T14:45:47+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "11228288ef8c92c41aa80ce79269884fd70f8608",
+      "title": "거래소, 국채선물 2027년 6월물 최종결제기준채권 지정",
+      "source": "서울파이낸스",
+      "description": "한국거래소는 오는 16일부터 거래되는 2027년 6월물 국채선물의 최종결제기준채권을 지정했다고 15일 밝혔다.3년 국채선물의 최종결제기준채권은 △국고03625-2912(26-12) △국고03500-2906(26-5) △국고04125-3109(26-9) 등 3개 종목이다. 표면금리는 각각 3.625%, 3.500%, 4.125%다.5년 국채선물은 △국고04125-3109(26-9) △국고03375-3103(26-3) 등 2개 종목으로, 표면금리는 각각 4.125%, 3.375%다.10년 국채선물은 △국고0",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645857",
+      "publishedAt": "2026-12-15T14:31:21+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "041c26babff0ca57f9b2adca78f3cdd38d31a762",
+      "title": "모레부터 PG업자 정산자금 외부관리…정산대금 지급 사유 구체화",
+      "source": "매일경제 마켓",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85TjRvN2U3QXEydTJOTzI2ZDlVOXJhdEJVSHZyODFzQmJWa3huUUVnYWd4LXlzSU94VHpwRUNzb1dyN2JROXBmUXN3MDBCTTAwZnc?oc=5",
+      "publishedAt": "2026-12-15T14:10:20+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "67afe8ced99bda4f6999e5a6c4dd32b650a77250",
+      "title": "조세硏 \"스테이블코인 발행·유통수익에 법인세, 개인 대여엔 이자소득 과세\"",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPejdOVkVfZW1XTllDTUlyckE1dDF5ODR0eTJsd1dKckZGOGhldDhlTG9udEJ1VXRjem9QSVpLQmU5ckRBMWViejhvZ05GRWVBTmw0dGdnQXFMSzlRaHp5ZGNPOHkyc0VBRzV6UUswZTRKZ3JkZjg2TUgwOC1kUXJTWg?oc=5",
+      "publishedAt": "2026-12-15T14:03:13+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "3ce68ab4a8814cdbb41093162d01eef87f32a39f",
+      "title": "페이브로, 대신종합관리(주)와 빌딩 관리비 카드결제 업무협약 체결…입주사·관리기업 상생 나서",
+      "source": "브랜드뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbHViTWxEQlB4YWRnWF9UYmYzYkx4T2E2UTNZa3Rnakx2YkpOelBzQUNEYTRnSmlYWUZoNU5BdVNqbmpFYTNWNkh2N0hUdk5rZXI3SDkxU0MwdVQ4aGxlV3FzQ29NMjluRnBQWg?oc=5",
+      "publishedAt": "2026-12-15T13:35:35+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "2374eb46e4433a64b38bd4403a8c31fb5e9d2377",
+      "title": "[머니 취향템 연구소] 간편결제 이용하니 우대금리가…웰컴 페이적금 가입해보니",
+      "source": "딜사이트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5sa3M2czZlM3BDZjJDM3ZyOTNYWWpUbFM5TElMUURJeW03alAwTnJJb2N6SDlLdVA4VjVWZG9ZVUdQd29LRVQ3WWY3dVBaVEk?oc=5",
+      "publishedAt": "2026-12-15T13:00:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "1bdfcddb2531964b18518927d4e35d742001c6a1",
+      "title": "미국의 스테이블코인 현황",
+      "source": "Elliptic",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NMHpEalc3dUoyVEJFNGUxYnBZQzNLTDl6SGxLOGdhVFRTQU5ZUUVxVXhLLTBJQnVaMVRnanJxRG56ejItV3pVOEQ3a0xsTDNkQjBvM3l6NHFZRUc0VDkydGQ2WmtZTy1hV0lN?oc=5",
+      "publishedAt": "2026-12-15T12:10:13+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "4f4adce278feb8c21c412057398a2165c41b78c5",
+      "title": "'폰결제 1위' KG파이낸셜, 코인·선정산으로 '두 번째 성장판' 연다",
+      "source": "뉴데일리 경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NdGI0LU1VZ2ZXYkhtLUl3R1lyOXZlMWZjSVVHZEFDUl9GX2N3MU05LW5TUzFTQTdPTFNVc0xHS1FRZDBJVXBiNTF0XzhGMEwtaEU1eE1pV19MZDBIZWlNSG5HLV82UW44bEtPNmRmZWxOeFYxSXNhVVJ4MNIBgAFBVV95cUxPNHREZWlOTEtIajhmNVpqSzRiVmxlNVhNS3dNQnV1NXhMMk81LVFwamJKTUxQWWxyUFcwaUdhTS1JNTFycEFHbXVpSm45NFVoLU1oanl1NjEwSm9KV0lYZEdIaTEta1NqNXlPLWhFaFlSbG9KNmE2eW41a3RDbXZ1Sg?oc=5",
+      "publishedAt": "2026-12-15T11:21:44+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "d6b5b6bde5c1c83f578a2b117144218d2fef3510",
+      "title": "우리페이·네카토 쓰면 쏠쏠… ‘카드의정석2 PAY’ 인기",
+      "source": "글로벌이코노믹",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcERQazE1UkFEa2JpZHdlTFVrdnE4cG0xTjhiWmdOQ240Z0ttcFIwQndfZkVYVmVWYXFvRU5rTllDSUtFeFRyQkxVLVQtZl91b1ZmQm1WUVRxY3JCOXBVXzh3TWNxREduaFQxeFA5b2d3aG5RTXJRRDhxdmtsQ3VCR2FLQlE?oc=5",
+      "publishedAt": "2026-12-15T10:24:39+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "cd2811248b95977dffccaffb242f03a0aa55c9c6",
+      "title": "美, 스테이블코인 제도화 속도…기존 발행사 최대 1년 유예",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NaWVuakxXQ0dOZ0RJS2w2RGstRVh1YkxfTXM0dUVyby1WaElBb1l3TVpqTV8wUkRWREYzeGRZNEpheDRISzN6T0VUZkZ5cDZCSHlJQ3Rn?oc=5",
+      "publishedAt": "2026-12-15T09:38:05+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    }
+  ]
+}
