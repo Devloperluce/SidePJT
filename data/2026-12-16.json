@@ -1,0 +1,173 @@
+{
+  "date": "2026-12-16",
+  "window": {
+    "from": "2026-12-15T07:00:00+09:00",
+    "to": "2026-12-15T20:25:21+09:00"
+  },
+  "generatedAt": "2026-12-16T07:38:57+09:00",
+  "overview": {
+    "headline": "PG 정산자금 외부관리 시행, 판매자 보호 본격화",
+    "points": [
+      "17일부터 PG 정산자금 60% 외부관리가 시작돼 2028년 전액 보호로 간다.",
+      "카카오페이가 메타 뮤즈에 붙으며 AI 에이전트 결제가 승인 모델로 첫발을 뗀다.",
+      "미국 OCC 인가·국내 과세안·관광객 결제까지 스테이블코인 제도화가 이어진다."
+    ]
+  },
+  "top3": [
+    "7a206667e3553c394ba1735cea23cce88433ef55",
+    "2369656710cba5e07cba85a7021bb572a17af062",
+    "3874f2ac4484662b3d15671eede1a65cf091e392"
+  ],
+  "items": [
+    {
+      "id": "e7e8cfede68289a667ff6dfba04ad6a74a0e3cc0",
+      "title": "KG이니시스, 보통주 1주당 770원 결산 현금배당 결정",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-15T19:38:13+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=722861",
+      "category": "market",
+      "summary": [
+        "KG이니시스가 보통주 1주당 770원, 총 204억원 규모 결산 현금배당을 결정했다.",
+        "시가배당률은 8.2%이고 배당기준일은 12월 31일이다.",
+        "같은 날 자기주식 73만여 주(약 70억원)를 2027년 3월 소각하기로 했다."
+      ],
+      "insight": "리그테이블 순위가 밀린 KG이니시스가 주주환원을 늘린 배경을 3분기 PG 실적과 함께 비교.",
+      "importance": 1
+    },
+    {
+      "id": "1a5c6ebb55a5aaaefe52bcfb7110bd2d14fd7b38",
+      "title": "[DQN] NHN KCP·KG이니시스 매출 순위 역전…다날 성장 부진 적자 지속 [2026 3분기 PG사 리그테이블]",
+      "source": "한국금융신문",
+      "publishedAt": "2026-12-15T18:25:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1YTUhYdlJJR3pSYVVCMmxUZ3hrdVBzdE8yd2xsRzlDOGp3a0Fza3V3ZmVDa2s5WmUtMS0yTkhpa0cxY2RCMlMweVJrZFY1cHBqSXltQUgxUVFmOFp1djc5Y0JpZG9YWkVXNFloV19iOUFZNzlDcDNTSVZ1SUo?oc=5",
+      "category": "market",
+      "summary": [
+        "3분기 PG사 매출 순위에서 NHN KCP와 KG이니시스가 자리를 바꿨고, 다날은 성장 부진 속 적자가 이어졌다."
+      ],
+      "insight": "NHN KCP·KG이니시스·다날의 3분기 매출과 가맹점 구성을 표로 정리해 우리 포지션 점검.",
+      "importance": 2
+    },
+    {
+      "id": "7a206667e3553c394ba1735cea23cce88433ef55",
+      "title": "\"카카오페이로 결제할까요”… 메타 AI 비서 ‘뮤즈’에 카카오페이 깔린다",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-15T17:34:31+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261215172102",
+      "category": "ai_agent",
+      "summary": [
+        "카카오페이가 지난 10일 국내 출시된 메타 AI 에이전트 '뮤즈'에 결제 연동을 추진한다.",
+        "AI가 상품 탐색·결제수단 추천·결제창 호출을 맡고, 결제 승인은 사용자가 직접 하는 방식이다.",
+        "국내 간편결제 중 유일한 공식 결제수단으로, 수일 내 적용 소식에 주가는 애프터마켓에서 11% 올랐다."
+      ],
+      "insight": "'AI가 결제창 호출, 사용자가 승인' 구조를 기준으로 우리 결제창이 에이전트 호출을 받을 수 있는지 API 요건 점검.",
+      "importance": 3,
+      "why": [
+        "뮤즈 출시 직후 유통사들은 결제를 내주지 않아 결제 주체가 공백이었다.",
+        "AI 에이전트 결제의 첫 국내 표준이 간편결제 승인 모델로 굳어질 수 있다."
+      ]
+    },
+    {
+      "id": "2369656710cba5e07cba85a7021bb572a17af062",
+      "title": "PG사, 17일부터 판매자 정산자금 60% 외부관리…2028년 12월 전액 보호",
+      "source": "THE NEWS",
+      "publishedAt": "2026-12-15T17:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE50bXBHYkpIUEdQdUdReWRxXzlzWmZQVmQzUDFfWnNvcG9ENzRlWFYzczFxVEVQekVsbTZuYTZtTXFwUThzVWpIUTJia0M0Mk9vOC1mZ1pRaFZuaGpwTjdCLUNhY2RCMnRXeXlR0gFvQVVfeXFMUFZqYjZ3d3Y4Z3B3VlppZXl3dFV0cmgzRmxWRF95NmRUT0ItX19TSFlIM2ZzLXBEckF3QmJsVVY2MktCX3k1dXdISmM2Tmd4MTRSeDBfTjRiV2R4SmRvVFVjZU1sT1hWS2pHbmpXb0dR?oc=5",
+      "category": "regulation",
+      "summary": [
+        "17일부터 PG사는 판매자 정산자금의 60%를 은행·보험사 등 외부에 맡겨야 하며, 2028년 12월까지 전액 보호로 확대된다.",
+        "PG사가 파산해도 판매자에게 우선 지급되고, 자본금 요건 상향과 정산대금 지급 사유 구체화도 함께 시행된다."
+      ],
+      "insight": "정산자금 60% 외부관리 시 신탁·지급보증 비용과 정산 주기 변화를 계산해 가맹점 수수료 영향 시나리오 정리.",
+      "importance": 3,
+      "why": [
+        "티메프 미정산 사태로 PG사가 정산대금을 운영자금처럼 쓰는 구조가 문제가 됐다.",
+        "외부관리 비용이 늘면 중소 PG의 수수료 인상이나 업계 재편으로 이어질 수 있다."
+      ]
+    },
+    {
+      "id": "1cbb3bf8d824f2b13950f058ca4991cae76bcfa4",
+      "title": "[NHN KCP 10년]㊤ 페이코 우군서 그룹 핵심 축…게임 넘은 결제",
+      "source": "블로터",
+      "publishedAt": "2026-12-15T16:41:14+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681370",
+      "category": "market",
+      "summary": [
+        "NHN KCP가 2014년 NHN 인수 후 10년간 매출을 5배 넘게 키웠다.",
+        "페이코 결제 시스템을 만든 데 이어 네이버페이·카카오페이까지 결제창에 넣었다.",
+        "애플·벤츠 등 글로벌 기업의 국내 결제도 맡아 결제·광고가 그룹 매출의 절반을 넘었다."
+      ],
+      "insight": "경쟁 간편결제를 모두 붙인 NHN KCP 결제창 구성과 우리 결제창의 수단 노출 순서를 비교.",
+      "importance": 2
+    },
+    {
+      "id": "8fccea4271b2134551ef2c2a7bc8c92bde8f5d39",
+      "title": "외국인 관광객 스테이블코인으로 쇼핑·세금 환급 한번에…파이어페이 상용화 추진",
+      "source": "이데일리",
+      "publishedAt": "2026-12-15T15:51:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVjFkbVNmaWhVaTQwanR6VzlNdVdhNkU4emdKT1RFM1lFckxabmpjQ3pBM2FRNHFTM1FWdTZPMTNsSzZ1SXplU19ENDFfWlhoNjNOVERCaWxjV2VISjAxWEFfNUdUSDQ4SDBBTnhDTnJXT2haRFQ1MUxIajNpeWdjag?oc=5",
+      "category": "settlement",
+      "summary": [
+        "외국인 관광객이 스테이블코인으로 쇼핑과 세금 환급을 한 번에 하는 '파이어페이' 상용화가 추진된다."
+      ],
+      "insight": "외국인 관광객 결제에서 택스리펀드까지 묶는 흐름을 우리 해외결제 상품의 환급 연동 여부와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "3874f2ac4484662b3d15671eede1a65cf091e392",
+      "title": "美 OCC, 지니어스법 시행 앞두고 스테이블코인 인∙허가 개시",
+      "source": "이투데이",
+      "publishedAt": "2026-12-15T15:10:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5fNlhBTUVhTnpTX3ZVV2hzaVZvQ1M0bUVma0N5bGgxV1lUNTNHUU4zODJYeHZEZ2Rva3hNOHpvbktVYUZ1aURLdnpyQV9adEtGdDZDTA?oc=5",
+      "category": "regulation",
+      "summary": [
+        "미국 통화감독청(OCC)이 지니어스법 시행을 앞두고 스테이블코인 발행사 인·허가 절차를 시작했다.",
+        "기존 발행사에는 최대 1년의 유예기간이 주어진다."
+      ],
+      "insight": "OCC 인가 요건(준비금·상환)을 국내 원화 스테이블코인 논의안과 항목별로 대조해 정리.",
+      "importance": 3,
+      "why": [
+        "지니어스법 통과로 미국이 스테이블코인을 연방 인가 체계에 넣기로 했다.",
+        "인가 발행사 코인이 결제·정산에 쓰이면 해외 가맹점 정산 경로가 바뀔 수 있다."
+      ]
+    },
+    {
+      "id": "67afe8ced99bda4f6999e5a6c4dd32b650a77250",
+      "title": "조세硏 \"스테이블코인 발행·유통수익에 법인세, 개인 대여엔 이자소득 과세\"",
+      "source": "이데일리",
+      "publishedAt": "2026-12-15T14:03:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPejdOVkVfZW1XTllDTUlyckE1dDF5ODR0eTJsd1dKckZGOGhldDhlTG9udEJ1VXRjem9QSVpLQmU5ckRBMWViejhvZ05GRWVBTmw0dGdnQXFMSzlRaHp5ZGNPOHkyc0VBRzV6UUswZTRKZ3JkZjg2TUgwOC1kUXJTWg?oc=5",
+      "category": "regulation",
+      "summary": [
+        "조세재정연구원이 스테이블코인 발행·유통수익에는 법인세를, 개인 대여 수익에는 이자소득세를 매기자고 제안했다."
+      ],
+      "insight": "스테이블코인 정산 상품을 검토 중이라면 발행·유통수익 과세가 수수료 원가에 미칠 영향을 계산.",
+      "importance": 2
+    },
+    {
+      "id": "3ce68ab4a8814cdbb41093162d01eef87f32a39f",
+      "title": "페이브로, 대신종합관리(주)와 빌딩 관리비 카드결제 업무협약 체결…입주사·관리기업 상생 나서",
+      "source": "브랜드뉴스",
+      "publishedAt": "2026-12-15T13:35:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9BbHViTWxEQlB4YWRnWF9UYmYzYkx4T2E2UTNZa3Rnakx2YkpOelBzQUNEYTRnSmlYWUZoNU5BdVNqbmpFYTNWNkh2N0hUdk5rZXI3SDkxU0MwdVQ4aGxlV3FzQ29NMjluRnBQWg?oc=5",
+      "category": "payment",
+      "summary": [
+        "페이브로가 대신종합관리와 빌딩 관리비 카드결제 업무협약을 맺었다."
+      ],
+      "insight": "B2B 관리비·임대료 카드결제 시장에서 페이브로식 제휴 구조와 수수료 부담 주체를 확인.",
+      "importance": 1
+    },
+    {
+      "id": "4f4adce278feb8c21c412057398a2165c41b78c5",
+      "title": "'폰결제 1위' KG파이낸셜, 코인·선정산으로 '두 번째 성장판' 연다",
+      "source": "뉴데일리 경제",
+      "publishedAt": "2026-12-15T11:21:44+09:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NdGI0LU1VZ2ZXYkhtLUl3R1lyOXZlMWZjSVVHZEFDUl9GX2N3MU05LW5TUzFTQTdPTFNVc0xHS1FRZDBJVXBiNTF0XzhGMEwtaEU1eE1pV19MZDBIZWlNSG5HLV82UW44bEtPNmRmZWxOeFYxSXNhVVJ4MNIBgAFBVV95cUxPNHREZWlOTEtIajhmNVpqSzRiVmxlNVhNS3dNQnV1NXhMMk81LVFwamJKTUxQWWxyUFcwaUdhTS1JNTFycEFHbXVpSm45NFVoLU1oanl1NjEwSm9KV0lYZEdIaTEta1NqNXlPLWhFaFlSbG9KNmE2eW41a3RDbXZ1Sg?oc=5",
+      "category": "market",
+      "summary": [
+        "휴대폰결제 1위 KG파이낸셜이 코인과 선정산 사업으로 새 성장 동력을 찾는다."
+      ],
+      "insight": "휴대폰결제사가 선정산에 진출하면 우리 판매자 선정산 상품과 금리·한도 조건이 어떻게 다른지 비교.",
+      "importance": 2
+    }
+  ]
+}
