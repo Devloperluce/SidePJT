@@ -2,11 +2,227 @@
   "date": "2026-12-17",
   "window": {
     "from": "2026-12-16T07:00:00+09:00",
-    "to": "2026-12-16T14:55:48+09:00"
+    "to": "2026-12-17T02:12:05+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "e4daf974857d084769f3feaa225c0297c31a661a",
+      "title": "Coinflow, 결제 인프라 확장을 위해 4,200만 달러 규모 전략적 투자 유치",
+      "source": "Unite.AI",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzhrWlhVSjNmTk5HcUo1T3Z1SkFsRUFZUU8yS3Jrd3ktSHVUNjZiRklZMFB1RE5GTmV3bWZLZVpnSmxjYzloNGlxb29qZE1vUTBfbEpXMTR4aFFXd1lrSFBMTUtBd2NJOGs3LTUzR3E4bW9pbWRtTmhrRFEyWDNwUG5WVWY2OTJLWlR5Sk4xdV9sMGxieHcydmZn?oc=5",
+      "publishedAt": "2026-12-16T23:17:03+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "770daec587239ca26e689ab06b251b29a3b12ca9",
+      "title": "카카오, 사업자마다 에이전트 하나씩 붙여준다…상담부터 카카오페이 결제까지 채팅방에서 끝낸다",
+      "source": "테크수다",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPRWxtbS1FQ2dkXzgzMFJseU1YYmU4YlJFcjdRMnljdWtPMHZiX1FwRHlYWDh6MFRRWXVpU0ROUU1Vb3RYd1pqOWJrblVxeURZaEFpQXI2cXFwQ0xRc244X2pqWjladi0zRW8ya1RRUVpIcnhJZGY4a1NuNENpMm9VZTZXal8yWmN6SnfSAY8BQVVfeXFMTmtLZTA1NTFNc1ZlVUNERFFadGptOWpZSDd2bzhMbFFGeXdKLV91cy0tckV6clZHWjdHV01DTjVycEhwNF9ZZEhxT2ZiSWg0U1lSdFlJaXBmRldqeDdOcVhJMWdCRmVkQUN2ZFlQRTZ4OUhTd1lBd2ZqZWdWbXJ6c0U2R0FjOTUteDZDbFlKcVU?oc=5",
+      "publishedAt": "2026-12-16T22:55:44+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "1f37fad8ce3976b33acd94b8c4d82beb2bb7ae5d",
+      "title": "알바생 영상 덕에 주문 대란…이삭토스트, 알바생 전원에 올리브영 쐈다",
+      "source": "머니투데이",
+      "description": "이삭토스트 아르바이트생이 제작한 1인칭 시점 근무 영상이 화제가 되면서 주문 대란으로까지 이어진 가운데 이삭토스트가 전국 아르바이트생에게 올리브영 상품권을 지급했다. 이삭토스트는 지난 15일 공식 SNS(소셜미디어)를 통해 \"최근 이삭토스트가 받고 있는 많은 사랑 뒤에는 늘어난 주문에도 최선을 다해주시는 가맹점주님, 알바생들의 노력이 있다\"고 밝혔다. 이어 \"그 따듯한 사랑을 다시 돌려드리고자 근무 기간과 관계없이 모든 알바생분들께 감사의 마음을 담은 선물을 전해드릴 예정\"이라며 \"각자의 자리에서 이삭토스트를 함께 만들어주시는 모든 분들께 감사드린다\"고 덧붙였다....",
+      "link": "https://www.mt.co.kr/society/2026/12/16/2026121622373328349",
+      "publishedAt": "2026-12-16T22:49:49+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "f60f03e63f72b5d374bc28c5bcccca70b63de5b2",
+      "title": "송금·결제 업은 테더, 이더리움 제치고 시총 2위",
+      "source": "블록미디어",
+      "description": "달러 연동 스테이블코인 테더(USDT)가 이더리움(ETH)을 제치고 디지털자산(가상자산) 시가총액 2위에 올랐다. 12월 초 급락한 이더리움이 저점 부근에 머무는 사이 테더는 국경 간 송금과 달러 저축 등으로 쓰임새를 넓혔다. 테더 1720억달러⋯이더리움과 50억달러 차 16일(현지시각) 코인데스크에 따르면 테더의 시총은 1720억달러로 이더리움(1670억달러)을 50억달러 앞섰다. 1위 비트코인(BTC)의 시총은 8900억달러로 전체 시장의 약 54%를 차지했다. 이더리움은 이달 초 1300달러 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1180003?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-16T22:15:26+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "b7cc690ec09382f9dcc4b6727323fde3ea234f9b",
+      "title": "비트코인 22.6% 급락에도 개인 매수 3개월 최고…페이비스 구매 13.5%↑",
+      "source": "블록미디어",
+      "description": "비트코인(BTC)이 일주일 사이 22.6% 급락하는 동안 개인 투자자들의 디지털자산 구매 활동은 오히려 3개월 만에 가장 활발했던 것으로 나타났다. 가격 하락에도 디지털자산 구매 건수가 평소보다 13.5% 늘었고, 페이비스(Paybis)에서 처음 구매를 완료한 고객도 전주보다 19.7% 증가했다. 16일(현지시각) 디지털자산 거래소 페이비스가 공개한 자체 거래 데이터에 따르면 11월30일부터 12월6일까지 이용자들의 디지털자산 구매 건수는 과거 11주간 같은 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1179783?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-16T21:30:23+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "5aac62a814e2c6da213c7800837422aecab7d21e",
+      "title": "미카도스시, 연말까지 이어진 신규 출점 행보...전국 130개 가맹점 시대 열다",
+      "source": "머니투데이",
+      "description": "다점포 점주 비율 69.03%·월 1억 이상 매장 100곳...수치로 입증한 가맹 경쟁력 회전초밥 프랜차이즈 미카도스시가 연말 신규 출점을 마무리하며 전국 120개 가맹점을 확보했다. 기존 점주들의 추가 출점도 이어지며 가맹사업을 확대하고 있다. 미카도스시는 16일 인천 미추홀구에 인천도화앨리웨이점 을 신규 오픈했다고 밝혔다. 12월 안산초지점, 청주가경점, 등촌점에 이은 네 번째 신규 매장이다. 현재 전국 120개 가맹점을 운영 중인 미카도스시는 전체 가맹점 가운데 다점포 점주 비율이 69.03%에 달한다. 기존 점주들의 추가 출점이 활발하다는 점에서 브랜드 경쟁력과 운영 시스템에 대한 신뢰를 보여주는 지표로 평가된다....",
+      "link": "https://www.mt.co.kr/industry/2026/12/16/2026121618021022791",
+      "publishedAt": "2026-12-16T19:00:10+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "564d8b657da707b92e08ee3305d8252ee61be1a0",
+      "title": "카카오페이, AI 추천부터 결제까지…카카오톡서 쇼핑 한 번에",
+      "source": "데일리안",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQSG5HU0FzeV83MFJXOE9qUDE0SWY0TXo0V3VXelE4SlcxR01INm0xa1ppQWhLaXoxLWgzMndGSkdQQlBCQ08tVG5RUGFWbVlTdUlFU19WTk9Zd2RiZEhGMDBmYjJIVG9QZUVOVkVfbTJINmhxbXJyUkh1ZzA4RHU4UVFKQnRDYWpLNmZlWm95Wmw2WWhLUUwteng0QWIySnEyRHEtOHg3V0V5VjhJLXc5RXl1b3h4V2ZQbDFPTlpHZGt3dHdmV1lxWDd1aXFIa3BUVHFCU3ptVGlGTnc3V3hGeG85aHdDdTdRZzR1Y3ZFbWFRdUstY3dSaWNaZmptdXUzMzM2dm5XN2tfRTlzVC0wWVM5QXFlZFkx?oc=5",
+      "publishedAt": "2026-12-16T18:55:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "94349518c0a436075adcca57dd1d0cb7c6c0b286",
+      "title": "소송금액 수백억… 송사 시달리는 카드사들",
+      "source": "파이낸셜뉴스",
+      "description": "국내 카드사들이 연체 카드대금 회수 등 영업 과정에서 발생한 소송 부담이 커지고 있다. 올 3·4분기 기준 카드사 관련 소송 청구액 규모는 1900억원을 넘어섰다. 카드사들은 재무적 영향은 제한적일 것으로 보면서도 이미지 훼손이나 당국 제재 등을 경계하고 있다. 16일 국내 전업카드사 8곳의 공시를 분석한 결과 올해 3·4분기 말 기준 신한·롯데·비씨·삼성·현대·우리카드 등 6곳이 피고로 계류 중인 소송사건은 총 192건으로 집계됐다. 합산 소송금액은 334억4660만원이다. 롯데·우리·현대·KB국민카드 4곳이 원고로 제기한 소송은 556건으로 금액은 1565억6600만원이다. 신한카드는 연체된 카드대금 회수 등과 관련해 43건의 주요 소송에 피고로 올라있다. 전체 소송금액은 82억8500만원이다. 전년…",
+      "link": "https://www.fnnews.com/news/202612161826147462",
+      "publishedAt": "2026-12-16T18:26:10+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "806084f4499e906d3d4bf89c595e8a66c62fbf8c",
+      "title": "카톡서 상품 추천부터 결제까지…카카오, AI 커머스 본격화",
+      "source": "한스경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11eXhBZzE0ejRkU0FQY28xTTZRQzNybHhqWmh1M3E4MlBtMVo1SzFFRWtBTzdxQmRFWUVwQUdQZXFCYzRjSkthVi1Sbk5mSVhvcW9KbC1BeXVsMFRjbHFqSzctQzE0YUtCNnpZ0gFvQVVfeXFMTUYzX3RJNmIyTVJGSkVnNmRJeHlSSVBaR2ZxSUo5cVdILW5BZEVWYXY3cmF1SXh4dWhjT2lfbjhvOGpJdGRkRUxvaUFoZUY2UXRrMl9lS2xSYkxPLS1wU2tSUUdzY1RSelVEXzdPV2I4?oc=5",
+      "publishedAt": "2026-12-16T18:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "e344eb264c1dde26bab642bf8c0e8da9d52c6d44",
+      "title": "[카드 뉴스브리핑] 카카오페이, AI 에이전트 결제 서비스 제공",
+      "source": "아시아타임즈",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE10R3huZ1pRYzFqdXlmSmRiUU15dl9uNUpBOUpBbWhYZWxJWEFjWXpTZldFel9NN3FNd21qcUJNZXYzUGFyYUxYV0hYSk1WZHloUHBNVE5Ra0R1cjRxN1E?oc=5",
+      "publishedAt": "2026-12-16T17:49:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "0a5d01dd1ecf9b610dc7c41bed1e39d1af0edf61",
+      "title": "[머니 취향템 연구소] 간편결제 이용하니 우대금리가…웰컴 페이적금 가입해보니 : 네이버 블로그",
+      "source": "Naver Blog",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPN0FKLXNEU25MeEJoS0MxMEZXclRqT0Nxd2ZjdXJ1YTdJVE5nS1l1NVJJTFFsRnJOZTVNNDJrd3pDMDBxNjFXNUFERW5iR2o5YnA5NEd0cGhtX0hLbHNRX1pESmNDTGlybTljQXpILTJILTVDbElZRGh6TFZnV3duczU5UmtEN3U1bHVaZ2I3aw?oc=5",
+      "publishedAt": "2026-12-16T17:42:57+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "45a6548db6e23dffcde8736d25eab240d48414f9",
+      "title": "고홍윤 세무 컨설턴트 그룹, PG업계 특화 세무 컨설팅 제공",
+      "source": "제민일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lSzE5d0VkRkhuZENsRU1KV1piWXhLbDQ5bkxFQTVsdVJ6QU5qMjdrc1dJaHE5OWRQOE9XMW45LUd5X3kzUXFVdDFQNFU1M2ZVNk42REhpOFpObU9FTm1laXpDdU5kQQ?oc=5",
+      "publishedAt": "2026-12-16T17:40:03+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "abe0d8381d254a54ec17265ccb8504cb809e21f7",
+      "title": "스마일게이트, 개인정보 6953건 유출…\"결제정보·주민번호 유출 없어\"",
+      "source": "블로터",
+      "description": "스마일게이트가 운영하는 게임 플랫폼 '스토브'에서 외부인의 무단 접근으로 개인정보 6953건이 유출됐다. 유출 정보 대부분은 이메일 주소와 회원번호지만 일부 이용자의 전화번호와 주소도 포함된 것으로 확인됐다.16일 스마일게이트에 따르면 회사는 이달 13일 외부인이 내부 시스템에 무단으로 접근해 이용자 개인정보를 조회한 사실을 확인했다. 유출 대상은 스토브 입점사와 일반 회원, 고객센터 이용자 등이다.일부 이용자의 전화번호와 주소는 스토브 내 쪽지 기능을 통해 유출됐다. 과거 이벤트 당첨자들이 굿즈를 배송받기 위해 쪽지로 전달한 개인",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681584",
+      "publishedAt": "2026-12-16T17:34:48+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "a6e09fecb4e79f6223928bee9d162d3929f600f9",
+      "title": "아임웹, 카카오와 AI 에이전트 제휴… \"카카오톡에서 자사몰 상품 추천부터 결제까지\"",
+      "source": "브랜드브리프",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9nUWljUW9mRjNVQlNrenZhdEtnRk9UdDVKRGRLNUZkUzhvbjJJNktkQVhBNkpBN05xbnlDSlVmVzZmODN2LVoyRGFnSWxJWUhLbWxSLUFTRGM2Y1ZSQWdvS09RbEVVUHc5TnlTbzdTcnpNT3VBZTNtXzJzc1VWQQ?oc=5",
+      "publishedAt": "2026-12-16T17:15:49+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "7101e268327789f0d7aaf7e0f223fd2fa89b55c4",
+      "title": "카카오, AI 에이전트로 상품 추천부터 결제까지 지원…‘카나나 비즈니스 커넥트’ 공개",
+      "source": "BBS불교방송",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9wdUh4bWgxbkV3dlVTZUZCTDdFbkMzTWpJQmE3MDBMVnVPUXZFbXpFNXpRMF8teFY2MnNfUFVLUGg0b2NWN1NwU1VfbFBVeTFzcDJ2WTJlS0tFblk0a1JFRnlRM1hKVVZsMjlv?oc=5",
+      "publishedAt": "2026-12-16T17:03:16+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "321675ba327460b38a83b08ea0a07dbb954a7035",
+      "title": "쿠콘, 창립 20주년… 금융 데이터 연결에서 AI·글로벌 결제 인프라로",
+      "source": "미디어픽",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FaE83cDhxOGZ6ZzUxYWM5TlFUendWYWszR21CdldicVN6SG9EUldDaVE0UWNSejVGYnhrdUlLVDdHWXM5RFAxcXRENXJGWFhkTzZDYVJCZkFHc0dnb3lVZXRtdWxkN2tBVGJV?oc=5",
+      "publishedAt": "2026-12-16T16:40:14+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "1b1f4dce5b4fe13c568a6eafad14849c07d67649",
+      "title": "조용히 몸집 불리는 스테이블코인 … 명확한 규제가 혁신 이끌어",
+      "source": "매일경제 마켓",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Xem5hUDFXdjF5U3BGWUZWaW94ZURfbkNNUVEtQTV4ZVR6bXZGZ2lDNWlaM052Ul9NWmR1ZzlFNVo3bHc5MW1ESnF3NU5feEwwTnc?oc=5",
+      "publishedAt": "2026-12-16T16:27:24+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "788b0619082c97b7fd09f30e0f28da568355c713",
+      "title": "\"보험금 지급까지 단 1초\"···카카오페이손보, '올해의 CIO상' 수상",
+      "source": "파이낸셜뉴스",
+      "description": "카카오페이손해보험이 한국정보산업연합회가 선정하는 올해의 금융 부문 최고투자책임자(CIO)로 결정됐다. 16일 업계에 따르면 김희준 카카오페이손보 기술부문장은 지난 15일 한국정보산업연합회 한국CIO포럼이 주관하는 '2026 올해의 CIO상' 금융 부문에서 수상했다. 올해의 CIO상은 디지털 혁신 및 정보화 발전에 기여한 CIO, 정보보호최고책임자(CISO) 등을 대상으로 시상하며 올해로 27회를 맞았다. 김 부문장은 디지털보험사에 최적화된 기술 인프라를 구축하고, 인공지능(AI)을 보험금 청구·심사·지급 업무에 적용해 서비스 편의성과 효율성을 향상시킨 점을 인정받았다. 대표적인 사례가 해외여행보험과 휴대폰보험이다. 각각 최단 1초, 13초 만에 보험금 지급이 이뤄진다. 자녀보험 독감항바이러스제치료비…",
+      "link": "https://www.fnnews.com/news/202612161502058023",
+      "publishedAt": "2026-12-16T16:25:02+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "d0b4bb2a54bbfdd7a4b95d2bbd30e1f41f77684c",
+      "title": "31일까지 자동차세 납부하세요! 앱·간편결제·ARS로 간편하게",
+      "source": "서울특별시",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBLc05GVzNCaW84UmtnUWxpdnFpNXl4WjlTckNoRlhvSXZRYlFwUVplNDE0TmkzRXBIYUdIX2tQVE91b2ZxVEZKU2ltV0Y0aDRhS084YmxCaHI?oc=5",
+      "publishedAt": "2026-12-16T16:10:28+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "d02b665619b550b2dcbcabcb0341dca4d5d57d09",
+      "title": "357조 예금시장 위협하는 스테이블코인…“인뱅 이자마진 최대 11% 감소”",
+      "source": "미주중앙일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcEF5QVhzMlA5QUJWZlNmUGNkcVYtMXV4RjBzMjllLWFyT1ZRWTFGblFWRDVFbGdhSWtJSkFKaWx3TXBFcnFSZkZfZjJVdHgtajJ2d1h5QkFoVy00WVhQWXlB?oc=5",
+      "publishedAt": "2026-12-16T16:03:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f1164a39c1838b5ccfc11a1420563eaab2c81e71",
+      "title": "\"PG사 해킹에 가맹점 돈까지 털렸다\"…금융보안원, 중소금융사 380곳 보안 지원",
+      "source": "파이낸셜뉴스",
+      "description": "금융보안원이 이달부터 전자금융업자 20여곳을 대상으로 24시간 보안관제에 나선다. 전자지급결제대행(PG)사가 가맹점에 지급할 예치금이 무단 이체되는 등 침해사고가 잇따르자 보안 인력과 예산이 부족한 중소금융사 지원에 나선 것이다. 금융보안원은 16일 서울 여의도 금융투자협회 불스홀에서 중소금융사 보안 담당 임직원을 대상으로 설명회를 열고 중소금융사 380곳에 대한 보안 지원 방안과 신청 절차를 안내했다고 밝혔다. 이번 방안은 금융위원회가 추진하는 중소금융사 보안 강화 정책의 후속 조치다. 중소금융사는 결제·송금 업무를 통해 다른 금융회사와 긴밀하게 연결돼 있어 한 곳에서 발생한 사고가 금융권 전반의 신뢰 저하로 이어질 수 있다. 하지만 상당수 중소금융사는 자체 보안 역량이 부족한 데다 외부 지",
+      "link": "https://www.fnnews.com/news/202612161119356115",
+      "publishedAt": "2026-12-16T15:56:24+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "b095613ca2e01fae712186b1fd98b5ea0b66bdf3",
+      "title": "소프트먼트, PG 결합으로 쥔 자영업 금융 데이터",
+      "source": "동행일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE84d3VVNnJvckN1STJ5Q1BSVS1xVWdpQ19zeHJhRjc3LTVCYklpREhOLTIwOWtXUnF1aFItNnhTRFdPb1FrdjZZSmxubHYyUjlrZU54R3cyYjZONXBDLXhYMVJpaUNhc3Bh?oc=5",
+      "publishedAt": "2026-12-16T15:35:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "f69e71516b8b7c9c792c0e927ba44e1633a91ce0",
+      "title": "카카오페이, 카나나 비즈니스 커넥트 결제·정산 맡는다",
+      "source": "뉴스포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GVXVpbTR3VmlDd21nMkY1eHZJQ2kzR1d1S3ZXZkxSMGdDanQ1OXNWMk1xaTZpZEs4aUtFeUF1ZGhPR0sxTlQ5Nzhxc1FnQ2xpUjJSTHRFTEFXSXJha1J4cWlDeDBvWHp5?oc=5",
+      "publishedAt": "2026-12-16T15:29:22+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "04e71daf115334e033d1964d89e882b9937fd7e1",
+      "title": "온라인 판매대금 17일부터 별도 관리 ‘결제대행사 폐업해도 판매자 우선 지급’",
+      "source": "데일리환경",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zV1pSRTBodkR0Wm16Q3NqdUU3b0pScXpJSi1hY296bHBNQWFWYllsUE8wUG1Ub2hMQWNNck5vMk1fZnlVaWVod1NnNUdPTXJwd3BkSGZwMGFiSnNtcHRJbTEzOA?oc=5",
+      "publishedAt": "2026-12-16T14:51:24+09:00",
+      "feed": "키워드: 정산 결제"
+    },
     {
       "id": "704e5e90e380dc8efb9d045ff538c65184bfed15",
       "title": "카카오페이, 카카오 AI 쇼핑에 결제 붙인다…대화형 커머스 확대",
@@ -134,15 +350,6 @@
       "feed": "키워드: 정산 결제"
     },
     {
-      "id": "e7753a81312f319b5ebca3e33dd4aa2dcfc35429",
-      "title": "고홍윤 세무 컨설턴트 그룹, PG사업자 대상 결제·정산 구조 세무 컨설팅 제공",
-      "source": "이넷뉴스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9keHhCWVJCMDl0UVRKaWh6RFdYN2MzN0dvSWRnakJxeVpFNWQ1MEhxTHhoOGZJLXhMUTFfU3pnWXNZZ3hLWWRWdEVTVUpmcUtibVR5bWRhT2V5ellNQW1feThjSHZsOS05S3NnbtIBcEFVX3lxTE5WZ0gtbnJDcXhVdXlIRUxJZ29fSW1zeXlObi04eE40Y0V2UE9hSThzdDJORjNtOTBucnNXVF9DSnFqTmt5QkRGZS1wU01PT0tia1FPTVVJT2RfN04tNWJCZ0kyUjJmSDYwNEhnSGwxdTU?oc=5",
-      "publishedAt": "2026-12-16T13:24:00+09:00",
-      "feed": "키워드: 정산 결제"
-    },
-    {
       "id": "dee0c554095d70e189fd9cbaa6cfefee63fdf2ef",
       "title": "네이버페이, 투자처 발굴 창구로 확장···민간 VC와 첫 협력",
       "source": "파이낸셜뉴스",
@@ -152,15 +359,6 @@
       "feed": "파이낸셜뉴스"
     },
     {
-      "id": "16809f5a3d62aea7210852135a4da8d98488384f",
-      "title": "금융보안원, 중소금융사 380곳 보안 지원...24시간 관제 착수",
-      "source": "디지털투데이",
-      "description": "인공지능(AI)을 활용한 해킹 공격이 고도화하면서 금융보안원이 자체 보안 인력과 예산이 부족한 중소금융사를 대상으로 보안 지원에 나선다.금융보안원은 중소금융사 380곳을 대상으로 24시간 보안관제와 AI 취약점 점검, 침해사고 대응 모의훈련, 보안 교육 등을 지원한다고 16일 밝혔다.최근 중소금융사를 중심으로 해킹 사고가 잇따르는 가운데 결제대행(PG)업체의 가맹점 예치금이 무단 이체되는 등 금융소비자와 소상공인의 직접적인 금전 피해로 이어지는 사례도 발생하고 있다.특히 중소금융사는 결제·송금 등을 통해",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723014",
-      "publishedAt": "2026-12-16T13:09:07+09:00",
-      "feed": "디지털투데이"
-    },
-    {
       "id": "499774513f7788cf25e30666e0d441fcd11ac26a",
       "title": "주말부부 월세·초등생 학원비도 공제...올해 연말정산 달라지는 혜택은",
       "source": "디지털투데이",
@@ -168,96 +366,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723011",
       "publishedAt": "2026-12-16T13:07:27+09:00",
       "feed": "디지털투데이"
-    },
-    {
-      "id": "b78551689d649a91f7bf631f89385a3927476f60",
-      "title": "카카오페이, ‘카나나 비즈니스 커넥트’에 결제·정산 제공",
-      "source": "핀포인트뉴스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zcXJoeTUwSFluUmpKbDh3aTZjT3ZFMHBfS1NYRlZVc1VCRmhUQW1XVHhtMEcyOGxlblRDdDF0UzVpZDlIcnNyVVYtRTQ4Uk42VGUwSkZ1ZWdaVkVnSGxQcmRIemNlWVNtMkVPaDkwVjc5Z1HSAXdBVV95cUxNRHlUZ05CNXdKTnVaR0w4OEFKUHVXNnVfRVVnUUlhRDlBYlFCelhCdXRaMnNBTmNmN3l6djU2Y2dQZ2xoNUxLT0VrR0RpZHdSUnlZanB3bzdRTTNRcEh6dGhoZ2J2ZS1aQ0Q5ZURtTmREeGVxdkFXQQ?oc=5",
-      "publishedAt": "2026-12-16T12:19:03+09:00",
-      "feed": "키워드: 정산 결제"
-    },
-    {
-      "id": "8ace4b6983a1ebf050f7cb5e07f0bb7936b649d3",
-      "title": "[NHN KCP 10년]㊦ 애플 이어 벤츠…글로벌 기업의 국내결제 공략",
-      "source": "블로터",
-      "description": "페이코의 결제 시스템을 구축한 NHN KCP가 애플·벤츠 등 글로벌 기업의 국내 결제까지 맡으며 NHN의 외형 성장을 이끈 10년을 짚어봅니다.NHN KCP가 글로벌 기업의 국내 결제 대행 사업을 확대하면서 올해 3분기 누적 해외 가맹점 거래액이 10조원을 넘어섰다. 애플을 비롯한 글로벌 콘텐츠 기업에 이어 완성차 기업까지 고객사로 확보한 결과 9개월 만에 지난해 연간 거래액을 웃돌았다.NHN KCP는 글로벌 기업의 판매 방식에 맞춰 국내 결제 인프라를 구축하는 데 주력해 왔다. 2019년 애플 앱스토어의 국내 카드 결제를 지원한",
-      "link": "https://www.bloter.net/news/articleView.html?idxno=681497",
-      "publishedAt": "2026-12-16T11:22:23+09:00",
-      "feed": "블로터"
-    },
-    {
-      "id": "51c369c6f43f061e3112a941579259cd32233325",
-      "title": "TRADOM 투자 유치 5억700만엔…스테이블코인 결제 확대",
-      "source": "토큰포스트",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAwMy1RQ0tzU0FXWVNsb0tSN0xPS1ItOEVsWnk5UE0xVGo4Wm4wZWlzNjk5Z1BkSnI1OTRDZFF1RXZLNEwtVVNEOVRoSHdERVhOWUpYZVlweW1NLXh6ZGVrbdIBZkFVX3lxTE5ENWo5NG9hdmNpVVlGZ0ptUm9oRkI0cEJtUTg1RkFjTG1PTGdiLW96bThBVHZSUmswWWw0MXlKR2hrZl91cmlRZXhHOFBtWHNUMXlIYmhSSkkzQVBYZElWaFRkOW9jQQ?oc=5",
-      "publishedAt": "2026-12-16T11:05:47+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "4a1d98ce05e53fff49af393abd2b12ff351d1652",
-      "title": "美는 스테이블코인 인가 돌입했는데…韓, 유통 논의도 뒷전",
-      "source": "지디넷코리아",
-      "description": "원화 스테이블코인 법제화를 위한 디지털자산법이 국회에 발의됐지만 여전히 발행 주체를 둘러싼 논쟁에 머물러 있다는 지적이 나온다. 미국은 스테이블코인 발행업 인가 절차에 돌입한 반면, 국내에서는 정작 스테이블코인 유통과 활용에 대한 논의는 첫발조차 떼지 못했다는 평가다. 16일 가상자산 업계에 따르면, 국내에서도 원화 스테이블코인 발행 주체에 대한 논의를 넘어 유통·결제 인프라 구축과 구체적인 활용 방안 등 산업 경쟁력 확보를 위한 논의가 시급하다는 목소리가 커지고 있다. 미국에선 내년 1월 18일 스테이블코인 규제법인 지니어스법 시행을 앞두고 실질적인 인가 단계에 진입했으나, 국내는 여전히 원화 스테이블코인 발행 컨소시엄 구조에만 논의가 매몰됐다는 지적이다. 법조계에서는 발행 주체를 정하는 것만큼 유통과…",
-      "link": "https://zdnet.co.kr/view/?no=20261216100400",
-      "publishedAt": "2026-12-16T10:56:29+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "1f3e137a708ec1b56d9aaf6f9e62da04623e27b0",
-      "title": "日 자민당, 스테이블코인 결제 확대 추진…금융청은 신탁형까지 추적 규제 강화",
-      "source": "디지털투데이",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBtcXJ2UElhdTJTNFhKMkFBZ3QxUkh3MTFvbEY1Y0xFOWFwQXlHOU9BRmUtUlFObEEwa3lMV2NRSWxWcGZ5ZVI4ZUw3RUpNMzdoMXZsUWVMZ0w3ZUNYYW5EbWZ0QTN1MUsycEZnMnNRTTEtZ3c?oc=5",
-      "publishedAt": "2026-12-16T10:48:19+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "4c98074494e249a9cd48d9dfdb59a9b16eed543d",
-      "title": "예탁결제원, '2026 한-아세안 금융협력포럼' 공동 개최",
-      "source": "서울파이낸스",
-      "description": "한국예탁결제원은 지난 15일 인도네시아 자카르타 페어몬트 호텔에서 '2026 한-아세안 금융협력포럼'을 공동 개최했다고 16일 밝혔다.이번 포럼은 아세안 금융시장의 발전 방향과 역내 금융협력 방안을 논의하기 위해 마련됐다. 예탁결제원과 주아세안 대한민국 대표부 한-아세안 금융협력센터, 금융위원회, 아세안+3 거시경제조사기구(AMRO), 아시아개발은행연구소(ADBI), 인도네시아대학교 경제사회연구소가 공동으로 개최했다.'아세안 금융의 미래 설계'를 주제로 열린 포럼에는 경제협력개발기구(OECD), 싱가포르",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=645945",
-      "publishedAt": "2026-12-16T10:40:12+09:00",
-      "feed": "서울파이낸스"
-    },
-    {
-      "id": "b3a5fdb5db6c87e25cf6c411f8458c7ba4867251",
-      "title": "파운드 스테이블코인 제도권 진입 본격화…카카오페이·헥토파이낸셜 매수 기회 열리나",
-      "source": "핀포인트뉴스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11cGFwSEw4SU9hdXRIZkxtaEdMa0pJUjQ2d0VXSnFhclFpMnMyV29lQ0VJaTROS3hfZlNwVXF3eERBTHRSNFN0VUI4R21TYjNWUWo5NkwzQjVrWEhzdjZ0dy1mcGlwQXVkME9YbTdLYXNjX2fSAXdBVV95cUxQTTVvbU50b0p6R1BJWUYteUFkTmU0aDhrWGtNSUc1VDZXM0d6U085T3dnMnh0bXdBazEydnRfWTRMRXEtVzhCdmdlcHpTNG9sLWR3WTFfUGdiSUFnVjB2aUtweVc3RktWR2ZncThvQlo0R19OeENaUQ?oc=5",
-      "publishedAt": "2026-12-16T10:23:10+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "1cf6e1e2c5e5363404eb8f5ab9427f9568d82487",
-      "title": "간편결제로 연 최대 74만원 할인… 우리카드 ‘카드의정석2 PAY’",
-      "source": "www.dt.co.kr",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5NaldLMjdyQTdOTi0zTWUyczhwVng2UU5SVTFaTnlqbmwxbDJmWkZqaTRkWEhjR25uZElEOUdjdmRpQkl1aXUzSzZUclJIZw?oc=5",
-      "publishedAt": "2026-12-16T09:14:38+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
-      "id": "ab54e56a51daab24289e2fc678ff93ba510adde7",
-      "title": "PG사 정산자금 외부관리 의무화 임박…KG이니시스·NHN KCP '방긋'",
-      "source": "핀포인트뉴스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE53QWE2ZF80S19PTThVdE9YeFJ3V3J0RllJY3E5Wk5ZamJCSmFSVFk4a1VLYk13THl4QmV3YXpSMTdldXZreTJpMkFGWng0cVJKMHZVTTNLWnJ2b2ZMOXpvVFZpSXp2eDFpOFVZSDBSZ2k4LWvSAXdBVV95cUxQX3lacU5uTkhmOXhhdkYtNzRDVjF5Z2RKX0hxaDRWc3MzVV9xaENrM3kyc2prQkJvTTVWczNiaVo0T0lOZ2RhWUZ3OUdSTjBocHh4SHB1RGpGNUhiXzBWekRvQXFNQUhUWW1WMmFCd1MzR3c4OGxtZw?oc=5",
-      "publishedAt": "2026-12-16T09:14:07+09:00",
-      "feed": "키워드: PG사"
-    },
-    {
-      "id": "75d128bd5d95bf1dda9b17cc4678e14574e41504",
-      "title": "[금융이슈] 페이코·토스페이먼츠서도 잇단 보안사고...고객 결제정보 맡은 PG사, 이대로 괜찮나",
-      "source": "더퍼블릭",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1rYjVSZVhPTmIxTEF4VDVvZEZTakNOSklVbkZhN1RHcDFIT1BRbDg3OXh3enlSUFlMOVhWVlNOS0Q4MEx5b2JqSmpiQko5ZVBaQWNoOTN0bVVMUEpvcjBLQlVGd2liQkU0Mjlj0gFvQVVfeXFMUEpGSnVGQzZ6Q2M2dXNIRHR6U1I4MVNfUEMwZzNNbXBIQmtEWEw5STZTUW5SRkM4M09QUVcxMWc2YlBCQ3l0WTRRQTRuY19WdmJnd2ZrOGZXbTdRZG1pUnF6eHYzQzNCbmZ5aTRlbTlr?oc=5",
-      "publishedAt": "2026-12-16T08:29:53+09:00",
-      "feed": "키워드: PG사"
     }
   ]
 }
