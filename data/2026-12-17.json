@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-17",
+  "window": {
+    "from": "2026-12-16T07:00:00+09:00",
+    "to": "2026-12-17T02:12:05+09:00"
+  },
+  "generatedAt": "2026-12-17T07:38:34+09:00",
+  "overview": {
+    "headline": "AI 에이전트 결제, 카카오·네이버가 같은 날 열었다",
+    "points": [
+      "카카오는 카나나 에이전트에 카카오페이 결제·정산을, 네이버는 버드에 결제·예약을 붙였다.",
+      "PG 예치금 사고에 금융보안원이 중소 PG 24시간 관제에 나서 정산자금 보안이 과제로 떠올랐다.",
+      "테더 시총 2위·예금 잠식 분석 등 스테이블코인이 송금·예금 영역으로 번지고 있다."
+    ]
+  },
+  "top3": [
+    "f1164a39c1838b5ccfc11a1420563eaab2c81e71",
+    "f69e71516b8b7c9c792c0e927ba44e1633a91ce0",
+    "726f7e8e048e355c341430b3391e753d3fde3b79"
+  ],
+  "items": [
+    {
+      "id": "e4daf974857d084769f3feaa225c0297c31a661a",
+      "title": "Coinflow, 결제 인프라 확장을 위해 4,200만 달러 규모 전략적 투자 유치",
+      "source": "Unite.AI",
+      "publishedAt": "2026-12-16T23:17:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONzhrWlhVSjNmTk5HcUo1T3Z1SkFsRUFZUU8yS3Jrd3ktSHVUNjZiRklZMFB1RE5GTmV3bWZLZVpnSmxjYzloNGlxb29qZE1vUTBfbEpXMTR4aFFXd1lrSFBMTUtBd2NJOGs3LTUzR3E4bW9pbWRtTmhrRFEyWDNwUG5WVWY2OTJLWlR5Sk4xdV9sMGxieHcydmZn?oc=5",
+      "category": "market",
+      "summary": [
+        "결제 인프라 기업 Coinflow가 4,200만 달러 전략적 투자를 유치했다."
+      ],
+      "insight": "Coinflow의 지원 결제수단·국가 목록을 확인해 해외 정산 파트너 후보로 검토.",
+      "importance": 2
+    },
+    {
+      "id": "f60f03e63f72b5d374bc28c5bcccca70b63de5b2",
+      "title": "송금·결제 업은 테더, 이더리움 제치고 시총 2위",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-16T22:15:26+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1180003?utm_source=general&utm_medium=rss",
+      "category": "settlement",
+      "summary": [
+        "테더(USDT) 시총이 1720억달러로 이더리움을 제치고 2위에 올랐다.",
+        "국경 간 송금과 달러 저축 등으로 쓰임새를 넓힌 결과로 풀이된다."
+      ],
+      "insight": "해외 정산에서 USDT 수요가 있는 가맹점 업종을 추려 스테이블코인 정산 검토 대상 정리.",
+      "importance": 1
+    },
+    {
+      "id": "94349518c0a436075adcca57dd1d0cb7c6c0b286",
+      "title": "소송금액 수백억… 송사 시달리는 카드사들",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-16T18:26:10+09:00",
+      "link": "https://www.fnnews.com/news/202612161826147462",
+      "category": "market",
+      "summary": [
+        "카드사 소송 청구액이 3분기 기준 1900억원을 넘었다.",
+        "신한·롯데 등 6곳이 피고인 소송은 192건, 334억원 규모다.",
+        "연체 대금 회수 등 영업 과정에서 생긴 분쟁이 많다."
+      ],
+      "insight": "카드 연체·채권 회수 관련 민원 유형을 정리해 후불결제 추심 정책에 반영할지 검토.",
+      "importance": 1
+    },
+    {
+      "id": "321675ba327460b38a83b08ea0a07dbb954a7035",
+      "title": "쿠콘, 창립 20주년… 금융 데이터 연결에서 AI·글로벌 결제 인프라로",
+      "source": "미디어픽",
+      "publishedAt": "2026-12-16T16:40:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9FaE83cDhxOGZ6ZzUxYWM5TlFUendWYWszR21CdldicVN6SG9EUldDaVE0UWNSejVGYnhrdUlLVDdHWXM5RFAxcXRENXJGWFhkTzZDYVJCZkFHc0dnb3lVZXRtdWxkN2tBVGJV?oc=5",
+      "category": "market",
+      "summary": [
+        "쿠콘이 창립 20주년을 맞아 금융 데이터 연결에서 AI·글로벌 결제 인프라로 확장한다고 밝혔다."
+      ],
+      "insight": "쿠콘의 해외 결제 API 상품 범위를 확인해 기존 데이터 API 제휴 확장 여지 점검.",
+      "importance": 1
+    },
+    {
+      "id": "1b1f4dce5b4fe13c568a6eafad14849c07d67649",
+      "title": "조용히 몸집 불리는 스테이블코인 … 명확한 규제가 혁신 이끌어",
+      "source": "매일경제 마켓",
+      "publishedAt": "2026-12-16T16:27:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1Xem5hUDFXdjF5U3BGWUZWaW94ZURfbkNNUVEtQTV4ZVR6bXZGZ2lDNWlaM052Ul9NWmR1ZzlFNVo3bHc5MW1ESnF3NU5feEwwTnc?oc=5",
+      "category": "regulation",
+      "summary": [
+        "스테이블코인 시장이 커지면서 명확한 규제가 혁신을 이끈다는 주장이 나왔다."
+      ],
+      "insight": "국내 원화 스테이블코인 입법 일정과 결제사 참여 요건 쟁점을 한 장으로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "d02b665619b550b2dcbcabcb0341dca4d5d57d09",
+      "title": "357조 예금시장 위협하는 스테이블코인…“인뱅 이자마진 최대 11% 감소”",
+      "source": "미주중앙일보",
+      "publishedAt": "2026-12-16T16:03:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1CcEF5QVhzMlA5QUJWZlNmUGNkcVYtMXV4RjBzMjllLWFyT1ZRWTFGblFWRDVFbGdhSWtJSkFKaWx3TXBFcnFSZkZfZjJVdHgtajJ2d1h5QkFoVy00WVhQWXlB?oc=5",
+      "category": "market",
+      "summary": [
+        "스테이블코인이 357조 예금시장을 위협한다는 분석이 나왔다.",
+        "인터넷은행 이자마진이 최대 11% 줄 수 있다는 전망이다."
+      ],
+      "insight": "선불충전금·예치금 이자 수익이 스테이블코인 확산 시 얼마나 줄지 추정해 볼 것.",
+      "importance": 1
+    },
+    {
+      "id": "f1164a39c1838b5ccfc11a1420563eaab2c81e71",
+      "title": "\"PG사 해킹에 가맹점 돈까지 털렸다\"…금융보안원, 중소금융사 380곳 보안 지원",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-16T15:56:24+09:00",
+      "link": "https://www.fnnews.com/news/202612161119356115",
+      "category": "regulation",
+      "summary": [
+        "금융보안원이 이달부터 전자금융업자 20여곳에 24시간 보안관제를 한다.",
+        "PG사 가맹점 지급 예치금이 무단 이체되는 사고가 잇따른 데 따른 조치다.",
+        "중소금융사 380곳에 관제·AI 취약점 점검·모의훈련 등을 지원한다."
+      ],
+      "insight": "가맹점 예치금 출금·이체 경로의 이상거래 탐지 규칙과 승인 절차를 오늘 점검.",
+      "importance": 3,
+      "why": [
+        "보안 투자 여력이 부족한 중소 PG사에서 침해사고가 이어졌다.",
+        "정산자금 보호와 함께 PG사 보안 요건도 높아질 수 있다."
+      ]
+    },
+    {
+      "id": "f69e71516b8b7c9c792c0e927ba44e1633a91ce0",
+      "title": "카카오페이, 카나나 비즈니스 커넥트 결제·정산 맡는다",
+      "source": "뉴스포스트",
+      "publishedAt": "2026-12-16T15:29:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5GVXVpbTR3VmlDd21nMkY1eHZJQ2kzR1d1S3ZXZkxSMGdDanQ1OXNWMk1xaTZpZEs4aUtFeUF1ZGhPR0sxTlQ5Nzhxc1FnQ2xpUjJSTHRFTEFXSXJha1J4cWlDeDBvWHp5?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카카오가 사업자별 AI 에이전트 '카나나 비즈니스 커넥트'를 공개했다.",
+        "카톡 채팅방에서 상담·상품 추천부터 결제까지 끝내고, 결제·정산은 카카오페이가 맡는다.",
+        "아임웹이 제휴해 자사몰 상품도 카톡 대화창에서 팔 수 있게 된다."
+      ],
+      "insight": "대화창 결제 시 가맹점 정산 주기·수수료가 기존 카카오페이 온라인 결제와 같은지 확인.",
+      "importance": 3,
+      "why": [
+        "메신저 안 AI 에이전트가 상담에서 구매까지 대신하는 흐름이 확산되고 있다.",
+        "대화형 커머스 결제를 선점한 간편결제사가 가맹점 접점을 넓힐 수 있다."
+      ]
+    },
+    {
+      "id": "9ada966b920bd52080adc3621e986eb6a38d9b7d",
+      "title": "이나인페이, 월간 활성 이용자 21만명 육박…외국인 금융시장 공략",
+      "source": "블로터",
+      "publishedAt": "2026-12-16T14:33:14+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681530",
+      "category": "settlement",
+      "summary": [
+        "이나인페이의 월간 활성 이용자가 9월 20만9천명으로 3년여 만에 86.6% 늘었다.",
+        "매달 해외송금을 쓰는 고객은 약 14만명이고 송금 전환율은 약 70%다."
+      ],
+      "insight": "국내 체류 외국인 대상 송금 앱의 수수료·환율 우대 조건을 우리 상품과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "726f7e8e048e355c341430b3391e753d3fde3b79",
+      "title": "네이버 AI 에이전트 '버드' 출격…친구와 약속 잡고 결제·예약까지",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T14:17:44+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9xMWNFNnpsR19rZlFnc01wOGNxLU54c0N1SUg4ZFR6eXFvdXZtR0FwWmttWTI5Tm9tM3g2bUtWNUdvMXlqRUZLZFlDSms4QQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "네이버가 AI 에이전트 '버드'를 내놓았다.",
+        "친구와 약속을 잡고 결제·예약까지 처리하는 기능을 담았다."
+      ],
+      "insight": "버드의 결제·예약 단계에서 네이버페이 외 결제수단이 열려 있는지 확인.",
+      "importance": 3,
+      "why": [
+        "카카오와 같은 날 네이버도 결제까지 하는 AI 에이전트를 공개했다.",
+        "플랫폼 에이전트 안에서 자사 페이 위주로 결제가 묶일 수 있다."
+      ]
+    },
+    {
+      "id": "f5d28ef96b021f8b34e8e1af7aa838a3b68d7526",
+      "title": "페이팔 후불결제 품은 애플페이…금융상품 유통 채널로 진화",
+      "source": "전자신문",
+      "publishedAt": "2026-12-16T13:43:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1BYXpWc3lpZ0phczRJeVZhTWw2XzBzb1M3SnY0MTR3S3RXSl9iQURDMGRENUNCeWF0TXg5VW5ac0xja2ZsbVFsel9mMnl5QQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "애플페이가 페이팔 후불결제(BNPL)를 붙였다.",
+        "결제수단을 넘어 금융상품 유통 채널로 넓히는 모습이다."
+      ],
+      "insight": "애플페이 국내 BNPL 연동 가능성에 대비해 자사 할부·후불 옵션 노출 방식을 비교.",
+      "importance": 2
+    },
+    {
+      "id": "1b39bff220c7c17d8824a3e86ec542dab3fa2e71",
+      "title": "소프트먼트, 데일리파트너스서 브릿지 투자 유치…주문부터 PG 정산까지 직접 처리",
+      "source": "플래텀(Platum)",
+      "publishedAt": "2026-12-16T13:36:14+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE0zeFl3RzAzWUtCQ0k5aE1yVDcwVUJZRGFBOWtLNS1XVzFZM1gzdVl3Z19Fc1puczJHZmFxekVVbWtPUGFtV3pBRw?oc=5",
+      "category": "market",
+      "summary": [
+        "소프트먼트가 데일리파트너스에서 브릿지 투자를 유치했다.",
+        "주문부터 PG 정산까지 직접 처리하며 자영업 금융 데이터를 확보하고 있다."
+      ],
+      "insight": "주문 솔루션사가 PG를 결합할 때 가맹점 정산 데이터 활용 범위를 우리 약관과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "dee0c554095d70e189fd9cbaa6cfefee63fdf2ef",
+      "title": "네이버페이, 투자처 발굴 창구로 확장···민간 VC와 첫 협력",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-16T13:18:12+09:00",
+      "link": "https://www.fnnews.com/news/202612160928521047",
+      "category": "market",
+      "summary": [
+        "네이버페이가 한국투자파트너스와 'Npay 스타트업' 활성화 MOU를 맺었다.",
+        "자체 투자 플랫폼에서 VC의 투자처 발굴과 후속 자금 조달을 돕는다.",
+        "Npay 스타트업이 민간 VC와 손잡은 첫 사례다."
+      ],
+      "insight": "페이 앱의 비결제 금융 서비스 확장 사례로 네이버·토스·카카오 메뉴 구성을 비교.",
+      "importance": 2
+    }
+  ]
+}
