@@ -1,0 +1,339 @@
+{
+  "date": "2026-12-18",
+  "window": {
+    "from": "2026-12-17T07:00:00+09:00",
+    "to": "2026-12-18T03:59:29+09:00"
+  },
+  "generatedAt": "2026-12-18T07:39:19+09:00",
+  "overview": {
+    "headline": "PG 정산자금, 외부관리와 해킹으로 시험대",
+    "points": [
+      "PG 정산자금 외부관리 법제화와 티머니모빌리티 PG 해킹이 겹쳐 정산 관리가 쟁점이 됐다.",
+      "GLN 6개국 연동·부산은행 해외 QR·네이버페이 해외결제로 국경 간 QR결제가 넓어진다.",
+      "일본 메가뱅크 엔화 코인·트래블룰 확대 등 해외 스테이블코인 제도화가 빨라지고 있다."
+    ]
+  },
+  "top3": [
+    "ff516950390efd298c3751e60aa97106e8f3b1a8",
+    "1228e4d1be7947461b73405fa5c016f1df5b6eb4",
+    "973fb36ca5beeba0417fd5b4837e101e7500e267"
+  ],
+  "items": [
+    {
+      "id": "86ba9eb28026b7919c713cbc4b1713e75a84de02",
+      "title": "유럽 은행, 스테이블코인 결제 실험 확대",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-17T22:59:53+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9peXc5WVNzLWxGVFg1MFpfSnYxVEtTS081SEY0dWhjTkxRcHpIVkJTeGo2VWExcW0wdEQyZFA2bW1DbVZCcThHMFo4UnNTeDY3ei1HbFBVRlI?oc=5",
+      "category": "settlement",
+      "summary": [
+        "유럽 은행들이 스테이블코인을 활용한 결제 실험을 넓히고 있다."
+      ],
+      "insight": "유럽 은행 실험이 국경 간 송금인지 가맹점 결제인지 구분해 국내 적용 후보 사례 목록화.",
+      "importance": 2
+    },
+    {
+      "id": "ff516950390efd298c3751e60aa97106e8f3b1a8",
+      "title": "日 금융청, '3대 메가뱅크' 스테이블코인거래업 등록 허용 가닥",
+      "source": "디지털애셋",
+      "publishedAt": "2026-12-17T19:14:48+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uOVZWVHplTjl0SGk1dkhvd1VvZzk1Z0VMYkx0N2FqVFpHaWozeUdWMjZBZkZjRTNadVZTbjBfM25MS18xMXZjMkxvYTdEOXdCS242X0kwdEVOeVp3Z1JjaHlDUi0teGUxYVc1d0dCZkRTdw?oc=5",
+      "category": "regulation",
+      "summary": [
+        "일본 금융청이 3대 메가뱅크의 스테이블코인 거래업 등록을 허용하는 쪽으로 가닥을 잡았다.",
+        "3대 은행의 엔화 스테이블코인 거래업 등록이 승인 검토 단계에 들어갔다."
+      ],
+      "insight": "엔화 스테이블코인을 방일 한국인 결제·정산에 받을 경우 필요한 환전·정산 흐름 초안 작성.",
+      "importance": 3,
+      "why": [
+        "일본은 스테이블코인을 제도권에 넣은 뒤 은행의 직접 참여 길을 열고 있다.",
+        "대형 은행이 유통을 맡으면 엔화 코인 결제가 빠르게 늘 수 있어 원화 논의에도 기준이 될 수 있다."
+      ]
+    },
+    {
+      "id": "4057f94499785d906b9dd081f8ddb07519e3732a",
+      "title": "토스 얼굴 결제 '페이스페이', 누적 가입자 1000만명 돌파",
+      "source": "한국경제",
+      "publishedAt": "2026-12-17T17:35:46+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TclFqZTFRYkdheElQeTdhWmc2TUZ1NnZYX1c1czByUmY3eUp0Mk1wOXVPejBZYmNzOE0yTUt2T0dmclJtRFNCUW9BV3BJRXNHNWhWRGNBVk9lQQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "토스의 얼굴 결제 서비스 '페이스페이' 누적 가입자가 1000만명을 넘었다."
+      ],
+      "insight": "페이스페이 가맹점 단말 보급 현황을 확인해 우리 오프라인 결제 단말 로드맵과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "68a2c8cf7522940110ba276c1c61f1cd9d8587c2",
+      "title": "수수료 비교 시대 열린 간편결제…카카오 'AI', 네이버 '손바닥', 토스 '키오스크'",
+      "source": "위키리크스한국",
+      "publishedAt": "2026-12-17T17:34:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPckkyN3hFc2hwVERMbi0yWGdkNVMyY3g1Q0dGTEh0bWZlb3NVSVEwX3Q2YTdHMzJrSkRfa09yN2JDd2JHdmFyOWlxaEg4RUQ3eE9LdXZwWFFnVllYcHUxV1lQVzhSa1dNTTloekoxYTM?oc=5",
+      "category": "payment",
+      "summary": [
+        "간편결제 수수료를 서로 비교하는 시대가 열렸다.",
+        "카카오는 AI, 네이버는 손바닥 결제, 토스는 키오스크로 차별화에 나섰다."
+      ],
+      "insight": "공시 기준 간편결제 수수료표에 우리 요율을 넣어 가맹점 영업 시 비교 자료로 준비.",
+      "importance": 2
+    },
+    {
+      "id": "1228e4d1be7947461b73405fa5c016f1df5b6eb4",
+      "title": "티머니모빌리티, 내부 시스템 해킹···결제내역 6만여건 유출",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-17T16:49:43+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646133",
+      "category": "payment",
+      "summary": [
+        "티머니모빌리티의 PG 관리자 시스템이 외부 해킹을 당했다.",
+        "가맹점 정보 141건, 임직원 60건, 결제내역 6만2659건이 새 나갔다.",
+        "다른 보도는 이름·카드번호 포함 8만6000건 유출을 전했다."
+      ],
+      "insight": "정산용 관리자 웹의 접근 통제·2차 인증·조회 권한 범위를 우리 시스템과 대조 점검.",
+      "importance": 3,
+      "why": [
+        "PG 관리자 웹은 가맹점 결제·정산 정보가 모이는 곳이라 공격 표적이 된다.",
+        "모회사 제재 1년 안에 재발해 PG 관리 시스템 보안 규제가 강해질 수 있다."
+      ]
+    },
+    {
+      "id": "1bb5330f52b237d3e1f24a24f86a8044a608ff5f",
+      "title": "강원랜드, 얼굴인식 결제 2만건 돌파···결제시간 47% 줄였다",
+      "source": "스마트비즈",
+      "publishedAt": "2026-12-17T16:44:32+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1iTElPUmJWVlJxRy05S0VncFlzc0pEbVh5TG8tU1JRbjFleFRlbnRCNkNXbDRHTW5XRjJlakNhY1dUX29vYVBCeU1ZRTJQNXQxWDR5bnl2MUw4eUdoN05RX0ZJTGJfSTFxRnNMYg?oc=5",
+      "category": "payment",
+      "summary": [
+        "강원랜드 얼굴인식 결제가 2만건을 넘었다.",
+        "결제 시간은 기존보다 47% 줄었다."
+      ],
+      "insight": "얼굴인식 결제의 47% 시간 단축 수치를 우리 생체결제 제안서 근거 자료로 활용 검토.",
+      "importance": 1
+    },
+    {
+      "id": "b13c731716d869a095b613dbf06272210931f019",
+      "title": "AI 에이전트에 결제 심는 카카오페이···영토 확장 나선다",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-17T16:25:44+09:00",
+      "link": "https://www.fnnews.com/news/202612171438026895",
+      "category": "ai_agent",
+      "summary": [
+        "카카오페이가 자체 AI 금융 에이전트를 키우며 국내외 AI 플랫폼에 결제 인프라를 공급한다.",
+        "8월 마이데이터 기반 'AI코치' 베타를 열어 지출 관리·소비 분석을 제공 중이다.",
+        "AI가 주문·결제까지 맡는 흐름에서 주도권을 노린다."
+      ],
+      "insight": "외부 AI 플랫폼이 우리 결제를 호출할 때 필요한 API·인증·한도 설계를 카카오페이 사례와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "6c933cd50d8d55a9850382dc1560bfa843766a0a",
+      "title": "AI 쇼핑 에이전트의 현주소…추천은 성장, 자율 결제는 걸음마",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-17T16:10:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xc0I1ekNMLW1qWXVyUk9DYVZ5WnhHYmpoaW5BNnlQLVNGWUFnZW92T0puUVQ0aFZOMGh2dm95blNRbXA4OHFhWnN2ZHNYZ2tLTE5TMXh6SkNoNkRTclU4aS1ZclhtTXpIc0xvS1RtaFZ2T3M?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 쇼핑 에이전트는 상품 추천은 커지고 있지만 자율 결제는 아직 초기다."
+      ],
+      "insight": "추천에서 결제로 넘어갈 때 사용자 승인 단계를 몇 번 둘지 우리 에이전트 결제 플로우에 정리.",
+      "importance": 1
+    },
+    {
+      "id": "f891db1f95a13e3d41eb8e38f6fef96eb054b6d1",
+      "title": "'계좌 연동 간편결제' 보안 우려 확산",
+      "source": "뉴스토마토",
+      "publishedAt": "2026-12-17T15:54:49+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qb2M5dW1RWkJCWDBNcUtJdDFtUFZld1hlNnFxNlNKS2xxU1NKTDBLRXk1QjFfeEJybWZqVFVScERpWHNIdms3N250eTlUbmcwWElaQlJyaFRWa3RuX0ZCYg?oc=5",
+      "category": "payment",
+      "summary": [
+        "계좌 연동 간편결제를 둘러싼 보안 우려가 커지고 있다."
+      ],
+      "insight": "계좌 연동 결제의 출금 이상거래 탐지·한도 정책을 점검하고 고객 안내 문구 준비.",
+      "importance": 1
+    },
+    {
+      "id": "f6d85687a57c8d5723941dca7a2473b10b9dd5dd",
+      "title": "토스·네이버페이 오프라인 결제 전쟁…설 자리 좁아지는 카드사",
+      "source": "아주경제",
+      "publishedAt": "2026-12-17T15:38:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA3UWdRSE9lWG00ZjY0U2RsYzZha1luTjJCTElVNHNxRVExSjFadTF2Z25kSXJSQWRhdnBuUWE4NnJPMERwVXRFTWxYVUc1YTRrTDdsLUE4M3p1QdIBWEFVX3lxTE9xMkZhd2lnZUkyUzlHN25jNHlOTTNBTWxPN1ByREVOa1ZBSXNYcWk0QVhYeXU4Sld1ZFZsdlJtcEFacXh6Z2tyOWRyNVlqTGZnZlVfekpxZXg?oc=5",
+      "category": "payment",
+      "summary": [
+        "토스와 네이버페이가 오프라인 결제에서 맞붙고 있다.",
+        "이 사이 카드사의 입지가 좁아지고 있다."
+      ],
+      "insight": "토스·네이버페이 오프라인 단말 보급 방식과 가맹점 혜택을 비교해 우리 오프라인 전략 재점검.",
+      "importance": 2
+    },
+    {
+      "id": "35804835d7c67e2550b609c94cfc5c2708fb39d3",
+      "title": "스테이블코인 게임 결제 확산… 법제·보안 과제는 여전",
+      "source": "IT조선",
+      "publishedAt": "2026-12-17T15:30:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MbTVzYzRINzFZT0g0TnpWVERMREdEVlhLdlJxZmJpclZaaHlUU0dYeGYxczgzUnY0MzFDOWV2ajJOSVVxSFRudjVOR09GVktiNDAwVU9SbGpNRWV0VFlNWWpIWWdXOWFYRzV5TmRJeVbSAXRBVV95cUxQNWw3TmpYN21EWUhvbjRzSW5LcUVIOGxhb0xUQ3lwMTNoZl8xRV9Rdk52ZmJBa0xMS3p2MUg2alZaUE92Ni1maVktSUVKTmhKQnllbklxbFBWTlZIQl9POElRLVBmUEJwREZ3NFFrV1JjVVlpdg?oc=5",
+      "category": "payment",
+      "summary": [
+        "게임 결제에 스테이블코인 사용이 늘고 있지만 법제·보안 과제가 남아 있다."
+      ],
+      "insight": "게임사 고객이 스테이블코인 결제를 요청할 때 정산 통화·환불 처리 방안을 질문 목록으로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "7ffd82468c069cc89864c5a7a1a489d01cb733bc",
+      "title": "GLN인터내셔널, 베트남·몽골 결제앱 국내 QR결제 연동…150만 가맹점서 사용",
+      "source": "파이낸셜투데이",
+      "publishedAt": "2026-12-17T15:25:23+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rNnpsOEswd2Y4S0U3MlBId3ZIbWdQTUw5b3lfd1VqNWgtRjVKZzZlLWtXY052MHFiaFZuZ3NLRWFTMHY5enZOS0lIUUVBdklROElhSmFUVGk2NXRwd0dDX1VpWEhPdnR0QkHSAW5BVV95cUxOY1BLMFVhZkQtQ29peDBwMlc1cXFEblJwSjV0a2NERktRcDlRS2txU2c5MTNIV1haNENpbTVMdzFzRmhhSDhVMDBnaEFVTEFvYmtEMVBWNFplSW1Pc215dmZRSjZFMEJjb1VJVzJzUQ?oc=5",
+      "category": "settlement",
+      "summary": [
+        "하나은행 자회사 GLN이 베트남·몽골 결제앱을 국내 QR결제에 연동했다.",
+        "두 나라 이용자는 국내 150만 가맹점에서 자국 앱으로 결제할 수 있다.",
+        "GLN 연동 국가는 6개국으로 늘었다."
+      ],
+      "insight": "방한 외국인 결제 수단별 QR 연동 가맹점 수를 비교해 우리 가맹점 지원 국가 목록 업데이트.",
+      "importance": 2
+    },
+    {
+      "id": "ef3d5b0831d245b4a2f6ca37d19d5c213118b5d0",
+      "title": "BNK부산은행, GLN과 손잡고 해외 QR결제 · ATM출금 서비스 시행",
+      "source": "매일일보",
+      "publishedAt": "2026-12-17T15:03:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9lUzBoZndTSmNOM3dFWThSc3BRV2lySTJEdkxiejBLUjhjTVllUEd6NlYzcVBCVUk4bnBKVGl5RGVqZTlHaWNqX0NaREhsbVh3QXZtOTdFcElBOFQtWVRRWjVJdEQ?oc=5",
+      "category": "settlement",
+      "summary": [
+        "BNK부산은행이 GLN과 손잡고 해외 QR결제·ATM 출금 서비스를 시작했다.",
+        "실물 카드 없이 스마트폰으로 일본·동남아에서 결제할 수 있다."
+      ],
+      "insight": "지방은행까지 GLN에 붙는 만큼 해외 QR결제 제휴 조건(수수료·환율)을 은행별로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "1e5bf551320731360fcc0b471dde38436555218a",
+      "title": "쿠콘, 내년 매출 820억원 전망…AI MCP·글로벌 결제 사업 확대",
+      "source": "디지털데일리",
+      "publishedAt": "2026-12-17T14:42:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZMGx0MnBjWE1zWHhucm5ERDhpZ1NXb3hsYW95bVRpd3NzTlFrYmZSb2pKTGJHczZwY1EwT0YyVnRPVXZoUWRFc3VrcTljTXFXclh6bUVoUzFCSXRuZXpkb2FTUm4?oc=5",
+      "category": "market",
+      "summary": [
+        "쿠콘이 내년 매출을 820억원으로 전망했다.",
+        "AI MCP와 글로벌 결제 사업을 키운다는 계획이다."
+      ],
+      "insight": "쿠콘의 MCP 기반 금융 데이터 연동 상품 범위를 확인해 제휴 또는 경쟁 여부 판단.",
+      "importance": 2
+    },
+    {
+      "id": "89beb6c78b2c5b8354d8904b9f6683947cb06a82",
+      "title": "\"달러 차곡차곡 쌓인다\"…토스뱅크, '카드 캐시백 달러로 모으기' 서비스 출시",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-17T13:22:36+09:00",
+      "link": "https://www.fnnews.com/news/202612170903209037",
+      "category": "settlement",
+      "summary": [
+        "토스뱅크가 체크카드 캐시백을 달러로 바꿔 외화통장에 쌓는 서비스를 내놨다.",
+        "환율 100% 우대에 최소 0.01달러 단위로 환전된다.",
+        "모은 달러로 해외 결제 시 브랜드수수료 1%와 건당 0.5달러가 면제된다."
+      ],
+      "insight": "캐시백을 외화로 지급할 때 환전 시점·정산 회계 처리를 우리 리워드 구조에 적용 가능한지 검토.",
+      "importance": 2
+    },
+    {
+      "id": "bc9c35fe0dd43f3d128b1ae25760478e73aaee6f",
+      "title": "AI 에이전트로 예약하고 결제하는 시대...법률적 책임 두고 '권한 통제' 쟁점 부상",
+      "source": "테크M",
+      "publishedAt": "2026-12-17T13:00:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpbnNpTEtneFEtSThXVU5wa016R2pFNFVLY18yRDRFV2Y1d19vS25tbzJkeFdFdENrNHJsMWVWa2xCUkpLcjQ5UmxORlMzMmktN09QU2MybGYzQ21GSHNBWDgyT2VvQdIBakFVX3lxTFBRbWRHZ0dJRWM4dWJJcWFvMGpyQzlMSkRuUFJucW1NcTlGZWJwUFNZZWRhLU1nSWFKaWZPclVwMGF1WGdyM2VkSlp2VlBsRjQwZGhQcUJzU1R5bF9xb2hGbUpOT3poX3lVMVE?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트가 예약·결제를 대신하면서 법적 책임과 권한 통제가 쟁점으로 떠올랐다."
+      ],
+      "insight": "에이전트 결제 오류 시 환불·책임 주체를 약관에 어떻게 쓸지 법무와 질문 목록 정리.",
+      "importance": 2
+    },
+    {
+      "id": "973fb36ca5beeba0417fd5b4837e101e7500e267",
+      "title": "'티메프 사태 막겠다' PG 정산자금 외부관리 법제화, 은행·보험사 10조 결제자금 놓고 움직임 주목",
+      "source": "비즈니스포스트",
+      "publishedAt": "2026-12-17T12:27:11+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIdzdDdjdMZzM0RTY1Nll1bERRZjVaTFdoYXg0M1JKbnNzNnFjOWJpTlN6bm1ERmo4WEVOOTE0V1B6cXktZXRJUkZjYWtmTi1aSkxKZ212RmVnR0tObndzekhaYVhNSURPSGJXWkVoZGhJaWs?oc=5",
+      "category": "regulation",
+      "summary": [
+        "PG 정산자금을 외부 기관이 관리하도록 하는 법제화가 추진된다.",
+        "티메프 사태 재발을 막기 위한 조치다.",
+        "10조원 규모 결제자금을 두고 은행·보험사가 움직일 전망이다."
+      ],
+      "insight": "정산자금 신탁·지급보증 중 어떤 방식이 우리 정산 주기와 수수료에 맞는지 비용 비교.",
+      "importance": 3,
+      "why": [
+        "티메프 사태로 PG가 정산자금을 직접 쥐는 구조의 위험이 드러났다.",
+        "외부관리가 의무화되면 PG 정산 운영비가 늘고 은행·보험사와의 제휴가 필수가 될 수 있다."
+      ]
+    },
+    {
+      "id": "e5ef2e29cbc34026f668e133611530adf7e47baf",
+      "title": "비자 코리아 사장 \"AI 에이전트 시대, 韓 카드사 주도적으로 나서야\"",
+      "source": "한국경제",
+      "publishedAt": "2026-12-17T12:00:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSlpoQzVQNWhIbTZoNEFyR1VqdFB3UXowU0piOTNaX3gxLXhibnIzSG5rd3hRMEY1a3ZRSjFpbGxzZHB3ZnpkcE5LbzhEZVRJQTdrbEQ4akZKQQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "비자 코리아 사장이 AI 에이전트 시대에 한국 카드사가 주도적으로 나서야 한다고 말했다."
+      ],
+      "insight": "카드사가 에이전트 결제를 주도할 경우 PG가 맡을 토큰·인증 역할을 시나리오로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "7e2936a1a5739b2bc684aaed431e7e81d749d833",
+      "title": "“AI 에이전트 부상으로 전자상거래 접점·결제망 경쟁 격화… 데이터 제도 합리화 시급”",
+      "source": "기계신문",
+      "publishedAt": "2026-12-17T11:27:33+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xanBqVGlHUzNiaDEzcXdyQ2gyMTEzbTdWRnNSbUNJOERvRk45bHVrb1A3enlRMkozZmJVS1J3Um5XMkYyTG5fWE9rX0ZkVkl3SWUzcmpOU040cXFjVVByeHFMQnhCdTA?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트 확산으로 전자상거래 접점과 결제망 경쟁이 거세지고 있다.",
+        "데이터 제도를 합리화해야 한다는 목소리가 나왔다."
+      ],
+      "insight": "에이전트가 주문할 때 가맹점에 넘길 주문·결제 데이터 항목을 정의하고 개인정보 이슈 점검.",
+      "importance": 1
+    },
+    {
+      "id": "0f7d5fdfc17b2539d57c072cbfadfb7933863e8c",
+      "title": "AI가 결제 카드 골라도…상시 혜택 확대는 '글쎄'",
+      "source": "www.ebn.co.kr",
+      "publishedAt": "2026-12-17T11:06:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zR29iRjN4aXE0dm50X0lzMTFFMEMtdUhBVUV5aDJPbFpQWVJHTHFVUDVCQnFsM3dvLUxxQ0lHSUJTdEtfVjdHVjVqSGtyeVU5eHI1ck5zV1E4Q09jVlNJTlJMYTNJcllw?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI가 결제 카드를 골라줘도 카드사의 상시 혜택 확대는 쉽지 않다는 분석이다."
+      ],
+      "insight": "AI 카드 추천에 쓸 혜택 데이터를 카드사에서 받을 수 있는지 제휴 담당과 확인.",
+      "importance": 1
+    },
+    {
+      "id": "0f2c3479febd8bf6c20bf0bcf6d5dcbdbbaf9117",
+      "title": "네이버페이, 해외결제 확장…간편결제 경쟁 확산",
+      "source": "스트레이트뉴스",
+      "publishedAt": "2026-12-17T10:24:43+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE01YzlZUUZKREJmU25VYlZIcjdjLTJKRV91LWx4Mndmbi1XaENZQ0VJS19rS2laTWwycC0zdXNfaXZKX3BsWWJZRHBJZkxaR29lZFNmWlJHWXZVSjB4S0RGWHdOWHhETFZlSmdIbXVKWGJKQlXSAXdBVV95cUxPZ1BXVm52d1FLNjRYaWM1UUEzNEhtVUFYWE83dFNvQ3NGMWlIR0NFSnF3UFQ0b3lkRnRGS0oxMEJ1R1pocGgwVWpvbjdTdkxWRWN5WXgxZlQ2RWpWSUsxZWtxenlxbm5QSmJDS2JwTnAyU2RCT2N6UQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "네이버페이가 해외결제를 넓히면서 간편결제 경쟁이 해외로 번지고 있다."
+      ],
+      "insight": "네이버페이 해외결제 지원 국가와 우리 해외 가맹점 결제 지원 국가를 표로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "01b0f9268e8174db3dcbd05cf5bc6f3ef2fbe274",
+      "title": "日, 신탁형 스테이블코인까지 ‘트래블룰’ 확대…자금세탁 사각지대 없앤다",
+      "source": "비온미디어",
+      "publishedAt": "2026-12-17T10:01:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbW5hOHhrcjBFTFRsRmVEMlRCaXZ1WmxBNUJidnNLU0dib0lfOHRZcWxKdGJPdWpYSFBpTUF5Q2pfcW9WREstTVJfMWZBaDN2eXgxOVM4Q1U2cWRaTmhnMkdzUFd3OUnSAWtBVV95cUxPQjFLT2tvT3l6V01kTW9qbDMtS3lncG5fQTUxYXNEMzU1QktRSUQ2Tl9yeGhYUW13aE1QUWlSeDRjbGg5ZDRhNzZIYnNKblloY3lhUWg1Mk5pT1dkT3Y4V052U1JFQ041c2pFTQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "일본이 신탁형 스테이블코인에도 트래블룰을 적용한다.",
+        "자금세탁 사각지대를 없애려는 조치다."
+      ],
+      "insight": "스테이블코인 송금 시 송·수신인 정보 전달 항목을 정리해 국내 도입 시 필요한 개발 범위 산정.",
+      "importance": 2
+    }
+  ]
+}
