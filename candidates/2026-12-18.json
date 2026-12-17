@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-18",
+  "window": {
+    "from": "2026-12-17T07:00:00+09:00",
+    "to": "2026-12-17T09:01:57+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "283dda8a80a68790aced073c94761be70e8a4e60",
+      "title": "카카오페이, AI 금융 에이전트·결제 인프라 투트랙…에이전트 시대 정조준",
+      "source": "문화일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aN0Z3NGZyS1FjTnFtczIydTNqdzBOdThTeHpRV3pxbE1lSm1PNUVqWlk3Q3BQRHByMG50eG9rQTBiYmdramxOcV9CcEYyMU1t?oc=5",
+      "publishedAt": "2026-12-17T08:52:36+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "598c1be01674838d9cbbb639b241b6d7d7f3ded2",
+      "title": "기아 셀토스, 인도 올해의 차 수상…출시 후 12만대 넘게 팔려",
+      "source": "머니투데이",
+      "description": "기아의 디 올 뉴 셀토스가 인도 최고 권위의 자동차 시상식에서 올해의 차로 뽑혔다. 기아는 디 올 뉴 셀토스가 2027 인도 올해의 차 에 선정됐다고 17일 밝혔다. 디 올 뉴 셀토스는 올해 1월 인도 출시 이후 12만5000대 이상 팔렸다. 기아가 인도 올해의 차에 이름을 올린 건 2023년 카렌스 이후 두번째다. 디 올 뉴 셀토스는 마힌드라 XEV 9S와 타타 시에라, 닛산 텍톤 등 경쟁 모델을 제치고 정상에 올랐다. 함께 후보에 오른 쏘렌토는 3위를 기록했다. 인도 올해의 차는 인도 자동차 기자 연합회(AJAI)가 주관하는 시상식이다. 현지 소비자들의 신차 구매 결정에 중요한 역할을 한다. 자동차 전문 기자 19명으로 구성된 심사위원단이 올해 인도에 출시된 신차를 대상으로 디자인과 성능, 안전, 기술…",
+      "link": "https://www.mt.co.kr/industry/2026/12/17/2026121708364794226",
+      "publishedAt": "2026-12-17T08:47:29+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "4dcc7e781d5c6dec1ae02b5e8c50f21f8c834b9e",
+      "title": "롯데멤버스, 엘페이 결제 혜택 늘린다…롯데百·마트서 쓰면 0.5% 더 적립",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9CVXpBUlh2Q2xMNl9MTzhiXzNoeEdyNDFOMWlOSS1IOWNLTkNxeV9CY0ZuMldSdUJ0RW03ckRjT2h0dXQwbVRwWU81UnlfcWRSc0JCZWFB?oc=5",
+      "publishedAt": "2026-12-17T08:46:14+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "1a14aa7f97cc36ab816877f826c30fd9917e9950",
+      "title": "[스테이블코인 시대 上] 예금의 시대 저무는가…은행이 마주한 화폐의 변화",
+      "source": "조세금융신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QbnFEdVFYRmFPZHdUdXA5Q1ZSQ19tc1hHb2psUVBjX2l0dnFwellTcWZ6SVdDSTE1LW9wUUFFMEJkcXB5eUk3cTE1MVpBS2xPRVNrajlrRU14Y1lCb29zR3NLZw?oc=5",
+      "publishedAt": "2026-12-17T08:32:20+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "3c27df3903db08eee473bc3bc8d63836e34e1cdf",
+      "title": "카카오, AI 에이전트로 상품 추천부터 주문·결제까지 지원",
+      "source": "워크투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2ZnRoRjUzdG5sTnlCY0FDR19IUnRldG5pOGdaWWw3UUhjbDJfMjRMQ1RWenhGbkRGeEpPWlpKM1BLd0RQZU9va2NIejZyT3lhUHNXMlJTcVZBdk5HN2pselBpcWF0di1pUWFfcw?oc=5",
+      "publishedAt": "2026-12-17T08:11:35+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "e0ef9453225fe6f430ede9290a3c2f33cd683ffc",
+      "title": "[체험기] 검색부터 예약·결제까지 순식간에…네이버 생태계 품은 AI 비서 '버드' 써보니",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RTU0yaHVBc0pWRV9wRzY0bGZNT1kwbjBRdTY1cDRybjFGVWNrQ2RlcG1jNGFNSGw4SnFqTVJwd19aTEFnVmhWXy1SZm5CMW5LV3VSVEJnRS15R3pPZFdpNHAzR01oRUNRU0tJUXQtQXZUbUnSAXdBVV95cUxPV0ZPNnpHbkp4cE80Qm1PUXA4LTNPOXRqY2NvTTdabGg2N3dCanMyMUpVRnpiZ2o4OHlBck1hQ3V0QmtZTTlSaXJyUm93YzN2Zlc0WTJtbzVTT3JvSzFkeDNBazhxUG1MWWZGdE4yNXdOTTdHY0pqYw?oc=5",
+      "publishedAt": "2026-12-17T08:10:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "d1f83357aad7bbea339139a6de04cb3fc7751591",
+      "title": "[2026년 결산-카드] 수익성 부담↑…지급결제 시장 변화 대응",
+      "source": "한국금융경제신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2OXpiMGx6bUhUTDVYRjdxSHBfaHFqTmc2eWNITk1yLVJoM1lxZm9MSHJEZ2haWEJ0LXA0TnR6SG9seFVjclJNV2l6ZVlmLS1MdnlqLU9sNzl1Uk5Zdy12b3ZoUVlsbGY1RGFFStIBcEFVX3lxTE9tbEk2SFhUYml2b1UwcUpyVDExalBiS3FFXzQ2THVVM2RCZV9UamQxV2RIWHlreUpxeExOemtZZ0JNcEZOZ19keWdYOGI4Zng5S29pTHpoT25YX0ZUNTRtTGVwZnBNVHZVQy1IM1RaYnA?oc=5",
+      "publishedAt": "2026-12-17T07:30:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ddbf3026788b9a7f5fecba2a039a7edca48f0a59",
+      "title": "'돈 버는 게임' 안되네…게임업계, 달라지는 블록체인 활용법",
+      "source": "디지털투데이",
+      "description": "국내 게임사들의 블록체인 활용 방식이 달라지고 있다. 과거 게임을 하면서 경제적 보상을 얻는 P2E(Play to Earn) 모델에 주목했다면 최근에는 기존 게임 시장의 유통과 결제 과정에 블록체인 기술을 접목하려는 움직임이다.17일 업계에 따르면 넷마블은 이달 초 카카오·카카오뱅크·카카오페이 등 카카오그룹과 원화 스테이블코인 기반 게임 결제 생태계 구축을 위한 전략적 업무협약(MOU)을 체결했다.양측은 원화 스테이블코인의 발행·유통 생태계 구축과 게임 내 결제 서비스 발굴, 전자지갑과 은행 계좌 연동",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723102",
+      "publishedAt": "2026-12-17T07:30:00+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "93906c3ca456b5429ccce3eb6c4c561701e01b1d",
+      "title": "핀테크 램프, 30억달러 투자 유치...AI 툴로 확장 속도 낸다",
+      "source": "디지털투데이",
+      "description": "기업 경비 지출 관리 핀테크 램프가 기업가치 780억달러에 30억달러 규모 투자를 유치한다고 테크크런치가 16일(현지시간) 보도했다. 램프는 이번 투자로 확보한 자금을 자사 금융 플랫폼과 여러 AI 제품을 개선하는 데 쓸 계획이다.보도에 따르면 이번 투자는 램프가 올해 들어 세 번째로 받는 투자다. 램프는 6월 기업가치 440억달러에 7억5000만달러를, 두 달 전 600억달러에 18억5000만달러를 투자받았다. 6개월 만에 기업가치가 두 배 가까이 뛰었다.이번 투자는 코투 매니지먼트가 주도했고 스라이브",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723272",
+      "publishedAt": "2026-12-17T07:24:37+09:00",
+      "feed": "디지털투데이"
+    }
+  ]
+}
