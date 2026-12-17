@@ -2,11 +2,164 @@
   "date": "2026-12-18",
   "window": {
     "from": "2026-12-17T07:00:00+09:00",
-    "to": "2026-12-17T14:48:59+09:00"
+    "to": "2026-12-17T21:58:51+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "ff516950390efd298c3751e60aa97106e8f3b1a8",
+      "title": "日 금융청, '3대 메가뱅크' 스테이블코인거래업 등록 허용 가닥",
+      "source": "디지털애셋",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uOVZWVHplTjl0SGk1dkhvd1VvZzk1Z0VMYkx0N2FqVFpHaWozeUdWMjZBZkZjRTNadVZTbjBfM25MS18xMXZjMkxvYTdEOXdCS242X0kwdEVOeVp3Z1JjaHlDUi0teGUxYVc1d0dCZkRTdw?oc=5",
+      "publishedAt": "2026-12-17T19:14:48+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "01c3f011ee5fd7e16320469da7f9f5c76161a16d",
+      "title": "하나은행 자회사 GLN, 방한 외국인 QR결제 6개국으로 확대",
+      "source": "뉴스락",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVa1RXUEZ1SGVZdXNucEFlMm0yTVpTbmlzVGVzcE9IRkoteFhXRUI5S1JaV2ZKUEx3dW5UTDc0OVk0R05Ra2lfM25kY0YwMVBiMHdMX2NYbmtiaWhpWTA2R05sYVdKandGOFlpWQ?oc=5",
+      "publishedAt": "2026-12-17T19:09:09+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "2a0c594801aa189a8abddaedd1eab38d5b57d8ef",
+      "title": "티머니모빌리티, 개인정보 유출…모회사 제재 1년도 안 돼",
+      "source": "블로터",
+      "description": "티머니의 자회사 티머니모빌리티가 해킹 공격을 받아 전자결제대행(PG) 서비스 이용자의 개인정보가 유출됐다. 현재까지 확인된 유출 결제내역은 8만6000여건이다. 모회사인 티머니도 올해 초 개인정보 유출 사고로 개인정보보호위원회(개인정보위)의 제재를 받은 바 있다.17일 티머니모빌리티에 따르면 회사는 이달 14일 가맹점의 결제내역 조회 및 정산 업무 등에 사용되는 내부 업무용 시스템 'PG관리자웹'에 대한 외부 침해 사실을 인지했다. 사고 인지 직후 공격 접근 경로를 차단하고 해당 시스템 운영을 중단하는 등 긴급 보안 조치를 취했다.",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681739",
+      "publishedAt": "2026-12-17T19:00:33+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "f92761fa0e40e73a3c5e203b220961603cc1907d",
+      "title": "강원랜드, 강원권 혁신 우수사례 경진대회서 단체부문 우수상…AI 생체인식 간편 결제 도입",
+      "source": "프레시안",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBOblNqZXhtcHlDdDFVNmJZMWFsSkRJZzZEbUtXUDY4OEJCYnZKSnV1MHJ2am1RZFpKWUxsQkRVaFpOVno4aGpzV1FhZFVyQ1dzRnI1S3pra0YyWl9EalF6alRMRmJNd3c2aDg0?oc=5",
+      "publishedAt": "2026-12-17T18:31:56+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "a20d44143abacb770916c34edb7141dfc8a28b4b",
+      "title": "[N2 롱폼] 예약·결제까지 대신한다…메타·네이버·카카오, 'AI 에이전트' 격돌",
+      "source": "뉴스투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1wdW94Ukl1S1NFeGFKeUg1djdzVkhiY2phWl81NU93bU5ZT2h1c3BXMjVGQm12aS0zWTRqYzAtcDRnZktNUlY3czlaekVpU182azNOSkNuQ3ZOV2o2Wnc?oc=5",
+      "publishedAt": "2026-12-17T18:04:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "4057f94499785d906b9dd081f8ddb07519e3732a",
+      "title": "토스 얼굴 결제 '페이스페이', 누적 가입자 1000만명 돌파",
+      "source": "한국경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TclFqZTFRYkdheElQeTdhWmc2TUZ1NnZYX1c1czByUmY3eUp0Mk1wOXVPejBZYmNzOE0yTUt2T0dmclJtRFNCUW9BV3BJRXNHNWhWRGNBVk9lQQ?oc=5",
+      "publishedAt": "2026-12-17T17:35:46+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "573387dbdeae5ad37f55caff5e3b2ba9a8fc10a3",
+      "title": "`티머니`마저 뚫렸다…내부 정산망서 결제내역 6만건 유출",
+      "source": "디지털데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBaQTctVm1YVTlaWHdFR2dIVU8yeTFkNjFFc1pKcFA1ekxGMGlKdmgzMjdtdGlDSkxzaHRCUFBTVnlMWGVVcWRPZzZsVmZfZUV4enlHX3ZZcHcwdXNoVWZ6MVNR?oc=5",
+      "publishedAt": "2026-12-17T17:34:36+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "68a2c8cf7522940110ba276c1c61f1cd9d8587c2",
+      "title": "수수료 비교 시대 열린 간편결제…카카오 'AI', 네이버 '손바닥', 토스 '키오스크'",
+      "source": "위키리크스한국",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBPckkyN3hFc2hwVERMbi0yWGdkNVMyY3g1Q0dGTEh0bWZlb3NVSVEwX3Q2YTdHMzJrSkRfa09yN2JDd2JHdmFyOWlxaEg4RUQ3eE9LdXZwWFFnVllYcHUxV1lQVzhSa1dNTTloekoxYTM?oc=5",
+      "publishedAt": "2026-12-17T17:34:16+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "e0ecabb8580f646750a346d855c13c0ad4f90ae0",
+      "title": "이름·카드번호까지 샜다…티머니모빌리티 결제내역 8만6000건 유출",
+      "source": "스마트투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB1YnI0ZGtvQ3NzZWZpNkZncFBmSHoyMU5EbXkwZ09XMGZUbGhldTRGMGpndXJJbTg3b1p3S2tVRWtDaXo0ZjdyUTVCM2N3MU5maEhjR293Y0RBRzBxeDBJ?oc=5",
+      "publishedAt": "2026-12-17T16:53:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "1228e4d1be7947461b73405fa5c016f1df5b6eb4",
+      "title": "티머니모빌리티, 내부 시스템 해킹···결제내역 6만여건 유출",
+      "source": "서울파이낸스",
+      "description": "티머니모빌리티의 내부 업무용 시스템이 외부 사이버 공격을 받아 가맹점과 임직원 정보, 결제내역 6만여건이 유출됐다.티머니모빌리티는 지난 14일 가맹점 결제내역 조회 및 정산 업무에 사용하는 전자결제대행(PG) 관리자 시스템에 대한 외부 침해사고를 인지하고, 공격 접근 경로 차단과 해당 시스템 운영 중단 등 긴급 보안 조치를 실시했다고 17일 밝혔다.현재까지 확인된 유출 정보는 △가맹점 정보 141건(중복 포함 256건) △내부 임직원 정보 60건(중복 포함 180건) △결제내역 6만2659건(중복 포함",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646133",
+      "publishedAt": "2026-12-17T16:49:43+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "4347b46d75564de476f7a307bcb568d2d7ac47df",
+      "title": "WasabiCard, 2027년 스테이블코인 결제 주요 5대 트렌드 예측 발표: 글로벌 결제 규모 1조 달러 도전 전망, 포스트퀀텀 보안이 업계 경쟁 구도 재편 가능성",
+      "source": "深潮TechFlow",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUnBWbkY1RU8xNWpEcWpxcjRZeU8tVGo2Z2pkei1xaW5XNjJzWV9kQkFpNFROcFNScUQzeTVQdFh0ZWNCY1k0c0ZpU29rRXJnR3k2R01OMWtsdmxSNndHVDR5Z1poYng2WkVwbVVSdmRmTUdFVWM2YjdxcFZOQVNuUnpjYldUeWtEdW9VMG9vMVdlbXph?oc=5",
+      "publishedAt": "2026-12-17T16:37:25+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "b13c731716d869a095b613dbf06272210931f019",
+      "title": "AI 에이전트에 결제 심는 카카오페이···영토 확장 나선다",
+      "source": "파이낸셜뉴스",
+      "description": "카카오페이가 자체 인공지능(AI) 금융 에이전트를 고도화하는 동시에 국내외 AI 플랫폼에 결제 인프라를 공급하며 사업 영역을 넓히고 있다. AI 에이전트 역할이 단순 정보 제공에서 상품 주문·결제 등 실질적 거래 수행으로 확장되는 가운데 금융서비스와 결제 인프라 양쪽에서 시장 주도권을 잡겠다는 전략이다. 17일 업계에 따르면 카카오페이는 지난 8월 국내 최초로 마이데이터 기반 AI 금융 에이전트 'AI코치'의 베타 서비스를 개시했다. 'AI코치'는 사용자 마이데이터 소비 내역을 분석해 맞춤형 금융 조언을 제공한다. 크게 세 가지 핵심 기능을 갖췄다. 일단 예산 기반 지출 관리, 절약 챌린지를 통해 사용자가 매달 지출 규모를 스스로 관리하고 목표를 설정해 이를 실천할 수 있게 한다. 다음은 거래 내역 분석…",
+      "link": "https://www.fnnews.com/news/202612171438026895",
+      "publishedAt": "2026-12-17T16:25:44+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "6c933cd50d8d55a9850382dc1560bfa843766a0a",
+      "title": "AI 쇼핑 에이전트의 현주소…추천은 성장, 자율 결제는 걸음마",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4xc0I1ekNMLW1qWXVyUk9DYVZ5WnhHYmpoaW5BNnlQLVNGWUFnZW92T0puUVQ0aFZOMGh2dm95blNRbXA4OHFhWnN2ZHNYZ2tLTE5TMXh6SkNoNkRTclU4aS1ZclhtTXpIc0xvS1RtaFZ2T3M?oc=5",
+      "publishedAt": "2026-12-17T16:10:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "dbe1450a07e5e751d8e70ab505d6eb1f538f8246",
+      "title": "GLN, 베트남·몽골 결제망 연결···외국인 QR결제 확대",
+      "source": "더리포트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaMGJpUTduN1NmVS12b05GLWRGT2lpUkFoY0lKTmR3cjVHV1ZOdWlCa1pBWWpHcGNqYVpHSGpudmxBRzJBaEw0ZElBNXBVUWFPRXl5SXlQTlJLWklDbkczTmJHTms4WkhtdWFKQmVn?oc=5",
+      "publishedAt": "2026-12-17T16:03:19+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "f891db1f95a13e3d41eb8e38f6fef96eb054b6d1",
+      "title": "'계좌 연동 간편결제' 보안 우려 확산",
+      "source": "뉴스토마토",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5qb2M5dW1RWkJCWDBNcUtJdDFtUFZld1hlNnFxNlNKS2xxU1NKTDBLRXk1QjFfeEJybWZqVFVScERpWHNIdms3N250eTlUbmcwWElaQlJyaFRWa3RuX0ZCYg?oc=5",
+      "publishedAt": "2026-12-17T15:54:49+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "35804835d7c67e2550b609c94cfc5c2708fb39d3",
+      "title": "스테이블코인 게임 결제 확산… 법제·보안 과제는 여전",
+      "source": "IT조선",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9MbTVzYzRINzFZT0g0TnpWVERMREdEVlhLdlJxZmJpclZaaHlUU0dYeGYxczgzUnY0MzFDOWV2ajJOSVVxSFRudjVOR09GVktiNDAwVU9SbGpNRWV0VFlNWWpIWWdXOWFYRzV5TmRJeVbSAXRBVV95cUxQNWw3TmpYN21EWUhvbjRzSW5LcUVIOGxhb0xUQ3lwMTNoZl8xRV9Rdk52ZmJBa0xMS3p2MUg2alZaUE92Ni1maVktSUVKTmhKQnllbklxbFBWTlZIQl9POElRLVBmUEJwREZ3NFFrV1JjVVlpdg?oc=5",
+      "publishedAt": "2026-12-17T15:30:04+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "1e5bf551320731360fcc0b471dde38436555218a",
+      "title": "쿠콘, 내년 매출 820억원 전망…AI MCP·글로벌 결제 사업 확대",
+      "source": "디지털데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ZMGx0MnBjWE1zWHhucm5ERDhpZ1NXb3hsYW95bVRpd3NzTlFrYmZSb2pKTGJHczZwY1EwT0YyVnRPVXZoUWRFc3VrcTljTXFXclh6bUVoUzFCSXRuZXpkb2FTUm4?oc=5",
+      "publishedAt": "2026-12-17T14:42:22+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
     {
       "id": "115190b31cada1e34981094eefa40d08582db7aa",
       "title": "디캠프 배치 9기 AI·콘텐츠·핀테크·물류 등 스타트업 10개사 선정",
@@ -15,15 +168,6 @@
       "link": "https://www.mt.co.kr/future/2026/12/17/2026121713083129615",
       "publishedAt": "2026-12-17T14:30:00+09:00",
       "feed": "머니투데이"
-    },
-    {
-      "id": "4930acb0cbfef5a32cb0b1c6acd37888a3998d02",
-      "title": "하나은행 자회사 GLN, 환전 없는 한국여행…QR결제 6개국으로 확대",
-      "source": "이코노미사이언스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCTUdjQWQyX0dCR2Jfc2NkQkpoa1hiT2ZCYWYtNlkxM3FvZ1FFdENCano4SE12dnBrU1NmcWFMWVI3UEZ6aDNYejVuWUtXanRzbWdVVU9aUENvVk56LVZFS0gxM0dJSHA1dzZWODVoVQ?oc=5",
-      "publishedAt": "2026-12-17T14:25:24+09:00",
-      "feed": "키워드: 간편결제"
     },
     {
       "id": "012a1622c2aaf0a8a5f0c86ad2072ea8a9562c3b",
@@ -71,13 +215,13 @@
       "feed": "키워드: AI 에이전트 결제"
     },
     {
-      "id": "fa00f53fc1c326c7f1943fff66a403c3a4702003",
-      "title": "GLN, 베트남·몽골 QR결제 시장 연결 … 방한 관광객 결제 편의 확대",
-      "source": "워크투데이",
+      "id": "973fb36ca5beeba0417fd5b4837e101e7500e267",
+      "title": "'티메프 사태 막겠다' PG 정산자금 외부관리 법제화, 은행·보험사 10조 결제자금 놓고 움직임 주목",
+      "source": "비즈니스포스트",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOHZ3ZUtsWE1EZ0lCX2sxTk5lZlVXTHlBd3NjYXNUb3FEZnFIZk5VTVBKUUJDd1l3MXhrZkphMEZzODQybG1SUk9GX2JMRmduc2hHaDVfczREbS1WS0FEZWt4el9fNG1ZSkxfTg?oc=5",
-      "publishedAt": "2026-12-17T12:38:23+09:00",
-      "feed": "키워드: 간편결제"
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBIdzdDdjdMZzM0RTY1Nll1bERRZjVaTFdoYXg0M1JKbnNzNnFjOWJpTlN6bm1ERmo4WEVOOTE0V1B6cXktZXRJUkZjYWtmTi1aSkxKZ212RmVnR0tObndzekhaYVhNSURPSGJXWkVoZGhJaWs?oc=5",
+      "publishedAt": "2026-12-17T12:27:11+09:00",
+      "feed": "키워드: 정산 결제"
     },
     {
       "id": "56dc277f17ddc1924520fd6c6443989b38c7ea75",
@@ -107,13 +251,22 @@
       "feed": "키워드: 스테이블코인 결제"
     },
     {
-      "id": "1676dedc91268e741fbe8f5bde22f0179e127c47",
-      "title": "GLN 인터내셔널, 방한 외국인 대상 QR결제 서비스 6개국으로 확대",
-      "source": "연합뉴스",
+      "id": "7e2936a1a5739b2bc684aaed431e7e81d749d833",
+      "title": "“AI 에이전트 부상으로 전자상거래 접점·결제망 경쟁 격화… 데이터 제도 합리화 시급”",
+      "source": "기계신문",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lMV91REVnLXhsV012MjI1UW5jQ0pIT1Vsa3h3TkJOeG5zY2hkVFlZNUxTRmI4SDdRaGpKUG16UzBFNHE4RWdKclZ6Y19tMEJYOEhfbXExSndDR2s?oc=5",
-      "publishedAt": "2026-12-17T11:45:43+09:00",
-      "feed": "키워드: 간편결제"
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xanBqVGlHUzNiaDEzcXdyQ2gyMTEzbTdWRnNSbUNJOERvRk45bHVrb1A3enlRMkozZmJVS1J3Um5XMkYyTG5fWE9rX0ZkVkl3SWUzcmpOU040cXFjVVByeHFMQnhCdTA?oc=5",
+      "publishedAt": "2026-12-17T11:27:33+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "b94cc7d72999dce0872d80c3590cd235a501dc3b",
+      "title": "더 시에나, 골프존 카운티 디지털 인프라 재편… 예약·결제·정산 하나로",
+      "source": "www.dt.co.kr",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBYU3YwWXdUVnIzT2c1WVoxeE1RZUcxMXpOaF9sZXdGN3BkdTJib0pQMnpTYlRWVS1JMEpMMlYza3ZhNzJCMWpzMHBPNmpYZw?oc=5",
+      "publishedAt": "2026-12-17T10:21:46+09:00",
+      "feed": "키워드: 정산 결제"
     },
     {
       "id": "74656f90bd0ffc6d9ccc851b9dc63d4c67ca921d",
@@ -123,6 +276,15 @@
       "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zUlJic2lnU3Z3dGlpRWVtRE1WMDVEazJHUEd5amhtMVBjaDJTS0RTSFlUeWVGU3F5RjhCVmNNWGpGOS1GWlE?oc=5",
       "publishedAt": "2026-12-17T10:06:46+09:00",
       "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "01b0f9268e8174db3dcbd05cf5bc6f3ef2fbe274",
+      "title": "日, 신탁형 스테이블코인까지 ‘트래블룰’ 확대…자금세탁 사각지대 없앤다",
+      "source": "비온미디어",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZbW5hOHhrcjBFTFRsRmVEMlRCaXZ1WmxBNUJidnNLU0dib0lfOHRZcWxKdGJPdWpYSFBpTUF5Q2pfcW9WREstTVJfMWZBaDN2eXgxOVM4Q1U2cWRaTmhnMkdzUFd3OUnSAWtBVV95cUxPQjFLT2tvT3l6V01kTW9qbDMtS3lncG5fQTUxYXNEMzU1QktRSUQ2Tl9yeGhYUW13aE1QUWlSeDRjbGg5ZDRhNzZIYnNKblloY3lhUWg1Mk5pT1dkT3Y4V052U1JFQ041c2pFTQ?oc=5",
+      "publishedAt": "2026-12-17T10:01:19+09:00",
+      "feed": "키워드: 스테이블코인 결제"
     },
     {
       "id": "f68838efb372ffee9b776c3de1e1aefa739adef0",
@@ -204,51 +366,6 @@
       "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QbnFEdVFYRmFPZHdUdXA5Q1ZSQ19tc1hHb2psUVBjX2l0dnFwellTcWZ6SVdDSTE1LW9wUUFFMEJkcXB5eUk3cTE1MVpBS2xPRVNrajlrRU14Y1lCb29zR3NLZw?oc=5",
       "publishedAt": "2026-12-17T08:32:20+09:00",
       "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "3c27df3903db08eee473bc3bc8d63836e34e1cdf",
-      "title": "카카오, AI 에이전트로 상품 추천부터 주문·결제까지 지원",
-      "source": "워크투데이",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2ZnRoRjUzdG5sTnlCY0FDR19IUnRldG5pOGdaWWw3UUhjbDJfMjRMQ1RWenhGbkRGeEpPWlpKM1BLd0RQZU9va2NIejZyT3lhUHNXMlJTcVZBdk5HN2pselBpcWF0di1pUWFfcw?oc=5",
-      "publishedAt": "2026-12-17T08:11:35+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "e0ef9453225fe6f430ede9290a3c2f33cd683ffc",
-      "title": "[체험기] 검색부터 예약·결제까지 순식간에…네이버 생태계 품은 AI 비서 '버드' 써보니",
-      "source": "핀포인트뉴스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RTU0yaHVBc0pWRV9wRzY0bGZNT1kwbjBRdTY1cDRybjFGVWNrQ2RlcG1jNGFNSGw4SnFqTVJwd19aTEFnVmhWXy1SZm5CMW5LV3VSVEJnRS15R3pPZFdpNHAzR01oRUNRU0tJUXQtQXZUbUnSAXdBVV95cUxPV0ZPNnpHbkp4cE80Qm1PUXA4LTNPOXRqY2NvTTdabGg2N3dCanMyMUpVRnpiZ2o4OHlBck1hQ3V0QmtZTTlSaXJyUm93YzN2Zlc0WTJtbzVTT3JvSzFkeDNBazhxUG1MWWZGdE4yNXdOTTdHY0pqYw?oc=5",
-      "publishedAt": "2026-12-17T08:10:00+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "d1f83357aad7bbea339139a6de04cb3fc7751591",
-      "title": "[2026년 결산-카드] 수익성 부담↑…지급결제 시장 변화 대응",
-      "source": "한국금융경제신문",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA2OXpiMGx6bUhUTDVYRjdxSHBfaHFqTmc2eWNITk1yLVJoM1lxZm9MSHJEZ2haWEJ0LXA0TnR6SG9seFVjclJNV2l6ZVlmLS1MdnlqLU9sNzl1Uk5Zdy12b3ZoUVlsbGY1RGFFStIBcEFVX3lxTE9tbEk2SFhUYml2b1UwcUpyVDExalBiS3FFXzQ2THVVM2RCZV9UamQxV2RIWHlreUpxeExOemtZZ0JNcEZOZ19keWdYOGI4Zng5S29pTHpoT25YX0ZUNTRtTGVwZnBNVHZVQy1IM1RaYnA?oc=5",
-      "publishedAt": "2026-12-17T07:30:00+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "ddbf3026788b9a7f5fecba2a039a7edca48f0a59",
-      "title": "'돈 버는 게임' 안되네…게임업계, 달라지는 블록체인 활용법",
-      "source": "디지털투데이",
-      "description": "국내 게임사들의 블록체인 활용 방식이 달라지고 있다. 과거 게임을 하면서 경제적 보상을 얻는 P2E(Play to Earn) 모델에 주목했다면 최근에는 기존 게임 시장의 유통과 결제 과정에 블록체인 기술을 접목하려는 움직임이다.17일 업계에 따르면 넷마블은 이달 초 카카오·카카오뱅크·카카오페이 등 카카오그룹과 원화 스테이블코인 기반 게임 결제 생태계 구축을 위한 전략적 업무협약(MOU)을 체결했다.양측은 원화 스테이블코인의 발행·유통 생태계 구축과 게임 내 결제 서비스 발굴, 전자지갑과 은행 계좌 연동",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723102",
-      "publishedAt": "2026-12-17T07:30:00+09:00",
-      "feed": "디지털투데이"
-    },
-    {
-      "id": "93906c3ca456b5429ccce3eb6c4c561701e01b1d",
-      "title": "핀테크 램프, 30억달러 투자 유치...AI 툴로 확장 속도 낸다",
-      "source": "디지털투데이",
-      "description": "기업 경비 지출 관리 핀테크 램프가 기업가치 780억달러에 30억달러 규모 투자를 유치한다고 테크크런치가 16일(현지시간) 보도했다. 램프는 이번 투자로 확보한 자금을 자사 금융 플랫폼과 여러 AI 제품을 개선하는 데 쓸 계획이다.보도에 따르면 이번 투자는 램프가 올해 들어 세 번째로 받는 투자다. 램프는 6월 기업가치 440억달러에 7억5000만달러를, 두 달 전 600억달러에 18억5000만달러를 투자받았다. 6개월 만에 기업가치가 두 배 가까이 뛰었다.이번 투자는 코투 매니지먼트가 주도했고 스라이브",
-      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723272",
-      "publishedAt": "2026-12-17T07:24:37+09:00",
-      "feed": "디지털투데이"
     }
   ]
 }
