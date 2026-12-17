@@ -2,11 +2,173 @@
   "date": "2026-12-18",
   "window": {
     "from": "2026-12-17T07:00:00+09:00",
-    "to": "2026-12-17T09:01:57+09:00"
+    "to": "2026-12-17T14:48:59+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "115190b31cada1e34981094eefa40d08582db7aa",
+      "title": "디캠프 배치 9기 AI·콘텐츠·핀테크·물류 등 스타트업 10개사 선정",
+      "source": "머니투데이",
+      "description": "배치 10기부터 분야 제한 없이 스타트업 신청 가능 [이 기사에 나온 스타트업에 대한 보다 다양한 기업정보는 유니콘팩토리 빅데이터 플랫폼 ‘데이터랩’에서 볼 수 있습니다.] 은행권청년창업재단 디캠프가 스케일업 프로그램인 디캠프 배치 9기에 참여할 스타트업 총 10개를 선정했다고 17일 밝혔다. 선발된 스타트업은 인공지능(AI), 콘텐츠, 핀테크, 물류, 에듀테크 등 다양한 분야에서 차별화된 기술과 비즈니스 모델을 보유한 △기거(GIGR) △데이티움 △바이오리서치에이아이 △브릿지웍스 △비에이블컴퍼니 △엠피엔엑스 △제로엑스플로우 △캐노피 △픽스(PEEX) △호랑이얼굴 등이다....",
+      "link": "https://www.mt.co.kr/future/2026/12/17/2026121713083129615",
+      "publishedAt": "2026-12-17T14:30:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "4930acb0cbfef5a32cb0b1c6acd37888a3998d02",
+      "title": "하나은행 자회사 GLN, 환전 없는 한국여행…QR결제 6개국으로 확대",
+      "source": "이코노미사이언스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBCTUdjQWQyX0dCR2Jfc2NkQkpoa1hiT2ZCYWYtNlkxM3FvZ1FFdENCano4SE12dnBrU1NmcWFMWVI3UEZ6aDNYejVuWUtXanRzbWdVVU9aUENvVk56LVZFS0gxM0dJSHA1dzZWODVoVQ?oc=5",
+      "publishedAt": "2026-12-17T14:25:24+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "012a1622c2aaf0a8a5f0c86ad2072ea8a9562c3b",
+      "title": "강원랜드, AI 얼굴인식 결제 혁신 성과 인정…2년 연속 수상",
+      "source": "강원일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9haGZDTVJKNUVPTEVEc1htOHBtREQ0Wm10MUcybGNrRXdlUTIzdWF0MV9PcmpOcHJGQjFkVTJRMF9UVkdhTm9LT1FmaEZDMldwbURSazRKZVlldXM?oc=5",
+      "publishedAt": "2026-12-17T14:15:33+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "301ac7cbb0e743b97e9160f1809820e0277d38d3",
+      "title": "[금융 人事 키워드] 지주계 카드사 사외이사 재편, '안정·쇄신' 셈법은",
+      "source": "블로터",
+      "description": "금융지주 계열 카드사가 차기 최고경영자(CEO) 선임에 이어 이사회 재편을 준비하고 있다. 전체 사외이사 중 67%가 내년 초 임기 만료를 앞두고 있는 만큼 안정과 쇄신 사이에서 셈법이 엇갈릴 것으로 보인다. 업황 둔화와 책무구조도 도입, 정보보호 강화 등의 현안이 산적해 있는 것을 고려할 때 내년 지배구조 키워드는 '리스크 관리'에 모아질 것이라는 관측도 나온다.17일 업계에 따르면 신한·KB국민·하나·우리카드 사외이사 총 18명 중 12명의 임기가 내년 3월 정기 주주총회 때 만료된다. 사외이사 선임은 이사회 임원·사외이사후보추",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681664",
+      "publishedAt": "2026-12-17T14:09:33+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "aa5c753756b1aa2ec053f719ecf5185c8970a36b",
+      "title": "실물 카드 없이 스마트폰 하나로 일본·동남아 결제 끝… BNK부산은행, GLN 해외 간편결제 전격 도입",
+      "source": "청년투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05NVlfSGtETTVOaHMzVTJxMHY0TDM0Zl9ITUZ3S1dmYmh6QmxpOG1GUUtaMFV5a1dwaWVWSVNCOG9tUzFWOURIRmpMQzVkcmRUT2kxMl9kMThWa2U5M21fQzJrZGFrY3R2UVE?oc=5",
+      "publishedAt": "2026-12-17T13:53:02+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "89beb6c78b2c5b8354d8904b9f6683947cb06a82",
+      "title": "\"달러 차곡차곡 쌓인다\"…토스뱅크, '카드 캐시백 달러로 모으기' 서비스 출시",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크가 체크카드 캐시백을 달러로 돌려주는 '카드 캐시백 달러로 모으기' 서비스를 출시했다. 17일 금융권에 따르면 토스뱅크는 체크카드 캐시백을 달러로 자동 환전해 외화통장에 모으는 '카드 캐시백 달러로 모으기' 서비스를 지난 3일부터 제공 중이다. 달러로 받은 캐시백은 앱에서 따로 환전할 필요가 없으며, 외화통장의 다른 환전과 같이 환율 100% 우대가 적용된다. 최소 환전 단위는 0.01달러다. 모은 달러는 해외 결제에 사용할 수 있다. 외환통장을 토스뱅크 체크카드의 해외 결제계좌로 연결하면 해외 가맹점에서 결제할 수 있고, 국제브랜드수수료 1%와 해외이용수수료 건당 0.5달러가 면제된다. 카드를 애플페이(Apple Pay)에 추가해도 실물카드와 같은 혜택으로 쓸 수 있다. '카드 캐시백 달러로…",
+      "link": "https://www.fnnews.com/news/202612170903209037",
+      "publishedAt": "2026-12-17T13:22:36+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "bc9c35fe0dd43f3d128b1ae25760478e73aaee6f",
+      "title": "AI 에이전트로 예약하고 결제하는 시대...법률적 책임 두고 '권한 통제' 쟁점 부상",
+      "source": "테크M",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpbnNpTEtneFEtSThXVU5wa016R2pFNFVLY18yRDRFV2Y1d19vS25tbzJkeFdFdENrNHJsMWVWa2xCUkpLcjQ5UmxORlMzMmktN09QU2MybGYzQ21GSHNBWDgyT2VvQdIBakFVX3lxTFBRbWRHZ0dJRWM4dWJJcWFvMGpyQzlMSkRuUFJucW1NcTlGZWJwUFNZZWRhLU1nSWFKaWZPclVwMGF1WGdyM2VkSlp2VlBsRjQwZGhQcUJzU1R5bF9xb2hGbUpOT3poX3lVMVE?oc=5",
+      "publishedAt": "2026-12-17T13:00:07+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "fa00f53fc1c326c7f1943fff66a403c3a4702003",
+      "title": "GLN, 베트남·몽골 QR결제 시장 연결 … 방한 관광객 결제 편의 확대",
+      "source": "워크투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8xOHZ3ZUtsWE1EZ0lCX2sxTk5lZlVXTHlBd3NjYXNUb3FEZnFIZk5VTVBKUUJDd1l3MXhrZkphMEZzODQybG1SUk9GX2JMRmduc2hHaDVfczREbS1WS0FEZWt4el9fNG1ZSkxfTg?oc=5",
+      "publishedAt": "2026-12-17T12:38:23+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "56dc277f17ddc1924520fd6c6443989b38c7ea75",
+      "title": "외국인 자국 앱으로 국내 소비…국경 넘는 QR결제망",
+      "source": "포쓰저널",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE15V2Y1N2pxYk1iaHBJaXJITGFTcXNZOV8zUVA5T0hhRG94dm5CSmJoVFp5eXAyVHJfVzRPbmxwYTFuYThiZkxkSTVreGFlYlRXZ1J6b1VpOE1CSl9wdjZlWHhnZw?oc=5",
+      "publishedAt": "2026-12-17T12:16:51+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "5d2bbef3fa977fb57ab15aaa86f152a00fbff030",
+      "title": "AI가 추천하고 결제까지…카카오페이, 에이전트 생태계 확장",
+      "source": "이투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBxbXA2Q3J3eXRuS29STWlPYWVITnFVaVVrZXdiT0R2WGV6cEFvMkZFUWhoSExPMGV6bEJ4Qm5FVlltVW8xcXpZd1BfLWVPU2xCdDhxVQ?oc=5",
+      "publishedAt": "2026-12-17T12:01:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "e5ef2e29cbc34026f668e133611530adf7e47baf",
+      "title": "비자 코리아 사장 \"AI 에이전트 시대, 韓 카드사 주도적으로 나서야\"",
+      "source": "한국경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wSlpoQzVQNWhIbTZoNEFyR1VqdFB3UXowU0piOTNaX3gxLXhibnIzSG5rd3hRMEY1a3ZRSjFpbGxzZHB3ZnpkcE5LbzhEZVRJQTdrbEQ4akZKQQ?oc=5",
+      "publishedAt": "2026-12-17T12:00:02+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "1676dedc91268e741fbe8f5bde22f0179e127c47",
+      "title": "GLN 인터내셔널, 방한 외국인 대상 QR결제 서비스 6개국으로 확대",
+      "source": "연합뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5lMV91REVnLXhsV012MjI1UW5jQ0pIT1Vsa3h3TkJOeG5zY2hkVFlZNUxTRmI4SDdRaGpKUG16UzBFNHE4RWdKclZ6Y19tMEJYOEhfbXExSndDR2s?oc=5",
+      "publishedAt": "2026-12-17T11:45:43+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "74656f90bd0ffc6d9ccc851b9dc63d4c67ca921d",
+      "title": "“AI야 이거 사줘”…카카오·네이버, AI 비서에 결제 심는다",
+      "source": "매일경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5zUlJic2lnU3Z3dGlpRWVtRE1WMDVEazJHUEd5amhtMVBjaDJTS0RTSFlUeWVGU3F5RjhCVmNNWGpGOS1GWlE?oc=5",
+      "publishedAt": "2026-12-17T10:06:46+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "f68838efb372ffee9b776c3de1e1aefa739adef0",
+      "title": "기준은 아직인데…'AI 결제' 먼저 나왔다",
+      "source": "비즈워치",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tQS1STG1zTVVhd1RxZWd4WlJlWmdreWd2YnJVUUttM19xeHQ4cW1JVnNqSmF2YWlkVmNESW1maEs0STVsUVBCT25xZTBCVVViaVFjSGxCek93U0JIZ2pESXQzVHh1bHRKME8w?oc=5",
+      "publishedAt": "2026-12-17T10:00:02+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "64c1c468f8ecca36a5e7e9ca8faf4ad4aae30d0b",
+      "title": "AI가 장보고 결제까지…산업연 \"플랫폼 광고수익 기반 흔들릴 수도\"",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DWkZhWi1NajRJV0NEQXRTejlGdUlicTRnS2hSNkhXOUdxaFRhYU9ISnVfNllLUFludFdjVFBycGt3YzZRbklfTDRnRW5ub2FlR0paTE8xd0JOSFFhaVBBWdIBeEFVX3lxTE1sZDVLNGZycEFzWjJvZVZNNVVsc3BKUVlTT3F6Y3ZUUS1QeXFtNkloRVJNNDZjMndPLTVXZmo5NGcteC1EdlBMbWpCZFZjRUQ2OWJaX2tIUkFWQmpUMFJQVWpza1Y2d21KQ2VNTG5zWnQtZ2QyaklOLQ?oc=5",
+      "publishedAt": "2026-12-17T10:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "1204662415afdff22501e5acfd5659d32b94df88",
+      "title": "예탁결제원, '자본시장 인프라의 이해' 발간",
+      "source": "서울파이낸스",
+      "description": "한국예탁결제원은 자본시장 환경과 예탁결제제도의 변화상을 반영한 '자본시장 인프라의 이해'를 발간하고 전자책을 무료로 공개했다고 17일 밝혔다.이번 도서는 지난 2018년 발간한 제4판 '증권예탁결제제도' 이후 8년 만에 나온 전면개정판이다. 관리자산 1경원 돌파와 자본시장 인프라의 역할 확대에 맞춰 도서명을 변경하고 기존 예탁결제제도를 넘어 자본시장 인프라 전반을 다뤘다.지난 2019년 9월 시행된 전자증권제도를 중심으로 도서 체계도 개편했다. 전자증권제도의 도입 배경과 실물증권 예탁에서 전자등록 중심으",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646060",
+      "publishedAt": "2026-12-17T09:52:09+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "c611dacf2c018c739322ea30adab776ccb4c5320",
+      "title": "보안 우려 딛고 1000만명···토스, 얼굴결제 저변 넓혔다",
+      "source": "파이낸셜뉴스",
+      "description": "토스(운영사 비바리버블리카)의 얼굴 인식 결제 서비스 '페이스페이' 누적 가입자가 1000만명을 넘어섰다. 국내에서 얼굴 인식 결제 서비스가 등장한 지 7년여 만에 처음 나온 성과다. 오프라인 가맹점을 빠르게 늘리는 동시에 오결제, 개인정보 유출 등에 대한 이용자 우려를 해소하기 위한 보안 체계를 꾸준히 강화한 결과로 풀이된다. 17일 토스에 따르면 이날 기준 페이스페이 누적 가입자가 1000만명을 돌파했다. 전체 국민 5명 중 1명, 토스 누적 가입자(3000만명) 3명 중 1명에 해당하는 규모다. 지난해 2월 베타 서비스를 선보인 지 1년10개월, 같은 해 9월 정식 출시한 지 1년3개월 만이다. 페이스페이는 토스가 지난해 2월 애플리케이션 출시 10주년 기자간담회에서 미래 핵심 전략으로 제시한…",
+      "link": "https://www.fnnews.com/news/202612170805258623",
+      "publishedAt": "2026-12-17T09:27:04+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "55f3430e8708340cd87dccd6cb99911e4ffa3143",
+      "title": "‘티메프 재발 방지법’ 본격 시행…금감원, PG사 정산자금 첫 공식 점검 나선다",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5LN2trRjBzNTlwcWJZdjJ0WVc0UzMzU05ZM3dYT2NfdFBpSllscGMtb0Zqd3pnNWt5R09jX3BYbnBGU1cwT2NZRkMxM21ZcE8xemdraDFB?oc=5",
+      "publishedAt": "2026-12-17T09:11:57+09:00",
+      "feed": "키워드: PG사"
+    },
     {
       "id": "283dda8a80a68790aced073c94761be70e8a4e60",
       "title": "카카오페이, AI 금융 에이전트·결제 인프라 투트랙…에이전트 시대 정조준",
