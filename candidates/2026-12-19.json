@@ -2,11 +2,182 @@
   "date": "2026-12-19",
   "window": {
     "from": "2026-12-18T07:00:00+09:00",
-    "to": "2026-12-18T14:17:42+09:00"
+    "to": "2026-12-18T21:40:59+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "6c2abf7f7920c3f50413cf8e857ea86addfd8b25",
+      "title": "까르푸, USDC로 프랑스 본사서 아시아 자회사에 첫 송금…금액·비용은 비공개",
+      "source": "위키트리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xNmhTSHJYNi1VR2N2d1VjWXBhQ2RBY2VLZmpkcERpcWVxR1o4Y3NGbWc1NjUweUs5Mjh3WExST3hvMmhqSkJycE5CUHhGSjFZMTJ1dGp3?oc=5",
+      "publishedAt": "2026-12-18T21:03:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "a5830661c762465124b7fe617b237cd948a3d5ed",
+      "title": "\"첫 결제하고 캐시백\"...토스뱅크, 애플페이 프로모션 실시",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크가 애플페이(Apple Pay)에 등록한 토스뱅크 체크카드로 1만원 이상 첫 결제한 고객에게 캐시백을 제공하는 '애플페이 결제 프로모션'을 진행한다. 프로모션 기간은 이번달 18일부터 내년 1월 7일까지다. 18일 금융권에 따르면 토스뱅크는 프로모션 기간에 애플페이에 등록한 토스뱅크 체크카드로 한 번에 1만원 이상 첫 결제를 할 경우 캐시백을 제공한다. 기간 중 카드를 새로 발급 받았다면 3000원, 이미 카드가 있는 경우는 1500원이다. 국내외 온·오프라인 상관없이 프로모션에 참여 가능하다. 해외 결제의 경우 원화 환산 금액이 1만원 이상이면 된다. 1인 1회 한정이며, 이번 첫 결제 캐시백은 다른 캐시백과 중복해 받을 수 있다. 다만 프로모션 시작 전 애플페이로 결제한 적이 있는 고객은 대상이…",
+      "link": "https://www.fnnews.com/news/202612181515207674",
+      "publishedAt": "2026-12-18T20:29:28+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "b17ad376f8b6655b91ef17a9853d7a62e8cdc769",
+      "title": "XRP, 선물시장 투심 ‘꽁꽁’…바이낸스 미결제약정 7일 평균 2년 만 ‘최저’",
+      "source": "블록미디어",
+      "description": "엑스알피(XRP) 선물시장에서 상승에 베팅했던 투자자들이 잇따라 밀려나고 있다. 가격 하락과 연쇄 청산이 맞물리면서 선물시장의 레버리지 수요가 빠르게 위축되는 모습이다. 바이낸스 미결제약정 2년 최저…한 달 새 23% 하락 17일(현지시각) 온체인 분석업체 크립토퀀트(CryptoQuant)에 따르면 바이낸스의 XRP 선물 미결제약정 7일 평균은 지난 16일 2억1074만달러(약 2829억원)를 기록했다. 2024년 11월7일 이후 가장 낮은 수준이다. 직전 7일 평균보다 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1181042?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-18T19:30:53+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "c9f5a7713d44ca03d3af08b619873d68012bc937",
+      "title": "‘소액결제현금화’ 거래 투명성 중요해져… 하루뱅크, 모바일 상품권 거래 절차와 정식등록업체 정산 기준 안내",
+      "source": "패트론타임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51cmt3SUs4OXlWLThUd05DS21nTkIwTGRhOHFjZTZnbVJCTzVnUGZkX05IbXV1RWM4UlBNd0M2aVJ1QkJCelozTFNKLXFkc2dCUkVJ?oc=5",
+      "publishedAt": "2026-12-18T19:29:46+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "618a3af571ae621e379f81f9822ac4ae7dd459e3",
+      "title": "UBS, 스테이블코인 준비금 펀드 출시… 2027년 주식 토큰화 준비",
+      "source": "IDNFinancials",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOS25ROVVTS21MSjFyZS1uMGhrdlF5dWdmbHJKOWpSV0tUdGpsSGxkMFowaEhOOUNQLTBDcFhkcFJ0SkVjYmhHZk5XbmZlRGRpTDVpbWo5SU54b1NwZVVqQks0RjdrSlkxVXlzMlNZbElPZG5WbmoxTFZfWnpGWFU3cnB6ZEtYY050UkdEZ0NjamtlQ1JmbDBOZ0tuMklENWpzWEtzUGNXYmxJWURUZ0pKczA5VFJkY1hhOHA4RHNDQXhWdDFGZUhDY1Q2RG9XdkpBOWpFODFDUHBSTjVpc1EtV083Rks3dV9ReGM2alhPRWtIT2lpamNMd19mR0FxbGhscDhUYmlFc2lmM3ZwN0ozTWJteGMtSF9ETUMzbEQ5ZTBMMlVWN3NUVW9BTTNsb1hlakpleUl0aHVnMUt1SWRVMmcxZV9fYnFDelZqZG4wM0dtT1BPcndJbHhlY1BndHAtSGptQzA4NG1BYThQSnZiV1VENA?oc=5",
+      "publishedAt": "2026-12-18T19:20:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ff516950390efd298c3751e60aa97106e8f3b1a8",
+      "title": "日 금융청, '3대 메가뱅크' 스테이블코인거래업 등록 허용 가닥",
+      "source": "디지털애셋",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uOVZWVHplTjl0SGk1dkhvd1VvZzk1Z0VMYkx0N2FqVFpHaWozeUdWMjZBZkZjRTNadVZTbjBfM25MS18xMXZjMkxvYTdEOXdCS242X0kwdEVOeVp3Z1JjaHlDUi0teGUxYVc1d0dCZkRTdw?oc=5",
+      "publishedAt": "2026-12-18T19:12:12+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "4f57b214d7fbb04a413c99e889b838035a3a1ca8",
+      "title": "은행, 스테이블코인 경쟁 합류…2027년 사용자 변화?",
+      "source": "BeInCrypto",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DY1RRTXNHczE5dENPdDhDdXFsZ3YtTHFXTkktWkdJaUVWX2VxME51cFFuSDlzeHZ0OUJ4UnRXaW1LLThkN19iSTB4YUNoaGptZXdSclRFR2hPUXJJQm5OZk1HZEY5S3YzMjEzc1AtbUFDQlpQdFN1S0lB?oc=5",
+      "publishedAt": "2026-12-18T18:58:50+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "06e5597e85abd7e26da4e4190b4d3f3169086c4a",
+      "title": "AI가 고르고 결제까지…정부, 안심하고 맡길 수 있는 AI 만든다(종합)",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE53N0oySElTTVFzcXp2VFNFa0RGRzhxZGxsbVNmeThfb0VVU3c3LWlGRnpZZkcwcUQtOTJEa29GUzNKYWIzRXYwdmFPTE5teGY5WnBsNVBQQnA4WHFsbzlIYdIBeEFVX3lxTE41djNDUTNsUDdPRGdCQ0hEVjVza0l4U25qbW1CZFJwcDgtc0ZnRU9Sc0ZxMVJlNUdzdFp3OW5fR2JrQUdWeTRyLWtCaEEtNnlvLURCZjhna2xFSWNVTHRPNWJyc055MzVaUVZ2WVIwdnFYSm44OHFyRQ?oc=5",
+      "publishedAt": "2026-12-18T18:50:24+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "45be67d3b043859c23c0e66644d4cb49d96a0688",
+      "title": "[더벨]이나인페이, 3분기 누적 매출 563억",
+      "source": "머니투데이",
+      "description": "더벨|이 기사는 12월18일(18:17) 자본시장 미디어 머니투데이 thebell 에 출고된 기사입니다. 코스닥 상장을 앞둔 이나인페이가 지난 9년간 확보한 인허가와 실적 추이를 공개했다. 국내 1호 소액해외송금업 라이선스로 출발해 전자금융·외국환·전자서명인증 자격까지 확보했다는 설명이다. 18일 이나인페이에 따르면 회사의 올해 3분기 누적 연결 기준 매출액은 563억원, 영업이익은 155억원이다. 매출은 전년 동기보다 16.3% 늘었다. 회사는 2020년 영업이익이 흑자로 돌아선 뒤 매년 이익을 내고 있다. 연간 송금액은 지난 2021년 1조4000억원에서 2024년 3조원을 넘어섰고 2025년에는 3조5000억원으로 늘었다. 같은 기간 별도 기준 매출액은 243억원에서 647억원으로 연평균 27.8%…",
+      "link": "https://www.mt.co.kr/stock/2026/12/18/2026121818209635536",
+      "publishedAt": "2026-12-18T18:31:18+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "91f80adf544ad1965989c2d2b49380092081aff5",
+      "title": "[유미의 시선] 원스토어 경영까지 맡은 장현국…게임 유통·결제 힘준다",
+      "source": "블로터",
+      "description": "장현국 주식회사원 대표가 원스토어 대표까지 맡으며 게임 유통·결제 중심으로 사업 재편에 속도를 내고 있다. 지난해 매출의 80% 이상을 차지했던 블록체인 개발 용역 사업의 성장세가 둔화된 가운데 원스토어에 블록체인 관련 개발 조직까지 이전하며 앱마켓을 기반으로 한 수익 모델 확대에 나섰다.주식회사원은 포괄적 주식교환을 완료하고 원스토어를 100% 완전자회사로 편입했다고 18일 밝혔다. 원스토어 잔여 주식을 취득하는 대가로 교환 대상 주주에게 원스토어 보통주 1주당 주식회사원 보통주 1.6999445주를 배정했다. 교환신주 상장 예정",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681830",
+      "publishedAt": "2026-12-18T17:54:55+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "23013fe28d52c204334bd5531d4b1a929b6510f9",
+      "title": "GLN 인터내셔널, 베트남·몽골 은행 및 간편결제 사업자 연계 국내 QR결제 서비스 시작",
+      "source": "이슈투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE40NjdXbFV4TXRsUnpQc0tZZ1ZXQ0FXN3g1cTl4V2VuajNXTnVEcGd0ckZqU2lOQjJxVHVsT3JITEY1aHZJek5Od0lWZEdmU05HandhZGc4NVFnM29EWHhGMS10eDg2dw?oc=5",
+      "publishedAt": "2026-12-18T17:51:43+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "59083c37b9a5e8a30983ec982ad5927352686766",
+      "title": "정부, '에이전틱 페이' 실증사업 추진...내년 3월 발주·50~60억원 예상",
+      "source": "테크M",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9OeEZCSXE1OXlCWWlXTTNKNzhyMHp4dHNKMXJ0dEtWRWNEMDZHV3Awd2pUZzN6RjRqVkp2QUMyYXRqS0JlSVF1MjdtREM0TEQxUm5aemVPcy0wZW9BdThxWjNtMUFnd9IBakFVX3lxTE4wVHIzZTByOEZLclJ1QU4wYkJCN2p5ZlVaWDBZTkZ0dXdIaUl4anRudzlneGpfSDFybHlxeVRGc0hYbGVtVW1TejNIRjJ1WDhrcE5oRVh0WTUzSVdpWklFazhXUVdFT29sRVE?oc=5",
+      "publishedAt": "2026-12-18T17:43:15+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "3ad61a8ba3f3fcf9a84e5ad016f3f1ac3885b32f",
+      "title": "U.S. Bank, 토큰화 펀드 투자에 USDC 결제 첫 활용",
+      "source": "IDNFinancials",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTFFaQ2dzRFU1a3dSOXFRc2NyUllNZHR0U21VZTNmOVJoZzFvUk9fWXJiRzVmUk80UGd2NlNRZTRlR3ZxdEJFWEFlbVJkYTFJT0w0QzB2TzE2cjlQbTgxamVrTkFLbDlmU3lxRkZXZ0lBSVl3blFhWmRKT1dmdkRqUFh1bkI2LXI3V21acjlfcWFRbmwyUUFlaVhQQU9YWGNPa0JkUXgybEJtdjllQXRrYXNQS0hieWV2RWJxMEhxX2lVRkVEUGNCRTIxQ1AyaHJsNUJvX2NjQ1dJV1NPSGMtYWNfOWpMUmozZVA1ZEFXb0s0VWtGaEtuM3FzWHpqVFJRaGY0NzZYZjIzcVVjVE9PWmtEbVV3YUph?oc=5",
+      "publishedAt": "2026-12-18T17:40:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "9bb8cfb96cdb8fe457de5c5eb4925e1f51e45e8c",
+      "title": "AI 에이전트가 상품 구매부터 결제까지...정부, 신뢰성 검증 나선다",
+      "source": "www.ppss.kr",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9xM2ZVT0FCTklSbzRMcGdTbnVvUW5pVWstYUE1Zmh3YlNzbEh3S3NVMWt3cU1JTUNrSEVMcFFPNU5fdHRxazNEU1JkUVJRd1RIclQ2bDJ1N3Y3Nlk3QkhDbzI5OU8?oc=5",
+      "publishedAt": "2026-12-18T17:25:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "8cb87d18d653d14cca74aeaed07ecbbade4d64a2",
+      "title": "AI가 상품 찾고 결제까지, 내년 ‘AI 대리 결제’ 실증... ‘에이전틱 AI 커넥트 2026’ 개최",
+      "source": "데일리연합",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jSGgwQXRkckhSck9sS0xmVlJKelpiN2VfVnljWV9Pc0ZwLXVRU19QcDJUZU5zUzFYMW5TaS1Nb3dYdjBBbzJxVWlkZGpLUGZxZEp3MDBoVXNySEx0bjVEaA?oc=5",
+      "publishedAt": "2026-12-18T16:40:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "1de71be493be96477a2d408e2c04f9984f54eea3",
+      "title": "정부, AI에 쇼핑·결제 맡기는 시대 대비…안전성 검증 추진",
+      "source": "중앙이코노미뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE15QW02cDZMV3RsOXI0WmwtM0hIV2FHWTJzcVhWQlZFcTNaT0gxVjFTUUZZSzYxR083SnlBTjlwNFJQMjhkbHpCUDN3Z0tVMUJtUXd3cENjaVpseWNhdlZsLUpLQnJodjZOMWpRTzNRY01Pdw?oc=5",
+      "publishedAt": "2026-12-18T16:17:06+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "b07685c8baf9743df81a0fbe5e57daaff252550c",
+      "title": "AI가 대신 구매·결제…정부, 신원·권한 검증 나선다",
+      "source": "매일일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBJZFczRDZfZklpVXM5UjExSW5nbjgtVTB1c3ZBb1MxQzdzQ1RZWTZ1OGFqVDQzVEh6aGJ4QWozTWEwOVlJX3pTZDBoeGJZSkdUTmVlMWt6b3FJaEgyN21lbXBMMkY?oc=5",
+      "publishedAt": "2026-12-18T15:53:13+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "b46983777ca43407c83c8d4e759535ac29fbdaa5",
+      "title": "바이낸스 페이, 올해 결제 3600만 건 돌파…테더(USDT)·USDC 등 스테이블코인 비중 93.5%",
+      "source": "제민일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WlQ1cHZETkZ4d1I3U3d5TG90bDJKN3FLWUQyTElZdXN0ZDU4NWVIMHJZMUprLVFXVk9kbGN6OVMxN2JkWHhwd1ZrOEF0MGFfVW9fSnpmSTdUX2xPdTNzRFNLMXF3MmM?oc=5",
+      "publishedAt": "2026-12-18T15:19:51+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f78fc58ffc78a6c96b128d2e369e5425851b096d",
+      "title": "토스증권, 장애인 일자리 창출에 힘…굿윌스토어에 2000만원 기부",
+      "source": "매일경제",
+      "description": "토스증권이 장애인의 일자리 창출과 경제적 자립을 돕기 위해 나섰다. 후원금 전달은 물론 기존에 사용하던 사무용품을 기증해 자원 재활용과 장애인 고용 안정에도 힘을 보탠다. 토스증권..",
+      "link": "https://www.mk.co.kr/news/stock/12237736",
+      "publishedAt": "2026-12-18T14:32:16+09:00",
+      "feed": "매일경제"
+    },
     {
       "id": "dc9cd6213ab507f6d02b9eb9f64aca08e0e1c95a",
       "title": "잭 도시 ‘블록’, 법무부와 1조원 제재금 합의…자금세탁법 위반 혐의",
@@ -62,15 +233,6 @@
       "feed": "키워드: 간편결제"
     },
     {
-      "id": "e9f13848047cd339a8e64deb16bad3a3f315b005",
-      "title": "이나인페이, 3분기까지 매출 563억…전년 동기 대비 16% 증가",
-      "source": "블로터",
-      "description": "코스닥 상장을 추진 중인 이나인페이가 해외송금을 기반으로 사업 영역을 확대하며 외형 성장을 이어가고 있다. 올해 3분기까지 매출은 지난해 같은 기간보다 16% 이상 증가했다.18일 이나인페이에 따르면 올해 3분기까지 연결 기준 매출액과 영업이익은 각각 563억원, 155억원이다. 매출액은 전년 동기 대비 16.3% 증가했다.이나인페이는 2017년 기획재정부로부터 국내 제1호 소액해외송금업 라이선스를 취득했다. 이듬해 모바일 애플리케이션을 출시하며 국내 체류 외국인을 대상으로 해외송금 서비스를 본격화했다.이후 2019년 전자지급결제대",
-      "link": "https://www.bloter.net/news/articleView.html?idxno=681799",
-      "publishedAt": "2026-12-18T13:18:35+09:00",
-      "feed": "블로터"
-    },
-    {
       "id": "afc5dc0d10dc3a07927cf899c2b092448d64a8a2",
       "title": "바이낸스, 양자컴퓨터 대응 로드맵 공개……2027년 3월 콜드월렛 주소 바꾼다",
       "source": "디지털투데이",
@@ -78,15 +240,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723740",
       "publishedAt": "2026-12-18T13:15:00+09:00",
       "feed": "디지털투데이"
-    },
-    {
-      "id": "c0e97a98e34285b0ea93d1e8220fa8b1a442d146",
-      "title": "정부, 내년 AI가 쇼핑하고 결제하는 시스템 안전성 검증한다",
-      "source": "매일경제 마켓",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95Z2VFd1JLcTlNWnJSSGxWdHZpMmhVbDVoOF9BOGNfM08xRzFBLW1uNkZ1d1ptZ0NUMmJwaFNmSVZFd21tSG5hN1lOWU45bHhSeXc?oc=5",
-      "publishedAt": "2026-12-18T13:00:01+09:00",
-      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "7e69af279a856691b1d129b9ae7c9adc71fd4305",
@@ -116,6 +269,15 @@
       "feed": "머니투데이"
     },
     {
+      "id": "96a71b96226ad8f8c83a5998e63d2159351952f9",
+      "title": "연말정산 기본한도 결정하는 변수는?…12월 확인할 세 가지",
+      "source": "CBC뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBUdERudndGSlpfNnJYOC1PQnNsU1JhLTZjLTVFZEgyQWJQcnZ5U2RRdVhBNnRnQUpEeHozZzNTdGtUNWRSWlN1dUZHZlJfLWllQjdob09vNUdmUF9hcXlnN1lFVUYwSnc4?oc=5",
+      "publishedAt": "2026-12-18T11:55:00+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
       "id": "922c00e6fe727885d50b670adf7260ad90098fb9",
       "title": "금융권 블록체인 도입, 결제·정산부터 바꿀까?…타이거리서치, 캔톤 활용 전략 제시",
       "source": "토큰포스트",
@@ -143,15 +305,6 @@
       "feed": "키워드: AI 에이전트 결제"
     },
     {
-      "id": "70a1877dddb3b0b82a268238de9898d1ccebe47e",
-      "title": "GLN 인터내셔널, 방한 외국인 QR결제 6개국으로 확대",
-      "source": "싱글리스트",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vb1BWZkZOY3VjSVFaWFRuTmh1eUwydmpvMkQ1OUU0cVc1b05jcl9JeHVRYnVFbmhIdmFkS2EzMXFpbUFscXU1cDlTWnRwWlhmWERwUTZiQUFuUVBMWVROU0sySkczUQ?oc=5",
-      "publishedAt": "2026-12-18T10:44:09+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
       "id": "6df988828d95f2f220748d8c8fc4d6a5bb8f7ab2",
       "title": "KTis, KT플라자 5곳서 AI 통역·환전 지원",
       "source": "지디넷코리아",
@@ -176,15 +329,6 @@
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ak1DVE9JSUNmVFhSaGFjSlo2UjJUSElmaEdOd1V5Z2dSTmVVZUQyLU9JVWRHNklmV2RoYmJsYjVYalVDaTNIN0p5TjgwazNZelJiUm43QzF2MEIwRlh2RVpnU1FiNDdhTzZTbThfUkZOSTQ?oc=5",
       "publishedAt": "2026-12-18T08:56:51+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "837732a2df35d3d588e5354e959979e012fd8393",
-      "title": "일본 3대 메가뱅크, 스테이블코인 거래업 등록 초읽기…내년 3월 상용화",
-      "source": "블록체인투데이",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83UUxldjdxRWxHOEVHZ3JtMEVwWXNBUmo3eEVnR0tURzZHaWEwSmdOLWFBcUFrQ3h1Q1JhMkNRZnNTMVdHY28ydVhwT1E0VTRSZXNMLXF4OFlzSHhHWFIzOUVBQnRveWFiUXFEdHUzMDk?oc=5",
-      "publishedAt": "2026-12-18T08:41:46+09:00",
       "feed": "키워드: 스테이블코인 결제"
     },
     {
@@ -222,24 +366,6 @@
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84T0Q2cG96UmEyOHp2X0RDWUhfOHpHaFZsbkw1ZndVNXNieUg2LTJ0b1R3Y2JfcVUxWS1mOWlsWjQ1ZG96N2VoZENzUkUwal9NdFFfS05n?oc=5",
       "publishedAt": "2026-12-18T08:26:46+09:00",
       "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "df80ed1533b1952c03437ce8ff83ce5481bf9fe3",
-      "title": "日금융청, 3대 은행 스테이블코인 거래·수탁업 승인 추진…내년 3월 상용화",
-      "source": "이데일리",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNODFaTXNoMDFhYXlRTHJMdlR4a1ZBX29CSEYzOEJWdHhpb0F0WE5zejhXcEUwd1I0THJicHprX0ZxTmlKVW9mS1ZQcFNXcVcyTnNUeWZjZjJ1R0ZKTjdtNHpNb1JqM1h6SWNYNWhVcWhwUzIwR1RRc09RQl9ycEwzNg?oc=5",
-      "publishedAt": "2026-12-18T07:33:39+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "a82e8c51b1d93a5831ad88bc41864084fb84a9f0",
-      "title": "수이(SUI), AI 에이전트 '호출당 결제' 메인넷 베타…실수요가 관건",
-      "source": "제민일보",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE52aTVSSWNRcjBvaV9YQ0llVFU5NUpVWmJaQ2FqcnEwTnZyOGtsUFZfcmM4ZnBKYThXNTVGcmNTZWxvR3REQlFnY0tYblpQZnNRYUNhTGxfM1ViWFFrRmVRTDZYNXE2QWM?oc=5",
-      "publishedAt": "2026-12-18T07:16:20+09:00",
-      "feed": "키워드: AI 에이전트 결제"
     }
   ]
 }
