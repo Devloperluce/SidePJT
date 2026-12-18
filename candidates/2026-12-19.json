@@ -2,11 +2,200 @@
   "date": "2026-12-19",
   "window": {
     "from": "2026-12-18T07:00:00+09:00",
-    "to": "2026-12-18T08:37:33+09:00"
+    "to": "2026-12-18T14:17:42+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "dc9cd6213ab507f6d02b9eb9f64aca08e0e1c95a",
+      "title": "잭 도시 ‘블록’, 법무부와 1조원 제재금 합의…자금세탁법 위반 혐의",
+      "source": "블록미디어",
+      "description": "트위터(현 엑스·X) 공동창립자 잭 도시가 이끄는 핀테크 기업 블록(Block)이 미국 은행비밀법(BSA) 위반 혐의와 관련해 미 법무부와 9억6443만달러(약 1조2959억원) 규모의 제재금 납부에 합의했다. 블록이 운영하는 모바일 결제 서비스 캐시앱(Cash App)이 비트코인(BTC)을 활용한 범죄수익 세탁 등에 광범위하게 악용된 것으로 드러났기 때문이다. 17일(현지시각) 미국 법무부는 블록이 자금세탁방지(AML) 체계를 고의로 부실하게 운영한 혐의를 인정하고 3년간의 기소유예 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1181020?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-18T14:10:02+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "32843ca10fa8bc191909ad39cc3346b55929c5ba",
+      "title": "[AI기본법 Ver.2] 딥페이크 생성부터 유통까지 '식별마크' 단다",
+      "source": "블로터",
+      "description": "빠르게 변화하는 인공지능(AI) 산업 환경 속에서 기존 AI기본법의 한계와 제도개선 방향을 살펴보고 산업계와 국민에게 미칠 영향을 짚어봅니다. 정부가 인공지능(AI) 생성물의 표시 체계를 생성부터 게시·유통에 이르는 전 과정으로 확대하는 방안을 추진한다. 그동안 AI 사업자에게만 표시 의무를 부과했으나 콘텐츠를 편집하거나 재유통하는 과정에서 표시가 사라지는 등 제도적 한계가 드러나면서다. AI 생성 도구 개발사업자에게는 기계 판독 가능한 표시를, 딥페이크를 업무상 게시하는 자에게는 가시적 표시를 부착하도록 해 국민이 AI 생성물을",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681759",
+      "publishedAt": "2026-12-18T14:05:14+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "54bc33b16126cf35beedc5a1494b3d45f85e9888",
+      "title": "배경훈 부총리 \"에이전틱 AI, 지금이 골든타임\"… 내년 오픈랩·결제 실증 추진",
+      "source": "디지털데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5mUnk2OUVBbmc1aGlZX1g4bHhjdHo1eGpHRC1KWW9ZNndfU21oNnlNOVMyRjhJQ3pXMWhlekU3RVZfaXRZLWdIdjhQeXVrZFdWRTVfMTNMbWhhMVNpTDN0UDNB?oc=5",
+      "publishedAt": "2026-12-18T13:56:18+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "516508d14afe7be7f10b5762d82b4b6472cf6b76",
+      "title": "日은 편의점서 '엔화 스테이블코인' 쓴다…韓과 뭐가 다르길래",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wTmdqeDhuVG1vSkVITkNsaktsNTdqYUVUTmlTLWhDRVhwR2lvNUllNWVrRnpRdkRvUEpnYW9ZTGk5cnIyQXYzUlVqR1NWWEVH?oc=5",
+      "publishedAt": "2026-12-18T13:54:45+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "8b9fecac96de46259180b9f857144f950c478687",
+      "title": "AI 에이전트 쇼핑·결제 서비스 검증한다...권한 위임·오류·거래 안전성 등 점검",
+      "source": "생생비즈플러스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tYWFzaFBWYnliaVFjTU1ic1pQMW9aMGY2MzFlcG96YWhiSk9wbHU2ZjNnUWQtRjliZHV5VlVuQ2luMld1Tm9zZ1FQTzBFaENyYU1DOHdUZGgtcWFnN2pWRDFjUWt3SWZmU3lvYQ?oc=5",
+      "publishedAt": "2026-12-18T13:42:07+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "349c5aa99994c6e929baea2ba38aa6e64b4c7413",
+      "title": "티머니, 네이버페이 '첫 충전' 행사…간편·자동충전 혜택 제공",
+      "source": "파이낸셜포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YQ0xjc3MzS1NabXQyQ3Y0ajJtUG0yZXBPUG11MlZmLU56YnRabjZkY0lXYVVSV193a1o4cThGdThrZWdxNGhiTFJ6VXhvRkxLU3oyWWFZT0J6cjlldEt4X0UxRF9NSlJ4Uk9abWJlSnlseWJZ?oc=5",
+      "publishedAt": "2026-12-18T13:31:37+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "e9f13848047cd339a8e64deb16bad3a3f315b005",
+      "title": "이나인페이, 3분기까지 매출 563억…전년 동기 대비 16% 증가",
+      "source": "블로터",
+      "description": "코스닥 상장을 추진 중인 이나인페이가 해외송금을 기반으로 사업 영역을 확대하며 외형 성장을 이어가고 있다. 올해 3분기까지 매출은 지난해 같은 기간보다 16% 이상 증가했다.18일 이나인페이에 따르면 올해 3분기까지 연결 기준 매출액과 영업이익은 각각 563억원, 155억원이다. 매출액은 전년 동기 대비 16.3% 증가했다.이나인페이는 2017년 기획재정부로부터 국내 제1호 소액해외송금업 라이선스를 취득했다. 이듬해 모바일 애플리케이션을 출시하며 국내 체류 외국인을 대상으로 해외송금 서비스를 본격화했다.이후 2019년 전자지급결제대",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681799",
+      "publishedAt": "2026-12-18T13:18:35+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "afc5dc0d10dc3a07927cf899c2b092448d64a8a2",
+      "title": "바이낸스, 양자컴퓨터 대응 로드맵 공개……2027년 3월 콜드월렛 주소 바꾼다",
+      "source": "디지털투데이",
+      "description": "바이낸스가 양자컴퓨터 공격 가능성에 대비해 내부 보안 체계와 콜드월렛 운영 방식을 단계적으로 바꾸기로 했다.18일(이하 현지시간) 블록체인 매체 코인포스트에 따르면, 바이낸스는 2027년 1월 31일까지 일부 통신 체계와 내부 키 관리 시스템을 교체하고, 같은 해 3월 말까지 대상 콜드월렛을 일회용 주소 방식으로 전환할 계획이다.이번 조치는 세계 최대 암호화폐 거래소가 양자보안 대응 일정을 구체적으로 공개했다는 점에서 주목된다. 바이낸스는 현재 주요 블록체인의 서명을 실제로 깨는 양자컴퓨터는 공개적으로",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723740",
+      "publishedAt": "2026-12-18T13:15:00+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "c0e97a98e34285b0ea93d1e8220fa8b1a442d146",
+      "title": "정부, 내년 AI가 쇼핑하고 결제하는 시스템 안전성 검증한다",
+      "source": "매일경제 마켓",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95Z2VFd1JLcTlNWnJSSGxWdHZpMmhVbDVoOF9BOGNfM08xRzFBLW1uNkZ1d1ptZ0NUMmJwaFNmSVZFd21tSG5hN1lOWU45bHhSeXc?oc=5",
+      "publishedAt": "2026-12-18T13:00:01+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "7e69af279a856691b1d129b9ae7c9adc71fd4305",
+      "title": "정부, 내년 AI 에이전트 쇼핑·결제 실증…\"생태계 선순환 구조 만들 것\"",
+      "source": "머니투데이",
+      "description": "정부가 내년부터 AI(인공지능) 에이전트가 이용자를 대신해 상품 탐색부터 구매·결제까지 수행하는 서비스의 실증 사업을 추진한다. AI 에이전트의 안전성 검증을 지원하고 국민의 AI 활용이 국내 기업의 성장으로 이어지는 생태계를 조성한다는 구상이다. 과학기술정보통신부와 한국지능정보사회진흥원(NIA)은 18일 서울 강서구 코엑스 마곡에서 에이전틱 AI 커넥트 2026 을 열고 이 같은 내용의 내년도 주요 정책 추진 방향을 공개했다. AI가 단순 질의응답을 넘어 스스로 계획을 세우고 외부 서비스를 이용해 과업을 수행하는 에이전틱 AI로 진화하면서 글로벌 AI 경쟁도 모델 성능을 넘어 다양한 기술과 서비스를 연결하는 생태계 경쟁으로 확대되고 있다....",
+      "link": "https://www.mt.co.kr/tech/2026/12/18/2026121809354540249",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "135edfabf49b2ef676a64ea3c3bae3c3b6feca58",
+      "title": "AI가 상품 검색부터 구매·결제까지…정부, 내년 AI 에이전트 실증 추진",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1xWFdKYVB6QW5SUzkyWld6aHFaYlpxOTY5cHllYkhNTnNZNTkyTkk5akpDVXJIeUtFdzVWSWFydjI0LWtzYTkzQ1diY0xZMDZQY3JiNHFHREw1RnRENDhlTtIBeEFVX3lxTE9sNTBPeUVrMmdBd2VXZjN1bFd5OFZJeHNtOEN6aHBtNDRjUEZucHE5Mk45ZnJCZFcyNnF4RWxIUDBYMmh6S0Rhbk5PbktndjZiSEwzZVFyQ3duamVnd1lpSWFKVkRsdWdWVHFCVmg5RHl2dkpQekVmdA?oc=5",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "cc3c951dc7d87f9cd4f8dac366eae6ef8ccab0fb",
+      "title": "정부, 대미투자 1호에 76억달러 추가 송금…총 100억달러 규모",
+      "source": "머니투데이",
+      "description": "정부가 대미 전략투자 1호 사업인 미국 텍사스 가스복합화력발전 프로젝트에 76억달러를 추가 송금하기로 했다. 1차 투자금 24억달러까지 한국의 투자금은 총 100억달러가 된다. 재정경제부와 한미전략투자공사는 18일 정부서울청사에서 제9차 한미전략투자 운영위원회 를 개최해 텍사스 가스복합화력발전 프로젝트(Project Star)의 2차 투자금 76억달러 집행(안)을 심의·의결했다. 이 프로젝트는 한미전략투자 1호 프로젝트로 미국 텍사스주에 AI데이터센터용 가스복합화력발전소를 건설·운영하는 사업이다. 총사업비 223억달러 규모다. 이번 의결은 미국 상무부의 2차 캐피탈콜(투자금 납입 요청)에 관한 것이다. 한미전략투자법에 따라 투자금의 집행 규모와 시점은 운영위원회의 심의·의결을 거쳐 결정된다. 공사는 이번…",
+      "link": "https://www.mt.co.kr/economy/2026/12/18/2026121811053016744",
+      "publishedAt": "2026-12-18T12:10:15+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "922c00e6fe727885d50b670adf7260ad90098fb9",
+      "title": "금융권 블록체인 도입, 결제·정산부터 바꿀까?…타이거리서치, 캔톤 활용 전략 제시",
+      "source": "토큰포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAteWxlak5NZ2xuVm9QbmlUSUtiRWlBQ3Nwb1FtclY1U212LS1KZFEtaExyb0Qydml6YnkwV1gySXowZU0xWjRMRVFmSnY4MmlwQmViWW1wQnLSAV5BVV95cUxQMHhYMFBBaW9HT0UyTFBacEVLeDM0eFNjTTJXelVfZGtLV3VNUWdBZW43MDF5MkR0eEozSzZKQk54YTUxQzI5ajNhNkY1NHVqeEZBRDhLUmRWMVI5bjdR?oc=5",
+      "publishedAt": "2026-12-18T11:21:24+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "ca5185b16a6331d177b9c0e5f894fa86dddadeb3",
+      "title": "메타 뮤즈, 카카오페이 결제 연동…국내 상품 구매 지원",
+      "source": "앱스토리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xRGxsTDBrbWhOa1FPdmJaSUVGUE84bnNDLWc1YnN5MzhLM1dJdklsMjlvZFJ4T0RXWTRiRVBTMEdIWW1FZHFPWnU2aw?oc=5",
+      "publishedAt": "2026-12-18T11:08:35+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "fb085f4e0d3b0cfe9b417800e50f0f48c05d0e6e",
+      "title": "코인베이스, '에이전틱 금융 기업' 선언…암스트롱 'AI 에이전트 1순위 금융계좌 되겠다'",
+      "source": "제민일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxSUhPUXJvWklDQTBfeVNaT3ZxX1NBMndoTkMwazRlTlpEeDhkOVotWDdLb3YxMjBUTlF2QUladG1sTllkM0hzSEtxQ3BmU2YzQTNMVUY3aDBzVHoxZm9WckJVSVdtZw?oc=5",
+      "publishedAt": "2026-12-18T10:51:05+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "70a1877dddb3b0b82a268238de9898d1ccebe47e",
+      "title": "GLN 인터내셔널, 방한 외국인 QR결제 6개국으로 확대",
+      "source": "싱글리스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1vb1BWZkZOY3VjSVFaWFRuTmh1eUwydmpvMkQ1OUU0cVc1b05jcl9JeHVRYnVFbmhIdmFkS2EzMXFpbUFscXU1cDlTWnRwWlhmWERwUTZiQUFuUVBMWVROU0sySkczUQ?oc=5",
+      "publishedAt": "2026-12-18T10:44:09+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "6df988828d95f2f220748d8c8fc4d6a5bb8f7ab2",
+      "title": "KTis, KT플라자 5곳서 AI 통역·환전 지원",
+      "source": "지디넷코리아",
+      "description": "KTis가 외국인 이용자 통신 서비스 이용 편의를 높이기 위해 오프라인 매장 서비스 영역을 통신에서 금융, 생활 분야로 확대한다. KTis는 한국 체류 외국인 통신 서비스 이용과 생활 편의를 지원하기 위해 KT플라자 5개 매장에서 외국인 맞춤 서비스를 시범 운영한다고 18일 밝혔다. 시범 운영 매장은 신촌, 안산, 용산, 혜화, 수원 등 5곳이다. 기존 통신 상품 상담에 AI 통역과 외국인 전용 요금제, 환전, 카드 서비스 등을 결합해 통신부터 금융까지 생활밀착형 서비스를 제공한다. 각 매장에는 외국인 전용 상담석을 마련하고 AI 통역 솔루션을 도입했다. 이용자와 직원이 서로 다른 언어를 사용해도 실시간 소통할 수 있도록 한 것으로, KTis는 현장에서 통역 품질과 사용 편의성, 업무 활용 가능성 등을…",
+      "link": "https://zdnet.co.kr/view/?no=20261218095607",
+      "publishedAt": "2026-12-18T10:30:58+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "14a9003da320b65aa3b2f85ccec9c5001d4e8ce7",
+      "title": "日 3대 은행, 스테이블코인 거래 뛰어든다… 사업자 등록 추진",
+      "source": "IT조선",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mQkFqMWdfZWFuN2lOU0VrU3hqcV9DTkx6UHN2RmotTGRtOGxzbTV5OHNpNlEyTmpHVG5zdlpCdnVUMkc1U2R3cktfTzZzWUthengyejdmU0xiaWM3cHE0UjY5cDl2bXlkeHo4ZXRnbW7SAXRBVV95cUxOeHBsTnN2NlEzd195MkVkNUZXR0lhZGhnTlVabUxKazNXVEpmd2thdG10Q0pXR0lxR0VoU0tEVS1ZaGNGMVBndHZGNTY0TlBUWmN0UFh5VThOMnJyQW5rdVljTWk3SWZQV0NjbmR3ZUMybHV6dw?oc=5",
+      "publishedAt": "2026-12-18T09:42:48+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c080e2af215727eae2d915dd70aa24c83c3433af",
+      "title": "암호화폐 거래 넘어 송금·결제로…스테이블코인 역할 넓어진다",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ak1DVE9JSUNmVFhSaGFjSlo2UjJUSElmaEdOd1V5Z2dSTmVVZUQyLU9JVWRHNklmV2RoYmJsYjVYalVDaTNIN0p5TjgwazNZelJiUm43QzF2MEIwRlh2RVpnU1FiNDdhTzZTbThfUkZOSTQ?oc=5",
+      "publishedAt": "2026-12-18T08:56:51+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "837732a2df35d3d588e5354e959979e012fd8393",
+      "title": "일본 3대 메가뱅크, 스테이블코인 거래업 등록 초읽기…내년 3월 상용화",
+      "source": "블록체인투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE83UUxldjdxRWxHOEVHZ3JtMEVwWXNBUmo3eEVnR0tURzZHaWEwSmdOLWFBcUFrQ3h1Q1JhMkNRZnNTMVdHY28ydVhwT1E0VTRSZXNMLXF4OFlzSHhHWFIzOUVBQnRveWFiUXFEdHUzMDk?oc=5",
+      "publishedAt": "2026-12-18T08:41:46+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "96d2f98eea74d53424306ccf9d92d6f94be3094f",
+      "title": "日 메가뱅크 3곳 뭉쳤다…2027년 '엔화 스테이블코인' 은행권 첫 등록 추진",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNlN3QjNwQ0pFaWVDejNLS1MxVzZ3TS1LckVmWW0xTzhGNkVLdFJNa2tHR1lRSjBXMXN3OU92NF9pOUVzdlMxTGt2bllTcUVmcmRNM0tSLTVpTkZidlYyeUdVdDhmMWQwOG9pdjlWcGNoS2M?oc=5",
+      "publishedAt": "2026-12-18T08:37:44+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
     {
       "id": "b68f5cce4ac19f2a9846a47b1d25e07182a7a83d",
       "title": "[스테이블코인 시대 下] 발행권만으론 부족하다…은행이 빅테크와 손잡는 이유",
