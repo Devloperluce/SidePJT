@@ -2,11 +2,47 @@
   "date": "2026-12-19",
   "window": {
     "from": "2026-12-18T07:00:00+09:00",
-    "to": "2026-12-18T21:40:59+09:00"
+    "to": "2026-12-19T03:52:29+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "68e87752eefa3b3b359a7c4d8b7135574345efb0",
+      "title": "코인베이스는 AI 에이전트에 계좌 여는데…대형 은행은 접근 막고 사고 책임은 고객에게",
+      "source": "위키트리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6dTJEVHBYMl93YVU3YmdIRWZmWmhOTTFYV3JsT0lYUzlrZk9uR0FVRlNnaHdOVmw1WENJZUxWLVRaX2stUkkwalVncU9sS2gzcURWZ0Nn?oc=5",
+      "publishedAt": "2026-12-19T01:05:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "4f57b214d7fbb04a413c99e889b838035a3a1ca8",
+      "title": "은행, 스테이블코인 경쟁 합류…2027년 사용자 변화?",
+      "source": "BeInCrypto",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DY1RRTXNHczE5dENPdDhDdXFsZ3YtTHFXTkktWkdJaUVWX2VxME51cFFuSDlzeHZ0OUJ4UnRXaW1LLThkN19iSTB4YUNoaGptZXdSclRFR2hPUXJJQm5OZk1HZEY5S3YzMjEzc1AtbUFDQlpQdFN1S0lB?oc=5",
+      "publishedAt": "2026-12-18T22:19:17+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "d64244a16fa1b784037e972d8f1839aab521c137",
+      "title": "'SBI 스테이블코인' JPYSC 날개 달았다…결제시 세무신고의무 페지",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS2FTQ3ZGRnhpV191RzNwOWE5MFJxcnd0LU9LWmpia0RpQ09ublVkWUVPakxETG1jUXdlWTUwamRSUzdxc21lWVI4UnlDNkFhU1FLS250eVdnVTA1MXFLdVBwRTlQRElmUmhqaV9ZbDFiQVhnNHJmVGROMTZfcW9LbQ?oc=5",
+      "publishedAt": "2026-12-18T22:07:01+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "df3d863da4fc5409d5a6e886e1060120dc1ba121",
+      "title": "연봉 8000만원 남편 두고…4000만원 버는 아내 카드 쓴 이유 [연말정산의 고수]",
+      "source": "한국경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RUzBoQUZmQmIyRHJWVGJzZGtuc3FLcF94SEdFaTdLMjFRZlVLa3k5Y0doM3k4ZEplcWp4aE03WWVhR3g3U2xibnR6WHhOY0RhMW5YbUl5eXQwdw?oc=5",
+      "publishedAt": "2026-12-18T22:00:01+09:00",
+      "feed": "키워드: 정산 결제"
+    },
     {
       "id": "6c2abf7f7920c3f50413cf8e857ea86addfd8b25",
       "title": "까르푸, USDC로 프랑스 본사서 아시아 자회사에 첫 송금…금액·비용은 비공개",
@@ -59,15 +95,6 @@
       "description": "",
       "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uOVZWVHplTjl0SGk1dkhvd1VvZzk1Z0VMYkx0N2FqVFpHaWozeUdWMjZBZkZjRTNadVZTbjBfM25MS18xMXZjMkxvYTdEOXdCS242X0kwdEVOeVp3Z1JjaHlDUi0teGUxYVc1d0dCZkRTdw?oc=5",
       "publishedAt": "2026-12-18T19:12:12+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "4f57b214d7fbb04a413c99e889b838035a3a1ca8",
-      "title": "은행, 스테이블코인 경쟁 합류…2027년 사용자 변화?",
-      "source": "BeInCrypto",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DY1RRTXNHczE5dENPdDhDdXFsZ3YtTHFXTkktWkdJaUVWX2VxME51cFFuSDlzeHZ0OUJ4UnRXaW1LLThkN19iSTB4YUNoaGptZXdSclRFR2hPUXJJQm5OZk1HZEY5S3YzMjEzc1AtbUFDQlpQdFN1S0lB?oc=5",
-      "publishedAt": "2026-12-18T18:58:50+09:00",
       "feed": "키워드: 스테이블코인 결제"
     },
     {
@@ -161,6 +188,42 @@
       "feed": "키워드: AI 에이전트 결제"
     },
     {
+      "id": "4259e2209120f228847a57f55b31b7013a8f4485",
+      "title": "'AI 비서'에 결제 맡기려면…산학계 \"공통 통신규격 마련 시급\"",
+      "source": "연합뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CUlZxMEhxd09tSUlwOVdvVEpWdVkwX1JEakJnMDN2bWlFb3ptYU9aQ0otMGdScjh4d3lfbFpqbUR5SlRSSlg3RkVkZ0NFdlJyVHRkS01zOXBnemdqQ1RNUtIBYEFVX3lxTE5CUlZxMEhxd09tSUlwOVdvVEpWdVkwX1JEakJnMDN2bWlFb3ptYU9aQ0otMGdScjh4d3lfbFpqbUR5SlRSSlg3RkVkZ0NFdlJyVHRkS01zOXBnemdqQ1RNUg?oc=5",
+      "publishedAt": "2026-12-18T15:51:14+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "0cc3aeb26f0130f4f6e81fbb051598313aefc640",
+      "title": "과기정통부, 2027년 안심 쇼핑·결제 위한 AI 에이전트 실증 추진",
+      "source": "AI타임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8yQUVXZW9CVklhQXpadzAtU3RZMm5kZ0w4cnZWYXVXcTVFQnZWLUlvb0lkTjRMYkdvdlg3OHdYZWtUejI4Zl96b1B6NDlDQmRaOXhPWVlvQWtCbmRUVDV0LUJNUnFiS0tGV3c?oc=5",
+      "publishedAt": "2026-12-18T15:50:15+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "8f57072ab213f6b331f10c94c8d29a76b5f97568",
+      "title": "AI 에이전트 쇼핑·결제, 내년부터 안전성 검증한다",
+      "source": "재경일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IT0dNcGpienVHRk9mTDMwazlhV1JJVVprWlRIMUpyMEduQzBjcTU4Vk1XZjd4UTczMHlFZURMWHFhV1dKSFlrMjVscw?oc=5",
+      "publishedAt": "2026-12-18T15:35:42+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "d7557efd2ebadbb77d6f2a1b5b399b97f92eaa22",
+      "title": "AI가 쇼핑·결제 대신한다…정부, AI 에이전트 실증 사업 추진",
+      "source": "아시아타임즈",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBJYVlMenp5RWxLM0diekFMRDdacVZQbDhMM2o0ZkFRMWJLdFFMdy13azljZk56T3BydUxvNnYzMHduRFprNmdGOGVSMmZPRWhrRzRHcFJnVXFwOVhIMGc?oc=5",
+      "publishedAt": "2026-12-18T15:27:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
       "id": "b46983777ca43407c83c8d4e759535ac29fbdaa5",
       "title": "바이낸스 페이, 올해 결제 3600만 건 돌파…테더(USDT)·USDC 등 스테이블코인 비중 93.5%",
       "source": "제민일보",
@@ -168,6 +231,15 @@
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WlQ1cHZETkZ4d1I3U3d5TG90bDJKN3FLWUQyTElZdXN0ZDU4NWVIMHJZMUprLVFXVk9kbGN6OVMxN2JkWHhwd1ZrOEF0MGFfVW9fSnpmSTdUX2xPdTNzRFNLMXF3MmM?oc=5",
       "publishedAt": "2026-12-18T15:19:51+09:00",
       "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "5268ea6964a28251311fb60adf14992f5357a66a",
+      "title": "AI에 쇼핑 맡겨도 괜찮을까?…정부, 구매·결제 안전성 검증",
+      "source": "티제이비",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE15ZHRTYzBYMk9maFRtZVRLbk9rOFBUdUlXaWhLanpDRXItbmZ5STZLaEJQNEhRb2JRWmowbC14Y1VlS3UxanI5ampoc0twcVBwUURGMzd2RVFDVmpsU0JMRWhn?oc=5",
+      "publishedAt": "2026-12-18T15:01:31+09:00",
+      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "f78fc58ffc78a6c96b128d2e369e5425851b096d",
@@ -213,15 +285,6 @@
       "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wTmdqeDhuVG1vSkVITkNsaktsNTdqYUVUTmlTLWhDRVhwR2lvNUllNWVrRnpRdkRvUEpnYW9ZTGk5cnIyQXYzUlVqR1NWWEVH?oc=5",
       "publishedAt": "2026-12-18T13:54:45+09:00",
       "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "8b9fecac96de46259180b9f857144f950c478687",
-      "title": "AI 에이전트 쇼핑·결제 서비스 검증한다...권한 위임·오류·거래 안전성 등 점검",
-      "source": "생생비즈플러스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1tYWFzaFBWYnliaVFjTU1ic1pQMW9aMGY2MzFlcG96YWhiSk9wbHU2ZjNnUWQtRjliZHV5VlVuQ2luMld1Tm9zZ1FQTzBFaENyYU1DOHdUZGgtcWFnN2pWRDFjUWt3SWZmU3lvYQ?oc=5",
-      "publishedAt": "2026-12-18T13:42:07+09:00",
-      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "349c5aa99994c6e929baea2ba38aa6e64b4c7413",
@@ -278,6 +341,15 @@
       "feed": "키워드: 정산 결제"
     },
     {
+      "id": "e13b6dca99c523d53525248d7b6e4948fb322fc8",
+      "title": "강원랜드 ‘AI 생체인식 간편 결제’, 강원권 혁신 우수사례 경진대회 우수상",
+      "source": "주간한국",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wbjRGZFBYRWF2a2RLWG9lNnF0QjlhVlZNZEx2WEc3RzFhUmNPVHYydTZHcmFJVElTY2lNdTNPQW1TcmxBOVczYjA3YjRNeExwZ29hVHFWOWd0M2FyUTU3X0dzX3JPM1lrVXNEeC1PclnSAXRBVV95cUxPbWZ6eDYwUk1tcmpudHo5Vi1VaUwxb3YzcFpPVWM3NGtnQWpSVEhVTDhJR1VQUVBDNXc0M0Q4M0hfUTEyMzBadnhtenN5LTY1SU9YaGtCaUxTSFppdmJSY25Cem0xTkpoU1RabGJydkxiOE5Qeg?oc=5",
+      "publishedAt": "2026-12-18T11:40:32+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
       "id": "922c00e6fe727885d50b670adf7260ad90098fb9",
       "title": "금융권 블록체인 도입, 결제·정산부터 바꿀까?…타이거리서치, 캔톤 활용 전략 제시",
       "source": "토큰포스트",
@@ -294,78 +366,6 @@
       "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xRGxsTDBrbWhOa1FPdmJaSUVGUE84bnNDLWc1YnN5MzhLM1dJdklsMjlvZFJ4T0RXWTRiRVBTMEdIWW1FZHFPWnU2aw?oc=5",
       "publishedAt": "2026-12-18T11:08:35+09:00",
       "feed": "키워드: 간편결제"
-    },
-    {
-      "id": "fb085f4e0d3b0cfe9b417800e50f0f48c05d0e6e",
-      "title": "코인베이스, '에이전틱 금융 기업' 선언…암스트롱 'AI 에이전트 1순위 금융계좌 되겠다'",
-      "source": "제민일보",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxSUhPUXJvWklDQTBfeVNaT3ZxX1NBMndoTkMwazRlTlpEeDhkOVotWDdLb3YxMjBUTlF2QUladG1sTllkM0hzSEtxQ3BmU2YzQTNMVUY3aDBzVHoxZm9WckJVSVdtZw?oc=5",
-      "publishedAt": "2026-12-18T10:51:05+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "6df988828d95f2f220748d8c8fc4d6a5bb8f7ab2",
-      "title": "KTis, KT플라자 5곳서 AI 통역·환전 지원",
-      "source": "지디넷코리아",
-      "description": "KTis가 외국인 이용자 통신 서비스 이용 편의를 높이기 위해 오프라인 매장 서비스 영역을 통신에서 금융, 생활 분야로 확대한다. KTis는 한국 체류 외국인 통신 서비스 이용과 생활 편의를 지원하기 위해 KT플라자 5개 매장에서 외국인 맞춤 서비스를 시범 운영한다고 18일 밝혔다. 시범 운영 매장은 신촌, 안산, 용산, 혜화, 수원 등 5곳이다. 기존 통신 상품 상담에 AI 통역과 외국인 전용 요금제, 환전, 카드 서비스 등을 결합해 통신부터 금융까지 생활밀착형 서비스를 제공한다. 각 매장에는 외국인 전용 상담석을 마련하고 AI 통역 솔루션을 도입했다. 이용자와 직원이 서로 다른 언어를 사용해도 실시간 소통할 수 있도록 한 것으로, KTis는 현장에서 통역 품질과 사용 편의성, 업무 활용 가능성 등을…",
-      "link": "https://zdnet.co.kr/view/?no=20261218095607",
-      "publishedAt": "2026-12-18T10:30:58+09:00",
-      "feed": "지디넷코리아"
-    },
-    {
-      "id": "14a9003da320b65aa3b2f85ccec9c5001d4e8ce7",
-      "title": "日 3대 은행, 스테이블코인 거래 뛰어든다… 사업자 등록 추진",
-      "source": "IT조선",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5mQkFqMWdfZWFuN2lOU0VrU3hqcV9DTkx6UHN2RmotTGRtOGxzbTV5OHNpNlEyTmpHVG5zdlpCdnVUMkc1U2R3cktfTzZzWUthengyejdmU0xiaWM3cHE0UjY5cDl2bXlkeHo4ZXRnbW7SAXRBVV95cUxOeHBsTnN2NlEzd195MkVkNUZXR0lhZGhnTlVabUxKazNXVEpmd2thdG10Q0pXR0lxR0VoU0tEVS1ZaGNGMVBndHZGNTY0TlBUWmN0UFh5VThOMnJyQW5rdVljTWk3SWZQV0NjbmR3ZUMybHV6dw?oc=5",
-      "publishedAt": "2026-12-18T09:42:48+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "c080e2af215727eae2d915dd70aa24c83c3433af",
-      "title": "암호화폐 거래 넘어 송금·결제로…스테이블코인 역할 넓어진다",
-      "source": "디지털투데이",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE52ak1DVE9JSUNmVFhSaGFjSlo2UjJUSElmaEdOd1V5Z2dSTmVVZUQyLU9JVWRHNklmV2RoYmJsYjVYalVDaTNIN0p5TjgwazNZelJiUm43QzF2MEIwRlh2RVpnU1FiNDdhTzZTbThfUkZOSTQ?oc=5",
-      "publishedAt": "2026-12-18T08:56:51+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "96d2f98eea74d53424306ccf9d92d6f94be3094f",
-      "title": "日 메가뱅크 3곳 뭉쳤다…2027년 '엔화 스테이블코인' 은행권 첫 등록 추진",
-      "source": "디지털투데이",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1vNlN3QjNwQ0pFaWVDejNLS1MxVzZ3TS1LckVmWW0xTzhGNkVLdFJNa2tHR1lRSjBXMXN3OU92NF9pOUVzdlMxTGt2bllTcUVmcmRNM0tSLTVpTkZidlYyeUdVdDhmMWQwOG9pdjlWcGNoS2M?oc=5",
-      "publishedAt": "2026-12-18T08:37:44+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "b68f5cce4ac19f2a9846a47b1d25e07182a7a83d",
-      "title": "[스테이블코인 시대 下] 발행권만으론 부족하다…은행이 빅테크와 손잡는 이유",
-      "source": "조세금융신문",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE93azBfN2s3aHJvLW05S2hJQzJVYk16NkJKdmFTa0I3WUFRZENEZk53dTFIbC1sVVNSVTZQaVE2Q1E4bDZlVlMyZjJWLTA4Y002dXNadmJTbVUtaEdvRDluMw?oc=5",
-      "publishedAt": "2026-12-18T08:33:09+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "272ec1f1ccfdf76242c2381a2a0c996f5f113b65",
-      "title": "BNK부산은행, 해외 QR결제·ATM 출금 서비스 시작",
-      "source": "서울파이낸스",
-      "description": "BNK부산은행이 해외여행 고객을 위한 QR코드 결제와 ATM 출금 서비스를 시작했다. 모바일뱅킹을 통해 해외에서도 실물카드 없이 결제와 현금 인출을 할 수 있다.QR결제는 태국·베트남·일본·싱가포르 등 14개국 GLN 제휴 가맹점에서 이용할 수 있다. ATM 출금은 태국·베트남·일본·라오스 등 4개국에서 지원하며, 거래에는 GLN이 제공하는 실시간 환율이 적용된다.서비스를 이용하려면 부산은행 모바일뱅킹 앱에서 GLN을 선택해 본인인증과 출금계좌 등록을 마쳐야 한다. 이후 계좌에서 필요한 금액을",
-      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646161",
-      "publishedAt": "2026-12-18T08:29:55+09:00",
-      "feed": "서울파이낸스"
-    },
-    {
-      "id": "b61fb48add97e95902bd57f8cbdf414c6554d90b",
-      "title": "英 스테이블코인 결제·이용 리워드 허용",
-      "source": "지디넷코리아",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84T0Q2cG96UmEyOHp2X0RDWUhfOHpHaFZsbkw1ZndVNXNieUg2LTJ0b1R3Y2JfcVUxWS1mOWlsWjQ1ZG96N2VoZENzUkUwal9NdFFfS05n?oc=5",
-      "publishedAt": "2026-12-18T08:26:46+09:00",
-      "feed": "키워드: 스테이블코인 결제"
     }
   ]
 }
