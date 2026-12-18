@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-19",
+  "window": {
+    "from": "2026-12-18T07:00:00+09:00",
+    "to": "2026-12-19T03:52:29+09:00"
+  },
+  "generatedAt": "2026-12-19T07:38:54+09:00",
+  "overview": {
+    "headline": "AI 에이전트 결제, 정부 실증으로 제도권에 들어선다",
+    "points": [
+      "정부 실증과 코인베이스·은행의 책임 논쟁으로 에이전트 결제의 신원·책임 기준이 쟁점이 됐다.",
+      "까르푸·U.S. Bank·UBS·바이낸스 페이로 스테이블코인이 기업 송금·정산에 실제로 쓰인다.",
+      "일본은 JPYSC 신고 폐지·편의점 결제로 앞서가고, 미국은 블록 제재로 AML을 조인다."
+    ]
+  },
+  "top3": [
+    "d64244a16fa1b784037e972d8f1839aab521c137",
+    "dc9cd6213ab507f6d02b9eb9f64aca08e0e1c95a",
+    "7e69af279a856691b1d129b9ae7c9adc71fd4305"
+  ],
+  "items": [
+    {
+      "id": "68e87752eefa3b3b359a7c4d8b7135574345efb0",
+      "title": "코인베이스는 AI 에이전트에 계좌 여는데…대형 은행은 접근 막고 사고 책임은 고객에게",
+      "source": "위키트리",
+      "publishedAt": "2026-12-19T01:05:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB6dTJEVHBYMl93YVU3YmdIRWZmWmhOTTFYV3JsT0lYUzlrZk9uR0FVRlNnaHdOVmw1WENJZUxWLVRaX2stUkkwalVncU9sS2gzcURWZ0Nn?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "코인베이스는 AI 에이전트에 계좌를 열어주지만 대형 은행은 접근을 막고 사고 책임을 고객에게 지우고 있다."
+      ],
+      "insight": "에이전트 결제 사고 시 책임 주체를 약관에 어떻게 둘지 코인베이스·은행 방식과 비교해 초안 작성.",
+      "importance": 2
+    },
+    {
+      "id": "4f57b214d7fbb04a413c99e889b838035a3a1ca8",
+      "title": "은행, 스테이블코인 경쟁 합류…2027년 사용자 변화?",
+      "source": "BeInCrypto",
+      "publishedAt": "2026-12-18T22:19:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9DY1RRTXNHczE5dENPdDhDdXFsZ3YtTHFXTkktWkdJaUVWX2VxME51cFFuSDlzeHZ0OUJ4UnRXaW1LLThkN19iSTB4YUNoaGptZXdSclRFR2hPUXJJQm5OZk1HZEY5S3YzMjEzc1AtbUFDQlpQdFN1S0lB?oc=5",
+      "category": "settlement",
+      "summary": [
+        "은행들이 스테이블코인 경쟁에 합류하면서 2027년 사용자 환경 변화가 거론된다."
+      ],
+      "insight": "은행 발행 코인이 나오면 PG 정산 경로에 은행 코인을 붙일지 협의 대상 은행 목록 정리.",
+      "importance": 1
+    },
+    {
+      "id": "d64244a16fa1b784037e972d8f1839aab521c137",
+      "title": "'SBI 스테이블코인' JPYSC 날개 달았다…결제시 세무신고의무 페지",
+      "source": "이데일리",
+      "publishedAt": "2026-12-18T22:07:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS2FTQ3ZGRnhpV191RzNwOWE5MFJxcnd0LU9LWmpia0RpQ09ublVkWUVPakxETG1jUXdlWTUwamRSUzdxc21lWVI4UnlDNkFhU1FLS250eVdnVTA1MXFLdVBwRTlQRElmUmhqaV9ZbDFiQVhnNHJmVGROMTZfcW9LbQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "일본에서 SBI의 엔화 스테이블코인 JPYSC로 결제할 때 세무신고 의무가 폐지됐다."
+      ],
+      "insight": "국내 스테이블코인 결제 시 과세·신고 부담이 가맹점·이용자에게 어떻게 걸리는지 일본과 비교.",
+      "importance": 3,
+      "why": [
+        "일본은 엔화 스테이블코인을 제도권에 넣으며 결제 활용을 키우고 있다.",
+        "결제마다 붙던 신고 부담이 사라지면 실사용이 빨라질 수 있다."
+      ]
+    },
+    {
+      "id": "6c2abf7f7920c3f50413cf8e857ea86addfd8b25",
+      "title": "까르푸, USDC로 프랑스 본사서 아시아 자회사에 첫 송금…금액·비용은 비공개",
+      "source": "위키트리",
+      "publishedAt": "2026-12-18T21:03:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xNmhTSHJYNi1VR2N2d1VjWXBhQ2RBY2VLZmpkcERpcWVxR1o4Y3NGbWc1NjUweUs5Mjh3WExST3hvMmhqSkJycE5CUHhGSjFZMTJ1dGp3?oc=5",
+      "category": "settlement",
+      "summary": [
+        "까르푸가 프랑스 본사에서 아시아 자회사로 USDC 송금을 처음 했다.",
+        "송금 금액과 비용은 공개하지 않았다."
+      ],
+      "insight": "대기업 그룹사 간 해외 송금을 스테이블코인으로 대체할 때 기존 전신환 대비 비용·시간 비교표 작성.",
+      "importance": 2
+    },
+    {
+      "id": "a5830661c762465124b7fe617b237cd948a3d5ed",
+      "title": "\"첫 결제하고 캐시백\"...토스뱅크, 애플페이 프로모션 실시",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-18T20:29:28+09:00",
+      "link": "https://www.fnnews.com/news/202612181515207674",
+      "category": "payment",
+      "summary": [
+        "토스뱅크가 애플페이에 등록한 체크카드로 1만원 이상 첫 결제 시 캐시백을 준다.",
+        "기간은 12월 18일~내년 1월 7일, 신규 발급 3000원·기존 카드 1500원이다.",
+        "해외 결제도 원화 환산 1만원 이상이면 대상이다."
+      ],
+      "insight": "애플페이 첫 결제 유도 캐시백 단가(1500~3000원)를 우리 신규 결제수단 온보딩 비용과 비교.",
+      "importance": 1
+    },
+    {
+      "id": "618a3af571ae621e379f81f9822ac4ae7dd459e3",
+      "title": "UBS, 스테이블코인 준비금 펀드 출시… 2027년 주식 토큰화 준비",
+      "source": "IDNFinancials",
+      "publishedAt": "2026-12-18T19:20:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxOS25ROVVTS21MSjFyZS1uMGhrdlF5dWdmbHJKOWpSV0tUdGpsSGxkMFowaEhOOUNQLTBDcFhkcFJ0SkVjYmhHZk5XbmZlRGRpTDVpbWo5SU54b1NwZVVqQks0RjdrSlkxVXlzMlNZbElPZG5WbmoxTFZfWnpGWFU3cnB6ZEtYY050UkdEZ0NjamtlQ1JmbDBOZ0tuMklENWpzWEtzUGNXYmxJWURUZ0pKczA5VFJkY1hhOHA4RHNDQXhWdDFGZUhDY1Q2RG9XdkpBOWpFODFDUHBSTjVpc1EtV083Rks3dV9ReGM2alhPRWtIT2lpamNMd19mR0FxbGhscDhUYmlFc2lmM3ZwN0ozTWJteGMtSF9ETUMzbEQ5ZTBMMlVWN3NUVW9BTTNsb1hlakpleUl0aHVnMUt1SWRVMmcxZV9fYnFDelZqZG4wM0dtT1BPcndJbHhlY1BndHAtSGptQzA4NG1BYThQSnZiV1VENA?oc=5",
+      "category": "market",
+      "summary": [
+        "UBS가 스테이블코인 준비금을 운용하는 펀드를 내놨다.",
+        "2027년 주식 토큰화도 준비한다."
+      ],
+      "insight": "스테이블코인 준비금 운용 상품이 늘면 발행사 수익 구조가 어떻게 바뀌는지 메모로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "45be67d3b043859c23c0e66644d4cb49d96a0688",
+      "title": "[더벨]이나인페이, 3분기 누적 매출 563억",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-18T18:31:18+09:00",
+      "link": "https://www.mt.co.kr/stock/2026/12/18/2026121818209635536",
+      "category": "market",
+      "summary": [
+        "코스닥 상장을 앞둔 이나인페이의 3분기 누적 매출은 563억원, 영업이익은 155억원이다.",
+        "매출은 전년보다 16.3% 늘었고, 연간 송금액은 2025년 3조5000억원이다.",
+        "국내 1호 소액해외송금업으로 시작해 전자금융·외국환 자격도 갖췄다."
+      ],
+      "insight": "이나인페이 영업이익률(약 28%)과 송금 건당 수익을 우리 해외송금 사업 목표치와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "91f80adf544ad1965989c2d2b49380092081aff5",
+      "title": "[유미의 시선] 원스토어 경영까지 맡은 장현국…게임 유통·결제 힘준다",
+      "source": "블로터",
+      "publishedAt": "2026-12-18T17:54:55+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681830",
+      "category": "market",
+      "summary": [
+        "주식회사원이 원스토어를 100% 자회사로 편입했고, 장현국 대표가 원스토어 경영도 맡는다.",
+        "블록체인 개발 조직을 원스토어로 옮겨 게임 유통·결제 중심으로 사업을 재편한다."
+      ],
+      "insight": "원스토어 앱마켓 결제가 외부결제·블록체인 결제를 붙일 경우 게임사 수수료 변화 시나리오 정리.",
+      "importance": 2
+    },
+    {
+      "id": "3ad61a8ba3f3fcf9a84e5ad016f3f1ac3885b32f",
+      "title": "U.S. Bank, 토큰화 펀드 투자에 USDC 결제 첫 활용",
+      "source": "IDNFinancials",
+      "publishedAt": "2026-12-18T17:40:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOTFFaQ2dzRFU1a3dSOXFRc2NyUllNZHR0U21VZTNmOVJoZzFvUk9fWXJiRzVmUk80UGd2NlNRZTRlR3ZxdEJFWEFlbVJkYTFJT0w0QzB2TzE2cjlQbTgxamVrTkFLbDlmU3lxRkZXZ0lBSVl3blFhWmRKT1dmdkRqUFh1bkI2LXI3V21acjlfcWFRbmwyUUFlaVhQQU9YWGNPa0JkUXgybEJtdjllQXRrYXNQS0hieWV2RWJxMEhxX2lVRkVEUGNCRTIxQ1AyaHJsNUJvX2NjQ1dJV1NPSGMtYWNfOWpMUmozZVA1ZEFXb0s0VWtGaEtuM3FzWHpqVFJRaGY0NzZYZjIzcVVjVE9PWmtEbVV3YUph?oc=5",
+      "category": "settlement",
+      "summary": [
+        "U.S. Bank가 토큰화 펀드 투자 결제에 USDC를 처음 썼다."
+      ],
+      "insight": "미국 대형 은행의 USDC 결제 사례를 모아 은행권 스테이블코인 정산 도입 타임라인 업데이트.",
+      "importance": 2
+    },
+    {
+      "id": "b46983777ca43407c83c8d4e759535ac29fbdaa5",
+      "title": "바이낸스 페이, 올해 결제 3600만 건 돌파…테더(USDT)·USDC 등 스테이블코인 비중 93.5%",
+      "source": "제민일보",
+      "publishedAt": "2026-12-18T15:19:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WlQ1cHZETkZ4d1I3U3d5TG90bDJKN3FLWUQyTElZdXN0ZDU4NWVIMHJZMUprLVFXVk9kbGN6OVMxN2JkWHhwd1ZrOEF0MGFfVW9fSnpmSTdUX2xPdTNzRFNLMXF3MmM?oc=5",
+      "category": "payment",
+      "summary": [
+        "바이낸스 페이 결제가 올해 3600만 건을 넘었고, USDT·USDC 등 스테이블코인 비중이 93.5%다."
+      ],
+      "insight": "스테이블코인 결제에서 USDT·USDC 쏠림을 보고 우리 지원 코인 우선순위를 재점검.",
+      "importance": 2
+    },
+    {
+      "id": "dc9cd6213ab507f6d02b9eb9f64aca08e0e1c95a",
+      "title": "잭 도시 ‘블록’, 법무부와 1조원 제재금 합의…자금세탁법 위반 혐의",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-18T14:10:02+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1181020?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "블록이 은행비밀법 위반 혐의로 미 법무부와 9억6443만달러 제재금에 합의했다.",
+        "캐시앱이 비트코인을 이용한 범죄수익 세탁에 악용된 탓이다.",
+        "블록은 AML을 고의로 부실 운영한 혐의를 인정하고 3년 기소유예를 받았다."
+      ],
+      "insight": "우리 간편결제·송금의 이상거래 탐지 규칙과 가상자산 연계 거래 모니터링 공백을 오늘 점검.",
+      "importance": 3,
+      "why": [
+        "캐시앱은 개인 송금과 비트코인 거래를 함께 키우며 AML 관리가 뒤처졌다.",
+        "핀테크도 은행 수준의 자금세탁방지 책임을 진다는 신호로 국내 감독이 강화될 수 있다."
+      ]
+    },
+    {
+      "id": "516508d14afe7be7f10b5762d82b4b6472cf6b76",
+      "title": "日은 편의점서 '엔화 스테이블코인' 쓴다…韓과 뭐가 다르길래",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-18T13:54:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1wTmdqeDhuVG1vSkVITkNsaktsNTdqYUVUTmlTLWhDRVhwR2lvNUllNWVrRnpRdkRvUEpnYW9ZTGk5cnIyQXYzUlVqR1NWWEVH?oc=5",
+      "category": "payment",
+      "summary": [
+        "일본에서는 편의점에서 엔화 스테이블코인을 쓸 수 있어 한국과 차이가 부각된다."
+      ],
+      "insight": "일본 편의점 스테이블코인 결제 흐름을 우리 오프라인 QR 결제 구조에 대입해 필요한 변경점 정리.",
+      "importance": 2
+    },
+    {
+      "id": "349c5aa99994c6e929baea2ba38aa6e64b4c7413",
+      "title": "티머니, 네이버페이 '첫 충전' 행사…간편·자동충전 혜택 제공",
+      "source": "파이낸셜포스트",
+      "publishedAt": "2026-12-18T13:31:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5YQ0xjc3MzS1NabXQyQ3Y0ajJtUG0yZXBPUG11MlZmLU56YnRabjZkY0lXYVVSV193a1o4cThGdThrZWdxNGhiTFJ6VXhvRkxLU3oyWWFZT0J6cjlldEt4X0UxRF9NSlJ4Uk9abWJlSnlseWJZ?oc=5",
+      "category": "payment",
+      "summary": [
+        "티머니가 네이버페이로 첫 충전하는 고객에게 간편·자동충전 혜택을 주는 행사를 연다."
+      ],
+      "insight": "교통카드 충전을 간편결제로 끌어오는 혜택 구조를 우리 충전형 상품 첫 충전 전환율과 비교.",
+      "importance": 1
+    },
+    {
+      "id": "7e69af279a856691b1d129b9ae7c9adc71fd4305",
+      "title": "정부, 내년 AI 에이전트 쇼핑·결제 실증…\"생태계 선순환 구조 만들 것\"",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-18T13:00:00+09:00",
+      "link": "https://www.mt.co.kr/tech/2026/12/18/2026121809354540249",
+      "category": "ai_agent",
+      "summary": [
+        "과기정통부와 NIA가 내년 AI 에이전트 쇼핑·결제 실증 사업을 추진한다고 18일 밝혔다.",
+        "상품 탐색부터 구매·결제까지 대행하는 서비스의 안전성과 신원·권한 검증을 지원한다.",
+        "실증은 내년 3월 발주, 50~60억원 규모로 예상된다."
+      ],
+      "insight": "3월 발주 전에 에이전트 결제 시 본인확인·권한위임 처리 방식을 정리해 실증 참여 여부 결정.",
+      "importance": 3,
+      "why": [
+        "AI 에이전트가 결제까지 대행하면서 신원·권한·책임 기준이 필요해졌다.",
+        "정부 실증 기준이 향후 에이전트 결제 인증 표준으로 굳어질 수 있다."
+      ]
+    },
+    {
+      "id": "e13b6dca99c523d53525248d7b6e4948fb322fc8",
+      "title": "강원랜드 ‘AI 생체인식 간편 결제’, 강원권 혁신 우수사례 경진대회 우수상",
+      "source": "주간한국",
+      "publishedAt": "2026-12-18T11:40:32+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5wbjRGZFBYRWF2a2RLWG9lNnF0QjlhVlZNZEx2WEc3RzFhUmNPVHYydTZHcmFJVElTY2lNdTNPQW1TcmxBOVczYjA3YjRNeExwZ29hVHFWOWd0M2FyUTU3X0dzX3JPM1lrVXNEeC1PclnSAXRBVV95cUxPbWZ6eDYwUk1tcmpudHo5Vi1VaUwxb3YzcFpPVWM3NGtnQWpSVEhVTDhJR1VQUVBDNXc0M0Q4M0hfUTEyMzBadnhtenN5LTY1SU9YaGtCaUxTSFppdmJSY25Cem0xTkpoU1RabGJydkxiOE5Qeg?oc=5",
+      "category": "payment",
+      "summary": [
+        "강원랜드 AI 생체인식 간편결제가 강원권 혁신 우수사례 경진대회에서 우수상을 받았다."
+      ],
+      "insight": "생체인식 결제 도입 사례로 강원랜드 운영 지표를 내부 얼굴결제 검토 자료에 추가.",
+      "importance": 1
+    },
+    {
+      "id": "922c00e6fe727885d50b670adf7260ad90098fb9",
+      "title": "금융권 블록체인 도입, 결제·정산부터 바꿀까?…타이거리서치, 캔톤 활용 전략 제시",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-18T11:21:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAteWxlak5NZ2xuVm9QbmlUSUtiRWlBQ3Nwb1FtclY1U212LS1KZFEtaExyb0Qydml6YnkwV1gySXowZU0xWjRMRVFmSnY4MmlwQmViWW1wQnLSAV5BVV95cUxQMHhYMFBBaW9HT0UyTFBacEVLeDM0eFNjTTJXelVfZGtLV3VNUWdBZW43MDF5MkR0eEozSzZKQk54YTUxQzI5ajNhNkY1NHVqeEZBRDhLUmRWMVI5bjdR?oc=5",
+      "category": "settlement",
+      "summary": [
+        "타이거리서치가 금융권의 캔톤 블록체인 활용 전략을 내놓으며 결제·정산부터 바뀔 수 있다고 봤다."
+      ],
+      "insight": "캔톤 기반 정산이 기존 PG 정산 주기(D+1~2)를 얼마나 줄일 수 있는지 리포트 확인.",
+      "importance": 1
+    },
+    {
+      "id": "ca5185b16a6331d177b9c0e5f894fa86dddadeb3",
+      "title": "메타 뮤즈, 카카오페이 결제 연동…국내 상품 구매 지원",
+      "source": "앱스토리",
+      "publishedAt": "2026-12-18T11:08:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4xRGxsTDBrbWhOa1FPdmJaSUVGUE84bnNDLWc1YnN5MzhLM1dJdklsMjlvZFJ4T0RXWTRiRVBTMEdIWW1FZHFPWnU2aw?oc=5",
+      "category": "payment",
+      "summary": [
+        "메타 뮤즈가 카카오페이 결제를 연동해 국내 상품 구매를 지원한다."
+      ],
+      "insight": "글로벌 서비스가 국내 결제로 카카오페이를 고른 조건을 확인하고 우리 연동 제안서와 비교.",
+      "importance": 2
+    }
+  ]
+}
