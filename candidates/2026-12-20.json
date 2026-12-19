@@ -2,11 +2,29 @@
   "date": "2026-12-20",
   "window": {
     "from": "2026-12-19T07:00:00+09:00",
-    "to": "2026-12-19T21:00:13+09:00"
+    "to": "2026-12-20T02:00:26+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "037276db9e1339e5a913cd3dddac6a1a85f6863b",
+      "title": "트론, 악시임과 기관 결제 연합 출범…은행 거래와 스테이블코인 정산 연결",
+      "source": "제민일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMEZWZGVZUkdEVDVVNVYtT084Z0hLdXZwN21mRjlPM2hvbFpxZFk5elJJZVJlakhCNk9CTkIyY0lhVzVZZmdwZGNxbVJuWElBc3dzMjJ4Tk40T01walhVWEVKc1NRME0?oc=5",
+      "publishedAt": "2026-12-19T21:03:45+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "4fb95dd616e0ec77ce5a8cebccf62364acf13411",
+      "title": "트론(TRX), 글로벌 결제 연합 출범…은행과 스테이블코인 연결한다",
+      "source": "CBC뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBVbEtSdVhFbFhWajJSTVVDTGR5Q1Zwbnl6azlJUGlzYmJXSUxJS2xpWnRGVkNGUk9nZ19xRHZSZm5ZaXhyRC1HZUxvZHhGVE5YUkRTb2txSHBVSk5HZW5KVjBOT0QxX3Qt?oc=5",
+      "publishedAt": "2026-12-19T17:40:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
     {
       "id": "c50239a05634919c15d97855c4d23202128534df",
       "title": "\"고대생은 커피 공짜\" 조희대 탄핵 규탄→선결제 행렬...\"나도 할래\"",
@@ -15,6 +33,15 @@
       "link": "https://www.mt.co.kr/society/2026/12/19/2026121915244972402",
       "publishedAt": "2026-12-19T15:41:16+09:00",
       "feed": "머니투데이"
+    },
+    {
+      "id": "4a025be25ea2e41336a8f3de3de4a30a1a1bf159",
+      "title": "[윤성임 AI활용법] AI 에이전트 오픈랩에 결제 실증까지, 기관은 내년 예산부터 봅니다 - 에이전틱 AI 커넥트 2026이 그린 세 칸",
+      "source": "한국공공정책신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTFB2NHk1eVRtLXRIcWZBR3lDbWpiVHZ6VWNOQ1JHcWV1RnhEYndiYTN0V2hlTmF5Ni15d2cxb0lRRHQ4NTVm?oc=5",
+      "publishedAt": "2026-12-19T15:21:19+09:00",
+      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "738eb6c441542c7dd1482fa0beb3413049499e7a",
@@ -33,6 +60,24 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBYZ0J1OXg2MDBzeTVmR01YUWhrWEdGb3JQWDEwTVVXT1o0Sk1WVVlaNzVram42RklIeGM0LUtfQXlSUFlaS1JPVHRSbTAzMUZJNEYxcEtlNklzT2RnZHJpam5BaXpuWFJUaTBHeQ?oc=5",
       "publishedAt": "2026-12-19T13:49:56+09:00",
       "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "fe6fd3d59ef2af402b4d06a4a7af594af23d652f",
+      "title": "AI가 대신 결제할 때…정부, 구매 의도 검증한다",
+      "source": "머니앤로",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uUVAwSUljNVF3bFZTMGlXeFVORTFSQ1VxTEwzdWlRVkgteFNDcWRpRUh3N1dvZ3BRay1IbjNXYkJBa2RwVXp2eXdBakV5QnoxRlhYNE1ldlBQQlFMUjI4VjFVV1h5eG04Y1ZNUg?oc=5",
+      "publishedAt": "2026-12-19T13:45:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "5c7e329b0a99517c42459efefeab9d3ff9e7c1ec",
+      "title": "AI에 맡긴 쇼핑·결제…정부, 거래 안전성 검증 나선다",
+      "source": "스페셜경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ZVV84V3lWOWxIUWhtLXluV0puSlZZVmJPUHN5Y2hocTRPcG85WTh1eG5PNTYtUXFKQ2xqMHJOckpLOU5YMXdNT3V6RW94U0wwUjRxRlo5NkF6eWRkNWZYV3dtcFp0UlZEenVZUw?oc=5",
+      "publishedAt": "2026-12-19T13:32:41+09:00",
+      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "b9ad5e5645bd23967e07f65dce798ea9923e65dc",
