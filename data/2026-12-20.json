@@ -1,0 +1,160 @@
+{
+  "date": "2026-12-20",
+  "window": {
+    "from": "2026-12-19T07:00:00+09:00",
+    "to": "2026-12-20T06:14:53+09:00"
+  },
+  "generatedAt": "2026-12-20T07:38:57+09:00",
+  "overview": {
+    "headline": "결제 인증·정산, 플랫폼과 새 화폐로 무게 이동",
+    "points": [
+      "토스·네이버페이 생체결제와 정부의 AI 구매 의도 검증으로 결제 인증 기준이 바뀐다.",
+      "G마켓 직접 정산과 카드업계 수수료 압박으로 정산·수수료 구조 재편이 이어진다.",
+      "예금토큰은 순항, 원화 스테이블코인은 정체 속 트론 결제연합·상품권 AML 이슈가 겹쳤다."
+    ]
+  },
+  "top3": [
+    "fe6fd3d59ef2af402b4d06a4a7af594af23d652f",
+    "eb90b5b94c5be97e01e83af5a7101504252512bd",
+    "037276db9e1339e5a913cd3dddac6a1a85f6863b"
+  ],
+  "items": [
+    {
+      "id": "037276db9e1339e5a913cd3dddac6a1a85f6863b",
+      "title": "트론, 악시임과 기관 결제 연합 출범…은행 거래와 스테이블코인 정산 연결",
+      "source": "제민일보",
+      "publishedAt": "2026-12-19T21:03:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9JMEZWZGVZUkdEVDVVNVYtT084Z0hLdXZwN21mRjlPM2hvbFpxZFk5elJJZVJlakhCNk9CTkIyY0lhVzVZZmdwZGNxbVJuWElBc3dzMjJ4Tk40T01walhVWEVKc1NRME0?oc=5",
+      "category": "settlement",
+      "summary": [
+        "트론이 악시임과 함께 은행 거래와 스테이블코인 정산을 잇는 기관용 24시간 결제 연합을 출범했다."
+      ],
+      "insight": "은행 영업시간 밖 24시간 정산이 필요한 해외 가맹점 정산 건수를 뽑아 스테이블코인 대안 효용 추정.",
+      "importance": 2
+    },
+    {
+      "id": "fe6fd3d59ef2af402b4d06a4a7af594af23d652f",
+      "title": "AI가 대신 결제할 때…정부, 구매 의도 검증한다",
+      "source": "머니앤로",
+      "publishedAt": "2026-12-19T13:45:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5uUVAwSUljNVF3bFZTMGlXeFVORTFSQ1VxTEwzdWlRVkgteFNDcWRpRUh3N1dvZ3BRay1IbjNXYkJBa2RwVXp2eXdBakV5QnoxRlhYNE1ldlBQQlFMUjI4VjFVV1h5eG04Y1ZNUg?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "정부가 AI가 대신 결제하는 거래에서 이용자의 구매 의도를 검증하는 방안을 추진한다.",
+        "AI에 맡긴 쇼핑·결제의 거래 안전성 검증에도 나선다."
+      ],
+      "insight": "에이전트 결제 시 '사용자 승인' 근거로 남길 로그 항목(한도·상품·시점)을 정의해 초안 작성.",
+      "importance": 3,
+      "why": [
+        "AI 에이전트 결제는 사람이 직접 누르지 않아 오결제 책임이 모호하다.",
+        "구매 의도 검증이 기준이 되면 PG에 새 인증·기록 의무가 생길 수 있다."
+      ]
+    },
+    {
+      "id": "b9ad5e5645bd23967e07f65dce798ea9923e65dc",
+      "title": "[2026결산/카드] 수수료·고금리 이중고…결제 주도권 사수 총력전",
+      "source": "디지털데일리",
+      "publishedAt": "2026-12-19T13:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE05dEVmQ3ZPeEtEeUROOTlqYldsU2hqdmoxWkRpcmg0Nnc2aVRwWnBtOHFMZVVMZGxKNE8yX29ua1R4YWRzcWNhaC1sdEFMVVRzNXJEci14b1E4MUZQYzVCbFB3?oc=5",
+      "category": "market",
+      "summary": [
+        "카드업계가 수수료 인하와 고금리 이중고 속에 결제 주도권을 지키려 총력전을 벌인 한 해였다는 결산이다.",
+        "비용 압박 속 결제 경쟁이 본격화했다는 평가도 나왔다."
+      ],
+      "insight": "카드사가 내년 줄일 가능성이 큰 PG 제휴 프로모션·무이자 할부 목록을 정리해 영향 점검.",
+      "importance": 2
+    },
+    {
+      "id": "95409a949f34826f8ab65e12fe26e776b18d8701",
+      "title": "[티메프법 마주한 이커머스][G마켓] 위탁 떼고 직접 정산, 적자 터널 속 수수료 절감 '기대' : 네이버 블로그",
+      "source": "Naver Blog",
+      "publishedAt": "2026-12-19T10:23:33+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTF9yR05KNDg4RDlTNnBzRXVfbWVvTEMtdEZtbGdPR3JaS3VsNEY2eGZ4b0lMQlBXV1BWbXRRbU1wb0tfeE8yM3pVRDVaczU5aUVqR0sySkpGQktMdzFKUlQwc3ptenJpOEk5MlBJVDFiUUhXLU9obWUyUlFZRWM0QjVPUThNVF9wLWZpRnVIbw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "G마켓이 티메프법 시행에 맞춰 위탁 정산을 없애고 직접 정산으로 바꿨다는 글이다.",
+        "적자 속에서 수수료 절감을 기대한다는 내용이다."
+      ],
+      "insight": "직접 정산 전환을 검토하는 대형 셀러·플랫폼 목록을 만들어 PG 정산대행 이탈 위험 점검.",
+      "importance": 2
+    },
+    {
+      "id": "65129b932b4e2ba194f7461289d5a93f57a193a2",
+      "title": "[마켓+] 디지털화폐 엇갈린 행보···예금토큰 '순항'·스테이블코인 '안갯속'",
+      "source": "서울파이낸스",
+      "publishedAt": "2026-12-19T10:00:00+09:00",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646249",
+      "category": "settlement",
+      "summary": [
+        "한국은행 예금토큰 사업은 공공부문 중심으로 활용처를 넓히며 상용화 준비에 속도를 낸다.",
+        "은행 보안 사고로 일반인 실거래는 내년으로 미뤄졌다.",
+        "원화 스테이블코인은 발행 주체·지분 구조 이견으로 제도화가 멈춰 있다."
+      ],
+      "insight": "예금토큰 공공 결제처와 은행 전자지갑 연동 일정을 확인해 PG 연동 필요 시점 정리.",
+      "importance": 2,
+      "why": [
+        "한은은 은행 중심 예금토큰을, 업계는 원화 스테이블코인을 밀며 엇갈려 왔다.",
+        "스테이블코인 제도화가 늦어지면 예금토큰이 먼저 결제 인프라를 선점할 수 있다."
+      ]
+    },
+    {
+      "id": "eb980e65e32398b3d34fed77f082b26714484373",
+      "title": "\"해외 스테이블코인 상품권 거래 확대⋯자금세탁 악용 우려\"",
+      "source": "아이뉴스24",
+      "publishedAt": "2026-12-19T09:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1TcEdGVHRNWXN4VDBLeXRQSjY2TGxyZENLOGlWVGFzMW5pVTNZQy1hNERUdmh4U2s4WXZCUlh5SFpjQ3RKQTZxRWN5Yw?oc=5",
+      "category": "regulation",
+      "summary": [
+        "해외 스테이블코인으로 상품권을 사고파는 거래가 늘며 자금세탁 악용 우려가 나왔다."
+      ],
+      "insight": "상품권 판매 가맹점의 결제수단·구매 한도 정책을 점검하고 이상거래 탐지 기준 보완.",
+      "importance": 2
+    },
+    {
+      "id": "eb90b5b94c5be97e01e83af5a7101504252512bd",
+      "title": "카드사가 먼저 뛰어든 생체결제, 핀테크가 꽃피웠다",
+      "source": "전자신문",
+      "publishedAt": "2026-12-19T09:00:00+09:00",
+      "link": "https://www.etnews.com/20261218000341",
+      "category": "payment",
+      "summary": [
+        "토스 얼굴결제 가입자가 1000만명을 넘었고 네이버페이도 얼굴·손바닥 결제를 넓히고 있다.",
+        "카드사가 먼저 시도했던 생체결제가 핀테크 중심으로 확산하는 셈이다.",
+        "신한카드는 올해 3월 얼굴인식 결제를 선보였다."
+      ],
+      "insight": "토스·네이버페이 생체결제 가맹점 단말 요건을 비교해 오프라인 결제 연동 우선순위 정리.",
+      "importance": 3,
+      "why": [
+        "카드사 생체결제는 카드별로 묶여 가맹점 확산이 더뎠다.",
+        "여러 결제수단을 아우르는 플랫폼이 오프라인 인증 관문을 쥘 수 있다."
+      ]
+    },
+    {
+      "id": "2e8e8a6a6a0da57544a731b722181795f6fa2d47",
+      "title": "크립토 VC 해시드의 ‘소셜 비서’ 부이, 에이전트 결제 선점 노린다",
+      "source": "이데일리",
+      "publishedAt": "2026-12-19T08:26:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTDQzUkkwOExWWkxyWlBkNDJpdzVIS1dLMkJ2TlZTekZnRi1sT3Nnc1lJbHgzdVR3UHh0M1p1djBTT3JydXhoUUdXNTd6ZGo0WWw0dFZnX0tOWXRycXlOSnJHRU44NGlub2pKdVdsYk1wNy1zTFJtem1KSUV2cEF0dQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "크립토 VC 해시드의 소셜 비서 서비스 부이가 에이전트 결제 시장 선점에 나섰다."
+      ],
+      "insight": "부이가 쓰는 결제수단(카드·스테이블코인)과 승인 방식을 확인해 에이전트 결제 연동 사례로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "005e106bc1c36d1537804461e1010801efdfb103",
+      "title": "프랑스 의회, 스테이블코인 전환 과세 제외한 2027년 예산안 통과",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-19T08:21:00+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723970",
+      "category": "regulation",
+      "summary": [
+        "프랑스 의회가 2027년 예산안에서 스테이블코인 전환 차익 과세를 뺐다.",
+        "10만유로 이상 자가수탁 지갑 신고 의무, 출국세 확대 방안도 제외됐다."
+      ],
+      "insight": "국내 스테이블코인 과세 논의와 비교해 결제 시 전환 차익 과세 여부가 UX에 줄 영향 정리.",
+      "importance": 1
+    }
+  ]
+}
