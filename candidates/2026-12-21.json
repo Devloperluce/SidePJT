@@ -2,11 +2,56 @@
   "date": "2026-12-21",
   "window": {
     "from": "2026-12-20T07:00:00+09:00",
-    "to": "2026-12-20T23:31:01+09:00"
+    "to": "2026-12-21T05:02:29+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "82ad80cc24501cc8d3466515d63e53c973f7bb4d",
+      "title": "강남, ♥이상화 카드로 포켓몬카드 100만원 결제? \"1시간 해명\"",
+      "source": "머니투데이",
+      "description": "가수 강남이 아내 이상화의 카드로 100만 원짜리 포켓몬 카드를 결제했다가 한바탕 소동이 벌어졌던 일화를 공개했다. 포켓몬 카드 수집에 푹 빠진 강남 400만 원짜리 카드부터 수억 원대 가치가 거론되는 카드까지 소개하며 남다른 애정을 드러냈다. 20일 방영된 SBS 미운 우리 새끼 524회에서는 강남이 임원희, 최진혁과 함께 포켓몬 카드 매장을 찾아 카드 수집 취미를 공유하는 모습이 그려졌다. 이날 강남은 그동안 모아온 포켓몬 카드를 가져와 두 사람에게 카드의 가치와 희소성을 설명했다. 특히 비싼 카드들을 따로 모아둔 그는 한 카드를 보여주며 \"최고 등급인 10등급을 받은 카드다. 지금 100만 원 정도 한다\"며 \"20만 원짜리 카드팩에서 나왔다\"고 설명했다....",
+      "link": "https://www.mt.co.kr/entertainment/2026/12/21/2026122101520891088",
+      "publishedAt": "2026-12-21T02:12:41+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "e789d48ffcc1033753c011da6ffab11b547fc6c6",
+      "title": "신한카드, AI 에이전트 결제 정책 제언 공로로 부총리 표창",
+      "source": "비즈니스플러스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VR2ZpNnZsakFQX1RWbVN0MThvOGctOVdRbm4wMHBfTUhRMkdlSlFqdUxIclVaVEM4SDlsRlJwcUxwdG9LaHdRUTBuMjlDbm1xLWYtRDA3YWRHbnFhNS1INFR5WVV2c1BuM05FMXZKYw?oc=5",
+      "publishedAt": "2026-12-20T22:59:57+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "07431ac55b1ba74988a47ab18df181e692c4de0b",
+      "title": "카카오·카카오페이, AI 기반 대화형 상거래 구축…상담부터 결제까지 카카오톡에서",
+      "source": "웹이코노미",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHYTMzRU9sR2dHQnBNRko0dm5iX2xwNFc2RnlLdVVaNnNaQmdSbE91aDJ5dU5CR3J3SFFhTDBRNEFmbTJJa0RoVFNmUmhoMXBJYUZqeGpNYXoxbkZhOGIwWEoxQUIyQjB3TWNhRHhLNWtCZw?oc=5",
+      "publishedAt": "2026-12-20T22:59:44+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "7b179e07875c1ad33ca6f209f513bc280e99142b",
+      "title": "국내 AI 생태계 발전 공로…신한카드, 과기부총리 표창 수상",
+      "source": "월요신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5kWmFFc1NDQkpZaEJlRlBuam81RTRFUXhXXzVXcmpLbXRLYWxER25KR1hhXzlicm1EbFdhSUdhY21TdFloR0lJX3Z3eGo0cUpzYUVvVGZWcjRWYmdoTUptMGNhQ3JudHEzY0E?oc=5",
+      "publishedAt": "2026-12-20T17:54:44+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "f3e43afa030b47d94257ae45057a4430e0be4a40",
+      "title": "[포토 직썰] “AI 에이전트 결제 생태계 기여”···신한카드, 과기정통부 장관 표창 수상",
+      "source": "직썰",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMWm1VZWtRVnFJTXplT0U4YVVFeTI4eE15enpfTWpucHVnZGRnZVE2WHZnVjZKMnhZckRXNWhVazI1T2hvSlVyb1pZMk83cVYzMWlZTGs4QmM0dE9NVUplZk92TDNhLTlx0gFsQVVfeXFMUHJQZkt1dkZqWEF2VmwxVFNJSkVDNW1uMHBLeEh3ZVNwenVkc01LeXlzVnYxWWNyczc3RGRDVVE1MWdHdV9MeVMwaDZXa2ZZWkwtOFcwQ0N6RDBfRVBtVmplcW1COEJkUngyYXE3?oc=5",
+      "publishedAt": "2026-12-20T17:26:47+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
     {
       "id": "4b8cace99b2fe15890caf9a97375efadfc4902ea",
       "title": "정보이용료·소액결제·신용카드 최저 수수료 ‘굿딜핀’, 24시간 실시간 정산 눈길",
@@ -17,12 +62,12 @@
       "feed": "키워드: 정산 결제"
     },
     {
-      "id": "4961572ae3fafe17bdf2dc044cc2b4382db9a037",
-      "title": "신한카드, 에이전틱 AI 생태계 발전 공로 장관 표창",
-      "source": "한국금융경제신문",
+      "id": "b92cc13670bb6892ae363f2834e8df8de7d0445e",
+      "title": "[뉴스워커_신한카드] AI 얼라이언스 우수기업 표창…에이전트 결제 사례 공유",
+      "source": "뉴스워커",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02eE45ZjV3THFIRTRHY3pGOEZ5Y2VUNGZhcHJDSEJBMTNwUmFudm9yZmRUTEpmVnVmYkFXc18zcWh3bkxibWUxa05oOU9fM1AxZGNRcU1HRDB6dVRjaVllcXJ2M2VxWU11YVBiU9IBcEFVX3lxTE5mWTJoNGxOR2RqQTl6RFdGUnQ0NTVUTFd1QXJKMk9pQ2p3X1k5X0JFZ3VyX0V5cGVZR2l0UHhleHBPS25qVTRaZ3dqblU2b2c2TzlSUmpxS2UtUGlrakVtYjVwTklQUGI0MzExa2JWaHo?oc=5",
-      "publishedAt": "2026-12-20T16:12:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IMnMzN1ZDWkhvUDdTeG5lR0ZCX2h1QUljVUt1cmJ3OG5tUkd0bHI4ZlhRenE4dmlHckhacnNGTFRHR1J5VzNGR09yUzZvQXJVazNoM2RtaVpCRDhDcjVsSVhXS0lnR05oTVBYMEV6R2nSAXRBVV95cUxPM0hOM3owemN0RkVlOWtDMDdWMDNkR09HdVlvczBfRmlzU2hoMlBvcVNsR29uMTYwTWQ2cVlmLXR6dmYxWEY3VXFnQ2ZQQkpaUkVkUnQ2RkFHVGxvS0pONkM0aVZhbDBKbENvVWVOYWJReWlMZg?oc=5",
+      "publishedAt": "2026-12-20T15:31:07+09:00",
       "feed": "키워드: AI 에이전트 결제"
     },
     {
@@ -53,15 +98,6 @@
       "feed": "키워드: 스테이블코인 결제"
     },
     {
-      "id": "e39a5d1b5de4032ff8ff0b9ca4a8963374ca16c7",
-      "title": "신한카드, AI 결제 혁신 공로 과기부총리 표창",
-      "source": "PRESS9",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qeWNndnRRRHFINDlrc0doNUUzNjB5V2w5WVB5M0JraXE3Tnpqbng5bG9WdVdSU29tWDdURFl5d0FQalVmRVZEdkQzeUtCS0Q5V0tDOTZfcUlJc3hlNm9uaWNsdUk4UQ?oc=5",
-      "publishedAt": "2026-12-20T12:29:14+09:00",
-      "feed": "키워드: AI 에이전트 결제"
-    },
-    {
       "id": "8de7bb90ef23e7e0c49ed24e741af4cb2fc69d0a",
       "title": "포스코이앤씨, 바르샤바 소각로 정산 마무리…채권 1451억 정리",
       "source": "블로터",
@@ -77,6 +113,15 @@
       "description": "정부가 내년 인공지능(AI) 에이전트가 이용자를 대신해 상품을 검색하고 주문과 결제까지 수행하는 서비스 실증을 본격화한다. AI 에이전트의 잘못된 판단이나 행동으로 발생할 수 있는 금전적 피해와 데이터 손실을 사전에 예방하기 위한 오픈랩도 운영한다. 한국지능정보사회진흥원(NIA)과 정보통신산업진흥원(NIPA), 정보통신기획평가원(IITP), 한국정보통신기술협회(TTA)는 18일 열린 '에이전틱 AI 커넥트 2026'에서 이 같은 내용을 담은 내",
       "link": "https://www.etnews.com/20261220000034",
       "publishedAt": "2026-12-20T12:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "5337d33875b07d122cf190bc2aa4697113889766",
+      "title": "신한카드 AI 잘하네…과기부총리 표창 받아",
+      "source": "스트레이트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RVV9KRGo3Z3dHUjkyODI2UndTU053WW1aS243Sko3YWtJdXJPbVI1RmJEMWkwRzRJbnRWekNvUmhZazJuUjdlUDVkNUpmTjIxLVh1UzUxaFZ3akFhLXQ4aVBteHZDel9MRXlpZkpmazQzV03SAXdBVV95cUxQWU9RQ2hBalZuS2RYaHpUZDlJQjlRSmV4U3lIYjdJX2gza3RwSWduemx6eUstS0FyNmtOYms3YmhlRVhzaW4xRjhhTFEwX2dJRUlIalZUbU05LTRqVHgxdGI1SkNGclIzSU1lUlBzWHdiV1BYbnowTQ?oc=5",
+      "publishedAt": "2026-12-20T11:41:30+09:00",
       "feed": "키워드: AI 에이전트 결제"
     },
     {
