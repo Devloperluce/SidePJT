@@ -1,0 +1,92 @@
+{
+  "date": "2026-12-22",
+  "window": {
+    "from": "2026-12-21T07:00:00+09:00",
+    "to": "2026-12-21T08:31:17+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "6aed27f556f6c2af74fc1b6df3f959d8ba125beb",
+      "title": "AI 결제에도 승인·감사 기록 필요…금융권 대응 주목",
+      "source": "디지털투데이",
+      "description": "AI가 소비자와 기업을 대신해 상품을 고르고 결제하는 에이전틱 커머스(Agentic Commerce)가 확산하려면 은행이 거래의 통제권과 책임 소재를 명확히 해야 한다는 지적이 나왔다. AI의 구매 능력만큼 중요한 것은 고객이 허용한 범위 안에서 결제가 이뤄지도록 보장하는 금융 인프라다.최근 아메리칸 뱅커는 은행과 결제업계가 AI 에이전트의 행동을 관리하는 기술에 주목하고 있다고 보도했다. 비자와 마스터카드, 금융기술업체 FIS의 조사에서는 AI에 대한 관심과 함께 통제권 및 사고 발생 시 책임을 둘러싼",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724024",
+      "publishedAt": "2026-12-21T08:26:58+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "eb6c2218ea0b9ceeb80d04bdaf44b2a4f2ba57f6",
+      "title": "EDX, 소파이USD 결제 추진…24시간 은행망과 별개",
+      "source": "코인리더스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1CNkNPZmJYZ2dwQjRwWDRMVjlGZnJEOV9qTkFuNTBEX25tQzUzSm8zU3c3ZHJNb3l0dzNqNTB1d05HMklGSE8zOEtB?oc=5",
+      "publishedAt": "2026-12-21T08:21:11+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "0fe6471c68c483e82caf3cfd2d602e348a9ac429",
+      "title": "[Zalando]다른 쇼핑몰 상품도 AI 에이전트가 대신 결제한다… 잘란도 \"Zalando Extended\"와 올해 2,200만 명이 쓴 AI 어시스턴트",
+      "source": "aimkt.biz",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPR1IxUWJvblJ0R1Y3aXdaU012Ti1SWDV6YmZYam5SaDhYeEpXMG9veTNnemJhNmgyMDNsbTQ0TU05VTkzb2dIUWE3WWpVdDk4cjNReE9HUlNabjNyWERPdXo3TVdQTy1qMUVheW5FaFVwWUJRNTc1cFlFRHphcW9FWGM3OTBIa0FpN2YyVjZkMFp3RFhRc1ViSUFzWDdhdzA5cnFuSllmQjFPOVN4NzJHQ1M5QVN6eUN5ZHdXcGdQdlVwTGFhR0tRTDJ6SkVKMVoxNm50c1ZzZ3FoZEMzbWEyd2JxaFNxRmZ6V2d2aUstMWM3TU91STlvR3VrcUk2NUQ5Z3NKMXFUdzNiVk1YQ01hVGFkUEJTTHhLR0tGZkoyZXV0cWdmOUJVRnpVZmRqQQ?oc=5",
+      "publishedAt": "2026-12-21T08:18:20+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "b2bbab7c75da3e333d8f7070e0ed71d5e83108e6",
+      "title": "정부, 내년 '독파모' 산업 현장 적용 추진…AI가 쇼핑·결제까지",
+      "source": "연합인포맥스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5kWXgzS2c3Rk5ITXdmT1lGNGJqMkQ3NmY5Y0Y4cWtIMlJqX19SSW5RaDNOVC11UjVDamhOaTlzeG1Rcl9ESDI3a1lBeXotekE0NmppUnZSZFBzWF9aZU5yb1VEckhzWTJmZ3VtTW8yb0M?oc=5",
+      "publishedAt": "2026-12-21T08:00:22+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "4f9a99d26aa6b3364a3c4e9602e20268a9e2595f",
+      "title": "챗GPT 월렛 재진입에 아마존·네이버·쿠팡 ’빗장’…AI 커머스 주도권 전쟁 By FinancialPost",
+      "source": "Investing.com 한국어",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Ddlk3NFM5RXFuUnpvQkZKb0lCT1k3R3NvZUVDOU9PNEo4WjQ2YnZyUVpiLUNyYlh5V3BmbFM2NEF5Z3NLSXRNQ1FUMU5BNGN2WDNfMDc1U2U0Y2dsenNoZ2c5YzJBYjFkZ2N6blY3YlM?oc=5",
+      "publishedAt": "2026-12-21T07:49:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "abc16a3189cde6978a2c0b3433dd79e8bab56aaa",
+      "title": "\"스테이블코인 발행 +1%땐 전송 +41%…이젠 얼마나 쓰이나가 관건\"",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOYVlJZDQzNWNZVFUyYldpYlRLUlRqU29hWUFmM3FjZEJDZXE1SzRybkc0Y2pzX0ZSS3BpX2JWN0JvcWpYRmxSdWtBRlBVRTRfT3Zjd2NKanVoSFVsU1N3YXpIZzFGb2dncDlYU0lhc3F2UUFGMGdDWVZSUWZtWjR5WA?oc=5",
+      "publishedAt": "2026-12-21T07:36:13+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "998c4ef3f32d7703c20f9e8969f7d5b95fa24d65",
+      "title": "트리아 \"원화스테이블코인 나오면 즉시 카드에 도입…환전비용 없앤다”",
+      "source": "마켓인",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5qNzBkeC1TcU15cXNWZ1lma0toQUIyTHktajgyMDA5VjdtNTJsZTh1blBkb3dIbTF6d3JLQ0t6dGpxV251OUFDRFFPcDdLT2xaRmtnOXlSbVo2aGx2OTBqWEdaQzNPUE02aThYRU1wdWYwUFk?oc=5",
+      "publishedAt": "2026-12-21T07:27:03+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "b5457c708775b6a1754dd69e5ffa23343069d0e2",
+      "title": "야근 밥 먹듯 하는데...\"너희도 이삭토스트 알바처럼 일해\" 50분 팀장 훈계",
+      "source": "머니투데이",
+      "description": "이삭토스트 아르바이트생 이순채 의 근무 태도를 본받으라는 팀장의 훈계에 한 직장인이 불만을 토로했다. 최근 직장인 커뮤니티 리멤버에는 팀장님이 이순채처럼 일하래요 라는 제목의 글이 올라왔다. 디자인 업무를 하고 있다고 밝힌 작성자 A씨는 주간 업무 보고 시간에 팀장이 이순채를 언급하며 팀원들에게 \"그의 근무 태도를 본받으라\"고 주문했다고 설명했다. 이 팀장은 이순채의 업무 능력과 주인의식, 일에 대한 애정, 긍정적인 태도를 높이 평가하면서 팀원들의 출근길 표정까지 지적했다고 한다. 또 회사를 자신의 회사라고 생각하면 자연스럽게 의욕이 생긴다며 업무가 많더라도 웃으면서 일할 것을 당부했다. 이 같은 훈계는 50분간 이어졌다고 한다. A씨 역시 이순채의 영상을 재미있게 봤고 존경스럽다면서도 자신이 처한 근무…",
+      "link": "https://www.mt.co.kr/society/2026/12/21/2026122106365154271",
+      "publishedAt": "2026-12-21T07:11:32+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "844e30c43e95620e63414c80f18462de4fb10848",
+      "title": "상품 검색부터 결제까지 AI가 대신한다… 수혜주 벌써 들썩",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9YdC0tTi1kT25peWx5ZjZZaS00aXpTR3JWWllXUXpVdGV3LU9ScXV1ZTFKZnJHQ2JfMFQzajFWOVdCU21MTU5kemhKdzV2VzI3alRpSWNMMEVZbVBFSy1MemE1RXZkS3R6cWJzcDQxREUxNUXSAXdBVV95cUxPcWRmX2daVkVsdGtFcnZLcFNZb09ydUdGeVBvelUwbERpSklCa2NiQWtTYnlVSGgyM0YtVUdJdDl1VmhkYWVpYmZFRHhHazRaWnZnbUd4N0NzUHQ2QXFTVnlsWDY5LS1yQUY5YldYUnVoSWdkRnc3Yw?oc=5",
+      "publishedAt": "2026-12-21T07:08:25+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    }
+  ]
+}
