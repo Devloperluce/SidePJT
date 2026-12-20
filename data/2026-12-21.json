@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-21",
+  "window": {
+    "from": "2026-12-20T07:00:00+09:00",
+    "to": "2026-12-21T05:02:29+09:00"
+  },
+  "generatedAt": "2026-12-21T07:38:31+09:00",
+  "overview": {
+    "headline": "AI 에이전트 결제, 플랫폼·정부·수수료 판짜기",
+    "points": [
+      "카카오톡 대화형 상거래·네이버 버드로 플랫폼이 결제까지 안으로 끌어들인다.",
+      "정부 55억원 실증과 카드업계 선점 경쟁, 스트라이프 추천 수수료로 규칙이 생긴다.",
+      "예금토큰 9개 은행 채비, BIS 평가, SG 내부 정산으로 토큰 결제 무게가 은행에 쏠린다."
+    ]
+  },
+  "top3": [
+    "07431ac55b1ba74988a47ab18df181e692c4de0b",
+    "72774bdb6ad4a3461cb76d139bbcbc319a7060be",
+    "f811417f127acb3fd263fbeca94dbb4df3255d1b"
+  ],
+  "items": [
+    {
+      "id": "e789d48ffcc1033753c011da6ffab11b547fc6c6",
+      "title": "신한카드, AI 에이전트 결제 정책 제언 공로로 부총리 표창",
+      "source": "비즈니스플러스",
+      "publishedAt": "2026-12-20T22:59:57+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1VR2ZpNnZsakFQX1RWbVN0MThvOGctOVdRbm4wMHBfTUhRMkdlSlFqdUxIclVaVEM4SDlsRlJwcUxwdG9LaHdRUTBuMjlDbm1xLWYtRDA3YWRHbnFhNS1INFR5WVV2c1BuM05FMXZKYw?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "신한카드가 AI 에이전트 결제 정책 제언 공로로 과기부총리 표창을 받았다.",
+        "AI 얼라이언스 우수기업으로 뽑혀 에이전트 결제 사례도 공유했다."
+      ],
+      "insight": "신한카드가 공유한 에이전트 결제 사례와 정책 제언 내용을 찾아 우리 로드맵과 겹치는 지점 표시.",
+      "importance": 1
+    },
+    {
+      "id": "07431ac55b1ba74988a47ab18df181e692c4de0b",
+      "title": "카카오·카카오페이, AI 기반 대화형 상거래 구축…상담부터 결제까지 카카오톡에서",
+      "source": "웹이코노미",
+      "publishedAt": "2026-12-20T22:59:44+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBHYTMzRU9sR2dHQnBNRko0dm5iX2xwNFc2RnlLdVVaNnNaQmdSbE91aDJ5dU5CR3J3SFFhTDBRNEFmbTJJa0RoVFNmUmhoMXBJYUZqeGpNYXoxbkZhOGIwWEoxQUIyQjB3TWNhRHhLNWtCZw?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카카오와 카카오페이가 AI 기반 대화형 상거래를 구축한다.",
+        "상담부터 결제까지 카카오톡 안에서 끝내는 구조다."
+      ],
+      "insight": "카카오톡 대화 안 결제 흐름에서 인증·결제수단 선택 단계가 몇 번인지 우리 위젯과 비교.",
+      "importance": 3,
+      "why": [
+        "메신저 안에서 상담과 구매를 잇는 대화형 커머스가 AI로 다시 주목받고 있다.",
+        "카카오톡 안에서 결제가 끝나면 외부 PG·간편결제의 진입 지점이 줄어들 수 있다."
+      ]
+    },
+    {
+      "id": "354cdc185e738659b38c0188323c3d18977f5a2e",
+      "title": "소시에테제네랄, 세계 최초로 자체 스테이블코인으로 내부 정산",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-20T14:04:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrM2hrWmZFcmJZejgzdUZzbF9ib3dURFlkV1hweEl3dVgzUjNtZ0dNUGEwcEQ1T3MydjlEb3U5b3F5MVRyQVlLX3JrTlVmdEtx?oc=5",
+      "category": "settlement",
+      "summary": [
+        "소시에테제네랄이 자체 스테이블코인으로 내부 정산을 했다.",
+        "은행이 자사 코인으로 내부 정산한 세계 첫 사례라고 소개됐다."
+      ],
+      "insight": "은행 자체 코인 내부 정산 사례를 기준으로 국내 예금토큰 기반 가맹점 정산 가능 시점 정리.",
+      "importance": 2
+    },
+    {
+      "id": "38dd2b0ae3d81ca967db5e7b7b2e180f20ff3123",
+      "title": "[마켓] 예금토큰 9개 은행 채비…원화 스테이블코인은 지분 공방",
+      "source": "자본시장뉴스",
+      "publishedAt": "2026-12-20T13:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uQlRLZlV4TXFMclNMNWEzcTBDeE9RcW1ndXZJS1ZHaGdvYjZPSDdFWTJLb2xEYkFQdzhnbnlnTVRoMTN3T2h0SXdjWlBvTXZNUUl5OWVWZW9uSVlvbFY0WjBRTXlyd1cx?oc=5",
+      "category": "regulation",
+      "summary": [
+        "예금토큰 발행을 위해 9개 은행이 준비에 나섰다.",
+        "원화 스테이블코인은 발행 주체 지분을 두고 공방이 이어진다."
+      ],
+      "insight": "예금토큰 참여 9개 은행 중 우리 정산 계좌 은행이 있는지 확인하고 연동 문의 목록 작성.",
+      "importance": 2
+    },
+    {
+      "id": "72774bdb6ad4a3461cb76d139bbcbc319a7060be",
+      "title": "[에이전틱 AI 커넥트] 상품 검색부터 결제까지 AI가…내년 55억원 규모 커머스 실증 추진",
+      "source": "전자신문",
+      "publishedAt": "2026-12-20T12:00:00+09:00",
+      "link": "https://www.etnews.com/20261220000034",
+      "category": "regulation",
+      "summary": [
+        "정부가 내년 AI 에이전트가 상품 검색부터 결제까지 하는 커머스 실증을 추진한다.",
+        "규모는 55억원이며 NIA·NIPA·IITP·TTA가 18일 계획을 공개했다.",
+        "AI 오판에 따른 금전 피해를 막기 위한 오픈랩도 운영한다."
+      ],
+      "insight": "55억원 실증 공모 일정과 참여 조건을 확인하고 PG로 컨소시엄 참여 가능성 검토.",
+      "importance": 3,
+      "why": [
+        "AI 에이전트 결제가 늘면서 오판에 따른 금전 피해 대응이 과제로 떠올랐다.",
+        "정부 실증에서 정한 인증·책임 기준이 향후 업계 표준이 될 수 있다."
+      ]
+    },
+    {
+      "id": "42f63576319f900f9014cacfaa36ba561bfe9e70",
+      "title": "AI가 대신 쇼핑·결제…카드업계 시장 선점 경쟁",
+      "source": "포쓰저널",
+      "publishedAt": "2026-12-20T10:57:09+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LbEwxZ0lFWXB3RTdlemVIRkZXQnRWb3FGZk05X3ZlSDRvdUZJcTE2M1RDeDdQdWJUYnJzZ25HUGR2c3hQendoN0V1SS1rUlpPOUZSemo1TTlIOXlaUi1hMmNNUHM?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카드업계가 AI가 대신 쇼핑·결제하는 시장 선점 경쟁에 나섰다."
+      ],
+      "insight": "카드사별 에이전트 결제 발표 내용을 표로 묶어 카드 토큰 발급 방식 차이 비교.",
+      "importance": 2
+    },
+    {
+      "id": "f811417f127acb3fd263fbeca94dbb4df3255d1b",
+      "title": "스트라이프, AI 에이전트 쇼핑에 추천 수수료 도입 테스트...최대 50%",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-20T10:51:54+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nbThINDQ3SlBvWk5TV0FBTmh3bXJLdXlkMldSbnhlbmxLak4wZWt5VkNGa3NJU1ZxRW1tOFI1S3JaQjl5QXVsamRDTzNxSVVyaDJYZXBacXdaaE9VNG9VVVp2U0Nkd25tZkM2OTRTOTRrY3c?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "스트라이프가 AI 에이전트 쇼핑에 추천 수수료를 시험 도입한다.",
+        "수수료율은 최대 50%다."
+      ],
+      "insight": "에이전트 경유 거래에 추천 수수료가 붙을 때 가맹점 총 결제비용이 얼마나 늘지 계산.",
+      "importance": 3,
+      "why": [
+        "AI 에이전트가 구매를 대신하면서 누가 고객을 데려왔는지 보상 문제가 생겼다.",
+        "결제사가 추천 수수료를 받으면 결제 수수료 외 새 수익 모델이 될 수 있다."
+      ]
+    },
+    {
+      "id": "88f7e05401d4f9b31fdac6418cb681db7d22f0a0",
+      "title": "美 스테이블코인 업체들, 지니어스법 시행 앞두고 금융범죄 대응 나서",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-20T10:26:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13TlZKd2ZaMUY5OVFsOUgycFBxZXZmSVIwLWMxT2lOVzV4R3VpT3NYM1RTZXBpcmxsSFc1SElCTVFETUhDZzR5cFFWYXJUQUk2?oc=5",
+      "category": "regulation",
+      "summary": [
+        "미국 스테이블코인 업체들이 지니어스법 시행을 앞두고 금융범죄 대응에 나섰다."
+      ],
+      "insight": "지니어스법 AML 요건을 원화 스테이블코인 정산 도입 시 필요한 KYC 항목과 대조.",
+      "importance": 2
+    },
+    {
+      "id": "a47f8d4db400b7760d8c2b952bf63b79556873d6",
+      "title": "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-20T09:26:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vQmZxMHphcW9QMUtfY2xsTnp2VnE2QWl0SXlfZ0FMaDNFbkdpcUs4cm5mSjU0RnIzc2RXNXI0T19ONW5ZTGFBb1c1c0NDNlc4RGZPbzhR?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트 결제에 단일 표준이 없어 미국 빅테크가 자사 생태계 묶기를 서두른다."
+      ],
+      "insight": "주요 에이전트 결제 프로토콜별 지원 여부를 표로 정리해 우선 연동 대상 결정.",
+      "importance": 2
+    },
+    {
+      "id": "6f3b8d9bca1f52569d6b600e919efcbaaa5788e2",
+      "title": "BIS \"스테이블코인, 송금·틈새결제 그쳐…토큰화자산 결제는 주로 은행예금\"",
+      "source": "이데일리",
+      "publishedAt": "2026-12-20T09:05:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaDJXT2hxN0Nub05RZnh1LVU1MlpzUjNtQU9lS1B5SUk0N2JkYU95OGdKMHF6ZTdLazN1R3UzYzlxUjBWSzM4bnVhb2pzUFU4ajlPQUhiTm5mTC03NmU0a3d5WTBMYzNhR0gwcEVVbW1VcDZPT25EU0l2V243UTFzbw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "BIS가 스테이블코인 쓰임새가 송금·틈새결제에 그친다고 평가했다.",
+        "토큰화 자산 결제는 주로 은행예금으로 이뤄진다고 봤다."
+      ],
+      "insight": "스테이블코인과 예금토큰 중 해외송금·정산에 먼저 붙일 수단 우선순위 재검토.",
+      "importance": 2
+    },
+    {
+      "id": "7d0702668b97952d9969f0e43b1d296b2dc17585",
+      "title": "강원랜드, 얼굴인식 간편결제로 강원권 혁신 경진대회 2년 연속 수상",
+      "source": "신아일보",
+      "publishedAt": "2026-12-20T08:19:09+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BMnJ2dzZYNEVRdDVxUkF0dDRpWG04UGt5WURGQjVJWVZBNk5EamJRSTREWHFKNUhJdGRYN0NwTElCeUVmUXFlUUFZajVySEx5YkdDQ0VNMVhvUGliZHRKRjhlQklQdHI0OVVOTTl0eU4?oc=5",
+      "category": "payment",
+      "summary": [
+        "강원랜드가 얼굴인식 간편결제로 강원권 혁신 경진대회에서 2년 연속 상을 받았다."
+      ],
+      "insight": "리조트형 폐쇄 상권의 얼굴결제 사례로 오프라인 생체결제 적용 후보 업종 목록 보강.",
+      "importance": 1
+    },
+    {
+      "id": "b8fd844f27a5413d8d21cc0a1980f24fb3794ef4",
+      "title": "한국의 x402 인프라, 어디까지 왔나… 결제 기업·금융권 '투트랙'과 2027년 규제 과제",
+      "source": "블록체인투데이",
+      "publishedAt": "2026-12-20T08:00:41+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NSzdncWVzUG11N3NTeUJWdjFaUkp1bnJZSE1lYlV0NVZhN2lCcjlFbEZlSDYzRjRpdGY3NkNidTRhcWdYdFVkRGgyNU8wcDA1Mk1tMjE1dFlYRFpFSEZIUExUVXY4MnM0VWdCZGxaSmU?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "국내 x402 결제 인프라가 결제 기업과 금융권 투트랙으로 준비되고 있다는 분석이다.",
+        "2027년 규제 과제도 함께 짚었다."
+      ],
+      "insight": "x402 연동을 준비 중인 국내 결제사 목록을 정리하고 우리 API와의 호환 여부 점검.",
+      "importance": 2
+    },
+    {
+      "id": "db7dd26aad3d366b58da4bf68a8303c3156907ea",
+      "title": "AI 에이전트 시대 성큼…네·카·토, 결제시장 선점 전략은",
+      "source": "뉴시스",
+      "publishedAt": "2026-12-20T07:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3TkVLbmh1bDNQMEUxbFVKQUVjYnZaTlY3azVIMzg0UmVxbTdyOFk2ZGNiS01xWEJqdmZPbWIyU3d4RW94S1JqV0I1bkg3NGM4ZUZDeXN2YnJTWTM4ZHNwQdIBeEFVX3lxTE1ISkNiX1NDQzF2VXRSSEppWlVjVWdrSWhaTTJGLUJGdnE2SmhOR3d2M2VUY2tPY3FGckQzei1ORlpoaXoxdFJTNGZMUDBBdmxKaTByRGtsSlQ4ZVZVdml3VFIyUFN4aFNWYUZZUzI3OVRaZTNJN0k1LQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "네이버·카카오·토스가 AI 에이전트 결제시장 선점 전략을 내놓고 있다."
+      ],
+      "insight": "네·카·토 에이전트 결제 전략을 결제 위임·인증 방식 기준으로 나눠 비교.",
+      "importance": 2
+    },
+    {
+      "id": "ae16af0b1d1e267b0c24e8bed2299d283e3a291d",
+      "title": "네이버 최수연 AI 비서 '버드'로 쇼핑사업에 날개 달까 : 추천 넘어 구매·결제 실행까지",
+      "source": "허프포스트코리아",
+      "publishedAt": "2026-12-20T07:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81aVpCcjZ5RmduVlNFUU42b1JDTlQ1T3dPWGRYcnVHWHhJQXgweDhXU0JRS0tHMzY3V1pPYTVuTG5yNVB2LTJoVF9MMUVDRmEwSjJCRWhhUQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "네이버가 AI 비서 '버드'로 추천을 넘어 구매·결제 실행까지 노린다."
+      ],
+      "insight": "버드가 네이버페이 외 결제수단을 열어둘지 확인하고 외부 PG 연동 여지 점검.",
+      "importance": 2
+    }
+  ]
+}
