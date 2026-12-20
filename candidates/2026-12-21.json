@@ -2,11 +2,101 @@
   "date": "2026-12-21",
   "window": {
     "from": "2026-12-20T07:00:00+09:00",
-    "to": "2026-12-20T09:55:12+09:00"
+    "to": "2026-12-20T17:06:39+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "4961572ae3fafe17bdf2dc044cc2b4382db9a037",
+      "title": "신한카드, 에이전틱 AI 생태계 발전 공로 장관 표창",
+      "source": "한국금융경제신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE02eE45ZjV3THFIRTRHY3pGOEZ5Y2VUNGZhcHJDSEJBMTNwUmFudm9yZmRUTEpmVnVmYkFXc18zcWh3bkxibWUxa05oOU9fM1AxZGNRcU1HRDB6dVRjaVllcXJ2M2VxWU11YVBiU9IBcEFVX3lxTE5mWTJoNGxOR2RqQTl6RFdGUnQ0NTVUTFd1QXJKMk9pQ2p3X1k5X0JFZ3VyX0V5cGVZR2l0UHhleHBPS25qVTRaZ3dqblU2b2c2TzlSUmpxS2UtUGlrakVtYjVwTklQUGI0MzExa2JWaHo?oc=5",
+      "publishedAt": "2026-12-20T16:12:27+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "690da6f036ca0f335d0f32def69fff183ea90b92",
+      "title": "안우진도 좋아요 통산 타율 0.250 수비형 중견수에 55억 오버페이? 158㎞ 특급 신인 날아간 1승을 기억하라",
+      "source": "머니투데이",
+      "description": "지난 5월 24일 서울 잠실야구장. 키움 히어로즈의 전체 1순위 신인 박준현(19)은 최고 시속 158㎞의 빠른 공을 앞세워 LG 트윈스 타선을 압도했다. 5⅔이닝 4피안타 3볼넷 8탈삼진 3실점으로 시즌 2승을 눈앞에 뒀다. 키움이 4-3으로 앞선 9회말 2사 주자 없는 상황. 마무리 투수 카나쿠보 유토(27)가 대타 이재원(27)에게 평범한 뜬공을 유도했다. 2루수와 중견수, 우익수가 모두 달려왔으나 누구도 공을 잡지 못했다. 기록은 2루타. 이후 유토가 홍창기(33)에게 볼넷, 박해민(36)에게 끝내기 스리런을 허용하면서 키움은 4-6으로 역전패했다....",
+      "link": "https://www.mt.co.kr/sports/2026/12/20/2026122012101259699",
+      "publishedAt": "2026-12-20T15:10:36+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "354cdc185e738659b38c0188323c3d18977f5a2e",
+      "title": "소시에테제네랄, 세계 최초로 자체 스테이블코인으로 내부 정산",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrM2hrWmZFcmJZejgzdUZzbF9ib3dURFlkV1hweEl3dVgzUjNtZ0dNUGEwcEQ1T3MydjlEb3U5b3F5MVRyQVlLX3JrTlVmdEtx?oc=5",
+      "publishedAt": "2026-12-20T14:04:59+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "38dd2b0ae3d81ca967db5e7b7b2e180f20ff3123",
+      "title": "[마켓] 예금토큰 9개 은행 채비…원화 스테이블코인은 지분 공방",
+      "source": "자본시장뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5uQlRLZlV4TXFMclNMNWEzcTBDeE9RcW1ndXZJS1ZHaGdvYjZPSDdFWTJLb2xEYkFQdzhnbnlnTVRoMTN3T2h0SXdjWlBvTXZNUUl5OWVWZW9uSVlvbFY0WjBRTXlyd1cx?oc=5",
+      "publishedAt": "2026-12-20T13:00:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "e39a5d1b5de4032ff8ff0b9ca4a8963374ca16c7",
+      "title": "신한카드, AI 결제 혁신 공로 과기부총리 표창",
+      "source": "PRESS9",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9qeWNndnRRRHFINDlrc0doNUUzNjB5V2w5WVB5M0JraXE3Tnpqbng5bG9WdVdSU29tWDdURFl5d0FQalVmRVZEdkQzeUtCS0Q5V0tDOTZfcUlJc3hlNm9uaWNsdUk4UQ?oc=5",
+      "publishedAt": "2026-12-20T12:29:14+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "8de7bb90ef23e7e0c49ed24e741af4cb2fc69d0a",
+      "title": "포스코이앤씨, 바르샤바 소각로 정산 마무리…채권 1451억 정리",
+      "source": "블로터",
+      "description": "포스코이앤씨가 폴란드 바르샤바 소각로 공사의 정산을 마무리하고 이 현장 매출채권 1451억원을 모두 정리했다. 1분기에는 공사 기간 오른 물가를 반영한 물가변동비를 받아 채권이 1094억원 줄었다. 6월 말 남은 363억원은 일부를 지체상금 합의로 정산하고 나머지를 현금으로 받았다.20일 건설업계에 따르면 포스코이앤씨의 바르샤바 소각로 현장 매출채권은 2025년 말 1451억원에서 2026년 3월 말 357억원으로 줄었다. 6월 말 363억원이던 채권은 9월 말 0원이 됐다. 3월 말과 6월 말 채권은 즈워티로 바꾸면 모두 약 88",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=681778",
+      "publishedAt": "2026-12-20T12:00:05+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "72774bdb6ad4a3461cb76d139bbcbc319a7060be",
+      "title": "[에이전틱 AI 커넥트] 상품 검색부터 결제까지 AI가…내년 55억원 규모 커머스 실증 추진",
+      "source": "전자신문",
+      "description": "정부가 내년 인공지능(AI) 에이전트가 이용자를 대신해 상품을 검색하고 주문과 결제까지 수행하는 서비스 실증을 본격화한다. AI 에이전트의 잘못된 판단이나 행동으로 발생할 수 있는 금전적 피해와 데이터 손실을 사전에 예방하기 위한 오픈랩도 운영한다. 한국지능정보사회진흥원(NIA)과 정보통신산업진흥원(NIPA), 정보통신기획평가원(IITP), 한국정보통신기술협회(TTA)는 18일 열린 '에이전틱 AI 커넥트 2026'에서 이 같은 내용을 담은 내",
+      "link": "https://www.etnews.com/20261220000034",
+      "publishedAt": "2026-12-20T12:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "42f63576319f900f9014cacfaa36ba561bfe9e70",
+      "title": "AI가 대신 쇼핑·결제…카드업계 시장 선점 경쟁",
+      "source": "포쓰저널",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LbEwxZ0lFWXB3RTdlemVIRkZXQnRWb3FGZk05X3ZlSDRvdUZJcTE2M1RDeDdQdWJUYnJzZ25HUGR2c3hQendoN0V1SS1rUlpPOUZSemo1TTlIOXlaUi1hMmNNUHM?oc=5",
+      "publishedAt": "2026-12-20T10:57:09+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "f811417f127acb3fd263fbeca94dbb4df3255d1b",
+      "title": "스트라이프, AI 에이전트 쇼핑에 추천 수수료 도입 테스트...최대 50%",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nbThINDQ3SlBvWk5TV0FBTmh3bXJLdXlkMldSbnhlbmxLak4wZWt5VkNGa3NJU1ZxRW1tOFI1S3JaQjl5QXVsamRDTzNxSVVyaDJYZXBacXdaaE9VNG9VVVp2U0Nkd25tZkM2OTRTOTRrY3c?oc=5",
+      "publishedAt": "2026-12-20T10:51:54+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "88f7e05401d4f9b31fdac6418cb681db7d22f0a0",
+      "title": "美 스테이블코인 업체들, 지니어스법 시행 앞두고 금융범죄 대응 나서",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE13TlZKd2ZaMUY5OVFsOUgycFBxZXZmSVIwLWMxT2lOVzV4R3VpT3NYM1RTZXBpcmxsSFc1SElCTVFETUhDZzR5cFFWYXJUQUk2?oc=5",
+      "publishedAt": "2026-12-20T10:26:07+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
     {
       "id": "a47f8d4db400b7760d8c2b952bf63b79556873d6",
       "title": "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속",
@@ -24,6 +114,15 @@
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaDJXT2hxN0Nub05RZnh1LVU1MlpzUjNtQU9lS1B5SUk0N2JkYU95OGdKMHF6ZTdLazN1R3UzYzlxUjBWSzM4bnVhb2pzUFU4ajlPQUhiTm5mTC03NmU0a3d5WTBMYzNhR0gwcEVVbW1VcDZPT25EU0l2V243UTFzbw?oc=5",
       "publishedAt": "2026-12-20T09:05:03+09:00",
       "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "d0ce89c90a928aa169c648118a2f47e3ea811b4e",
+      "title": "카카오페이, 스미싱·악성앱까지 잡는다…생활 보안 확대",
+      "source": "전자신문",
+      "description": "카카오페이가 이용자의 일상적인 디지털 환경까지 보안 관리 영역을 확대한다. 스미싱과 악성 애플리케이션(앱), 개인정보 유출 등 금융사고로 이어질 수 있는 위험 요소를 사전에 점검할 수 있도록 보안 서비스를 강화했다. 20일 업계에 따르면, 카카오페이는 별도 보안 앱을 설치하지 않고도 카카오페이에서 개인정보와 스마트폰 보안 상태, 인터넷 접속 환경 등을 종합적으로 점검할 수 있도록 했다. 카카오페이는 문자메시지나 모바일 메신저로 받은 인터넷 주소",
+      "link": "https://www.etnews.com/20261218000287",
+      "publishedAt": "2026-12-20T09:00:00+09:00",
+      "feed": "전자신문"
     },
     {
       "id": "7d0702668b97952d9969f0e43b1d296b2dc17585",
