@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-21",
+  "window": {
+    "from": "2026-12-20T07:00:00+09:00",
+    "to": "2026-12-20T09:55:12+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "a47f8d4db400b7760d8c2b952bf63b79556873d6",
+      "title": "단일 표준 없는 AI 에이전트 결제…美 빅테크 '생태계 묶기' 가속",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vQmZxMHphcW9QMUtfY2xsTnp2VnE2QWl0SXlfZ0FMaDNFbkdpcUs4cm5mSjU0RnIzc2RXNXI0T19ONW5ZTGFBb1c1c0NDNlc4RGZPbzhR?oc=5",
+      "publishedAt": "2026-12-20T09:26:03+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "6f3b8d9bca1f52569d6b600e919efcbaaa5788e2",
+      "title": "BIS \"스테이블코인, 송금·틈새결제 그쳐…토큰화자산 결제는 주로 은행예금\"",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPaDJXT2hxN0Nub05RZnh1LVU1MlpzUjNtQU9lS1B5SUk0N2JkYU95OGdKMHF6ZTdLazN1R3UzYzlxUjBWSzM4bnVhb2pzUFU4ajlPQUhiTm5mTC03NmU0a3d5WTBMYzNhR0gwcEVVbW1VcDZPT25EU0l2V243UTFzbw?oc=5",
+      "publishedAt": "2026-12-20T09:05:03+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "7d0702668b97952d9969f0e43b1d296b2dc17585",
+      "title": "강원랜드, 얼굴인식 간편결제로 강원권 혁신 경진대회 2년 연속 수상",
+      "source": "신아일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BMnJ2dzZYNEVRdDVxUkF0dDRpWG04UGt5WURGQjVJWVZBNk5EamJRSTREWHFKNUhJdGRYN0NwTElCeUVmUXFlUUFZajVySEx5YkdDQ0VNMVhvUGliZHRKRjhlQklQdHI0OVVOTTl0eU4?oc=5",
+      "publishedAt": "2026-12-20T08:19:09+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "b8fd844f27a5413d8d21cc0a1980f24fb3794ef4",
+      "title": "한국의 x402 인프라, 어디까지 왔나… 결제 기업·금융권 '투트랙'과 2027년 규제 과제",
+      "source": "블록체인투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NSzdncWVzUG11N3NTeUJWdjFaUkp1bnJZSE1lYlV0NVZhN2lCcjlFbEZlSDYzRjRpdGY3NkNidTRhcWdYdFVkRGgyNU8wcDA1Mk1tMjE1dFlYRFpFSEZIUExUVXY4MnM0VWdCZGxaSmU?oc=5",
+      "publishedAt": "2026-12-20T08:00:41+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "db7dd26aad3d366b58da4bf68a8303c3156907ea",
+      "title": "AI 에이전트 시대 성큼…네·카·토, 결제시장 선점 전략은",
+      "source": "뉴시스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3TkVLbmh1bDNQMEUxbFVKQUVjYnZaTlY3azVIMzg0UmVxbTdyOFk2ZGNiS01xWEJqdmZPbWIyU3d4RW94S1JqV0I1bkg3NGM4ZUZDeXN2YnJTWTM4ZHNwQdIBeEFVX3lxTE1ISkNiX1NDQzF2VXRSSEppWlVjVWdrSWhaTTJGLUJGdnE2SmhOR3d2M2VUY2tPY3FGckQzei1ORlpoaXoxdFJTNGZMUDBBdmxKaTByRGtsSlQ4ZVZVdml3VFIyUFN4aFNWYUZZUzI3OVRaZTNJN0k1LQ?oc=5",
+      "publishedAt": "2026-12-20T07:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "ae16af0b1d1e267b0c24e8bed2299d283e3a291d",
+      "title": "네이버 최수연 AI 비서 '버드'로 쇼핑사업에 날개 달까 : 추천 넘어 구매·결제 실행까지",
+      "source": "허프포스트코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81aVpCcjZ5RmduVlNFUU42b1JDTlQ1T3dPWGRYcnVHWHhJQXgweDhXU0JRS0tHMzY3V1pPYTVuTG5yNVB2LTJoVF9MMUVDRmEwSjJCRWhhUQ?oc=5",
+      "publishedAt": "2026-12-20T07:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    }
+  ]
+}
