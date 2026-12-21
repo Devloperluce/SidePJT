@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-22",
+  "window": {
+    "from": "2026-12-21T07:00:00+09:00",
+    "to": "2026-12-22T00:11:55+09:00"
+  },
+  "generatedAt": "2026-12-22T07:38:34+09:00",
+  "overview": {
+    "headline": "AI 결제는 책임 기준, 코인 결제는 제휴·등록 경쟁",
+    "points": [
+      "카드업계 공동 대응과 정부 사업 평가 체계가 '무단 결제' 책임을 정면으로 다룬다.",
+      "카카오페이·헥토·원스토어가 각각 제휴·등록·앱마켓으로 코인 결제에 다가선다.",
+      "GLN의 QR 확대와 헥토의 의료 결제로 방한 외국인 결제 수단이 넓어진다."
+    ]
+  },
+  "top3": [
+    "6bd90bb23bb4abd26f44da9417dbca1ea6535ea6",
+    "ca9102ea4da6510119a9e3c9c5f09d283561c899",
+    "004d534895ba9eca19f1ced58838da54d360aee2"
+  ],
+  "items": [
+    {
+      "id": "de8ed402dabf24229af732e1d4030f18c196328e",
+      "title": "스테이블코인 결제 ‘네이버티브’, 사라지고 있다",
+      "source": "深潮TechFlow",
+      "publishedAt": "2026-12-21T22:03:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQRUtySmh5TUQxa2t6X0NRaWFaRHJOYXNLcllBWGlaM3B6cGtnRG96b1g3c1BxNERTMmZXVXJERmY2SDhaaU8tTjNFWWhDS1JqTzBISWNLckZvN0x6NWVMUmxyQ3E1cnI0c2JHQTRscEFYRURTZ3NQZ3AzWFBkWUx5TUo0dVV1YUNxdkJlSFlqUExFMGFFbGk0dA?oc=5",
+      "category": "payment",
+      "summary": [
+        "스테이블코인 결제에서 '네이티브' 방식이 사라지고 있다는 분석이 나왔다."
+      ],
+      "insight": "스테이블코인 결제 도입안을 지갑 직접 결제와 기존 결제망 연동으로 나눠 장단점 비교.",
+      "importance": 1
+    },
+    {
+      "id": "6bd90bb23bb4abd26f44da9417dbca1ea6535ea6",
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 개발 타진…발행 주체·출시 시점은 비공개",
+      "source": "위키트리",
+      "publishedAt": "2026-12-21T22:01:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PY21BSmVVR1NPNlZTa0VCdU8tWER2TGxWU08zWHFtVlZVekZfWGVhc3RPWmVaMnQ2M0NaM2FGaDZ4bmVFeG95WmZFR3ZaMnYwSU5xYzBn?oc=5",
+      "category": "payment",
+      "summary": [
+        "카카오페이가 코인베이스와 원화 스테이블코인 개발을 타진하고 있다.",
+        "발행 주체와 출시 시점은 공개하지 않았다."
+      ],
+      "insight": "카카오페이가 발행사·유통사·결제 지갑 중 어느 역할을 맡을지 나눠 우리 제휴 시나리오 작성.",
+      "importance": 3,
+      "why": [
+        "원화 스테이블코인은 발행 주체와 지분 구조 이견으로 제도화가 늦어지고 있다.",
+        "성사되면 간편결제사가 해외 거래소와 손잡고 발행 경쟁을 앞당길 수 있다."
+      ]
+    },
+    {
+      "id": "506de54383ee583997a1964c43e3000dbca86af3",
+      "title": "토스뱅크, 장외파생상품 투자매매업 인가 획득",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-21T18:17:40+09:00",
+      "link": "https://www.fnnews.com/news/202612211817396771",
+      "category": "market",
+      "summary": [
+        "토스뱅크가 금융위에서 장외파생상품 투자매매업 인가를 받았다.",
+        "이자율·통화 기초 상품이 대상이며 인터넷은행 중 처음이다.",
+        "금리·환율 변동에 따른 손익 관리와 외화 자산 운용에 활용한다."
+      ],
+      "insight": "우리 외화 정산에서 환율 확정 시점과 환차손 부담 주체를 정리하고 헤지 필요 구간 표시.",
+      "importance": 2
+    },
+    {
+      "id": "25dd1efc98f2945abcad1e23fcdc659bbe7d6b23",
+      "title": "AI 에이전트도 '운전면허' 딴다…무단 결제 한 번이면 불합격",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-21T17:59:06+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261221174737",
+      "category": "ai_agent",
+      "summary": [
+        "슈어소프트테크 컨소시엄이 AI 에이전트 안전·신뢰 평가 체계를 21일 공개했다.",
+        "100번 중 99번 성공해도 승인 없이 한 번 결제하면 불합격이다.",
+        "과기정통부 소관 사업으로 정부출연금 18억원이 들어갔다."
+      ],
+      "insight": "에이전트 결제 흐름에서 이용자 승인 없이 결제 API가 호출되는 경로가 있는지 점검.",
+      "importance": 2
+    },
+    {
+      "id": "eaa7c92b7d0129821cde06c875d3bec8087881ed",
+      "title": "박상진 네이버페이 대표, ‘피클’發 결제 주도권 경쟁에 네이버 쇼핑 연계 강화로 대응 [페이사 AI 에이전트 전략]",
+      "source": "한국금융신문",
+      "publishedAt": "2026-12-21T17:28:43+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pVGxIa0VXX3M0R1lxNnhsQVRCWkI3U2ZKRGpFc2hWQzRnWlllLV9VTklUQlAwX19xYjc3N2lQNzZDcHNGYVp6OUU1ZEU0YUJETEo0NFZ0SkFKSzVLVkwxSHZzMmluaTlaY09wa1F6NlFKeVJTU3ZWWk5FVEg?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "네이버페이가 '피클'이 촉발한 결제 주도권 경쟁에 쇼핑 연계 강화로 대응한다."
+      ],
+      "insight": "네이버 쇼핑 안팎에서 네이버페이 결제 단계와 혜택 차이를 비교해 외부몰 대응 포인트 정리.",
+      "importance": 2
+    },
+    {
+      "id": "4aeee43e9a573345a7bf064c310846c2cfb4b1fe",
+      "title": "GLN 인터내셔널, 방한 외국인 대상 QR결제 서비스 6개국으로 확대!",
+      "source": "파이낸셜리더스",
+      "publishedAt": "2026-12-21T17:03:47+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YcGotQmFXTHhOQzVWNktDWTVvYjFPdGQ5UFhCSXR0SzJPbWVoTnJRWm1jcTZnUjlFOWNWcXBuNUdIN3ZmbjU3bG9VOFZEejYzdlo5RG9JYkFXbV8yMURMLTNaS2FmeHB5VWc?oc=5",
+      "category": "payment",
+      "summary": [
+        "GLN 인터내셔널이 방한 외국인 대상 QR결제 서비스를 6개국으로 확대했다."
+      ],
+      "insight": "GLN 대상 6개국을 우리 가맹점의 외국인 결제 국가 비중과 대조해 QR 연동 우선순위 정리.",
+      "importance": 2
+    },
+    {
+      "id": "38b2ed9c99be732650375ea5875c8958f2597afc",
+      "title": "[페이스페이 체험기] 담배도 깎아준 토스 페이스페이···'할인 제외' 안내 무색",
+      "source": "스마트비즈",
+      "publishedAt": "2026-12-21T15:26:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QYjJYYzA3RThXVWxMelN4NDBvT2VYS0wzTmhQdEFMY0k4YkJpRmdRMlNUMmV1b0JNYnJNTkFadXNqLVA1M29fdzVQME1VNHpyZXZLTFc1VWg1LU5EZk1RbFdtcEt0UE5uNFdDYQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "토스 페이스페이 체험기에서 할인 제외로 안내된 담배까지 할인된 사례가 나왔다."
+      ],
+      "insight": "우리 프로모션의 할인 제외 품목이 POS와 결제 승인 중 어느 단계에서 걸러지는지 점검.",
+      "importance": 1
+    },
+    {
+      "id": "1c4caa4157d44000543b734e14344657c347afba",
+      "title": "금융위, 4분기 혁신금융서비스 지정 신청 접수…핀테크 규제 혁신 지원",
+      "source": "thedailyeconomy.kr",
+      "publishedAt": "2026-12-21T15:15:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wWi1RRG94bTdWTXpfMWFNdC1xY0RLRmNWNzBDc0Nmdm1DZE1jalJkLWExYUVmcTJweU1GNDctWUV6MUg4T3FEdmR0M25sRlJkelF6WF9DY3JwWTdTTmwzOE9SSVl3OXdBR1BSSHpYdzA?oc=5",
+      "category": "regulation",
+      "summary": [
+        "금융위원회가 4분기 혁신금융서비스 지정 신청을 받는다."
+      ],
+      "insight": "규제에 막힌 기획안을 추려 이번 4분기 접수 마감일과 신청 요건에 맞는지 대조.",
+      "importance": 2
+    },
+    {
+      "id": "2a9d0b6cf1cc8131cb267df3090bfdb30d39ad68",
+      "title": "무실적·생활영역·간편결제 ‘3박자 캐시백’…우리카드, ‘교보SBI 우리체크’ 출시",
+      "source": "더페어",
+      "publishedAt": "2026-12-21T14:45:06+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1zcGkwM0JGRUNzUUhUa1FWNnZ0MkczTHdBenBTbnAyNzVOSUk3NlFGQ3F0VnpmdjdzRWtUT2pGMlU5cGIyamd0bDBubFpTSGF6YmZnV19JLWpRdEF2N0VIaktSLWlNa2U2aGFWcGtsUkvSAXRBVV95cUxNZXJBMmQ1dFd1LXZMVU5ibnJ3N25uZGR5VUZfaU1fT1g3dnBVUGNJZ0o5Z1gxb1hUX015YkxLcndiZndMQ0JjT0s0M29lUUhNZFRYbGxIOXlnTGF3NnNDWWc1WjB2ODY2bktIZnAyUFM2NEE5Yw?oc=5",
+      "category": "payment",
+      "summary": [
+        "우리카드와 교보SBI저축은행이 '교보SBI 우리체크'를 내놨다.",
+        "전월 실적 조건 없이 커피·장보기·출퇴근과 간편결제에 캐시백을 준다."
+      ],
+      "insight": "캐시백 대상 간편결제 목록에 우리 결제수단이 들어가는지 상품 안내장에서 확인.",
+      "importance": 1
+    },
+    {
+      "id": "ca9102ea4da6510119a9e3c9c5f09d283561c899",
+      "title": "카드사 임직원 77.5% “AI 결제 시대, 법제 여전히 미비”…카드업계 내년 초 공동 대응 나선다",
+      "source": "헤럴드경제",
+      "publishedAt": "2026-12-21T14:16:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQdXRFREs1dzIxcGhDQ1VKQ1NsOFM2ck56dVRJaXkzSVpaTnMxbWNWSHFZdU00NlJuQzA5b3M4ZHdjYzU3eWV4X3ptWXNVRl9CZm1sWkh3?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카드사 임직원 77.5%가 AI 결제 관련 법제가 여전히 미비하다고 답했다.",
+        "카드업계는 내년 초 공동 대응체계를 마련한다.",
+        "AI가 잘못 결제했을 때의 책임을 가릴 공통 기준이 핵심이다."
+      ],
+      "insight": "AI 대리결제 분쟁 때 이용자·에이전트·카드사·PG의 책임을 나눈 표를 만들고 약관 공백 표시.",
+      "importance": 3,
+      "why": [
+        "현행 카드 결제 규정은 이용자 본인이 직접 결제하는 상황을 전제로 만들어졌다.",
+        "공통 기준이 나오면 PG도 승인 기록과 분쟁 처리 절차를 맞춰야 할 수 있다."
+      ]
+    },
+    {
+      "id": "85d587ffcaceaf869cbdcae105d56eded708fe8a",
+      "title": "놀유니버스 \"외부 AI 에이전트 연동 확대…예약·결제는 신중\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-21T13:53:33+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYSTRVdnNEMk95NGpNU1N5SlQxVXRCUm8tZWhFcjByMGtlUnFobXZwLWVrU2lucXlpSXF3cEQ2RE5sb1pMLXpTbEJmS2xfWC0wUlVRdFZ3?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "놀유니버스가 외부 AI 에이전트 연동은 넓히되 예약·결제는 신중히 접근한다."
+      ],
+      "insight": "에이전트에 여는 기능을 조회·예약·결제로 나누고 단계별 개방 조건을 놀유니버스와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "56368f4332142e550187efaeba703e962caa5e20",
+      "title": "[무엇이든 리뷰] “오늘 저녁 뭐 먹지?” AI에 묻고 요기요서 한 번에 결제",
+      "source": "전자신문",
+      "publishedAt": "2026-12-21T13:49:52+09:00",
+      "link": "https://www.etnews.com/20261221000251",
+      "category": "payment",
+      "summary": [
+        "요기요가 이달 통합 장바구니 결제 기능을 도입했다.",
+        "여러 가게에서 고른 음식을 주문하는 번거로움을 줄이려는 기능이다.",
+        "AI 에이전트 연동으로 메뉴 고르는 과정도 돕는다."
+      ],
+      "insight": "여러 가게를 한 번에 결제할 때 부분취소와 가게별 정산 분리를 우리 API가 지원하는지 확인.",
+      "importance": 2
+    },
+    {
+      "id": "2dd13c403278d43332f8b4fb66413fabc5281daa",
+      "title": "[금융의 미래 ②] 에이전트 AI와 결합…주문·결제·투자까지 '척척'",
+      "source": "뉴스워치",
+      "publishedAt": "2026-12-21T13:47:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zTXJGUmJMTDc2OVZzV0NJMTNxVk5SN3N4NGJVRTg0dEVNRHBYc1c3ZWEwdjBKdUlXQjI2ZkJRbmxQNlpnU2VNZXA3V2VNbUVwQTV0bl9qa2JQQW1XOHJSMlgzejB4bmk1?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "에이전트 AI가 주문·결제·투자까지 맡는 금융의 변화를 짚은 기획 기사다."
+      ],
+      "insight": "주문·결제·투자 중 에이전트에 한도를 정해 맡길 업무와 매번 승인받을 업무를 구분.",
+      "importance": 1
+    },
+    {
+      "id": "5a10eaca20b4c794f384272439a40c278ffcc4f9",
+      "title": "[2026 블록체인 업계 회고]⑥ 정구태 인피닛블록 대표 “지급결제, 금융권 블록체인 표준 만들겠다”",
+      "source": "이투데이",
+      "publishedAt": "2026-12-21T13:38:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4bHlENVFBZWpmUXFSYXVpRHU0dGNhOXBZMzc4bU1HYjVkR1Zoby1ZVzZxM1hwWGN0eVFVRkhvZjhxR244WFRGeXdYRHByMm9Rc1RabQ?oc=5",
+      "category": "settlement",
+      "summary": [
+        "정구태 인피닛블록 대표가 지급결제 분야 금융권 블록체인 표준을 만들겠다고 밝혔다."
+      ],
+      "insight": "인피닛블록이 말하는 표준이 지갑·정산·수탁 중 어디까지인지 인터뷰에서 확인.",
+      "importance": 1
+    },
+    {
+      "id": "004d534895ba9eca19f1ced58838da54d360aee2",
+      "title": "헥토월렛원, 'K-의료' 외국인 결제에 스테이블코인 활용 추진",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-21T11:09:02+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261221110246",
+      "category": "settlement",
+      "summary": [
+        "헥토월렛원이 개정 외국환거래법에 따른 가상자산이전업 등록을 마쳤다.",
+        "방한 외국인의 국내 의료비 결제에 스테이블코인을 쓰는 사업을 먼저 추진한다.",
+        "등록 사업자는 이전 내역을 한국은행 외환전산망에 보고해야 한다."
+      ],
+      "insight": "외국인 스테이블코인 결제를 받을 때 직접 등록과 등록 사업자 제휴의 요건·비용을 비교.",
+      "importance": 3,
+      "why": [
+        "개정 외국환거래법은 국경 간 가상자산 이전 사업자에게 등록 의무를 지웠다.",
+        "등록 사업자가 나오면서 해외 스테이블코인 결제가 제도 안에서 시도될 수 있다."
+      ]
+    },
+    {
+      "id": "6213c43afaf59772fd8f1bdc073b0c6196635a1d",
+      "title": "장현국의 부산행…원스토어, 스테이블코인 결제로 글로벌 플랫폼 확장",
+      "source": "비온미디어",
+      "publishedAt": "2026-12-21T10:59:23+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE42RmxwVEJnRFJLNGhvb2pPcEwwNnd4UUluWkhFcUlOaEQwb182ejgwc29TY2xfYWt0SnM4aXhudU1xZHlwXzJwQUVFSmFIRXFVekxNSFJKZjdnOVlCQXF5eTZoREhEWmfSAWtBVV95cUxOTUdKTWhoMWFSNU9rOXYzY0twcGNiZTBKVUdZczh3YzA2NEZtUFY5WGljcDF3Q0hRWGNNM3dGeFZlNTdZUHZyOTZzU0tneVhQN0pvMkpFc3hGTU5xR0Y3eTVRYW5UUGdOeG9ZYw?oc=5",
+      "category": "payment",
+      "summary": [
+        "장현국 대표가 이끄는 원스토어가 스테이블코인 결제로 글로벌 플랫폼 확장에 나선다."
+      ],
+      "insight": "앱마켓 인앱결제에 스테이블코인을 붙일 때 환불·개발사 정산 통화를 어떻게 정할지 질문 정리.",
+      "importance": 2
+    }
+  ]
+}
