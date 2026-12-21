@@ -2,11 +2,182 @@
   "date": "2026-12-22",
   "window": {
     "from": "2026-12-21T07:00:00+09:00",
-    "to": "2026-12-21T08:31:17+09:00"
+    "to": "2026-12-21T14:35:41+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "a9c312d01dc7a3f67a3e9460d0ef68c1c088f8df",
+      "title": "효성·헥토이노베이션, OLED 초박형 편광필름 출시·외국인 의료 스테이블코인 결제",
+      "source": "라이센스뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBvaUprWXNuZUFUUHcxOXI5TVNSZy13ZV9DdFBSSFgtQy16bEgzaXNKb1dWUEdzVTBBZlRkSGU3YkJUMDFzdEFrZFhYN1VtNEhpRm55NHgzd2J4UGxib1VORWk0UHVGaEhkRGpZ?oc=5",
+      "publishedAt": "2026-12-21T14:30:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "66a75c167d3de10a235afbf4f8c1db9bb4ea6dce",
+      "title": "토스뱅크, 장외파생상품 거래 길 열렸다…인터넷은행 최초",
+      "source": "매일경제",
+      "description": "토스뱅크가 다른 은행이나 증권사와 금리·환율 관련 장외파생상품을 직접 거래할 수 있게 됐다. 토스뱅크는 금융위원회로부터 장외파생상품 투자매매업 인가를 받았다고 21일 밝혔다. 인터..",
+      "link": "https://www.mk.co.kr/news/economy/12239205",
+      "publishedAt": "2026-12-21T14:24:36+09:00",
+      "feed": "매일경제"
+    },
+    {
+      "id": "04dde2f04a9e8bb800f84867c4b84956c71e2645",
+      "title": "AI가 상품 선택부터 카드 결제까지…카드업계, 내년 초 공동 대응체계 마련",
+      "source": "폴리뉴스 Polinews",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KVXZVTDB5bWdObU0zSkJVYUdvdVVObjVGT0t3UUoxR2tYTnZtRFJsTmZ2Qlc3YVplR3dUcGtwMXdLYkcyRmxLMGFuU0VRaEdOT3ZiblQwc05NOG91Y3psWUVJU2hvUFFLSnVfWFNn?oc=5",
+      "publishedAt": "2026-12-21T14:18:49+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "ca9102ea4da6510119a9e3c9c5f09d283561c899",
+      "title": "카드사 임직원 77.5% “AI 결제 시대, 법제 여전히 미비”…카드업계 내년 초 공동 대응 나선다",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBQdXRFREs1dzIxcGhDQ1VKQ1NsOFM2ck56dVRJaXkzSVpaTnMxbWNWSHFZdU00NlJuQzA5b3M4ZHdjYzU3eWV4X3ptWXNVRl9CZm1sWkh3?oc=5",
+      "publishedAt": "2026-12-21T14:16:37+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "b27c38b099138481f11fa0b251af0734e34bffd2",
+      "title": "카카오페이, 코인베이스와 원화 스테이블코인 사업 협력",
+      "source": "이코노미사이언스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE00M1N1eHhrMWRYdDJ0ZHE5VDFPLU9SYzN6Tl9pTFp3WGtTOG9yZmpPMjZLanB0aUpGRG1TcGlNX3padEQ1RGNLQ19kMWN0b3F5cEJpYmt6eG50eDFLMFVqMG0yU3NXeC1YajdRSmFrWQ?oc=5",
+      "publishedAt": "2026-12-21T14:01:38+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "85d587ffcaceaf869cbdcae105d56eded708fe8a",
+      "title": "놀유니버스 \"외부 AI 에이전트 연동 확대…예약·결제는 신중\"",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYSTRVdnNEMk95NGpNU1N5SlQxVXRCUm8tZWhFcjByMGtlUnFobXZwLWVrU2lucXlpSXF3cEQ2RE5sb1pMLXpTbEJmS2xfWC0wUlVRdFZ3?oc=5",
+      "publishedAt": "2026-12-21T13:53:33+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "56368f4332142e550187efaeba703e962caa5e20",
+      "title": "[무엇이든 리뷰] “오늘 저녁 뭐 먹지?” AI에 묻고 요기요서 한 번에 결제",
+      "source": "전자신문",
+      "description": "일과 육아를 병행하는 부부에게 배달 음식은 더없이 편리하다. 하지만 치킨부터 피자, 중식, 면 요리, 음료까지 선택지가 다양해지면서 정작 메뉴를 고르고 결제하는 과정은 꽤 번거롭다. 때로는 서로 다른 가게에서 각자 먹고 싶은 음식을 주문하고 싶을 때도 있다. 요기요는 이달 도입한 통합 장바구니 결제 기능과 인공지능(AI) 에이전트 연동으로 이 같은 고민을 덜어준다. 국내 배달 플랫폼 가운데 실험적인 기능 도입에 적극적인 요기요의 배달 서비스를",
+      "link": "https://www.etnews.com/20261221000251",
+      "publishedAt": "2026-12-21T13:49:52+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "2dd13c403278d43332f8b4fb66413fabc5281daa",
+      "title": "[금융의 미래 ②] 에이전트 AI와 결합…주문·결제·투자까지 '척척'",
+      "source": "뉴스워치",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8zTXJGUmJMTDc2OVZzV0NJMTNxVk5SN3N4NGJVRTg0dEVNRHBYc1c3ZWEwdjBKdUlXQjI2ZkJRbmxQNlpnU2VNZXA3V2VNbUVwQTV0bl9qa2JQQW1XOHJSMlgzejB4bmk1?oc=5",
+      "publishedAt": "2026-12-21T13:47:51+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "4a41f4c3ebe72c7b8409a960dd4a275ba01e8903",
+      "title": "헥토이노베이션 자회사 헥토월렛원, 가상자산이전업 등록… 방한 외국인 의료 시장 본격 공략",
+      "source": "디지털투데이",
+      "description": "헥토이노베이션은 자회사 헥토월렛원이 개정 외국환거래법에 따른 가상자산이전업 등록을 완료하고 고액 결제가 많은 방한 외국인 의료시장 공략에 나선다고 21일 밝혔다.회사 측에 따르면 개정 외국환거래법 시행에 따라 국경 간 가상자산 이전 업무를 하려는 사업자는 일정 수준 전산설비와 전문인력을 갖추고 재정경제부에 가상자산이전업자로 등록해야 한다. 헥토월렛원은 이번 등록으로 기존 가상자산사업자(VASP) 자격에 가상자산이전업 라이선스를 더해, 국경 간 디지털자산 이전 수요에 적법하고 안정적으로 대응할 수 있는 사업",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724160",
+      "publishedAt": "2026-12-21T13:39:02+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "5a10eaca20b4c794f384272439a40c278ffcc4f9",
+      "title": "[2026 블록체인 업계 회고]⑥ 정구태 인피닛블록 대표 “지급결제, 금융권 블록체인 표준 만들겠다”",
+      "source": "이투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA4bHlENVFBZWpmUXFSYXVpRHU0dGNhOXBZMzc4bU1HYjVkR1Zoby1ZVzZxM1hwWGN0eVFVRkhvZjhxR244WFRGeXdYRHByMm9Rc1RabQ?oc=5",
+      "publishedAt": "2026-12-21T13:38:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "bd4cbbfb3421051601484bcaf7037af0e7c06338",
+      "title": "금융연 “해외 스테이블코인으로 국내 상품권 구매, 자금세탁 우려”",
+      "source": "디지털애셋",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE8xUk1JZkFOd0VHVUgwYjdzb2pIZ1I2bEhYV2lXWHlrUkMzTTJ4VW43bUM3VG1qVThxZEtBengtc3NCYU4zV2p6anVGQm5yUDM1Sm5DUklkN3RoRzY3c2E0Y1J0VnUtbGo3MVhHSWoxRERfdw?oc=5",
+      "publishedAt": "2026-12-21T13:15:47+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ba4b02c99f87d3000649ddb31b661a62f81fabb7",
+      "title": "앱토스 CEO, 솔라나 ‘양자 전환 어렵다’ 저격…솔라나 창업자 “충분히 감당 가능”",
+      "source": "블록미디어",
+      "description": "양자컴퓨터와 인공지능(AI)의 발전에 대응하기 위한 블록체인 암호체계 전환이 본격화하는 가운데 고성능 블록체인의 양자내성 전환 방식을 두고 앱토스(APT)와 솔라나(SOL) 창업자 간 논쟁이 벌어졌다. 양자내성 암호 도입 과정에서 기존 네트워크의 처리 성능과 확장성을 유지할 수 있는지가 핵심 쟁점으로 떠올랐다. 최근 디파이언트가 공개한 인터뷰에 따르면, 에이버리 칭 앱토스랩스 공동창업자 겸 최고경영자(CEO)는 솔라나가 암호체계를 해시 기반으로 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1181775?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-21T13:13:19+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "a109f71762bf25bbbba70a452547414db976d42a",
+      "title": "신한카드, 과기부총리 표창 수상…AI 결제 생태계 발전 기여",
+      "source": "비즈월드",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySnRCa2l4TFAySklJLVZaXzVhOXRETzkzcFI2eFU1TEQwTzVyZXRzYmpBNmFEampUUnVZVjlRZTB6UExzSWtQRnpaWU1aQnVTZnpzeDJ2QTZuQmVERmFPay1JbkE3RmRXTkE?oc=5",
+      "publishedAt": "2026-12-21T12:14:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "004d534895ba9eca19f1ced58838da54d360aee2",
+      "title": "헥토월렛원, 'K-의료' 외국인 결제에 스테이블코인 활용 추진",
+      "source": "지디넷코리아",
+      "description": "헥토이노베이션 자회사 헥토월렛원이 개정 외국환거래법에 따른 가상자산이전업 등록을 마쳤으며, 이를 토대로 한국을 방문한 외국인을 대상으로 한 국내 의료 결제 시장에서 스테이블코인 활용 사업을 추진한다고 21일 밝혔다. 개정 외국환거래법에 따라 등록을 마친 사업자는 가상자산 이전 내역을 한국은행 외환전산망에 보고하며 외환당국의 관리·감독을 받는다. 즉, 헥토월렛원은 기존 가상자산사업자(VASP) 자격에 가상자산이전업 라이선스를 추가하면서 기관 간 및 개인 간 국경 간 디지털자산 이전 업무 기반을 확보했다는 것이 회사 측 설명이다. 헥토이노베이션과 헥토월렛원은 첫 적용 분야로 방한 외국인 의료 시장을 선정했다. 헥토이노베이션의 고객 서비스 운영 경험과 헥토월렛원의 블록체인 지갑 및 디지털자산 관리 기술을…",
+      "link": "https://zdnet.co.kr/view/?no=20261221110246",
+      "publishedAt": "2026-12-21T11:09:02+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "99e59c16a883beea6c7c4ca4e8d6dfde8bcc75da",
+      "title": "NH투자證, AI힘준다…신설 AX본부장에 이형주 전 카카오페이증권 센터장",
+      "source": "지디넷코리아",
+      "description": "NH투자증권 이 인공지능(AI) 전환을 전담하는 AX본부를 새로 설치하고, 카카오페이증권 출신 이형주 상무를 신임 본부장으로 선임했다고 21일 밝혔다. 이형주 본부장은 SK커뮤니케이션즈·네오위즈·카카오 등을 거치며 서비스 기획과 신규 사업 개발, 카카오톡 해외 사업 확장 업무를 수행했다. 이후 현대카드에서 머신러닝(ML) 기반 디지털 마케팅을 맡았으며, 크라우드웍스 최고제품책임자(CPO)와 카카오페이증권 AI서비스센터장을 지냈다. 앞서 NH투자증권은 2027년 조직개편을 통해 기존 O&T부문을 AI&테크부문으로 변경하고, 산하에 AX본부와 AI개발솔루션부를 신설했다. 사내 여러 부서에 분산돼 있던 AI 전략, 플랫폼, 데이터, 서비스 개발 기능을 AX본부로 통합해 실행 체계를 일원화한 것이 특징이다. 향후…",
+      "link": "https://zdnet.co.kr/view/?no=20261221104954",
+      "publishedAt": "2026-12-21T10:49:54+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "ad3f0acfbafb5fbd8da2d11f1ebc96f939153982",
+      "title": "NH투자증권, AX본부 신설···카카오페이증권 출신 이형주 상무 영입",
+      "source": "서울파이낸스",
+      "description": "NH투자증권은 전사 인공지능(AI) 전환과 디지털 경쟁력 강화를 위해 AX(AI 전환)본부를 신설하고 신임 본부장에 카카오페이증권 AI서비스센터장 출신인 이형주 상무를 선임했다고 21일 밝혔다.이 신임 본부장은 SK커뮤니케이션즈와 네오위즈, 카카오를 거치며 서비스 기획과 신규 사업 개발, 글로벌 사업 확장 등을 담당했다. 현대카드에서 머신러닝(ML) 기반 디지털 마케팅 업무를 맡았으며 이후 크라우드웍스 최고제품책임자(CPO)와 카카오페이증권 AI서비스센터장을 역임했다.앞서 NH투자증권은 2027년 조직개",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646316",
+      "publishedAt": "2026-12-21T10:08:09+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "46cd5f94a74a00cd238dcef4aaa525b581bc4213",
+      "title": "우리카드 ‘카드의정석2 PAY’, 간편결제 최대 15%·OTT 30% 할인",
+      "source": "뉴스워커",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1CVFBGdVVabmtNR1hKV2owamh0R01HRG9XS092QnJrVGJrSGNzdWgtTEtZNmltQmpfbko1TmZIMVRoeGlqNi0tYjVPNkdINkRHT0ZvTWczaDQ3azY5Q3FfVXRrYXZ0OUx3akVPbk04cljSAXRBVV95cUxOSVEwdzhrdEF3eFRtdGhnclJtbEVTOXJUaF84Z0xGNHQ5VXliZnZMZGFOdnVrNmFwc24zTFZhS3Z0U3pJeF9SYWlRQmFsdUstZW9jMmlpdWRoTm12V3g4c0JJTVNWczBmWGN3ZHRQcUNXTUQ1YQ?oc=5",
+      "publishedAt": "2026-12-21T09:40:58+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "9fb60b56102d7b8521f5c1598df10b4e863c8b2e",
+      "title": "\"결제도 AI가 고른다\"...카드업계, '에이전틱 커머스' 대응 본격화",
+      "source": "청년일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfZU41VEF1Y2ZYTENxZ0otdXhqWGtPM2VaVEV0bE9XaHRSN21WUmhxWi1Ra3VZWk9YaFYyZVVKRUtUTThSREtsN2V6VEVCY3ljSzJZTmgwZTRvOExGbklqTjZKOGc4TmM?oc=5",
+      "publishedAt": "2026-12-21T09:04:29+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "d4ec505ef0f9d23665381817d0056bf70a2ef4ec",
+      "title": "박창훈 2기 신한카드, ‘결제 영토’ 넓힌다…AI·스테이블코인·해외 QR 확대",
+      "source": "파이낸셜리뷰",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9kcER6OHg3ZDlqUWw0QnpBYk9rZnlxbTUtVjlxX1dDdy03SklWTF9CMW1rUU10c2pKZEtnNHNtcGNlaDgyZk1oR0NsUVBseFRpQ1Y1QkRwUzJwRGQ0Y0ZIZjZmTFdYcElVdE5qVXpvSXl2VjZBclE?oc=5",
+      "publishedAt": "2026-12-21T08:42:53+09:00",
+      "feed": "키워드: 간편결제"
+    },
     {
       "id": "6aed27f556f6c2af74fc1b6df3f959d8ba125beb",
       "title": "AI 결제에도 승인·감사 기록 필요…금융권 대응 주목",
