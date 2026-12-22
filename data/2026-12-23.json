@@ -1,0 +1,383 @@
+{
+  "date": "2026-12-23",
+  "window": {
+    "from": "2026-12-22T07:00:00+09:00",
+    "to": "2026-12-23T06:26:42+09:00"
+  },
+  "generatedAt": "2026-12-23T07:38:53+09:00",
+  "overview": {
+    "headline": "AI 결제망은 넓어지고, 코인 결제는 제도화 채비",
+    "points": [
+      "비자는 파트너를 넓히고 아마존은 검색만 열어 AI 결제의 주도권 다툼이 뚜렷해진다.",
+      "정부의 국경 간 거래 제도화와 신한카드 실증으로 코인 결제가 제도·인프라를 갖춰 간다.",
+      "뮤즈에 들어간 카카오페이와 종료되는 핀페이가 간편결제의 엇갈린 행보를 보여준다."
+    ]
+  },
+  "top3": [
+    "9c2b5994305c1ffdc40bfa9b40f4ccce43005563",
+    "c4d8afd6a3e7547ffdf96982bf59603d133ecb71",
+    "17d35eb00e3f0159f605392a4fbfd964dae800f8"
+  ],
+  "items": [
+    {
+      "id": "e200e3a07ae02cf8f241829dec3217fb8875f46a",
+      "title": "플라즈마, 문페이 연동해 애플페이로 스테이블코인 충전",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-23T05:10:30+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE81OHNjNkJEOTQxdnctbFVZMndGdjNTbVhLVU9OcGd4QTY4bFByVmZERXcycHg2eDBxTkpuT0lzUzZwaFFMWk1lbmFWdG5GR1RxOUg4cVlxb2YtdnJ2RmwtRdIBZkFVX3lxTFBnWmNfdkE3V0tueV9kanBiWm1mMERpNkl2bjRaMEZsX1R4VEhkX3h1eGFXQ2sta0Fuc0VldUZIMklxdlZLcFZvdVI3UmE0TnFkUFJ3WGxJNV9jRVl0SUE2NFdoTzZqdw?oc=5",
+      "category": "payment",
+      "summary": [
+        "플라즈마가 문페이를 연동해 애플페이로 스테이블코인을 충전할 수 있게 했다."
+      ],
+      "insight": "애플페이 충전 과정의 수수료 부담 주체와 충전 취소 처리 방식을 우리 충전 흐름과 비교.",
+      "importance": 1
+    },
+    {
+      "id": "d5eb4fa0ca02b8508aec30f7f17cdd31adaabb55",
+      "title": "에이전틱 AI, 올해 최대 기술 트렌드 부상…가상자산 결제 수요 확대",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-23T02:34:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB6Z2ZKX1lKdHlEeU5DcVltLVNISjU1dmNHb2xRRXVJUXE0Rm1VYUZ6aWlNcW9iWGdhYjNMWC0zd2hrOEdLVjB6MmNfT3habmtj?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "에이전틱 AI가 올해 최대 기술 트렌드로 떠오르며 가상자산 결제 수요도 커졌다."
+      ],
+      "insight": "에이전트 결제를 건당 금액대로 나눠 카드보다 가상자산이 유리해지는 구간을 계산.",
+      "importance": 1
+    },
+    {
+      "id": "42d383cace8d11bbaac8b4d7d1f8d82cc647806a",
+      "title": "카카오페이 충전 잔액 23.2% 늘 때 거래소 원화 예치금 35% 감소…코인베이스 협력",
+      "source": "위키트리",
+      "publishedAt": "2026-12-23T01:24:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xOEV1R3JwTk5LcjdMel9ab05wNjI2WUtFTHE4akdfcGU1cnZ1dmRNdjhLVHhMdWpESUFVR3pVQmZSc3BocGtRS1l3OVJ4ZjlJZXN5Zjln?oc=5",
+      "category": "market",
+      "summary": [
+        "카카오페이 충전 잔액이 23.2% 늘 때 거래소 원화 예치금은 35% 감소했다."
+      ],
+      "insight": "우리 선불 충전 잔액 증감을 같은 기간으로 뽑아 카카오페이 23.2% 증가와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "91ca4ca4800c2209ed6628f7433acf7329328843",
+      "title": "반에크, 스테이블코인 준비금 겨냥 토큰화 MMF 추진",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-22T22:34:06+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1182367?utm_source=general&utm_medium=rss",
+      "category": "market",
+      "summary": [
+        "반에크가 스테이블코인 준비금을 겨냥한 토큰화 MMF를 추진한다.",
+        "발행사가 준비금 일부를 미국 단기 국채 등에 운용하도록 설계됐다.",
+        "펀드 지분은 규제 요건을 충족하면 준비금에 포함할 수 있다."
+      ],
+      "insight": "제휴 후보 스테이블코인의 준비금 구성을 현금·국채·펀드로 나눠 상환 지연 위험 비교.",
+      "importance": 1
+    },
+    {
+      "id": "b1e78c64e7ae9cf2509e344e28fbc3da731a3ecb",
+      "title": "카카오페이, 포항공대와 AI 산학협력 협약… 금융 AI 에이전트·인재 양성 공동 추진",
+      "source": "S저널",
+      "publishedAt": "2026-12-22T21:11:02+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZaFZWOVNNNWg4d2lBenRhc0tFLXZTbWpZdEZ6SnpLaDlrSVA3OFAxRmdNY3FIbkxkTlRXRHllMkt4QWxSN3R3TmVJNUZ6SmxTVGVoVmxvNjhxTlFQVmdqR2d2U2JKZ1NmeGpiSFVn?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카카오페이가 포항공대와 협약을 맺고 금융 AI 에이전트 개발과 인재 양성에 나선다."
+      ],
+      "insight": "카카오페이 협약의 연구 과제에 결제 위임·본인확인이 들어 있는지 발표 자료에서 확인.",
+      "importance": 1
+    },
+    {
+      "id": "050e34f43132d0c8120d866756b79f72d4922c6b",
+      "title": "서클 USDC 누적 거래액 115조 달러 넘었지만…실제 결제 비중은 공개 안 했다",
+      "source": "위키트리",
+      "publishedAt": "2026-12-22T21:01:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FWHhHV25SNTZTUFNXYWZXSnBDbXNUZHZwM2tpV0ljOGhTbG55ZE4ycGh4czZ3bWlOSlBma0g0VjhLdU1TNkZOSmFtbGNEMmZ2QVNScUpn?oc=5",
+      "category": "market",
+      "summary": [
+        "서클 USDC 누적 거래액이 115조 달러를 넘었지만 실제 결제 비중은 공개되지 않았다."
+      ],
+      "insight": "시장 규모 자료에 쓴 스테이블코인 거래액이 전체 전송액인지 실결제액인지 구분해 표기.",
+      "importance": 1
+    },
+    {
+      "id": "321eae467f947b9027f500dbbb4f85772c90c05d",
+      "title": "에콰도르 의회, 스테이블코인 결제안 의결…전액 유동성 기준 빠져",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-22T20:54:12+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lT01ScHRSTi1icEtUcjRjdXFGdlBsWVE1MHZRaXNzenNST1hfclJWZkoyMzZoWTZ6Zml0RHNjRElQWFQ0RThuRzVUNGpCTlExTDMyUmRUR1bSAV5BVV95cUxPeGVnaEtPWGN5QjJHTTc3QXp1ald0MDJWTU1aY3JQVDVaVTF5N0ljaDJWTmpTbTdzRTVvcThlQkU2bHp4UXFQS2JUZDRjYXFaQnRaNjJ1S1hseHdOa1FR?oc=5",
+      "category": "regulation",
+      "summary": [
+        "에콰도르 의회가 스테이블코인 결제안을 의결했지만 전액 유동성 기준은 빠졌다."
+      ],
+      "insight": "에콰도르안에서 빠진 전액 유동성 기준이 국내 스테이블코인 법안에는 어떻게 담겼는지 대조.",
+      "importance": 2
+    },
+    {
+      "id": "743124901d19f9c63ebfafcf1db3adb86e82705e",
+      "title": "솔라나 재단·스테이지파이브, 통신에 스테이블코인 결제 붙인다…출시일·코인 종류는 미정",
+      "source": "위키트리",
+      "publishedAt": "2026-12-22T20:25:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETFlSNjlPeWR3Y1hVenI1MVdxYTNleFZoby1KVzBzbl81eVJRc3B6V2k2UGJMdHpidGJNVXdWcUVJU2NUam1JbW5kMlkyX3NHd1ZWUm5n?oc=5",
+      "category": "payment",
+      "summary": [
+        "솔라나 재단과 스테이지파이브가 통신 서비스에 스테이블코인 결제를 붙이기로 했다."
+      ],
+      "insight": "통신비 자동납부를 코인으로 받을 때 잔액 부족·환율 변동·환불 처리 규칙을 초안으로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "332245781e2d0be7c685ea8a070af45fbc0bc8bc",
+      "title": "한국, 기업의 스테이블코인 결제 허용 추진",
+      "source": "Traders Union",
+      "publishedAt": "2026-12-22T19:48:32+09:00",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5zcGlNUFlDbXhlcGhINmtQekRRQmVSRHQyVkdJY3BSb2JWX1A4Vk10WlhoQlA2a1VxRmprWVhpX0NvLVZ5OUFJLVJaVzVldTFGRmplUWdXWDF5Y3BZX21BWmxTVTd5YmcwQ1Fha210TjZxVUFVM0prZzBqUjZKel84dGdfRWpuMDN3cXF0cHcxZW1GZmFsWUxxWQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "한국이 기업의 스테이블코인 결제를 허용하는 방안을 추진한다."
+      ],
+      "insight": "해외 거래처 대금을 주고받는 가맹점을 추려 스테이블코인으로 바꿀 만한 결제 건을 표시.",
+      "importance": 2
+    },
+    {
+      "id": "032858b3f6aa11a0eca7889d676d34d8c5fb0d93",
+      "title": "카드사, AI 결제 확산 '발등의 불'…핀테크선 역차별·보안 논란",
+      "source": "이데일리",
+      "publishedAt": "2026-12-22T18:31:17+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVUFUTTJ4SWw0MWgtUnB2aTZMUlU1S0RCUDRGSnkwZlpCcmhJWE8zOWllYUhMQ0EweDVOTUFob1p1VlR3MU5iWTg4UzQzZHExX3ZEdVhDbWFlX0J6T0pGVGNKYlRDTEEtQmg2MmE2d2pMMkFvcWFVODNhc1p6UWYwYQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 결제 확산으로 카드사가 대응을 서두르는 가운데 핀테크 역차별·보안 논란이 나왔다."
+      ],
+      "insight": "AI 결제에서 카드사와 핀테크에 다르게 적용되는 인증·보안 의무를 항목별로 대조.",
+      "importance": 2
+    },
+    {
+      "id": "3f69b47952da35c1edbff77ac1ee649e07bb5d5d",
+      "title": "비자, AI 에이전트 결제 신뢰·권한 웨비나",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-22T18:17:51+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEU3JKZmdpMjBTN1FpVnNFUnJtd24zY2N2MVp0SmNkOXdKMkppbGotR3FZYm90TnB0MHRib3FwaENjcGg1dExHTzJDRVN6UERU0gFWQVVfeXFMTmtHSEFFUTExcFRWM3hSOEtpbzJaM00zZmVmQlBRNVRFLUYyMmhOcWNqOUNyTTJWVTM0cVRYazF5S21GZERRYUYwV1FrMnFLNDNydHRtRFE?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "비자가 AI 에이전트 결제의 신뢰와 권한을 주제로 웨비나에서 다룬다."
+      ],
+      "insight": "에이전트 권한의 한도·유효기간·철회 방식에 대한 질문을 추려 비자 웨비나 내용과 대조.",
+      "importance": 1
+    },
+    {
+      "id": "9c2b5994305c1ffdc40bfa9b40f4ccce43005563",
+      "title": "아마존, 외부 AI 에이전트에 상품 검색 첫 허용...결제는 자사 플랫폼에서",
+      "source": "AI타임스",
+      "publishedAt": "2026-12-22T17:47:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1rT2pzRm1hbnlxU1NIaFl1UDBkRnR5NVY1bjM4Q0tYQ2Y1dXlJdll5b3JlNDhxUXoyS2hieXRyM1lVX2VSai1RNUhqQlFTYWtNZkUwaG83cXp2SURUaFBBb0RfVUVXZURuZGc?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "아마존이 외부 AI 에이전트에 상품 검색을 처음 허용하되 결제는 자사 플랫폼에 남겼다."
+      ],
+      "insight": "가맹점이 에이전트에 상품 검색만 열 때 우리 결제창으로 넘어오는 링크와 세션 유지를 점검.",
+      "importance": 3,
+      "why": [
+        "아마존은 그동안 외부 AI 에이전트의 자사 몰 접근을 제한해 왔다.",
+        "검색은 열고 결제는 지키는 방식이 대형 쇼핑몰의 기준이 될 수 있다."
+      ]
+    },
+    {
+      "id": "82338c4468b32e2fe125520e4e59bcdd65476b27",
+      "title": "AI 에이전트 피클, 창업후 누적 투자 1천억원 유치...알토스벤처스 등 참여",
+      "source": "생생비즈플러스",
+      "publishedAt": "2026-12-22T16:38:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OenhzdjcyOVp2a1hUV2QwYy1iWXc3TzdLd0I5ekZTX3F6WTFEb2pwSzllV0NlcFFFLXg4eWRzUUNWSlA3Q0VEcjdtVkU4eG1Jbm5EOUJlWTZHVm4xRnBGN1FCX2h5NmlDeHZycA?oc=5",
+      "category": "market",
+      "summary": [
+        "AI 에이전트 피클이 알토스벤처스 등에서 투자를 받아 누적 투자 1천억원을 유치했다."
+      ],
+      "insight": "피클로 들어온 결제를 우리 승인 로그에서 구분할 수 있는지 확인하고 식별값 후보를 정리.",
+      "importance": 2
+    },
+    {
+      "id": "2fcafd23922f48a269fae2e64cd2db808cff80fb",
+      "title": "메타 '뮤즈', 오늘부터 카카오페이 결제 지원",
+      "source": "뉴스1",
+      "publishedAt": "2026-12-22T16:22:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mck5OYzAyQ3dkaEdBYVdXV2p0YmQtSTR3MFZwRFpxQ0lUZzJuVlNoSnp5RHNsQUcwUkFDeHNoa3A5c04xWlBNcGpsM0c5V0ZXWEkyQ19wbEdpbE5vNWhxb29zM3ZueW1X?oc=5",
+      "category": "payment",
+      "summary": [
+        "메타 AI 비서 '뮤즈'가 22일부터 카카오페이 결제를 지원한다."
+      ],
+      "insight": "뮤즈에서 카카오페이로 직접 결제해 보며 상품 선택부터 승인까지의 단계 수를 기록.",
+      "importance": 2
+    },
+    {
+      "id": "5510476a301b72338d208baa5b9fa38245f2da7f",
+      "title": "한국핀테크산업협회, 이철원 어피닛 대표 신임 이사 선임…글로벌 협력 강화",
+      "source": "더퍼블릭",
+      "publishedAt": "2026-12-22T16:16:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYY0lmZkVTN01RYm5RRUNuVkxvdVhvR01OUkxRZ002aUZ4ekhTMy1uOEd4SWdqSFM1R0ZWR2pFeUR4aDBWSi0yN0NBQkwzVHlwcjl4anlzZklKQ3pNaFpmNEUtX01SSHdKZkFR0gFvQVVfeXFMTV9qRTBScVlMX2JqYTNwQmFubEh3QkctN3lmMVNHSEpzdWRRWE9EQmQwc3NBOEtDNHNRUUtiRDRyRG9kX0cyZDJIbF92WWdkeU1RMlFWZHBpcWhsOXlNcXNQenNLUVZpQ2ZMcDRRem5F?oc=5",
+      "category": "market",
+      "summary": [
+        "한국핀테크산업협회가 이철원 어피닛 대표를 신임 이사로 선임하고 글로벌 협력을 강화한다."
+      ],
+      "insight": "협회의 글로벌 협력 사업 중 해외 결제사 연결 프로그램이 있는지 담당자에게 문의.",
+      "importance": 1
+    },
+    {
+      "id": "d614babccc32025e39d77090f6f1e6426e91abfb",
+      "title": "그린재킷, 캐디피 간편결제 앱·홈페이지 새단장",
+      "source": "공감신문",
+      "publishedAt": "2026-12-22T16:14:38+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qTlVzaXdFMnh3U04weGJPc1BfdXJwaXY1LTVFUGtic3h0UmN3aTFnUjBUbnIzeU5RdjJXNXBQQ3pTU0dQdzdNOWVIWlJ1NmFnMkxneG9ZTWVnaFpKMmdDSGhfa1poZVZU?oc=5",
+      "category": "payment",
+      "summary": [
+        "그린재킷이 캐디피 간편결제 앱과 홈페이지를 새로 단장했다."
+      ],
+      "insight": "캐디피처럼 현금 관행이 남은 업종을 추려 개인 수취인 정산과 증빙 처리 방식을 비교.",
+      "importance": 1
+    },
+    {
+      "id": "4e001c2e62872b0d12e140c80018c5ac1d7d0a2b",
+      "title": "[블록체인 칼럼] AI 에이전트 시대, 원화 스테이블코인 없이는 결제 주권도 없다〈상〉",
+      "source": "전자신문",
+      "publishedAt": "2026-12-22T16:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkSlJUX0ZfM1pGbXBqZEZ6MkZWMTN5emFYcHlLcm1kbzZqUDE3cFFmaW1mX3F2TlMtR25Pb01kWS0zUjRqMWlVZTkwaFZfQQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트 시대에 원화 스테이블코인이 없으면 결제 주권도 없다는 칼럼이 나왔다."
+      ],
+      "insight": "에이전트 결제에서 원화 코인만 가능한 일과 카드·계좌로도 되는 일을 나눠 주장을 검증.",
+      "importance": 1
+    },
+    {
+      "id": "80272dc0a6c9caa3c5c882fb1b8e681e28f8e5c0",
+      "title": "람다256·신한카드, 스테이블코인 결제 실증 완료…승인·환불·정산 인프라 검증",
+      "source": "m.thepowernews.co.kr",
+      "publishedAt": "2026-12-22T15:58:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rMTBUbloyWUVwbFQyXzJmNTExaV9ja1NBTjFnZThDRlR3dnFCbEY3d3RZam9BWXJIa1dNNzd5bThvVi1GVnRnQXhTVDRJQXg4S1hUX21RTW9uWWd6WVUzVkZxQXdkMHpfclJ0UkhndWR4a2hnMDhQRFJGYXBQUQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "람다256과 신한카드가 스테이블코인 결제 실증을 마치고 승인·환불·정산 인프라를 검증했다."
+      ],
+      "insight": "우리 승인·환불·정산 API에 코인 결제를 넣을 때 바뀌는 항목을 이번 실증 범위와 대조.",
+      "importance": 2
+    },
+    {
+      "id": "c4d8afd6a3e7547ffdf96982bf59603d133ecb71",
+      "title": "정부, 내년 하반기 스테이블코인 국경 간 거래 제도화 추진",
+      "source": "이투데이",
+      "publishedAt": "2026-12-22T15:10:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrWnZQcVRYWElHM0VoV0hIMDgyeVVkUVJNX19MMlFhM2R5Q0ZzMnU5TngzT2VUSWNvNGkxZlBSSnhSSVJtRVNlSHZQRjM4c3RxbjZRTw?oc=5",
+      "category": "regulation",
+      "summary": [
+        "정부가 내년 하반기 스테이블코인의 국경 간 거래 제도화를 추진한다."
+      ],
+      "insight": "내년 하반기를 기준으로 해외 정산 상품의 등록·외환 보고·고객확인 준비 일정을 역산.",
+      "importance": 3,
+      "why": [
+        "스테이블코인이 해외 송금·무역대금에 쓰이며 외환 관리 공백이 과제로 꼽혀 왔다.",
+        "거래 기준이 정해지면 PG도 해외 가맹점 정산에 코인을 검토할 수 있다."
+      ]
+    },
+    {
+      "id": "de0fce27c33cd747f2486685cdc68d461985b4bc",
+      "title": "‘피클’에 쇼핑 맡기는 시대…카드사·쇼핑몰 생존법도 달라진다",
+      "source": "마켓인",
+      "publishedAt": "2026-12-22T15:00:16+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kWHpoMkFhcTgwOC1RWDIwSnN4RUI3cHROWG5TaUNkTVJiOWNhOWVzNGNqZmlqc1FwVHRxMXVoTTU1WjEzVTlhSVhnSWY3ZlRjVXh4RVdUelJiLS1GR1otNjNRM29ySGt0X1hDQ3U4WVVGOWc?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트 '피클'에 쇼핑을 맡기는 시대에 카드사·쇼핑몰 생존법이 달라진다는 기사다."
+      ],
+      "insight": "에이전트가 결제수단을 고를 때 읽을 수 있도록 카드 혜택·할부 조건을 데이터로 제공하는지 점검.",
+      "importance": 1
+    },
+    {
+      "id": "bde19e2ef1d6c7f6fb36652c61fc5ee002f482bf",
+      "title": "문페이, 스테이블코인 기반 비자 카드 발급·운영 지원 솔루션 출시",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-22T14:24:43+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724558",
+      "category": "payment",
+      "summary": [
+        "문페이가 스테이블코인 기반 비자카드 발급·운영 솔루션 '문페이 카드'를 내놨다.",
+        "월렛 사업자와 핀테크·송금·급여 지급 업체가 자사 고객에게 카드를 제공할 수 있다.",
+        "급여를 스테이블코인으로 받은 이용자는 이를 카드 결제에 쓸 수 있다."
+      ],
+      "insight": "문페이 카드의 국내 발급 가능 여부와 발급사·환전·정산 역할 분담을 확인.",
+      "importance": 2
+    },
+    {
+      "id": "aa6f232fde2958d085a9f4b3c1a43eb1cc102f83",
+      "title": "금융위, D-테스트베드 우수팀 시상...핀테크 실증 지원 확대",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-22T14:08:36+09:00",
+      "link": "https://www.fnnews.com/news/202612221257387542",
+      "category": "regulation",
+      "summary": [
+        "금융위가 내년 D-테스트베드 데이터 제공 기업을 8곳에서 13곳으로 늘린다.",
+        "제공 컨소시엄은 2개에서 3개로, 예산은 올해보다 10% 이상 늘어난다.",
+        "참여 기업에는 AI 개발도구도 제공한다."
+      ],
+      "insight": "추가되는 데이터 제공사에 결제·가맹점 데이터가 있는지 확인하고 실증할 가설 1건을 작성.",
+      "importance": 2
+    },
+    {
+      "id": "da13d0e078ad72ef719670c3c971bfa642569e89",
+      "title": "현대카드, 간편결제 '핀페이' 서비스 종료…블루월넛 사업 재정비",
+      "source": "아주경제",
+      "publishedAt": "2026-12-22T13:52:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1uTWU5VHFRQ2dOdVFzeTBXSWVpSDhVd2RzSGxPbnJwbDQ5VEhwTFUwSVYtVmRUOHdmSTdLZlk0NmpSclUxYkFDSXh0dzVlQ2NHZ2FNNk9vblNfdw?oc=5",
+      "category": "payment",
+      "summary": [
+        "현대카드가 간편결제 '핀페이' 서비스를 끝내고 블루월넛 사업을 재정비한다."
+      ],
+      "insight": "핀페이를 결제창에 노출 중인 가맹점을 찾아 종료일·환불 처리·대체 결제수단 안내를 준비.",
+      "importance": 2
+    },
+    {
+      "id": "3f73a2198787aa5580e112ef0f6c714e4fbd3fcf",
+      "title": "전화·예약·결제까지..글로벌 통신사 AI 에이전트 동맹",
+      "source": "포쓰저널",
+      "publishedAt": "2026-12-22T13:45:45+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5CdzFmeXRpTFRIcG5mbnhJeWhuUzVfZ3pKNUxSNkFRTC1iaXFFNHJ3X2pxX3Q4TWVfSEtfbU02bzIxWUJxTVlSUm1aUzdoQ2xadXFHenl6UWdwY3hsZUhhdVZiMUE?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "글로벌 통신사들이 전화·예약·결제까지 처리하는 AI 에이전트 동맹을 맺었다."
+      ],
+      "insight": "통화 중 결제를 가정해 음성 동의와 본인확인을 어떤 기록으로 남길지 정리.",
+      "importance": 1
+    },
+    {
+      "id": "50f398f3ca47c52d1b76fd8d319dbc0fa97b5bcd",
+      "title": "결제정보, 왜 로그에 남았나…업스테이지 해킹이 드러낸 허점",
+      "source": "블로터",
+      "publishedAt": "2026-12-22T13:29:18+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682065",
+      "category": "payment",
+      "summary": [
+        "업스테이지 해킹으로 업무용 로그에 남은 결제 내역과 카드번호 일부가 노출됐다.",
+        "결제정보 처리는 외부에 맡겼지만 내부 로그에 고객 정보가 남아 있었다.",
+        "전문가들은 로그 정보 최소화와 업무별 열람 권한 제한을 주문했다."
+      ],
+      "insight": "우리 API 로그와 가맹점 연동 예제에 카드번호·이메일이 남는지 검색하고 마스킹 규칙 점검.",
+      "importance": 2
+    },
+    {
+      "id": "17d35eb00e3f0159f605392a4fbfd964dae800f8",
+      "title": "글로벌 AI에이전트 진출 가속에 결제 생태계 구축도 '속도전'",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-22T13:28:33+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261222123502",
+      "category": "ai_agent",
+      "summary": [
+        "비자가 AI 결제 준비 프로그램 '에이전틱 레디'의 국내 파트너를 넓히고 있다.",
+        "4월 1차에는 카카오뱅크 등 발급사가 합류했고 11월 2차가 이어졌다.",
+        "금융결제원 주축의 'K-에이전트 결제' 표준 구축도 함께 진행 중이다."
+      ],
+      "insight": "비자 '에이전틱 레디'의 PG 참여 조건과 금융결제원 표준의 인증 방식을 한 표로 비교.",
+      "importance": 3,
+      "why": [
+        "해외 AI 에이전트가 잇달아 국내에 들어오며 결제 연동 기준이 필요해졌다.",
+        "비자와 국내 표준이 함께 자리 잡으면 PG는 양쪽 연동을 준비해야 할 수 있다."
+      ]
+    }
+  ]
+}
