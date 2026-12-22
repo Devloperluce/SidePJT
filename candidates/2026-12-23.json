@@ -2,11 +2,146 @@
   "date": "2026-12-23",
   "window": {
     "from": "2026-12-22T07:00:00+09:00",
-    "to": "2026-12-22T15:41:59+09:00"
+    "to": "2026-12-23T00:51:22+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "91ca4ca4800c2209ed6628f7433acf7329328843",
+      "title": "반에크, 스테이블코인 준비금 겨냥 토큰화 MMF 추진",
+      "source": "블록미디어",
+      "description": "스테이블코인 발행사는 이용자가 토큰을 달러로 바꿔 달라고 할 때 지급할 자산을 따로 보유한다. 이 자산이 준비금이다. 반에크가 준비하는 토큰화 머니마켓펀드(MMF)는 발행사가 준비금 일부를 미국 단기 국채 등에 운용할 수 있도록 설계됐다. 발행사가 펀드에 투자하면 지분을 받고, 그 지분이 규제 요건을 충족하면 준비금에 포함할 수 있다. VAULT는 이더리움에 기록되는 펀드 지분 22일(현지시각) 코인데스크에 따르면 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1182367?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-22T22:34:06+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "b1e78c64e7ae9cf2509e344e28fbc3da731a3ecb",
+      "title": "카카오페이, 포항공대와 AI 산학협력 협약… 금융 AI 에이전트·인재 양성 공동 추진",
+      "source": "S저널",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ZaFZWOVNNNWg4d2lBenRhc0tFLXZTbWpZdEZ6SnpLaDlrSVA3OFAxRmdNY3FIbkxkTlRXRHllMkt4QWxSN3R3TmVJNUZ6SmxTVGVoVmxvNjhxTlFQVmdqR2d2U2JKZ1NmeGpiSFVn?oc=5",
+      "publishedAt": "2026-12-22T21:11:02+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "050e34f43132d0c8120d866756b79f72d4922c6b",
+      "title": "서클 USDC 누적 거래액 115조 달러 넘었지만…실제 결제 비중은 공개 안 했다",
+      "source": "위키트리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FWHhHV25SNTZTUFNXYWZXSnBDbXNUZHZwM2tpV0ljOGhTbG55ZE4ycGh4czZ3bWlOSlBma0g0VjhLdU1TNkZOSmFtbGNEMmZ2QVNScUpn?oc=5",
+      "publishedAt": "2026-12-22T21:01:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "321eae467f947b9027f500dbbb4f85772c90c05d",
+      "title": "에콰도르 의회, 스테이블코인 결제안 의결…전액 유동성 기준 빠져",
+      "source": "토큰포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lT01ScHRSTi1icEtUcjRjdXFGdlBsWVE1MHZRaXNzenNST1hfclJWZkoyMzZoWTZ6Zml0RHNjRElQWFQ0RThuRzVUNGpCTlExTDMyUmRUR1bSAV5BVV95cUxPeGVnaEtPWGN5QjJHTTc3QXp1ald0MDJWTU1aY3JQVDVaVTF5N0ljaDJWTmpTbTdzRTVvcThlQkU2bHp4UXFQS2JUZDRjYXFaQnRaNjJ1S1hseHdOa1FR?oc=5",
+      "publishedAt": "2026-12-22T20:54:12+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "743124901d19f9c63ebfafcf1db3adb86e82705e",
+      "title": "솔라나 재단·스테이지파이브, 통신에 스테이블코인 결제 붙인다…출시일·코인 종류는 미정",
+      "source": "위키트리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ETFlSNjlPeWR3Y1hVenI1MVdxYTNleFZoby1KVzBzbl81eVJRc3B6V2k2UGJMdHpidGJNVXdWcUVJU2NUam1JbW5kMlkyX3NHd1ZWUm5n?oc=5",
+      "publishedAt": "2026-12-22T20:25:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "332245781e2d0be7c685ea8a070af45fbc0bc8bc",
+      "title": "한국, 기업의 스테이블코인 결제 허용 추진",
+      "source": "Traders Union",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZk5zcGlNUFlDbXhlcGhINmtQekRRQmVSRHQyVkdJY3BSb2JWX1A4Vk10WlhoQlA2a1VxRmprWVhpX0NvLVZ5OUFJLVJaVzVldTFGRmplUWdXWDF5Y3BZX21BWmxTVTd5YmcwQ1Fha210TjZxVUFVM0prZzBqUjZKel84dGdfRWpuMDN3cXF0cHcxZW1GZmFsWUxxWQ?oc=5",
+      "publishedAt": "2026-12-22T19:48:32+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "6710d923a3801a9d09f81c1058add72956460eea",
+      "title": "스테이지파이브·솔라나재단, 웹3 통신 서비스 협력…스테이블코인 결제 추진",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HaXJKWWw4U2QyczBZZGJXS2FJU0pmOGc5MnRTVVBDQjd0aDBUdDZrQ3BScUc5cmxUQThONUJoZ0NyMHdBejQxMU5RRF81eHQt?oc=5",
+      "publishedAt": "2026-12-22T18:48:01+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "145d9a0a95f90339dd2cdc1d6fe6f804648fa517",
+      "title": "광학 홀로그래피 레인보우핀토스미디어, R&D혁신 분야 2년 연속상",
+      "source": "머니투데이",
+      "description": "김정욱 레인보우핀토스미디어 대표(사진 오른쪽)가 22일 오후 서울 중구 한국프레스센터에서 열린 머니투데이 주최의 2026 제12회 대한민국 기업대상 시상식에서 2년 연속상으로 광학 홀로그래피 솔루션 부문 R&D혁신 분야 대상 을 수상하고 이종섭 동국대학교 교수와 기념사진을 찍고 있다. 레인보우핀토스미디어는 물리광학 기반 원천기술을 보유한 광학 홀로그래피 전문기업이다. 콘미러를 활용한 데니슈크 홀로그램 기록 기술 등 독자 특허를 바탕으로 보안, 전자·모바일, 화장품 패키징, IP(지식재산권) 굿즈 등의 산업 분야로 사업 영역을 확대 중이다. 회사 관계자는 \"지속적인 R&D(연구·개발)와 기술 고도화로 광학 홀로그래피 솔루션의 상용화와 글로벌 시장 진출을 추진하고 있다\"고 말했다....",
+      "link": "https://www.mt.co.kr/industry/2026/12/22/2026122213042844232",
+      "publishedAt": "2026-12-22T18:04:56+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "8dd85c6481d1e9dd673f9257b6d17d187a5915c2",
+      "title": "\"초소액 결제·금융사간 정산은 스테이블코인 몫\"…비자가 그리는 AI결제",
+      "source": "마켓인",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aeWY2bjVnOWZzeTB3Z0V4WTFQRFpfOGg2enI4dkhSYVp4LVczTF9neTMyYWVWME14VnpzSWw2MDhESWljTEo4YUxJMGpsemQtN01qM1RVT08tb0FyeUVnLWExTG5GOUNYRW9YUVNGUnd2Qkk?oc=5",
+      "publishedAt": "2026-12-22T16:54:22+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "2fcafd23922f48a269fae2e64cd2db808cff80fb",
+      "title": "메타 '뮤즈', 오늘부터 카카오페이 결제 지원",
+      "source": "뉴스1",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5mck5OYzAyQ3dkaEdBYVdXV2p0YmQtSTR3MFZwRFpxQ0lUZzJuVlNoSnp5RHNsQUcwUkFDeHNoa3A5c04xWlBNcGpsM0c5V0ZXWEkyQ19wbEdpbE5vNWhxb29zM3ZueW1X?oc=5",
+      "publishedAt": "2026-12-22T16:22:05+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "5510476a301b72338d208baa5b9fa38245f2da7f",
+      "title": "한국핀테크산업협회, 이철원 어피닛 대표 신임 이사 선임…글로벌 협력 강화",
+      "source": "더퍼블릭",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBYY0lmZkVTN01RYm5RRUNuVkxvdVhvR01OUkxRZ002aUZ4ekhTMy1uOEd4SWdqSFM1R0ZWR2pFeUR4aDBWSi0yN0NBQkwzVHlwcjl4anlzZklKQ3pNaFpmNEUtX01SSHdKZkFR0gFvQVVfeXFMTV9qRTBScVlMX2JqYTNwQmFubEh3QkctN3lmMVNHSEpzdWRRWE9EQmQwc3NBOEtDNHNRUUtiRDRyRG9kX0cyZDJIbF92WWdkeU1RMlFWZHBpcWhsOXlNcXNQenNLUVZpQ2ZMcDRRem5F?oc=5",
+      "publishedAt": "2026-12-22T16:16:07+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "d614babccc32025e39d77090f6f1e6426e91abfb",
+      "title": "그린재킷, 캐디피 간편결제 앱·홈페이지 새단장",
+      "source": "공감신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9qTlVzaXdFMnh3U04weGJPc1BfdXJwaXY1LTVFUGtic3h0UmN3aTFnUjBUbnIzeU5RdjJXNXBQQ3pTU0dQdzdNOWVIWlJ1NmFnMkxneG9ZTWVnaFpKMmdDSGhfa1poZVZU?oc=5",
+      "publishedAt": "2026-12-22T16:14:38+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "80272dc0a6c9caa3c5c882fb1b8e681e28f8e5c0",
+      "title": "람다256·신한카드, 스테이블코인 결제 실증 완료…승인·환불·정산 인프라 검증",
+      "source": "m.thepowernews.co.kr",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rMTBUbloyWUVwbFQyXzJmNTExaV9ja1NBTjFnZThDRlR3dnFCbEY3d3RZam9BWXJIa1dNNzd5bThvVi1GVnRnQXhTVDRJQXg4S1hUX21RTW9uWWd6WVUzVkZxQXdkMHpfclJ0UkhndWR4a2hnMDhQRFJGYXBQUQ?oc=5",
+      "publishedAt": "2026-12-22T15:58:35+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "3de2827f4611cd5123c9b56adec0cc20af902c95",
+      "title": "금융위, 핀테크 데이터 실증 지원 강화…AI 개발도구도 제공",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBURHJmWkFEWlZ4ZVJ1Tm1MQkk3VFFOT0gtczZna3dnVXh1RnNtUlROeDJpcVpDWlhteFRoM0o3eHhKUXFuRXIzU2MxcUtPLXpTYWMwb1BjRVg3cWJjZHNHc2VpMUVmNS1wbDVYdl9WcUhxeFk?oc=5",
+      "publishedAt": "2026-12-22T15:56:35+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "165dfa354d5235dc25c742176e492fc1b49c1f38",
+      "title": "‘AI 에이전트 결제 시대’ 앞두고…비자, 발급사·PG 묶는 결제 인프라 구축 시동",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9Yd090Sm14SVNBQkdtOTNaTjI4OGZRLWNwb21RbUg0N2doTk9VcGtQcl9JVUNrYVRsM3JwQkI3d05BUmNSdlBSa1lzTl9sYzN3dXo5Nk1n?oc=5",
+      "publishedAt": "2026-12-22T15:53:19+09:00",
+      "feed": "키워드: PG사"
+    },
     {
       "id": "2d9992a8a5bf17c117f1f95cf2b62988e71a242a",
       "title": "'AI가 바꾸는 금융 일상'...카카오페이, 'AI에이전트' 기술·결제 경쟁력 키운다",
@@ -24,6 +159,15 @@
       "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrWnZQcVRYWElHM0VoV0hIMDgyeVVkUVJNX19MMlFhM2R5Q0ZzMnU5TngzT2VUSWNvNGkxZlBSSnhSSVJtRVNlSHZQRjM4c3RxbjZRTw?oc=5",
       "publishedAt": "2026-12-22T15:10:00+09:00",
       "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "d018167b81858417cbdaba1e95935642dceaa3f5",
+      "title": "은행권 AI 전환 가속…금융위, 핀테크 기술 실증 지원 확대",
+      "source": "주간한국",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5YckZocm9FaTlaYUwzTS1aYjJFQzAxUjN5RU9zUjJHSGlRVEpMTnEyVGNsVXdTSFRpb0FhTVo2dFJQNWo2ZDIwc2I3bEVORmFVM3E2bE9PTGRwaGtqNzhsRG50enE2MnVDV3JnaFEzckLSAXRBVV95cUxOTVk1VmhSeHM4eGhJOWlNTWQ1dzNfQTlKTlNmQ29JanBYenhFWi11WWltUGJTMU1HLV9NY2FCbUYtalF1TVFmUVRhMm1IUHRLcXdVOVZZLUZmUHB5U1RzSV8wNjdNbUthS1JKNGE2a1dFVUFsRw?oc=5",
+      "publishedAt": "2026-12-22T15:09:16+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
     },
     {
       "id": "de0fce27c33cd747f2486685cdc68d461985b4bc",
@@ -69,15 +213,6 @@
       "link": "https://www.fnnews.com/news/202612221257387542",
       "publishedAt": "2026-12-22T14:08:36+09:00",
       "feed": "키워드: 금융위원회 핀테크"
-    },
-    {
-      "id": "c988b96ac40bc997783ad950ee5b9abd00f8588a",
-      "title": "람다256, 신한카드와 디지털 토큰 결제 실증 완료…환불·정산까지 검증",
-      "source": "한국경제",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ta3lfRDJwZTJiMnRWNU9oQUt2MWQwSXdUVExDQzlaOG8tM2syVmYzUVJ1cHNoQkI2NV91YzVBdmVjOHppdTlZX21pcWFjMFRYa0dyb1pIQ0NYdw?oc=5",
-      "publishedAt": "2026-12-22T14:08:00+09:00",
-      "feed": "키워드: 정산 결제"
     },
     {
       "id": "dcbae48d961118251d14ba9baac694719e91c5d0",
@@ -188,15 +323,6 @@
       "feed": "키워드: 스테이블코인 결제"
     },
     {
-      "id": "069fb58dbf048ef69147f0820e6470e1586ccab6",
-      "title": "한국핀테크산업협회, 신임 이사에 이철원 어피닛 대표 선임",
-      "source": "디지털데일리",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VcE9sWmluNlJha2YtXy1vMlB2MHBtMGxHOWZPWUlhNzZVT3o0cTdyZXljQmpObHotTkVIR2p5LWIwbmQ1N2lxbFQ5ZE9tTEJzRlpPbzBsWjc4YnVzWm9JQzVtRno?oc=5",
-      "publishedAt": "2026-12-22T10:15:30+09:00",
-      "feed": "키워드: 금융위원회 핀테크"
-    },
-    {
       "id": "a9abb90d143d7162a45eec9227c1f08c7ddeeab7",
       "title": "“카드 없이 토큰으로 결제·환불”…신한카드·람다256, 실증 완료",
       "source": "디지털데일리",
@@ -240,24 +366,6 @@
       "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5MV25VYk85SDhiLVc5dWVVazZWWTFmY251LUgtWjh5NnZmZDgxMlZkTkxXNDh6LTVsVUl0Y2xId1d4LXhqY0RLYzUtNkkxTEEzaEQ1c2tpdVdYbFJ1Qlh2ZUU5NHRYdVNL?oc=5",
       "publishedAt": "2026-12-22T07:25:00+09:00",
       "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "9feb89e33ad38291aa7b7d3fafb0491d4039045a",
-      "title": "“원화스테이블코인, 은행 주도 시작 후 발행주체 늘려야\" [인터뷰]",
-      "source": "이데일리",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbFlMc09SeUEtTl9FbTBhYVpmdjVpME9wT1JCYzUwUDctX2JfYlpaTU9rczFDTnVQX3lEWkZxd1VWMGRIZjhiQlZLOHh4OXJMdjJRaTdEWlVmY0l3MEFLVzZaM2JzSGJzdlh6cWtrNGo5aUlWOVA5bGpFLS1HcUloWg?oc=5",
-      "publishedAt": "2026-12-22T07:21:03+09:00",
-      "feed": "키워드: 스테이블코인 결제"
-    },
-    {
-      "id": "95862fe13546ec26306981caccb74ae247ef1866",
-      "title": "간편결제부터 후불결제까지...앱 속 금융, 사고 나면 누가 책임지나",
-      "source": "한국공공정책신문",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBmTDZwejZLVEF4Y3M3cHAwSmV2N0UzM210c044NEtYWkFDNE9LdGRSb08tWkR6OHVHODQySUUwSWktOWc?oc=5",
-      "publishedAt": "2026-12-22T07:00:59+09:00",
-      "feed": "키워드: 간편결제"
     }
   ]
 }
