@@ -1,0 +1,304 @@
+{
+  "date": "2026-12-24",
+  "window": {
+    "from": "2026-12-23T07:00:00+09:00",
+    "to": "2026-12-24T02:14:39+09:00"
+  },
+  "generatedAt": "2026-12-24T07:38:24+09:00",
+  "overview": {
+    "headline": "결제창 없는 AI 결제, 책임과 보안이 숙제",
+    "points": [
+      "네이버·카카오가 AI 커머스를 넓히는 사이 PG는 결제창 이후의 역할을 찾아야 한다.",
+      "은행의 규제 완화 요구와 해외송금 단축 경쟁으로 스테이블코인 주도권 다툼이 커진다.",
+      "정산 시스템 해킹과 AI 카드의 거래 추적 문제로 결제 데이터 관리가 과제로 떠오른다."
+    ]
+  },
+  "top3": [
+    "8fbcb77e03a521e535e3eb17e196b5faca91d472",
+    "5f7b76c31237270259e0ea86bb2213d107c94c0c",
+    "b74e4b03b9132564236063dc9fbf10fc8e12520e"
+  ],
+  "items": [
+    {
+      "id": "8fbcb77e03a521e535e3eb17e196b5faca91d472",
+      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+      "source": "데일리시큐",
+      "publishedAt": "2026-12-23T19:56:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZYnk4d28zTEFRa3Vlakw4M3h2djBrbWk4ZHhBNk5FcHU2MVdwVEk4UU9CQXBkYTZhZUZqUWRGSDRNSldQZmxuREtBN1oyNjg3cm5rMXJxNzdGQWtCNUFGbWpmUEFOS1hLeWZHRA?oc=5",
+      "category": "payment",
+      "summary": [
+        "한국신용카드결제의 정산 시스템이 해킹돼 카드번호와 의료기관 환자정보까지 유출됐다."
+      ],
+      "insight": "우리 정산 DB·로그에 카드번호 원문과 병원 등 민감 가맹점 정보가 남는지 점검.",
+      "importance": 3,
+      "why": [
+        "결제·정산 시스템은 카드번호와 가맹점 정보가 함께 모여 공격 표적이 되기 쉽다.",
+        "피해가 가맹점 고객정보로 번지면 결제사의 보관·위탁 책임 논의가 커질 수 있다."
+      ]
+    },
+    {
+      "id": "137b2652c8929cccb0c57382e4b4da314a9e5b02",
+      "title": "[더벨]이나인페이, 126개국 송금망·20개 언어 상담 체계 운영",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-23T17:13:24+09:00",
+      "link": "https://www.mt.co.kr/stock/2026/12/23/2026122316509680959",
+      "category": "settlement",
+      "summary": [
+        "이나인페이가 자체 송금망과 20개 언어 상담 체계를 강점으로 내세웠다.",
+        "타발송금은 126개국, 당발송금은 23개국과 유럽에 제공한다.",
+        "2025년 송금은 440만건이며 해외 금융기관 17곳과 직접 계약했다."
+      ],
+      "insight": "해외 은행 앱에서 바로 한국으로 보내는 직접 연동 방식과 우리 송금 경로의 단계 수를 비교.",
+      "importance": 2
+    },
+    {
+      "id": "4b24f971e0989fa353fa929547e7c4cb2a953fee",
+      "title": "신원근 카카오페이 대표, 메타와 결제 동맹…자체 금융 AI 육성 ‘투트랙’ [페이사 AI 에이전트 전략]",
+      "source": "한국금융신문",
+      "publishedAt": "2026-12-23T17:00:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9MQ2ZSWXJYeW1uWE9tSVBfbGhJQnZvQVdkTGhNV0lNbVRsWmk2OWhvUVVTb1FyQ3pyeFF3bThvYTljTEtaUlNKZmpueHdqVmJHLXZmY1B5TWJGRDFaQm9nY0o2cXFTNndDVGpDUHBUcWNZNkNGbHJOb3N3aWM?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카카오페이가 메타와의 결제 동맹과 자체 금융 AI 육성을 함께 추진하는 전략을 편다."
+      ],
+      "insight": "외부 AI 제휴와 자체 AI 개발 중 우리 결제수단이 먼저 붙을 접점을 표로 정리.",
+      "importance": 2
+    },
+    {
+      "id": "6cca8b53c58fc3eb3eaef844bac594867a073ed5",
+      "title": "[2026 카드 결산] 조달비용·해킹 이중고 뚫고 'AI 결제 시대'로…시험대 오른 카드업계",
+      "source": "프라임경제",
+      "publishedAt": "2026-12-23T16:52:40+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBIeHBYdEEwZURFOFhYLTd2U3FmTEdoQ0hNZmotWW1ERURXMzdlSnZVb1VobTVTWlVpQUFyU3dWb0dURG1lNkxMYS0zMWZ2X2xfTEoyS2ExZ29Sd2I0SjNqcnlaWmRPQQ?oc=5",
+      "category": "market",
+      "summary": [
+        "올해 카드업계는 조달비용과 해킹 부담 속에 AI 결제 시대를 맞아 시험대에 올랐다."
+      ],
+      "insight": "내년 카드사 제휴 제안서에 보안 대책과 AI 결제 대응 항목이 있는지 확인.",
+      "importance": 1
+    },
+    {
+      "id": "5f7b76c31237270259e0ea86bb2213d107c94c0c",
+      "title": "[단독]스테이블코인 발행 주도하라더니…은행들 \"유통·관리도 허용해달라\"",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-23T16:49:18+09:00",
+      "link": "https://www.mt.co.kr/finance/2026/12/23/2026122315034386374",
+      "category": "regulation",
+      "summary": [
+        "은행들이 원화 스테이블코인의 유통·상환과 준비자산 관리 관련 규제 개선을 요구했다.",
+        "의견을 낸 9개 은행 중 4대 은행 등 7곳은 발행사와의 거래제한 완화를 요청했다.",
+        "디지털자산 사업을 할 법적 근거가 불분명하다는 점도 이유로 들었다."
+      ],
+      "insight": "발행·유통·상환을 은행이 모두 맡는 경우와 나누는 경우로 PG의 역할을 나눠 정리.",
+      "importance": 3,
+      "why": [
+        "정부는 은행 중심의 원화 스테이블코인 발행체계를 추진하고 있다.",
+        "은행이 유통까지 맡으면 PG·핀테크가 차지할 결제·정산 영역이 좁아질 수 있다."
+      ]
+    },
+    {
+      "id": "0dd8dee66083c44b7b878c569afd74e72bbe6ee2",
+      "title": "로또도 간편결제 시대 오나…차세대 복권시스템 구축 나선다",
+      "source": "이데일리",
+      "publishedAt": "2026-12-23T16:19:36+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSUlxQUJmTVdvYmp4NVp5QzJaMjFCMjBOS09adE5mUnFpeERQVGtGTzRZS2FqWk5kSndnZlpISDVTeEIwQV9scENyaVp5dl9mMXRBRnE3STJwakIzWGRSVjFzZzB5NVRZRFdKNkphVVZtUDlvdmdSZnV3X3dEVU5qTQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "차세대 복권시스템 구축이 추진되면서 로또를 간편결제로 살 가능성이 거론된다."
+      ],
+      "insight": "복권 구매에 간편결제를 붙일 때 필요한 성인 인증·구매 한도·환불 조건을 목록화.",
+      "importance": 2
+    },
+    {
+      "id": "1e6547ae78c30bc1b0971b1af079ae0a5931086a",
+      "title": "AI가 카드 고르고 결제까지… 책임 기준은 내년 상반기에야 나온다",
+      "source": "S저널",
+      "publishedAt": "2026-12-23T15:48:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjNlBuTmVwbThQcDIzNDRFa3NIUDhDWGNKYnVTVHpZTkVuVzNfaEVYQjJCTlluYjBZOHJHc3h5V3ZpaWR0NTBqVzJuVTZVQ01QdjBQajZYZmcyMm5IUW9ZRUpLSVNHN2Y4Zy1Ja1FR?oc=5",
+      "category": "regulation",
+      "summary": [
+        "AI가 카드를 고르고 결제까지 하지만 책임 기준은 내년 상반기에야 나온다."
+      ],
+      "insight": "기준이 나오기 전 쓸 AI 결제 약관에 오결제 책임·취소 절차 조항이 있는지 점검.",
+      "importance": 2
+    },
+    {
+      "id": "b74e4b03b9132564236063dc9fbf10fc8e12520e",
+      "title": "'결제창이 사라진다'…국내 PG, AI에이전트 인프라 전환 시험대",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-23T15:05:59+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261223145303",
+      "category": "ai_agent",
+      "summary": [
+        "결제창을 건너뛰는 AI 에이전트 결제가 퍼지며 국내 PG가 전환점에 섰다.",
+        "오픈AI는 지난달 챗GPT 월렛을 냈고 메타는 68개국에서 결제를 지원한다.",
+        "맥킨지는 2030년 에이전트 커머스 거래액을 3조~5조 달러로 내다봤다."
+      ],
+      "insight": "결제창 없이 승인·인증·취소를 API로만 처리할 때 우리 PG에 비는 기능을 목록화.",
+      "importance": 3,
+      "why": [
+        "국내 PG는 20여 년간 온라인 결제창을 관문으로 삼아 사업해 왔다.",
+        "AI가 결제를 대신하면 PG의 경쟁력이 결제창에서 연동·인증 인프라로 옮겨갈 수 있다."
+      ]
+    },
+    {
+      "id": "f03a717b2a28526d3b6f212fb041c90d7ee801b5",
+      "title": "“어제 담아둔 전기요 결제해줘”....네이버 '버드' 써보니",
+      "source": "이데일리",
+      "publishedAt": "2026-12-23T14:05:11+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU0lPczk3QkJ1eVR6NmVkUmRNMFdOM0pyLUpkbUluNzFudXEyTUFDbWI2QVk0TmFhcFpMTU9iRHZmYTAxYm9tWWtUc3ZxUkxZaGlJRFMtb0pESk9zeVluTy1RaGhYRkpraTBXc3o5RlJXYTVwNlJkX3h4R2w5WDFsOA?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "네이버 AI '버드'에 말로 장바구니 상품 결제를 맡겨 본 체험기가 나왔다."
+      ],
+      "insight": "버드에서 '담아둔 상품 결제' 요청 후 승인까지의 확인 단계를 직접 세어 우리와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "911c0a53b14ddb42f5587e2a2b80641e27b9b5f3",
+      "title": "사무실 출입부터 결제까지 앱 하나로…삼성물산, 토스페이먼츠와 맞손",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-23T11:14:31+09:00",
+      "link": "https://www.mt.co.kr/estate/2026/12/23/2026122309423953470",
+      "category": "payment",
+      "summary": [
+        "삼성물산이 토스페이먼츠와 스마트빌딩 플랫폼 '바인드'에 결제 기능을 넣는다.",
+        "출입·회의실 예약에 공과금 납부와 사내 상업시설 결제까지 한 앱에서 처리한다.",
+        "판교 뉴로메카 사옥에 처음 적용한다."
+      ],
+      "insight": "오피스 빌딩의 공과금·구내매장 결제를 묶어 제안할 때 필요한 정산 주체와 항목 정리.",
+      "importance": 2
+    },
+    {
+      "id": "cc2a87896e2764924d775777d018b097dd76f2cf",
+      "title": "“해외송금, 더 싸고 빠르게” 5분 벽 허문 은행들…막 오른 ‘스테이블코인 전초전’ [은행권 해외송금 새판 짜기]",
+      "source": "헤럴드경제",
+      "publishedAt": "2026-12-23T10:13:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9YWVFVd0hSYVFIQzZRRk1ZU2dmdTVobS1TT2JHVno0N1VEN2UwMlNXODhrbUlHS3dIaGxxMktIWkgtaGt5VFFKcXFQa2J2bTlhQjBYekVB?oc=5",
+      "category": "settlement",
+      "summary": [
+        "은행권이 해외송금 시간을 5분 아래로 줄이며 '스테이블코인 전초전'에 들어갔다."
+      ],
+      "insight": "주요 은행의 해외송금 소요 시간·수수료를 우리 송금 상품과 나란히 놓고 비교.",
+      "importance": 2
+    },
+    {
+      "id": "e2a0a608984eebc334196480f338018e973ea818",
+      "title": "[인터뷰] 슈퍼앱 대신 세계로…트래블월렛의 성장 방정식",
+      "source": "바이라인네트워크",
+      "publishedAt": "2026-12-23T10:12:45+09:00",
+      "link": "https://byline.network/2026/12/1222-9/",
+      "category": "market",
+      "summary": [
+        "트래블월렛이 국내 금융 라이선스 확보 대신 해외 시장에서 성장 동력을 찾는다.",
+        "올해 일본에 정식 진출했고 미국 서비스 출시도 추진 중이다."
+      ],
+      "insight": "트래블월렛의 일본 서비스 기능·수수료를 살펴 우리 해외 진출 시 필요한 인허가와 대조.",
+      "importance": 2
+    },
+    {
+      "id": "23f9ae6edf1912f2cd4fad6e4b73974aefd1f8a1",
+      "title": "넷마블·원·위메이드, 결제처·유통망·인프라로 갈린 셈법..스테이블코인 공략 준비",
+      "source": "한국정경신문",
+      "publishedAt": "2026-12-23T10:10:12+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE50OVhFR1E0bUczR0EzQkU2dmFLR1N2TmhKcEJBRW1jdF9CdG9UNUVyWENmc0RrZXJXYUxxbkxjeTJERnExSEc2dkdqOXNDenpZekE?oc=5",
+      "category": "market",
+      "summary": [
+        "넷마블·원·위메이드가 결제처·유통망·인프라로 각기 다른 스테이블코인 전략을 준비한다."
+      ],
+      "insight": "게임사 3곳의 전략별로 PG가 맡을 수 있는 충전·환전·정산 역할을 짝지어 정리.",
+      "importance": 1
+    },
+    {
+      "id": "206ac6cbcaf2b9c976eebd80d2a0a9e1358fa719",
+      "title": "코인·AI 결제도 카드망 탄다… 카드업계, 내년 '결제 2.0' 원년",
+      "source": "매일일보",
+      "publishedAt": "2026-12-23T10:03:55+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5JNFN4WFJfZ3Y5VWw5YS1xLTg2UTJxQWl1ZWNkSXhGazRCRHBOS3BseEdHcVlkTm5uMWE4eWFuMjBzUWhHQkhQNVJqREliOG1mcDNTZnZ1NEY2bUxkU21OMzFmNjI?oc=5",
+      "category": "payment",
+      "summary": [
+        "카드업계가 코인·AI 결제도 카드망에 태우며 내년을 '결제 2.0' 원년으로 삼는다."
+      ],
+      "insight": "코인·AI 결제가 카드망으로 들어올 때 승인·매입 전문에서 구분할 항목을 확인.",
+      "importance": 2
+    },
+    {
+      "id": "bced8afbcfd23697b7a56c557ca7537f94b32ecf",
+      "title": "올해 인기 체크카드 1위는 '20대 전용'…여행·간편결제 특화카드도 강세",
+      "source": "뉴스프리존",
+      "publishedAt": "2026-12-23T09:46:37+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5WSlN2Xzl3aFlDdnFUVHlSTVZFZ0xiQWw2dHhtSm1QMi1HU0RZaXhxaEtfeFVuT05IaFRkUkRzckZVTjg5UnZURzRzUTItN0ZiaGpMVHdOUmtnSm5ITGJRUWZRZnR1eWJjV3JiWF94WGd0RDTSAXdBVV95cUxOVDkzaFp3TDFzbXF1MTFMcTY5ZnVkUGRHWU1OeHYwQTdMZTF6ZGRxdFFyQWZCOFRKUmZRY3NiZ3BncDlxNHhiZFNsTnAzRUNCWmNTd2hJVDh0NEMwdkJZOTJ2akR1dlpaQ3lOZllZRVdlTU9BRmFpOA?oc=5",
+      "category": "payment",
+      "summary": [
+        "올해 인기 체크카드 1위는 20대 전용 카드였고 여행·간편결제 특화카드도 강세였다."
+      ],
+      "insight": "20대 결제 중 체크카드 비중을 뽑아 간편결제 등록 화면의 카드 노출 순서를 점검.",
+      "importance": 1
+    },
+    {
+      "id": "cec65fb39cead3e3aa09a9d9baa335c3d40313ae",
+      "title": "AI 에이전트가 대신 결제하는 시대…'디지털 위임장'이 블록체인을 만나는 지점",
+      "source": "블록체인투데이",
+      "publishedAt": "2026-12-23T09:07:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9FdHVtbTZ4MW4xUUR5SE9ZLS1BNzNyR0Y5VEdfTVNGUTdZLTlHUGpJR2t4bjhkMEVOY0lOOE9Kcjl0Q3RxOHRXVUdDbWRXNGw5YUhiNE1zUDVaZG43LTAxejNXa2cyMzI5b1pISkswYTY?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 대리 결제의 권한을 증명할 '디지털 위임장'과 블록체인의 접점을 짚은 글이 나왔다."
+      ],
+      "insight": "AI 결제 위임에 담을 한도·기간·가맹점 범위와 철회 방법을 항목으로 정의.",
+      "importance": 1
+    },
+    {
+      "id": "3b0a9da02eb477bc5475448b94792167f9e74440",
+      "title": "우리카드, '카드의정석2 페이' 간편결제 최대 15% 할인",
+      "source": "뉴스투데이",
+      "publishedAt": "2026-12-23T09:05:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9PLUVqU1JiaWJJd3RiRXhUdTRSSDBBSm9LeW0waUhXSnFFQ195dTNvYXJyWENHdDljRVVyaWhkdkw3alB2WWpYU0p1M1IybFRJbk9NZlJMbDlCcUNmUWc?oc=5",
+      "category": "payment",
+      "summary": [
+        "우리카드 '카드의정석2 페이'가 간편결제 최대 15%, 연 최대 74만원 할인을 내세운다."
+      ],
+      "insight": "할인 대상 간편결제 목록에 우리 서비스가 포함되는지와 온라인 결제 조건을 확인.",
+      "importance": 1
+    },
+    {
+      "id": "1a011b22a1b8e2402ebee58dc26aa9bc4647f178",
+      "title": "日서 나온 AI 전용 카드 써보니…결제는 편리, 거래 추적은 과제",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-23T08:50:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtVFBPQTZNTWJWcTFhQjBwQWo5VjFnR3VBYTBzTTFnQlJfWVZRaWhVMTlyckNTcXVNd0JQZlRieGVVamJYVHFRcFVPMjNMNjhpSTR5T2RBX0Z5alBkYThWN2lkbHZSQTJfek5rTUpmS0lQQUE?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "일본에서 나온 AI 전용 카드는 결제는 편리하지만 거래 추적이 과제로 꼽혔다."
+      ],
+      "insight": "결제 내역에 AI 결제 여부·지시 내용·실행 시각을 남길 수 있는지 데이터 항목 점검.",
+      "importance": 2
+    },
+    {
+      "id": "d0916192596a4a958f2be5f53c856001b26bf0d9",
+      "title": "카르다노, AI 에이전트용 에이다·토큰 결제 지원",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-23T07:21:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1RRnlyQ1loVFYyRkduUWlfX2ZWamZfQ2FZNk5Yb1hZUmFqY0c1QTJ5Tzg2VHZSRTFsQ2tuc0lMVFliMkRDM09fVDBvRGt4UnBpeE4wY1daV0nSAV5BVV95cUxNRVZGUVlMWWFEcHE2RFF1cXRMTHJhWnBfN3o1UHk0aXVLcEhCTkIwcm16X0IxakpwNWVPXy12Z2ptTmRRb0NIREtSOGtoQ1ZxNDJUU0NpekV1Nm5yX1R3?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카르다노가 AI 에이전트용 에이다·토큰 결제를 지원한다."
+      ],
+      "insight": "AI 에이전트의 토큰 결제와 카드 결제를 취소·환불 가능 여부 기준으로 비교.",
+      "importance": 1
+    },
+    {
+      "id": "e667a6e445e0932b204df1bad66e5aad01fdb4a6",
+      "title": "네이버는 쇼핑·카카오는 가맹점…AI 커머스 시장 선점 경쟁 본격화",
+      "source": "위런치",
+      "publishedAt": "2026-12-23T07:08:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5qbjN2S2NmNGNGNkRIb0duVk1qY1hnRVk5dXdPVE5WS0hWc3licWhWaEpsZGhXX1NwdDhad283R1lZdmdJbGFDWTZVWlFJRTVkVTBURHI4MTZZMWd2UXBDZVVMcjg?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 커머스 선점 경쟁에서 네이버는 쇼핑을, 카카오는 가맹점을 앞세운다."
+      ],
+      "insight": "우리 가맹점이 네이버·카카오 AI에 각각 노출되려면 필요한 상품·결제 연동 조건을 비교.",
+      "importance": 2
+    }
+  ]
+}
