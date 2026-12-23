@@ -2,11 +2,56 @@
   "date": "2026-12-24",
   "window": {
     "from": "2026-12-23T07:00:00+09:00",
-    "to": "2026-12-23T17:52:02+09:00"
+    "to": "2026-12-24T02:14:39+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "5094357d74ba76d82c4b89720b9db40948f2dffa",
+      "title": "\"선결제 안 하냐\" vs \"왜 아이유가 나서냐\"...SNS 뒤덮은 댓글 눈살",
+      "source": "머니투데이",
+      "description": "가수 겸 배우 아이유의 SNS(소셜미디어)에 달린 일부 댓글들이 보는 이들의 눈살을 찌푸리게 하고 있다. 23일 아이유의 인스타그램 최신 게시물 댓글에는 조희대 대법원장 탄핵을 규탄하는 대학생들의 시위 현장에 커피차나 국밥 선결제를 요구하는 댓글이 다수 달린 것이 확인됐다. 누리꾼들은 \"이번엔 선결제 왜 안 하세요?\" \"대학생들 민주주의를 위해 고생하는 데 왜 도움 안 주시냐, 실망이다\" \"국밥을 보내주세요\" \"대학생들 추위에 떨고 있는데 뭐하시냐\" 등의 댓글을 달았다. 해당 댓글들에는 수천개의 좋아요 와 함께 \"왜 정치인도 아닌 아이유가 나서야 하느냐\"는 반응이 대립하고 있다....",
+      "link": "https://www.mt.co.kr/society/2026/12/23/2026122319190824006",
+      "publishedAt": "2026-12-23T19:59:39+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "8fbcb77e03a521e535e3eb17e196b5faca91d472",
+      "title": "한국신용카드결제 해킹…신용카드번호 유출, 의료기관 환자정보까지 피해",
+      "source": "데일리시큐",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZYnk4d28zTEFRa3Vlakw4M3h2djBrbWk4ZHhBNk5FcHU2MVdwVEk4UU9CQXBkYTZhZUZqUWRGSDRNSldQZmxuREtBN1oyNjg3cm5rMXJxNzdGQWtCNUFGbWpmUEFOS1hLeWZHRA?oc=5",
+      "publishedAt": "2026-12-23T19:56:26+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "f3daa2b6f148c98fa9a365a9fe1b51650df95549",
+      "title": "본인확인 소홀에 명의도용 방치까지…알뜰폰 8개사 과징금 5억6600만원",
+      "source": "디지털투데이",
+      "description": "외국인 명의의 선불폰을 개통하면서 본인확인 절차를 지키지 않거나 유통점의 명의도용을 방치하는 등 전기통신사업법을 어긴 알뜰폰 사업자 8개사가 총 5억6600만원의 과징금을 부과받았다.방송미디어통신위원회는 23일 전체회의를 열고 인스코비, 토스모바일, 스마텔, 인스코리아, 한패스인터내셔널, 고고팩토리, 조이텔, 더피엔엘 등 알뜰폰 8개사에 과징금과 시정명령을 부과하기로 의결했다.사업자별 과징금은 ▲스마텔 2억2900만원 ▲토스모바일 1억6200만원 ▲더피엔엘 7920만원 ▲인스코비 6660만원 ▲조이텔 1",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725097",
+      "publishedAt": "2026-12-23T19:03:17+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "a04748a5085b9d06b0423d899192b06418a51cef",
+      "title": "그린플러스, 26억3445만원 규모 상환전환우선주 소각 결정",
+      "source": "디지털투데이",
+      "description": "스마트팜 기업 그린플러스(186230)가 상환전환우선주 13만7931주를 소각하기로 결정했다고 23일 공시했다. 소각예정금액은 26억3445만원이며 1주당 가액은 액면가인 500원으로 기재됐다.이번 소각은 2021년 발행한 상환전환우선주의 상환에 따른 것으로, 자본금의 감소는 없다고 명시됐다. 해당 상환전환우선주의 발행일자는 2021년 12월 24일이며, 소각 전 잔여 발행주식수는 34만4827주, 잔여 발행금액은 49억9999만원으로 보고됐다. 소각 완료 후 잔여 상환전환우선주는 20만6896주로 기",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725105",
+      "publishedAt": "2026-12-23T18:14:01+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "9e7aa26d43f5a4baca1611dfbdafeb554f1ec47d",
+      "title": "소액결제현금화업체 선택 기준… 이지뱅크, 사업자 정보와 정산 절차 공개",
+      "source": "얼리어답터뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5lbFozQVpqaHBwc2ZEMkFxU2ZQZ0JrcnBfUVZoZ0ZNRWlwU2lCRU5rRUlqd0ppZTc3R1c3b2JyZUVQNWk4YzR5UWpR?oc=5",
+      "publishedAt": "2026-12-23T18:08:46+09:00",
+      "feed": "키워드: 정산 결제"
+    },
     {
       "id": "137b2652c8929cccb0c57382e4b4da314a9e5b02",
       "title": "[더벨]이나인페이, 126개국 송금망·20개 언어 상담 체계 운영",
@@ -89,6 +134,15 @@
       "feed": "키워드: PG사"
     },
     {
+      "id": "267aa4d90c10e226f576573820c393584ea523e2",
+      "title": "삼성물산 스마트빌딩에 간편결제 도입…토스와 연계",
+      "source": "아시아투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zdkRiNkFSakkxT19JOFZrbTY4azlTYlJuaV9DWGg0RjNmbzBELWw2cXlNM0g1YlY2RDZMOGxaamFHOExqbE1YWkdNRzNPcEpJbjZmRmJoa0NsSmMwRkVZOTN1LWhIQzREa0g4dkFn?oc=5",
+      "publishedAt": "2026-12-23T14:21:48+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
       "id": "f03a717b2a28526d3b6f212fb041c90d7ee801b5",
       "title": "“어제 담아둔 전기요 결제해줘”....네이버 '버드' 써보니",
       "source": "이데일리",
@@ -114,15 +168,6 @@
       "link": "https://www.bloter.net/news/articleView.html?idxno=682168",
       "publishedAt": "2026-12-23T11:29:58+09:00",
       "feed": "블로터"
-    },
-    {
-      "id": "e86fc58ba1a1a8a806421b1a6de2ad638057cf32",
-      "title": "삼성물산, 스마트빌딩에 간편결제 도입…토스와 서비스 확장",
-      "source": "뉴시스",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4xOVNXeEdGUmd3V1ltZm9tTVRCcTlUQzlYSzhfRnh3SmpfRTdYaWo0X3ZVWk5nbmJHODd0VThtbFlpN2x1dzBCMk84eWVtYXFSeW1yanpFQVVSTE95VUo1VE9UeGVvWFJfOVAzZ1RSVXQ4NnJ5RE1ma9IBeEFVX3lxTE4xOVNXeEdGUmd3V1ltZm9tTVRCcTlUQzlYSzhfRnh3SmpfRTdYaWo0X3ZVWk5nbmJHODd0VThtbFlpN2x1dzBCMk84eWVtYXFSeW1yanpFQVVSTE95VUo1VE9UeGVvWFJfOVAzZ1RSVXQ4NnJ5RE1maw?oc=5",
-      "publishedAt": "2026-12-23T11:18:18+09:00",
-      "feed": "키워드: 간편결제"
     },
     {
       "id": "911c0a53b14ddb42f5587e2a2b80641e27b9b5f3",
