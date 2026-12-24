@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-25",
+  "window": {
+    "from": "2026-12-24T07:00:00+09:00",
+    "to": "2026-12-25T04:58:41+09:00"
+  },
+  "generatedAt": "2026-12-25T07:38:44+09:00",
+  "overview": {
+    "headline": "결제 경쟁은 현장으로, 책임은 위탁사까지",
+    "points": [
+      "카카오페이의 동대문 진출과 네이버·캐치테이블 경쟁으로 오프라인 결제 접점이 넓어진다.",
+      "AI가 주문·결제에 이어 PG 영업까지 맡으며 자금세탁방지와 책임 기준이 숙제로 남았다.",
+      "미국의 스테이블코인 유예와 아시아 각국의 제도 정비로 발행·감독 틀이 구체화된다."
+    ]
+  },
+  "top3": [
+    "0eb90cf509c0ab635aa0b2d7a92f0c1126b8d36c",
+    "5e98199041898cd2b9eac5edb083b544a9432a82",
+    "ea4fb1eed36c7a3e8c8ca944d3d5116dd980aa60"
+  ],
+  "items": [
+    {
+      "id": "e6a1564da4a201cf724fc968ab17e4d8df690f84",
+      "title": "아시아 디지털자산 제도화 가속…스테이블코인 중심 재편",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-25T04:07:36+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1183509?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "한국·홍콩·일본·싱가포르가 스테이블코인 중심으로 디지털자산 규제를 정비했다.",
+        "비트고 아태 총괄은 요구사항이 명확해지면 기관이 사업에 확신을 갖는다고 말했다."
+      ],
+      "insight": "한국·홍콩·일본·싱가포르의 발행 자격과 준비자산 요건을 한 장 비교표로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "0eb90cf509c0ab635aa0b2d7a92f0c1126b8d36c",
+      "title": "서울대병원, 환자 카드정보 유출 사과…결제 위탁업체 해킹 피해",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-24T21:52:12+09:00",
+      "link": "https://www.mt.co.kr/thebio/2026/12/24/2026122421173813975",
+      "category": "payment",
+      "summary": [
+        "서울대병원의 카드 결제 위탁사 한국결제네트웍스가 해킹당해 환자 정보가 유출됐다.",
+        "12일 가맹점 업무 시스템에 비인가 접근이 있었고 병원은 23일 통보받았다.",
+        "환자번호와 암호화·일부 가림 처리된 카드번호 등이 나갔고 CVC는 제외됐다."
+      ],
+      "insight": "침해 인지부터 가맹점 통보까지 우리 절차의 소요 시간과 통보 문안을 점검.",
+      "importance": 3,
+      "why": [
+        "병원 같은 가맹점은 카드 결제 업무를 외부 결제업체에 맡기는 경우가 많다.",
+        "위탁사 사고에 가맹점이 직접 사과하면서 결제사 보안 검증 요구가 세질 수 있다."
+      ]
+    },
+    {
+      "id": "7df386647b5ec7eaad52a8cbcf4be72aece39bf3",
+      "title": "미트박스, AI 영업사원 서비스 확대…대화로 축산물 주문·결제",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-24T17:24:52+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261224170554",
+      "category": "ai_agent",
+      "summary": [
+        "미트박스가 AI 영업사원 서비스 '에임'을 전체 회원에게 연다.",
+        "대화로 축산물 시세를 조회하고 장바구니·주문·결제까지 마칠 수 있다.",
+        "기존 거래처 영수증 사진을 올리면 미트박스 상품과 가격을 비교해 준다."
+      ],
+      "insight": "에임의 대화창 결제에서 금액·수량을 최종 확인하는 화면을 살펴 B2B 주문 흐름과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "ee8cf95df838b74b8daf9d9fbafcc5977d6d3ff6",
+      "title": "시바이누, 시바리움 네트워크 x402 첫 무가스 결제 완료",
+      "source": "BeInCrypto",
+      "publishedAt": "2026-12-24T17:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkYzB4anVtYUhFVUlaS2l2QzdRQmlVLUJPamg4dTIwZndsN2hmQ25vLWJpN2tfUGc2Z1FVam5CTk1pLXp3OTZXUEhpQUUzNzFESlJWUk9RWXc0QV9HbGJvUFY5cnpJU0xaR0duU19ONA?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "시바이누의 시바리움 네트워크에서 가스비 없는 x402 결제가 처음 이뤄졌다."
+      ],
+      "insight": "x402 결제에서 가스비를 대신 내는 주체와 건당 비용을 카드 소액결제 수수료와 비교.",
+      "importance": 1
+    },
+    {
+      "id": "17db1e031240092b6e44162c0e73aaf7f37f76cb",
+      "title": "[단독] 토스페이먼츠의 AI 영업사원, 법적 문제 없나",
+      "source": "바이라인네트워크",
+      "publishedAt": "2026-12-24T16:57:18+09:00",
+      "link": "https://byline.network/2026/12/1223-9/",
+      "category": "ai_agent",
+      "summary": [
+        "토스페이먼츠가 AI 상담원으로 가맹점에 영업전화를 걸고 있다.",
+        "PG 서비스 도입이나 기존 결제 서비스 전환을 권유하는 방식이다.",
+        "이용자의 거절 의사 처리와 법적 책임이 쟁점으로 제기됐다."
+      ],
+      "insight": "우리 가맹점 영업전화의 수신 동의·거절 기록이 AI 발신에도 적용되는지 법무에 질의.",
+      "importance": 2
+    },
+    {
+      "id": "45dfe4b68d66d558a3e1ec884ca031ea94d7cd7a",
+      "title": "'토큰증권'인데 거래는 원화로?…\"스테이블코인은 시기상조\"",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-24T16:10:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZXdMSzJPMjlHOUhpUi1kaVN4cGFYUUZHTXhCbE0tY1lpQUtUOFpOSnhfa2JueHpHVHBQSzEtSmxSelJXMWFCV1dJU2YxaW9R?oc=5",
+      "category": "settlement",
+      "summary": [
+        "토큰증권 거래는 원화로 하며 스테이블코인 사용은 시기상조라는 견해가 나왔다."
+      ],
+      "insight": "토큰증권 대금을 원화로 정산할 때 필요한 계좌 이체·예치 단계를 흐름도로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "f023eda16666c3b78dcc013de65a739fe1a50cb8",
+      "title": "이나인페이, 외국인 전용 쇼핑몰 키운다…공모자금 50억 배정",
+      "source": "블로터",
+      "publishedAt": "2026-12-24T15:25:08+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682383",
+      "category": "market",
+      "summary": [
+        "이나인페이가 외국인 전용 쇼핑몰 '톡마켓'에 공모자금 50억원을 배정했다.",
+        "송금 앱 회원 60만명은 따로 가입하지 않고 14개 언어로 이용할 수 있다."
+      ],
+      "insight": "송금 앱 회원을 쇼핑으로 잇는 가입 생략 방식과 외국인 카드·계좌 결제 지원 범위를 확인.",
+      "importance": 2
+    },
+    {
+      "id": "3ea10b2e144c352e94305bf62809011927f71c7b",
+      "title": "토스뱅크 K패스 고객 수 100만명 돌파...두 달 새 30만명 늘어",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-24T14:59:54+09:00",
+      "link": "https://www.fnnews.com/news/202612241309416227",
+      "category": "payment",
+      "summary": [
+        "토스뱅크 K패스 체크카드 발급 고객이 출시 300일 만에 100만명을 넘었다.",
+        "10월 70만명에서 두 달 새 30만명 늘었고 누적 환급액은 392억원이다.",
+        "환급 대상이 만 13~18세로 넓어져 이달 신규 고객의 절반이 청소년이었다."
+      ],
+      "insight": "만 13~18세가 우리 서비스에 체크카드를 등록할 때 막히는 본인인증 단계를 점검.",
+      "importance": 2
+    },
+    {
+      "id": "5e98199041898cd2b9eac5edb083b544a9432a82",
+      "title": "카카오페이, 동대문 도매상권 뚫었다…4000개 점포 앱 결제 추진",
+      "source": "이투데이",
+      "publishedAt": "2026-12-24T13:31:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB5WTB2N0FSeEpBVDFCRzZ0WjYtVkJ1NDAyVVgwWmc1RVdwM0RSS0pjV3EwdHhIbDFVd2RWaDV6ZkxHOEY4T1hRTHdIZGJuLUF5TUVYYg?oc=5",
+      "category": "payment",
+      "summary": [
+        "카카오페이가 동대문 도매상권 4000개 점포의 앱 결제를 추진하며 내년 2월 연결한다."
+      ],
+      "insight": "도매 거래의 외상·대량 주문·세금계산서 처리를 우리 결제·정산 기능과 대조.",
+      "importance": 3,
+      "why": [
+        "동대문 도매시장은 현금 거래와 수기 정산 관행이 오래 이어져 온 상권이다.",
+        "연 5조원 상권이 앱 결제로 옮겨가면 도매 B2B 결제·정산 경쟁이 붙을 수 있다."
+      ]
+    },
+    {
+      "id": "0f03c72e028f0ea82b4909d4a9d08acb2b118a72",
+      "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
+      "source": "韓聯社",
+      "publishedAt": "2026-12-24T12:51:25+09:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15NTJYX3N6UXREckNVSU1CR1ZBQXlhWHc3SEo5ejhxNmtXdEdqbmk1MGRRV0thWGpKb244LWQ3dHljN2xRQnFaNDdDUklhUmVIWW5uWkNEUTlXTWxlQjVrcU9zQWJ4bS1udU1lcnBxMUVlYWxtdHdwekJJUQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI가 쇼핑과 결제를 대신하는 흐름에 카드업계가 공동으로 대응한다."
+      ],
+      "insight": "카드업계가 AI 결제 공통 규격을 낼 경우 PG가 넘겨야 할 인증·위임 정보를 목록화.",
+      "importance": 2
+    },
+    {
+      "id": "5989308acf3d65d9d7aa5282211d6ada1f9dda4a",
+      "title": "월 결제 규모가 130억 달러에서 590억 달러로 증가한 가운데, 스테이블코인은 지난 3년간 어떤 변화를 겪었나?",
+      "source": "深潮TechFlow",
+      "publishedAt": "2026-12-24T12:44:34+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBvbnl2cUpYci1kaFQyQ29RRDhIaURSZ1U4YThaRUxPNEhvRGtmV2YzWWVZVmROT2xOUllZWnRrR19EQlRyNlF0TUJHZXU2aGJjX3pRR1pHd2Q2N3pDUFpCNzhFZ3RnNDVLQkV5N0RYNlVkVnpRbWc?oc=5",
+      "category": "market",
+      "summary": [
+        "스테이블코인 월 결제 규모가 3년 새 130억달러에서 590억달러로 늘었다."
+      ],
+      "insight": "590억달러에 기업 간 송금과 매장 결제가 각각 얼마나 잡히는지 집계 기준을 확인.",
+      "importance": 1
+    },
+    {
+      "id": "ea4fb1eed36c7a3e8c8ca944d3d5116dd980aa60",
+      "title": "“당장 문 닫을 판” 스테이블코인 업계 한숨 돌렸다… 美 재무부, 1년 유예 결정(종합)",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-24T11:45:08+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1183206?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "미 재무부가 주 인가를 받은 일부 스테이블코인 발행사에 1년 유예를 주기로 했다.",
+        "내년 1월 연방 규제 시행을 앞두고 퇴출 위기였던 중소 발행사가 시간을 벌었다.",
+        "최종규칙상 발행액 100억달러 이하 발행사는 주 정부 감독을 택할 수 있다."
+      ],
+      "insight": "제휴 검토 중인 달러 스테이블코인의 발행사별 인가 주체와 발행액을 표로 정리.",
+      "importance": 3,
+      "why": [
+        "미국은 지니어스법으로 스테이블코인 발행사를 연방·주 감독 체계에 넣고 있다.",
+        "중소 발행사가 남으면 결제사가 고를 수 있는 달러 코인 제휴처가 유지될 수 있다."
+      ]
+    },
+    {
+      "id": "acb9381361e74d583524149c2badbea37f353c2f",
+      "title": "이소영 중기장관 \"소상공인 간편결제 수수료 부담 해법 찾을 것\"",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-24T11:30:08+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261224113008",
+      "category": "regulation",
+      "summary": [
+        "이소영 중기부 장관이 소상공인의 간편결제 수수료 부담을 덜 해법을 찾겠다고 했다.",
+        "중기부는 23일 소상공인 단체 9곳 등이 참여하는 소소정책협의회를 출범시켰다."
+      ],
+      "insight": "영세·중소 가맹점의 간편결제 수수료를 카드 수수료와 나눠 비교한 설명 자료를 준비.",
+      "importance": 2
+    },
+    {
+      "id": "d53320bebfd3384a95189a1801e6bdde0d5b47cc",
+      "title": "체크아웃닷컴, 왓츠앱 AI 비서 쇼핑에 일회용 결제 정보 제공",
+      "source": "AI 매터스",
+      "publishedAt": "2026-12-24T10:06:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tSEw5STkwTmY1NGJrNnJwR3pmLUVMMmM5Q0VHZ1BRLXZtWG9mM3RjMHRfcWJ4bE02SXFwUC16VkhOQVdRNmYyTnpGU2ZFYUUzM0ZiNg?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "체크아웃닷컴이 왓츠앱 AI 비서 쇼핑에 일회용 결제 정보를 제공한다."
+      ],
+      "insight": "일회용 결제 정보로 승인된 거래의 부분취소·환불을 우리 토큰 결제에서 처리할지 점검.",
+      "importance": 2
+    },
+    {
+      "id": "783c78e61f328f23d3cf6ba7097ea9ad434abf2b",
+      "title": "AI 에이전트 결제, 자금세탁방지 기준도 새로 짜야 한다 [타이거리서치 프리즘]",
+      "source": "한국경제",
+      "publishedAt": "2026-12-24T09:00:01+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03UG5HZlhFQnZJNFVSelJiRkFiNnExUDkwTXdnTHVBaE1FOVNfbjNwWG5DWVdOWkI1QXJLOUZWMWZFYkd2SW5WTjU1dmI5aGVaS292U0l0cXBsQQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "AI 에이전트 결제에 맞춰 자금세탁방지 기준도 새로 짜야 한다는 주장이 나왔다."
+      ],
+      "insight": "AI가 낸 결제를 이상거래 탐지에서 구분할 표시값과 실제 지시자 확인 방법을 정의.",
+      "importance": 2
+    },
+    {
+      "id": "d2061eb0553577951a4acc13b8f7e90eb48256e0",
+      "title": "에이유디씨·퀀텀체인, 양자내성암호 기반 스테이블코인 발행 협력",
+      "source": "양자신문",
+      "publishedAt": "2026-12-24T08:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ET0NYdTIwRGR4TzByWi11dGRiOHVGa2JLYlNweGVuU2dpTk80UGpoOTVHemNubDg1SVlBY3VzNG1vS0FlUlJadE5IdVktUEYxVHp2OS1DNWNsVDFpQU8ybmFMTnB3T1lBa3J1WGxBSQ?oc=5",
+      "category": "market",
+      "summary": [
+        "에이유디씨와 퀀텀체인이 양자내성암호 기반 스테이블코인 발행에 협력한다."
+      ],
+      "insight": "결제 서버의 전자서명·키 교환에 쓰는 암호 방식을 적어 양자내성 전환 대상을 표시.",
+      "importance": 1
+    },
+    {
+      "id": "3603f24b6e79de5fa30946fb597e70db34041bb2",
+      "title": "자동환전부터 탭결제까지…금융권 해외결제 진화",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-24T07:30:00+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724997",
+      "category": "settlement",
+      "summary": [
+        "금융권의 해외결제 경쟁이 수수료 면제에서 이용 편의로 옮겨가고 있다.",
+        "자동환전, 스마트폰 간편결제, 실물카드 없는 현지 현금 인출이 확대되고 있다.",
+        "해외 모바일 데이터와 결제금액 캐시백 같은 여행 혜택 경쟁도 활발하다."
+      ],
+      "insight": "잔액 부족 시 자동환전되는 상품들의 적용 환율과 실패 처리를 우리 해외결제와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "ffd9331c1cd09e46fe48ab8e8a379bfe13696d52",
+      "title": "맛집 예약 넘어 결제까지…네이버 vs 캐치테이블 외식시장 쟁탈전",
+      "source": "이데일리",
+      "publishedAt": "2026-12-24T07:10:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeE43UngwRVdfdWphQl9pX0xOY3U3YlBHNmlpUm9XcUc5a2Z4cFhqWDdOMTlrQm9OZjBuNTRJeFExLVdZTlpaaEE0WHRCTHRYTHA3NFBuMkhaVEtfTVRKWW5CN19LOHpZZF9OOFhkbzZRekswU3lTTGlPR1lCSFMxQg?oc=5",
+      "category": "market",
+      "summary": [
+        "네이버와 캐치테이블의 외식 경쟁이 맛집 예약에서 결제로 번지고 있다."
+      ],
+      "insight": "두 서비스의 예약금·현장 결제·노쇼 환불 흐름을 직접 써 보고 단계 수를 비교.",
+      "importance": 2
+    }
+  ]
+}
