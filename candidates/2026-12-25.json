@@ -2,11 +2,155 @@
   "date": "2026-12-25",
   "window": {
     "from": "2026-12-24T07:00:00+09:00",
-    "to": "2026-12-24T07:54:34+09:00"
+    "to": "2026-12-24T14:59:51+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "e3d0291fb39c7778695d0c63fa09045bb5391f29",
+      "title": "“해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부",
+      "source": "매일경제",
+      "description": "금융보안 분야에서 뛰어난 실력을 인정받은 토스증권 직원들이 대회 상금 전액을 보호가 필요한 아이들을 위해 내놨다. 해킹방어 대회에서 거둔 값진 성과를 지역사회와 나누자는 취지에서다..",
+      "link": "https://www.mk.co.kr/news/stock/12242258",
+      "publishedAt": "2026-12-24T14:51:42+09:00",
+      "feed": "매일경제"
+    },
+    {
+      "id": "b40c206f3bf682f3a710caa554653ddbc96565d0",
+      "title": "카카오페이, 동승과 동대문종합시장 점포 디지털 결제 환경 개선 협력",
+      "source": "뉴스락",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IdmZUcDNFNEg5V1R2T3g4REpULXM5VmNtNDdub25DY0FCcXNWblhCei1jd3ptS0plYmpFZXJXY2E1aHpPUzlVeGM3a3VGRWtiMlpZNFBDd21HRjlhcWdsTTNhbS14d1NKRE1sTQ?oc=5",
+      "publishedAt": "2026-12-24T14:30:58+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "30af34e6caf01f6ee157e2a2dd23e8dbb2101b22",
+      "title": "연말 쇼핑 특수 왔는데… 전자결제株 '박리다매' 꼬리표 뗄까",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1SOWxxamRjbGZtd0VqcW51dk0ycUdNMWhyNzBwcEZTV3FvV3hrc2M0YVJiUk9ESzUyNEJ4N3ZmeXZkcjl5V2pXZnNGaEhpT2VlMHhxTkpnRmVIdUNGcFpCWGhCYjdhZENFN0xZb0pJZ2taZGPSAXdBVV95cUxOekRHOERhd0JianVDY3FUUlRMUTRlTTVfUDlqSy1rY1Q0OWtteGJkVElLWWVmMWNVLW9RekJSRzc4WlhnU0hDZzk5NXhBZU1NNHBxZ29kMmxyUzBQb21FZG1oelVNSXNMaWFYb253Y1Rya3BDbVlrWQ?oc=5",
+      "publishedAt": "2026-12-24T14:15:25+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "d4bb0bd0a82ba178284835f9740c120c10e397fc",
+      "title": "가맹점 1만곳 늘었는데···점포당 매출·고용 뒷걸음",
+      "source": "서울파이낸스",
+      "description": "지난해 국내 프랜차이즈 시장이 외형 성장에도 개별 점포의 매출과 고용은 감소한 것으로 나타났다. 소자본 창업이 가능한 소형·저가형 매장이 늘어난 데다 무인화가 확산하면서 시장의 매출과 고용 구조가 달라지고 있다.24일 국가데이터처에 따르면 지난해 전국 프랜차이즈 가맹점은 35만8664개로 전년 대비 3.3% 증가했다. 반면 종사자는 103만7667명으로 7.1%(7만9368명) 줄었다. 2013년 관련 통계 작성 이래 가장 높은 감소율이다.업종별로는 한식과 커피·비알코올음료 가맹점이 각각 12.4%, 5",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646788",
+      "publishedAt": "2026-12-24T13:25:34+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "3324f2c7841f79d4c6a6fd453ba61eb311a34738",
+      "title": "\"대면 된다\" 외친 네이버페이·동대문시장 결제 바꾸는 카카오페이 [핀테크 톡톡]",
+      "source": "매일일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5WMGJGcTVjS015bDN0b2NwT2kyMmlNQVY2bVA3R2VHLTA2b2RxZEZMb2Vjd1h5Q0FmXzNJOU15SDBzMTVBVXdHUVdfQlJoOXJXaUdDUnRzeVQ3LVZTYVhVNVBZRnU?oc=5",
+      "publishedAt": "2026-12-24T13:23:14+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "1d4fef4bbc6780173c68bf89c004e3476afe9863",
+      "title": "성동구청 1층에 '기부 키오스크'…1천원부터 카드·간편결제",
+      "source": "연합뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PTXNTck45Y2k5TFd0ZzBvcVBCc1VzOHZYMlZ5WkpPcjdPcWFfckQzelk3UUprVHpITktQTDJsOThlOGhOY1pKZ1V4dUFRTUVKOHl4UDRKZWE2VGvSAWBBVV95cUxPTm43NG5VNUJTUThFQ3ZsUHk2VTVqYU9NQ2ZGaHhUdjRKTEd4cHl0emwyeW1QcVQzMmstaTVBLXpUbHFkRzlpNmROYzAxeV94X3QxTGI3bVItd3RGY053TnM?oc=5",
+      "publishedAt": "2026-12-24T13:22:41+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "0f03c72e028f0ea82b4909d4a9d08acb2b118a72",
+      "title": "AI가 대신 쇼핑하고 결제하는 시대…카드업계 공동 대응",
+      "source": "韓聯社",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15NTJYX3N6UXREckNVSU1CR1ZBQXlhWHc3SEo5ejhxNmtXdEdqbmk1MGRRV0thWGpKb244LWQ3dHljN2xRQnFaNDdDUklhUmVIWW5uWkNEUTlXTWxlQjVrcU9zQWJ4bS1udU1lcnBxMUVlYWxtdHdwekJJUQ?oc=5",
+      "publishedAt": "2026-12-24T12:51:25+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "ea4fb1eed36c7a3e8c8ca944d3d5116dd980aa60",
+      "title": "“당장 문 닫을 판” 스테이블코인 업계 한숨 돌렸다… 美 재무부, 1년 유예 결정(종합)",
+      "source": "블록미디어",
+      "description": "내년 1월 연방 차원의 강력한 디지털자산 규제 시행을 앞두고 퇴출 위기에 몰렸던 미국 내 중소 스테이블코인 발행사들이 일단 한숨을 돌리게 됐다. 미국 재무부가 이들에게 1년의 유예 기간을 주기로 최종 결정하면서, 시장의 급격한 혼란을 피할 수 있는 숨통이 트였기 때문이다. 24일(현지 시각) 미 재무부는 주 정부의 인가를 받아 영업 중인 일부 스테이블코인 발행사에 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1183206?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-24T11:45:08+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "ad3b2a7eae9b6607c8011084d47c7f61fff828b6",
+      "title": "“해외송금, 더 싸고 빠르게”…막 오른 ‘스테이블코인 전쟁’",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9yakFpS2JMeWp2aDZFNmIyNjR5VFlpY0hvckMyWUFvaF9adU1JQWVaVFNKaFJOVkVLdzUwRHVhekhGMzFNRFZiREkzSjE5aHlBWGthNkZn?oc=5",
+      "publishedAt": "2026-12-24T11:33:23+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "594a3648199c92c825cc3abd94718963f929d002",
+      "title": "“원화 스테이블코인, 글로벌 유통 지원할 것”",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8tM1lmbWNHZUNhTm11Q2wxR25UajFOcEUweGxUTndIS0xfYjRhY3dROGY5RERxOWREZHloTzUxY0ZxWkxnbGVIakt1Nm01QXRyYVlnNVBB?oc=5",
+      "publishedAt": "2026-12-24T11:32:53+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "acb9381361e74d583524149c2badbea37f353c2f",
+      "title": "이소영 중기장관 \"소상공인 간편결제 수수료 부담 해법 찾을 것\"",
+      "source": "지디넷코리아",
+      "description": "정부가 소상공인의 정책 제안을 정부 대책으로 이어지도록 하는 상시 협의체를 출범시켰다. 이소영 중소벤처기업부 장관은 간편결제 수수료 부담을 덜 해법을 찾겠다고 약속했다. 중기부에 권한이 없는 가맹사업 문제도 관계 부처에 제도 개선을 요구하겠다고 했다. 중기부는 23일 서울 마포구 스타트업벤처캠퍼스(SVC) 서울에서 '소소정책협의회' 출범 행사를 열었다. 소소정책은 '소상공인이 스스로 만드는 소상공인 정책'을 줄인 말이다. 그동안 현장 간담회가 여러 차례 열렸지만 소상공인 사이에서는 의견이 정책에 반영되는지 체감하기 어렵다는 지적이 이어졌다. 이에 중기부는 일회성 의견 수렴에서 벗어나 지속해서 논의하는 체계를 마련했다. 협의회에는 소상공인연합회, 전국상인연합회, 한국외식업중앙회, 전국가맹점주협의회 등 9개…",
+      "link": "https://zdnet.co.kr/view/?no=20261224113008",
+      "publishedAt": "2026-12-24T11:30:08+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "7c94ac3bb4f5bcca460827befa581ffdf5f3453e",
+      "title": "“동대문시장서 스테이블코인 결제 검토”…카카오페이 디지털혁신",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHg0THpNeVh2Z1RIVUpRX2FMblNDeVZZSWN1SWZuamcwV1R1Z1VpaFRDdWRkR3didHMzRTZKeHNhelV0b29fcE1sX1YtbUdZZlpfMmhhdnNTdUItMlB4S3Rqc3RYUkUwMnhGUDdEZXNva1RvSHV2bDlKUmlWaGxsMg?oc=5",
+      "publishedAt": "2026-12-24T11:22:54+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "020def835348632359d93e871eb579a8b4eb525b",
+      "title": "현금·수기 정산 넘어 디지털로…카카오페이, 동대문 도매시장 맞손",
+      "source": "파이낸셜포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFYzlCUnNXY0lOQkdTQ0w0S2gzVDJsb1R1dDBRQmhFVkE3dXZ0ZHhfOVlzdnQtejNVMk1hOWR6MnlUWmFYWmh4Yl9idUVMNHBZaEtnRG9XQ1NWN2hscmVrQ2dpajFsdDJGZUVJUFkzVWZqQTZH?oc=5",
+      "publishedAt": "2026-12-24T10:14:14+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "d53320bebfd3384a95189a1801e6bdde0d5b47cc",
+      "title": "체크아웃닷컴, 왓츠앱 AI 비서 쇼핑에 일회용 결제 정보 제공",
+      "source": "AI 매터스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tSEw5STkwTmY1NGJrNnJwR3pmLUVMMmM5Q0VHZ1BRLXZtWG9mM3RjMHRfcWJ4bE02SXFwUC16VkhOQVdRNmYyTnpGU2ZFYUUzM0ZiNg?oc=5",
+      "publishedAt": "2026-12-24T10:06:04+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "783c78e61f328f23d3cf6ba7097ea9ad434abf2b",
+      "title": "AI 에이전트 결제, 자금세탁방지 기준도 새로 짜야 한다 [타이거리서치 프리즘]",
+      "source": "한국경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03UG5HZlhFQnZJNFVSelJiRkFiNnExUDkwTXdnTHVBaE1FOVNfbjNwWG5DWVdOWkI1QXJLOUZWMWZFYkd2SW5WTjU1dmI5aGVaS292U0l0cXBsQQ?oc=5",
+      "publishedAt": "2026-12-24T09:00:01+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "d2061eb0553577951a4acc13b8f7e90eb48256e0",
+      "title": "에이유디씨·퀀텀체인, 양자내성암호 기반 스테이블코인 발행 협력",
+      "source": "양자신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1ET0NYdTIwRGR4TzByWi11dGRiOHVGa2JLYlNweGVuU2dpTk80UGpoOTVHemNubDg1SVlBY3VzNG1vS0FlUlJadE5IdVktUEYxVHp2OS1DNWNsVDFpQU8ybmFMTnB3T1lBa3J1WGxBSQ?oc=5",
+      "publishedAt": "2026-12-24T08:00:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
     {
       "id": "3603f24b6e79de5fa30946fb597e70db34041bb2",
       "title": "자동환전부터 탭결제까지…금융권 해외결제 진화",
