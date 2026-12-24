@@ -2,11 +2,173 @@
   "date": "2026-12-25",
   "window": {
     "from": "2026-12-24T07:00:00+09:00",
-    "to": "2026-12-24T14:59:51+09:00"
+    "to": "2026-12-24T22:49:31+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "0eb90cf509c0ab635aa0b2d7a92f0c1126b8d36c",
+      "title": "서울대병원, 환자 카드정보 유출 사과…결제 위탁업체 해킹 피해",
+      "source": "머니투데이",
+      "description": "한국결제네트웍스 시스템 해킹…개인정보 유출 서울대병원 \"고객들에 피해사실 순차 안내 중\" 서울대병원이 카드 결제 서비스를 위탁 운용한 외부 업체가 해킹 피해를 입으면서 일부 환자들의 카드 정보 등이 유출된 것으로 확인됐다. 24일 서울대병원에 따르면 본원 카드 결제 서비스를 위탁 운용한 한국결제네트웍스의 가맹점 업무 서비스 시스템(SmartRPA)에 지난 12일 외부인 비인가 접근이 발생하면서 일부 고객의 개인정보가 유출됐다. 한국결제네트웍스는 전날(23일) 서울대병원에 해당 사실을 통보했다. 현재까지 확인된 유출 항목은 올해 1~3월, 8월 중 병원에서 결제한 일부 고객의 환자 번호, 암호화 및 일부 정보가 가려진 카드번호 등이다. 카드 CVC 정보와 진료 정보는 유출되지 않았다....",
+      "link": "https://www.mt.co.kr/thebio/2026/12/24/2026122421173813975",
+      "publishedAt": "2026-12-24T21:52:12+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "ef016d06934666335a51204cf8ad23aa7af9771b",
+      "title": "美 재무부, 스테이블코인 주정부 감독 기준 확정…기존 발행사에 특례",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBhTUlUNHJvREljMVRSdmJOZ2x3S1FNcnVaaUhpNV9SWGtPd0xpTk05X0pBQm8wR1BXWS1EQ0dZdlJqam1DRm9xN2gyRkhqT2hT?oc=5",
+      "publishedAt": "2026-12-24T20:30:08+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "718aed7e8abc59ade3946f5f3507bbd8fd39a978",
+      "title": "현금 오가던 동대문시장에 카카오페이 뜬다…5조원 상권 디지털화",
+      "source": "에너지경제신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LaVYtRFhUUUhEUzMwSlhTaUNwYVhlQktOYWpralZfblFIUWRWOU1zTmE1ZlcxRXUwNjdtc0hIU05fU1ppdmJ0QTk0UjVqcGU0bHZZVFlFYW9TNGM?oc=5",
+      "publishedAt": "2026-12-24T19:15:51+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c4a25e96d034c37039dc12c8d7192428a983b710",
+      "title": "이지뱅크, KT소액결제현금화 알아보는 소비자에 주말 상담부터 정산 시점까지 개별 안내",
+      "source": "얼리어답터뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9tenlaQUZfZHNoVWMyaGdTYkhscm1kZ201cG4ySjloaXpBbUZZV3JpelVaWUt2T2JFMkR6U2hZWEY4SFFlMUppWHln?oc=5",
+      "publishedAt": "2026-12-24T19:00:59+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "fb01042dcf6e51a19540cdc67eb9d1c160200e82",
+      "title": "신용카드 체크카드 소득공제율 비교 연말정산 최적 사용법",
+      "source": "재경일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5nLXdWdDF0U0RpazJjeEp5WlJkVjdrWXlyZGo0UGp0NC1IenUyNUp5UHlMcFBRXzJEdV81WEx1anYybkttSFRaWkZTNA?oc=5",
+      "publishedAt": "2026-12-24T17:44:10+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "5bae37f7718ce6b6ddc19f6e3eb8a96f1fc70562",
+      "title": "키즈스피치 마루지 마포센터, 2026년 하반기 우수가맹점 선정",
+      "source": "머니투데이",
+      "description": "하브루타 스피치 교육 경쟁력 입증 스피치 교육기업 에스앤브이의 어린이스피치 전문 브랜드 키즈스피치 마루지(대표 이지은)가 2026년 하반기 우수가맹점을 선정해 포상했다고 24일 밝혔다. 이번 하반기 우수가맹점으로는 키즈스피치 마루지 마포센터(원장 구지영)가 선정됐다. 마포센터는 체계적인 교육 운영과 우수한 학생 지도 성과를 인정받으며 높은 재등록률을 보였다. 특히 재원생들이 전국 영어스피치대회에서 우수한 성적을 거두며 학생별 맞춤 코칭 역량을 입증했다. 구지영 원장은 키즈스피치 마루지의 기획이사이자 하브루타N스피치 교재를 기획 및 개발한 교육 전문가다. 키즈스피치 마루지는 이미 2017년부터 4차 산업혁명 시대를 이끌어갈 아이들에게 필요한 역량에 주목해 하브루타 스피치 커리큘럼을 개발하고 교육 현장에…",
+      "link": "https://www.mt.co.kr/industry/2026/12/24/2026122413160950176",
+      "publishedAt": "2026-12-24T17:36:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "85219f3d694086bd2732fdb1e9f321bbeaff9772",
+      "title": "카카오페이 동대문시장 운영사와 업무협약, 신원근 \"새로운 금융 인프라도 적용 \"",
+      "source": "비즈니스포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5zSHQ4SDVYWklBRkpxdFJuWFZWZmVMQmFiMGdIQ0pNSnp1UXd2Rm9KbTJ4QmlfQ3AwRDBjd3dFWkhuUmtWYTBXUEhPV1Z0blRZeXFoZlRFZHlBc2JxZ0lKM0I0Yl8xaUsxWVRYMVZCWGhEMG8?oc=5",
+      "publishedAt": "2026-12-24T17:25:32+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "7df386647b5ec7eaad52a8cbcf4be72aece39bf3",
+      "title": "미트박스, AI 영업사원 서비스 확대…대화로 축산물 주문·결제",
+      "source": "지디넷코리아",
+      "description": "축산물 유통 플랫폼 미트박스가 인공지능(AI)을 활용해 식당과 정육점 등 사업자 고객의 상품 구매 편의성을 높인다. 미트박스글로벌은 AI 기반 영업사원 서비스 ‘AI.M(에임)’을 전체 회원 대상으로 제공한다고 24일 밝혔다. 에임은 미트박스가 축적한 축산물 거래 데이터를 바탕으로 상품 검색부터 시세 조회, 가격 비교, 주문 및 결제까지 대화형으로 지원하는 서비스다. 이용자가 미트박스 앱이나 PC에서 “삼겹살 시세 보여줘”라고 입력하면 당일 시세와 전일·전주 대비 가격 변동 추이를 확인할 수 있다. 기존 거래처에서 받은 영수증 사진을 첨부해 미트박스 상품과 가격을 비교하는 기능도 제공한다. 대화 화면에서 상품을 장바구니에 담고 주문과 결제를 진행하거나 배송 현황을 확인할 수 있다. AI는 축산물의 부위와…",
+      "link": "https://zdnet.co.kr/view/?no=20261224170554",
+      "publishedAt": "2026-12-24T17:24:52+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "a88ac0f4397930fc638b2d3933011341e8acb834",
+      "title": "연간 5조원 오가는 동대문종합시장, 반세기 만에 결제 방식 바뀐다",
+      "source": "더글로벌기빙뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE51ejFrUi1jLVk1a0syLXZ6WW9yMHA3MDlUblc1cmNzZFhkQm50Zmw5ZnhrelZWUXJSQV94dVRYY0JvX2lpbEFlN3lpanNLZnhUWU40ZQ?oc=5",
+      "publishedAt": "2026-12-24T17:24:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "ee8cf95df838b74b8daf9d9fbafcc5977d6d3ff6",
+      "title": "시바이누, 시바리움 네트워크 x402 첫 무가스 결제 완료",
+      "source": "BeInCrypto",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBkYzB4anVtYUhFVUlaS2l2QzdRQmlVLUJPamg4dTIwZndsN2hmQ25vLWJpN2tfUGc2Z1FVam5CTk1pLXp3OTZXUEhpQUUzNzFESlJWUk9RWXc0QV9HbGJvUFY5cnpJU0xaR0duU19ONA?oc=5",
+      "publishedAt": "2026-12-24T17:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "17db1e031240092b6e44162c0e73aaf7f37f76cb",
+      "title": "[단독] 토스페이먼츠의 AI 영업사원, 법적 문제 없나",
+      "source": "바이라인네트워크",
+      "description": "비바리퍼블리카(토스)의 전자지급결제대행(PG) 자회사 토스페이먼츠가 인공지능(AI) 상담원을 활용해 가맹점 대상 영업전화를 진행하고 있다. AI 상담원이 직접 전화를 걸어 PG 서비스 도입이나 기존 결제 서비스 전환을 권유하는 방식이다. AI 활용이 고객 응대를 넘어 기업의 영업 영역으로 확대되면서 이용자의 거절 의사 처리와 법적 책임을 둘러싼 과제도 제기된다.",
+      "link": "https://byline.network/2026/12/1223-9/",
+      "publishedAt": "2026-12-24T16:57:18+09:00",
+      "feed": "바이라인네트워크"
+    },
+    {
+      "id": "81603226ac842378d33aff059071b68c0256af83",
+      "title": "카카오페이, 동대문종합시장 스테이블코인 결제·정산 도입 검토",
+      "source": "Traders Union",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeTlPZ3JrbGFXTDd0QzRHVDl2aEg4LVhzVDdONXFQbUlyWkdOOTlJYXh5T2VLU1RhQ3VmSS12dzVyWGZWSFV4MmtYZnhqSThIblViLW9IOEJNTkNzS1hVWGptZXdYbGF6UmYzMlVtRjg3aFVoUXdkSmItTGNlVy00ZGMtY0lkbWE3UVprME82eGVvWmtVWlFJaEJRTm1Ib3BXb240M1FaTGFQQUFBOWN2aTBYa1N1aGxn?oc=5",
+      "publishedAt": "2026-12-24T16:21:30+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "45dfe4b68d66d558a3e1ec884ca031ea94d7cd7a",
+      "title": "'토큰증권'인데 거래는 원화로?…\"스테이블코인은 시기상조\"",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZXdMSzJPMjlHOUhpUi1kaVN4cGFYUUZHTXhCbE0tY1lpQUtUOFpOSnhfa2JueHpHVHBQSzEtSmxSelJXMWFCV1dJU2YxaW9R?oc=5",
+      "publishedAt": "2026-12-24T16:10:27+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "55334e9b1072a40fa2f2faa73300ef00e32766b7",
+      "title": "\"여권 사본으로 대포폰 개통 방치\"…알뜰폰 7곳, 4.8억 과징금 '철퇴'",
+      "source": "블로터",
+      "description": "외국인 선불폰을 개통하면서 실물 여권을 확인하지 않거나 유통점의 명의도용 개통을 방치한 알뜰폰(MVNO) 사업자 7곳이 방송미디어통신위원회(방미통위)로부터 총 4억8000만원대의 과징금 철퇴를 맞았다.방미통위는 이달 23일 제60차 전체회의를 열고 '전기통신사업법'상 금지행위를 위반한 스마텔, 토스모바일, 인스코비, 조이텔, 한패스인터내셔널, 인스코리아, 고고팩토리 등 7개 알뜰폰 사업자에 대해 시정명령과 함께 총 4억8650만원의 과징금을 부과하기로 의결했다.업체별 과징금은 △스마텔 2억2900만원 △토스모바일 1억6200만원 △",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682392",
+      "publishedAt": "2026-12-24T15:51:22+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "60610bbae62b643247589f676164d6d9a8838168",
+      "title": "미 재무부, 스테이블코인 주(州) 규제 최종규칙…발행액 100억 달러 이하는 주 감독 선택",
+      "source": "CBC뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2OVY4ZTRsZDhGME9ZdUZvYUdfYlltX09qcU50NC1zZ29RR1JjZ3JKZHJ5bFVyYzItd1AtakZlTXM5OWJETUk5bzZ0TWJEUTlxeTFLQktjUFY1MXNiTUljd1doallCOGd4?oc=5",
+      "publishedAt": "2026-12-24T15:39:03+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f023eda16666c3b78dcc013de65a739fe1a50cb8",
+      "title": "이나인페이, 외국인 전용 쇼핑몰 키운다…공모자금 50억 배정",
+      "source": "블로터",
+      "description": "이나인페이가 해외송금을 넘어 커머스 시장으로 사업 영역을 넓힌다. 기존 송금 플랫폼에서 확보한 외국인 회원 60만명을 쇼핑 고객으로 유입해 수익원을 다각화한다는 전략이다.24일 이나인페이에 따르면 회사는 외국인 전용 온라인 쇼핑몰 '톡마켓(ToKmarket)'을 주요 신사업으로 추진하고 있다. 기존 해외송금 앱 회원은 별도의 가입 절차 없이 톡마켓을 이용할 수 있다.톡마켓은 국내 체류 외국인의 온라인 쇼핑 편의성을 높이는 데 초점을 맞췄다. 한국어를 포함한 14개 언어를 지원하며 인공지능(AI)을 활용해 상품 이미지 속 문자도 번역",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682383",
+      "publishedAt": "2026-12-24T15:25:08+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "3ea10b2e144c352e94305bf62809011927f71c7b",
+      "title": "토스뱅크 K패스 고객 수 100만명 돌파...두 달 새 30만명 늘어",
+      "source": "파이낸셜뉴스",
+      "description": "토스뱅크 K패스 체크카드 누적 발급 고객이 출시 300일 만에 100만명을 넘어섰다. 지난 10월 70만명을 돌파한 뒤 약 두 달 만에 30만명이 늘었다. 토스뱅크는 이달부터 대중교통비 환급 대상에 포함된 만 13~18세 청소년이 카드 발급 성장세를 이끌었다고 평가했다. 24일 금융권에 따르면 토스뱅크의 K패스 체크카드 누적 발급 고객 수는 출시 300일 만에 100만명을 돌파했다. 이는 출시 약 10개월 만이다. 토스뱅크를 통해 고객에게 돌아간 정부 교통비 환급액은 누적 기준 392억원에 달한다. 이달 들어 카드를 새로 발급받은 신규 고객의 절반은 청소년이었다. 지난 1일부터 K패스 환급 대상이 만 13~18세까지 확대되면서 청소년 고객 수는 두 달 새 약 5배로 늘어난 것이다. 전체 보유 고객 중…",
+      "link": "https://www.fnnews.com/news/202612241309416227",
+      "publishedAt": "2026-12-24T14:59:54+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "cec4557624c54f69c3039871f6e5564363615381",
+      "title": "비트맥스 두 자릿수 점프... 스테이블코인 호가창에 번진 '실탄·체급' 갈림길",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zblVHVWRmdUhENVNxYlR2eDMzVFJNVEI1dFBUZWZ5YjlGcks3OE1NelpidS1GOTlNdEhaWG1BY2tOREhmV1Y4Q2JQV2FKd3ZuTUhLa0lnVnU3QWpQdkhPdmNOU09scUp4d0x2LWI4emNSTkHSAXdBVV95cUxNLXNwbGJzVXQwQzYzUVpzb2NlM2c4NjlkWUtJRlhJRzVQZ0Y2bExYdEZyM2N1RnFzM3FrMXBmeW9ZSmNkQ2xZNFpSQWs1T3Fmbk1CUU10N2kxUGo3a0treDNBQ0NHTUdRVEJmZnQ1MHRBWkQwdDl6cw?oc=5",
+      "publishedAt": "2026-12-24T14:52:07+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
     {
       "id": "e3d0291fb39c7778695d0c63fa09045bb5391f29",
       "title": "“해킹 막고 아이들에 온정”…토스증권, 아동양육시설에 대회 상금 전액 기부",
@@ -15,15 +177,6 @@
       "link": "https://www.mk.co.kr/news/stock/12242258",
       "publishedAt": "2026-12-24T14:51:42+09:00",
       "feed": "매일경제"
-    },
-    {
-      "id": "b40c206f3bf682f3a710caa554653ddbc96565d0",
-      "title": "카카오페이, 동승과 동대문종합시장 점포 디지털 결제 환경 개선 협력",
-      "source": "뉴스락",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1IdmZUcDNFNEg5V1R2T3g4REpULXM5VmNtNDdub25DY0FCcXNWblhCei1jd3ptS0plYmpFZXJXY2E1aHpPUzlVeGM3a3VGRWtiMlpZNFBDd21HRjlhcWdsTTNhbS14d1NKRE1sTQ?oc=5",
-      "publishedAt": "2026-12-24T14:30:58+09:00",
-      "feed": "키워드: 정산 결제"
     },
     {
       "id": "30af34e6caf01f6ee157e2a2dd23e8dbb2101b22",
@@ -107,15 +260,6 @@
       "feed": "키워드: 간편결제"
     },
     {
-      "id": "7c94ac3bb4f5bcca460827befa581ffdf5f3453e",
-      "title": "“동대문시장서 스테이블코인 결제 검토”…카카오페이 디지털혁신",
-      "source": "이데일리",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNHg0THpNeVh2Z1RIVUpRX2FMblNDeVZZSWN1SWZuamcwV1R1Z1VpaFRDdWRkR3didHMzRTZKeHNhelV0b29fcE1sX1YtbUdZZlpfMmhhdnNTdUItMlB4S3Rqc3RYUkUwMnhGUDdEZXNva1RvSHV2bDlKUmlWaGxsMg?oc=5",
-      "publishedAt": "2026-12-24T11:22:54+09:00",
-      "feed": "키워드: 정산 결제"
-    },
-    {
       "id": "020def835348632359d93e871eb579a8b4eb525b",
       "title": "현금·수기 정산 넘어 디지털로…카카오페이, 동대문 도매시장 맞손",
       "source": "파이낸셜포스트",
@@ -159,6 +303,15 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724997",
       "publishedAt": "2026-12-24T07:30:00+09:00",
       "feed": "디지털투데이"
+    },
+    {
+      "id": "ffd9331c1cd09e46fe48ab8e8a379bfe13696d52",
+      "title": "맛집 예약 넘어 결제까지…네이버 vs 캐치테이블 외식시장 쟁탈전",
+      "source": "이데일리",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeE43UngwRVdfdWphQl9pX0xOY3U3YlBHNmlpUm9XcUc5a2Z4cFhqWDdOMTlrQm9OZjBuNTRJeFExLVdZTlpaaEE0WHRCTHRYTHA3NFBuMkhaVEtfTVRKWW5CN19LOHpZZF9OOFhkbzZRekswU3lTTGlPR1lCSFMxQg?oc=5",
+      "publishedAt": "2026-12-24T07:10:04+09:00",
+      "feed": "키워드: 간편결제"
     }
   ]
 }
