@@ -2,11 +2,74 @@
   "date": "2026-12-26",
   "window": {
     "from": "2026-12-25T07:00:00+09:00",
-    "to": "2026-12-25T09:13:39+09:00"
+    "to": "2026-12-25T14:59:23+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "c4a6f64dc17b45e6ad4209882d2d6946ed84c146",
+      "title": "[심층기획] AI 비서 6종에 '결제 수단' 물었더니…카드 vs 코인, 승자는",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WQjJrZFJDVXd5OU12WE80N1hrc2NKR1dZMkd1bWotZTJ2TEMxUm0wTWh0S0RxYW5DX2RTMGV4YU9iZVdNX0NyeTNLVm9JWkdI?oc=5",
+      "publishedAt": "2026-12-25T14:50:08+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "48d6f263f00a6ec1ef3e84ce749f775f92bd3842",
+      "title": "[디지털자산 2027년 전망④] 스테이블코인 1월18일을 주목하라…보유에서 결제로",
+      "source": "블록미디어",
+      "description": "코인베이스가 2027년 말 스테이블코인 시가총액이 3700억달러에 이를 것으로 전망했다. 2026년 디지털자산(가상자산) 시장 침체와 고금리의 영향으로 스테이블코인 공급량은 감소했다. 그러나 스테이블코인을 이용한 자금 이체 규모는 60% 이상 증가했다. 코인베이스는 스테이블코인이 거래소에 보관하는 대기성 자금에서 결제와 금융거래에 활용되는 운전자본으로 진화하고 있다고 분석했다. 2027년에는 미국의 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행과 인공지능(AI) 에이전트 결제가 시장 성장의 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1183620?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-25T14:37:42+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "32a2d3fdf0dfdafcc14ef25f556ebe4e6951fe00",
+      "title": "경남 민자도로 첫 모바일 고지…마창·거가대교 미납통행료 간편결제",
+      "source": "노컷뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85UVN1RzR0R0ZUZHpMTnlFbmNyNnQ4YW1lYXBwN2lYaW1xczI3c25kQTZtYU9KWmFNVlpJVWhmNFJNcTdySjJuRVYxUFZsWm81WEE?oc=5",
+      "publishedAt": "2026-12-25T13:03:41+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "246d5471dfa43223d44dc75c7a94586781de183a",
+      "title": "인도, AI 에이전트가 잘못 결제하면 누구 책임인지 의견 수렴",
+      "source": "AI 매터스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EX3pqSC1tWmRIS2Zvcnd6ZkN6bU9qVTJXeDhUR3l6YjRMRVZQd0h6MFFGSjBRbXFfX2JtRktUcDlCd3ZDc3FEcHl6RUZMcUFjVW1jWQ?oc=5",
+      "publishedAt": "2026-12-25T10:32:19+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "81bef238b523460a60a58fecdd60fc6d6a3c555f",
+      "title": "아이유, 결국 댓글 닫았다...\"선결제 안 해?\" 사람들은 왜 SNS 몰려갔나",
+      "source": "머니투데이",
+      "description": "가수 겸 배우 아이유(33)가 2년 전 집회 참가자들에게 베푼 선의가 오히려 정치적 족쇄 로 돌아오고 있다. 25일 온라인 커뮤니티와 SNS(소셜미디어)에 따르면 아이유는 지난 23일 자신의 인스타그램 댓글 기능을 비활성화했다. 조희대 대법원장 탄핵소추를 규탄하는 대학생들에게 음식과 음료 등을 선결제하라는 댓글이 잇따른 가운데 이뤄진 조치다. 일부 누리꾼들은 아이유의 인스타그램에 \"이번엔 선결제 왜 안 하냐\", \"대학생들 추위에 떨고 있는데 뭐 하느냐\", \"국밥을 보내달라\" 등의 댓글을 남겼다. 일부 댓글에는 수천여개가 넘는 좋아요 가 달렸다....",
+      "link": "https://www.mt.co.kr/entertainment/2026/12/25/2026122417083062869",
+      "publishedAt": "2026-12-25T10:23:00+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "6c1fbd827f684c6c1a3ec69050ee06349b3a802d",
+      "title": "점포 늘리기 어려워진 편의점···가맹점 이탈 방지 안간힘",
+      "source": "서울파이낸스",
+      "description": "편의점업계가 기존 가맹점주와의 재계약을 유지하기 위한 상생정책을 강화하고 있다. 신규 출점을 통한 외형 성장에 한계가 나타나면서 기존 점포의 안정적인 운영과 수익성 확보가 본사의 경쟁력을 좌우하는 요소로 부상했기 때문이다. 각사는 상품 폐기 비용과 재고 부담을 분담하고 운영비 지원을 확대하는 등 가맹점주의 실질적인 수익 개선에 초점을 맞추고 있다.25일 산업통상부에 따르면 올해 10월 기준 국내 주요 편의점 4사의 점포 수는 5만3377개로 전년 동월 대비 0.4% 감소했다. 전년 동월 대비 점포 수 감",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646487",
+      "publishedAt": "2026-12-25T09:30:00+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "1b91affcef70e8e0ea5079858a7c573b97b58f85",
+      "title": "카카오페이, 연 5조원 동대문종합시장 결제망 디지털화…스테이블코인 정산도 검토",
+      "source": "더퍼블릭",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MTWlQNGhqVHI1NWZKb1BPaHZ0MTllT29sU0szaEFINnVndTR2VGVJZnk0UVl5Zm1abjY4WFdQN1hXeWRIVlhvcFdYNmRUcWhMNFlDSlRHOEFCeWFLUDdGWUU1ellzbjRHb3Jn0gFvQVVfeXFMTUpHZGRxNkoyekprcnZvUUwycElSMjF5NWwxMVZwWjRxWHNaUHlRcUs4RWF0OS1zZDE3UDl6emlaWTV3WGUtUGpHcG1INUpnajM0RTB6OVdlWmFVMmh4cHRtalR4YmFaQzQxWktpT3hF?oc=5",
+      "publishedAt": "2026-12-25T09:18:59+09:00",
+      "feed": "키워드: 간편결제"
+    },
     {
       "id": "0421ab9a3ba901bd455313e7525accc1ccd7b8f6",
       "title": "정부, 내년 스테이블코인 제도 정비⋯외환법ㆍ특금법 개정 추진",
@@ -17,13 +80,13 @@
       "feed": "키워드: 스테이블코인 결제"
     },
     {
-      "id": "979d80b92aff51d93078d90b77037056a3637cbb",
-      "title": "카카오페이, 동대문시장 결제 디지털화…스테이블코인 활용도 검토",
-      "source": "아주경제",
+      "id": "4ad9499988f8fe78daf8bf7fcdbf0b2658744298",
+      "title": "AI가 식당에 전화 걸고 결제까지…AI 에이전트의 위험성과 미래 [트랜D]",
+      "source": "중앙일보",
       "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1fa2N3aUtOTUVlNEg1VU8wWHVhdHdJVDFheV9OeWpNa0VSMXFDbEM5MGdPZGtJQi1mazE2UU9kaFdoQzcxa3E1bkpHZHJBSlJYdGE0SDBFTUkwUQ?oc=5",
-      "publishedAt": "2026-12-25T08:05:00+09:00",
-      "feed": "키워드: 스테이블코인 결제"
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjR3pjYk15UldlVDZNQndzZlRaU3JMbzhZY0pTYllJNmZ4ajdMaF9VTXhkcFZOa0o1SjJ2dXNzcTdhbGxTNjdWRXd6TVhzQ25rVVVHTG5YRFRBLUlaVmc?oc=5",
+      "publishedAt": "2026-12-25T08:24:24+09:00",
+      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "b2ade9a31175833438ebbb3826fdd12426fea5e5",
