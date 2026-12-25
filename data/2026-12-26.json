@@ -1,0 +1,143 @@
+{
+  "date": "2026-12-26",
+  "window": {
+    "from": "2026-12-25T07:00:00+09:00",
+    "to": "2026-12-26T04:49:02+09:00"
+  },
+  "generatedAt": "2026-12-26T07:38:18+09:00",
+  "overview": {
+    "headline": "스테이블코인, 제도 정비와 결제 실험이 함께 간다",
+    "points": [
+      "정부의 외환법·특금법 개정 추진과 카카오페이의 동대문 검토가 맞물린다.",
+      "코인베이스 전망과 리플 특허에서 코인의 쓰임이 결제·송금으로 넓어진다.",
+      "AI 대리 결제는 인도의 책임 논의와 결제수단 비교로 기준 찾기에 들어섰다."
+    ]
+  },
+  "top3": [
+    "0421ab9a3ba901bd455313e7525accc1ccd7b8f6",
+    "777052e4ef1f04153d897223a33ba9165f1b1900",
+    "246d5471dfa43223d44dc75c7a94586781de183a"
+  ],
+  "items": [
+    {
+      "id": "777052e4ef1f04153d897223a33ba9165f1b1900",
+      "title": "카카오페이, 동대문시장에 스테이블코인 결제 도입 검토",
+      "source": "디지털애셋",
+      "publishedAt": "2026-12-25T21:55:22+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBsamg1eWc2R1V1S2VrRkJIUF9hR0xyX24wY3FwY3VnQkh0dkp2bVZERGtVMHlybHg1MzdiX2JXWmZVSUdDU296dlcxbTZZUnVfTndDblYyMkljcUFWSGJBZW54LVQxZGZrbjJoN25acnlSdw?oc=5",
+      "category": "payment",
+      "summary": [
+        "카카오페이가 동대문시장 결제에 스테이블코인을 도입하는 방안을 검토한다."
+      ],
+      "insight": "도매상 결제에 코인을 붙일 때 환불·정산 통화·환율 고정 시점을 어떻게 정할지 정리.",
+      "importance": 2,
+      "why": [
+        "카카오페이는 동대문 도매 점포 4000곳의 앱 결제 연결을 추진해 왔다.",
+        "도입되면 스테이블코인이 오프라인 도매 결제에서 쓰이는 사례가 될 수 있다."
+      ]
+    },
+    {
+      "id": "3eef4cc36f6cd44d2f8a47b7bf27baefa84530c2",
+      "title": "리플, 달러-XRP-페소 국경간 결제 특허 추가 출원",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-25T18:58:00+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1183728?utm_source=general&utm_medium=rss",
+      "category": "settlement",
+      "summary": [
+        "리플랩스가 XRP를 매개로 달러와 페소를 바꾸는 국제결제 특허를 출원했다.",
+        "AI로 대규모 거래를 나눠 결제 실패 위험을 줄이는 기술도 담겼다.",
+        "미국 특허상표청이 이 출원서를 공개했다."
+      ],
+      "insight": "우리 해외정산의 건당 한도와 실패·재처리 건수를 뽑아 분할 송금이 유효한 구간을 확인.",
+      "importance": 1
+    },
+    {
+      "id": "c4a6f64dc17b45e6ad4209882d2d6946ed84c146",
+      "title": "[심층기획] AI 비서 6종에 '결제 수단' 물었더니…카드 vs 코인, 승자는",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-25T14:50:08+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1WQjJrZFJDVXd5OU12WE80N1hrc2NKR1dZMkd1bWotZTJ2TEMxUm0wTWh0S0RxYW5DX2RTMGV4YU9iZVdNX0NyeTNLVm9JWkdI?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 비서 6종에 결제 수단을 물어 카드와 코인 선호를 비교한 기획이 나왔다."
+      ],
+      "insight": "주요 AI 비서에 우리 결제수단을 직접 물어 추천 여부와 잘못된 안내를 기록.",
+      "importance": 1
+    },
+    {
+      "id": "48d6f263f00a6ec1ef3e84ce749f775f92bd3842",
+      "title": "[디지털자산 2027년 전망④] 스테이블코인 1월18일을 주목하라…보유에서 결제로",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-25T14:37:42+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1183620?utm_source=general&utm_medium=rss",
+      "category": "market",
+      "summary": [
+        "코인베이스가 2027년 말 스테이블코인 시총을 3700억달러로 전망했다.",
+        "2026년 공급량은 줄었지만 이를 이용한 자금 이체는 60% 넘게 늘었다.",
+        "내년 지니어스법 시행과 AI 에이전트 결제가 시장의 변수로 꼽힌다."
+      ],
+      "insight": "1월 18일 전에 해외 제휴사가 쓰는 스테이블코인의 발행사와 인가 상태를 표로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "32a2d3fdf0dfdafcc14ef25f556ebe4e6951fe00",
+      "title": "경남 민자도로 첫 모바일 고지…마창·거가대교 미납통행료 간편결제",
+      "source": "노컷뉴스",
+      "publishedAt": "2026-12-25T13:03:41+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE85UVN1RzR0R0ZUZHpMTnlFbmNyNnQ4YW1lYXBwN2lYaW1xczI3c25kQTZtYU9KWmFNVlpJVWhmNFJNcTdySjJuRVYxUFZsWm81WEE?oc=5",
+      "category": "payment",
+      "summary": [
+        "경남 민자도로가 마창·거가대교 미납통행료를 모바일로 고지하고 간편결제로 받는다."
+      ],
+      "insight": "모바일 고지서에서 결제 완료까지 단계 수를 세어 우리 청구서 결제 흐름과 비교.",
+      "importance": 1
+    },
+    {
+      "id": "246d5471dfa43223d44dc75c7a94586781de183a",
+      "title": "인도, AI 에이전트가 잘못 결제하면 누구 책임인지 의견 수렴",
+      "source": "AI 매터스",
+      "publishedAt": "2026-12-25T10:32:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EX3pqSC1tWmRIS2Zvcnd6ZkN6bU9qVTJXeDhUR3l6YjRMRVZQd0h6MFFGSjBRbXFfX2JtRktUcDlCd3ZDc3FEcHl6RUZMcUFjVW1jWQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "인도가 AI 에이전트의 결제 오류를 누가 책임질지 정하기 위해 의견을 모은다."
+      ],
+      "insight": "AI 오결제 때 이용자·에이전트·PG·가맹점별 책임과 환불 주체를 약관 초안에 표시.",
+      "importance": 2,
+      "why": [
+        "AI가 결제를 대신하면 이용자가 직접 승인한다는 기존 전제가 흔들린다.",
+        "인도의 논의는 다른 나라가 AI 결제 책임 기준을 짤 때 참고가 될 수 있다."
+      ]
+    },
+    {
+      "id": "0421ab9a3ba901bd455313e7525accc1ccd7b8f6",
+      "title": "정부, 내년 스테이블코인 제도 정비⋯외환법ㆍ특금법 개정 추진",
+      "source": "이투데이",
+      "publishedAt": "2026-12-25T08:31:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYd09MNU5hZnZTbnZYNUhZTkJyMTNmRmpkbFJZZzZMZnlnOS0zNzV0dGtQTnpwRElWcWFhUmdVYjhhMzdnNDlfQnEwVjYzZXV2U2Nnaw?oc=5",
+      "category": "regulation",
+      "summary": [
+        "정부가 내년 스테이블코인 제도를 정비하며 외환법·특금법 개정을 추진한다."
+      ],
+      "insight": "스테이블코인 정산 흐름에서 외환 신고와 고객확인이 필요한 지점을 법무팀과 표시.",
+      "importance": 3,
+      "why": [
+        "스테이블코인은 국경을 쉽게 넘어 외환 관리와 자금세탁방지 문제가 함께 따른다.",
+        "개정 내용에 따라 해외 정산·송금 사업자의 신고와 고객확인 절차가 바뀔 수 있다."
+      ]
+    },
+    {
+      "id": "4ad9499988f8fe78daf8bf7fcdbf0b2658744298",
+      "title": "AI가 식당에 전화 걸고 결제까지…AI 에이전트의 위험성과 미래 [트랜D]",
+      "source": "중앙일보",
+      "publishedAt": "2026-12-25T08:24:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBjR3pjYk15UldlVDZNQndzZlRaU3JMbzhZY0pTYllJNmZ4ajdMaF9VTXhkcFZOa0o1SjJ2dXNzcTdhbGxTNjdWRXd6TVhzQ25rVVVHTG5YRFRBLUlaVmc?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "식당 전화부터 결제까지 맡는 AI 에이전트의 위험성과 미래를 짚은 글이 나왔다."
+      ],
+      "insight": "예약금 결제를 AI가 대신할 때 금액 한도와 이용자 재확인을 어느 단계에 둘지 설계.",
+      "importance": 1
+    }
+  ]
+}
