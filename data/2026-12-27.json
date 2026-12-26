@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-27",
+  "window": {
+    "from": "2026-12-26T07:00:00+09:00",
+    "to": "2026-12-27T03:51:03+09:00"
+  },
+  "generatedAt": "2026-12-27T07:38:12+09:00",
+  "overview": {
+    "headline": "AI 결제는 넓어지고, 카드정보 보안은 시험대",
+    "points": [
+      "스트라이프의 확장으로 PG 경쟁 범위가 AI 과금과 에이전트 결제로 넓어진다.",
+      "넥시 해킹은 결제사가 다루는 카드 정보의 범위를 다시 따져보게 한다.",
+      "새 결제 방식을 붙일 때 카드 정보가 지나는 구간도 함께 설계해야 한다."
+    ]
+  },
+  "top3": [
+    "3cbb64af67595ba7a58f09daa626531c60cb3f0f",
+    "3f2a00d225f05d25cb6534a0781df7e8411dd935"
+  ],
+  "items": [
+    {
+      "id": "3cbb64af67595ba7a58f09daa626531c60cb3f0f",
+      "title": "스트라이프, AI 과금·에이전트 결제 인프라 확장",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-26T20:17:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtTzFZNTFoYmxaakJpbGFSY19lTEZNVVRFLTNqZTNkZTgyWktxcXdZbm5mNEhpVUZQYW9La0FVQm5fcVg1SDB3cWZpd3ZDZjNH0gFWQVVfeXFMTXlfTGJONWNleDNQSzBSS01adUFISFl1TnZFaFFnLWJaWmZLV2hUUmktMVVPWTRvNmRueC1UX3ZBcERLTVBreFhmenJQbDdQOWxkQnNTOXc?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "스트라이프가 AI 서비스 과금과 에이전트 결제를 위한 인프라를 넓힌다."
+      ],
+      "insight": "사용량 과금과 에이전트 결제를 나눠 스트라이프와 우리 API의 지원 기능을 표로 비교.",
+      "importance": 2,
+      "why": [
+        "스트라이프는 2025년 오픈AI와 에이전트 결제 규격(ACP)을 공개한 바 있다.",
+        "과금과 결제를 한 회사가 묶으면 PG 경쟁이 청구 관리까지 번질 수 있다."
+      ]
+    },
+    {
+      "id": "3f2a00d225f05d25cb6534a0781df7e8411dd935",
+      "title": "이탈리아 결제 업체 넥시 해킹......카드 보안코드도 일부 유출",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-26T08:27:33+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725488",
+      "category": "market",
+      "summary": [
+        "이탈리아 결제사 넥시가 해킹으로 카드 정보 등 결제 거래 데이터를 도난당했다.",
+        "넥시는 10일 사고를 탐지했고 21일 회사 블로그에서 이를 공개했다.",
+        "일부 사례에서는 카드 보안코드(CVV)까지 유출됐다."
+      ],
+      "insight": "로그·DB·위탁사 전송 구간에 CVV가 남는 곳이 있는지 보안팀과 오늘 점검.",
+      "importance": 2,
+      "why": [
+        "카드 보안표준(PCI DSS)은 결제 승인 뒤 CVV를 저장하지 못하게 한다.",
+        "CVV까지 새면 비대면 부정결제 위험이 커져 결제사의 보안 점검이 강화될 수 있다."
+      ]
+    }
+  ]
+}
