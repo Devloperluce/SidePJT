@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-29",
+  "window": {
+    "from": "2026-12-28T07:00:00+09:00",
+    "to": "2026-12-28T08:50:02+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "3d426df23a86b4cb48af49163dd48e6bc3072b01",
+      "title": "헥토이노베이션, 외국인 환자용 스테이블코인 인프라 구축...병의원들과 협력",
+      "source": "디지털투데이",
+      "description": "헥토이노베이션은 강남그랜드안과의원, 닥터스마일의원, 더뷰티성형외과의원, 미니쉬치과병원, 수원광교 휴내과의원, 첫번째의원, 청담이든의원, 케이셀의원, JW정원성형외과의원 등 국내 의료기관들과 협업해 스테이블코인 인프라 구축에 나선다고 28일 밝혔다.이를 통해 국내 의료기관을 찾는 외국인 스테이블코인 활용 수요에 대응하고 관련 규제에 부합하는 병의원 맞춤형 서비스를 공급한다는 목표다.헥토이노베이션 행보는 개정 외국환거래법 시행에 따른 것이다. 법개정으로 가상자산을 활용한 국경 간 자금 이동도 외환 관리 체계에",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725547",
+      "publishedAt": "2026-12-28T08:41:45+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "fb87ee06bf5bffdffd8e1a69435198768e0aedab",
+      "title": "에쓰핀테크놀로지, 마이크로소프트 고객 기술지원 인증 획득",
+      "source": "디지털투데이",
+      "description": "클라우드 및 AI 플랫폼 전문기업 에쓰핀테크놀로지는 11월 마이크로소프트(Microsoft) 고객기술지원 인증(Support Services Designation)을 획득했다고 28일 밝혔다. 이번 인증은 ‘마이크로소프트 AI 클라우드 파트너 프로그램(Microsoft AI Cloud Partner Program)’에서 고객 기술지원 기준을 충족한 파트너에게 부여된다. 에쓰핀테크놀로지는 전담 조직을 통해 애저(Azure)·모던 워크(Modern Work)·비즈니스 애플리케이션(Business Applica",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725544",
+      "publishedAt": "2026-12-28T08:36:16+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "adf32501dfd947aacf8773508a37dc68b960bfaa",
+      "title": "“축의금 10만원 보내줘”…챗GPT에 송금 요청하는 시대, 금융앱은 살아남을까",
+      "source": "테크42",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNemNLbFJGTGxYQXRtcW9VSmVJTkJoc3JhTzZGaU1qNEVxR2VqU184X203d0Rac1BQNTNBMTdyRlo1b1ZrbnpfZFZKcThTdDdiNUpzNmFqWkdSRnh6MmFreTZEcDVvcXc2c2ZfZmpyUGdmaW5RQkJaWlRLR1p4VGJwUDVuVERtckRHUEtnaWlWRjVBa205N1I4dUtIaEYwZ3E5ZzlvNWtDQWRCWndFVGtLWS1kTUVBQUlZT1FpdVB2YjRQTVpmWnNBNUNJWGlJalFyWWpRMVJUNVg3dVU4MHlnNWhfeXJ6VDlLZXhQZWpMVUVPcGtrajhfTVFhNmd3ZTBWSHloV3oyQ0xYYWhZLWZLR09zSmpHNW0wUk9xWDlGdm1NV29C?oc=5",
+      "publishedAt": "2026-12-28T08:25:21+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "129e146656ab392a3c1503a63140a327ff02db0e",
+      "title": "\"아이유가 뭐 하는 아이유?\"…16년 전 글 소환에 페이커 진땀",
+      "source": "머니투데이",
+      "description": "프로게이머 페이커(이상혁)가 가수 아이유와 만난 자리에서 16년 전 자신이 온라인에 남긴 글이 공개되자 난감해했다. 지난 27일 방송된 JTBC 예능 프로그램 냉장고를 부탁해 에서는 2027년 첫 게스트로 출연하는 페이커와 아이유의 모습이 공개됐다. 방송 말미 공개된 예고편에서 MC 김성주는 16년 전 페이커가 작성한 게시글을 소개했다. 이 글에는 \"아이유가 뭐 하는 아이유?\"라는 내용이 담겼다. 과거 자신이 남긴 글이 아이유 앞에서 공개되자 페이커는 \"어렸을 때는 이렇게 될 줄 몰랐다\"며 당황한 기색을 보였다. 아이유도 페이커와 관련한 일화를 공개했다. 아이유는 \"동생이 페이커가 누나를 알아. 너무 자랑스럽다 이러더라\"고 말해 웃음을 자아냈다....",
+      "link": "https://www.mt.co.kr/entertainment/2026/12/28/2026122808122616569",
+      "publishedAt": "2026-12-28T08:19:21+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "9c105b8c7bf2bf136d2c8dce520e918f58d44e07",
+      "title": "[미리 보는 2027]원화 스테이블코인, 내년에도 '발행'은 없다",
+      "source": "비즈워치",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xcFMxS3pnTXZKUGZ6aUF5UXB1UDVPdnFYc2VkdmZwSHN6em9vVUxWQzBzRHFUZExQMTRNSkN6eHFCaGhjemxfM0JJV1NzQ2E2NURJNGU5Y3l0X2hVUjVyNDRzZVpFVmRzMG0w?oc=5",
+      "publishedAt": "2026-12-28T08:00:02+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "9fabc73b3336a811c15d4615696e99a79d7c2dd1",
+      "title": "BBVA, AI 에이전트가 낸 결제 사고 책임 계약서에서 제외",
+      "source": "디지털포커스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBGLWVSMlVnS1ExNTlxZkdOVWpBVjhMWlJtcGkzLWM2UXpSZmhuOVlOMnBJejRGNG1TS05mTTA4OFliMERvOUY2NnV6Q1dKMkdzQkhTLWFJdWRRTHhMSy00VHM1RXJlRXV0WnNVRGxkZnA?oc=5",
+      "publishedAt": "2026-12-28T07:40:58+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    }
+  ]
+}
