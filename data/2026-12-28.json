@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-28",
+  "window": {
+    "from": "2026-12-27T07:00:00+09:00",
+    "to": "2026-12-28T03:52:09+09:00"
+  },
+  "generatedAt": "2026-12-28T07:38:18+09:00",
+  "overview": {
+    "headline": "스테이블코인은 카드망으로, AI 결제는 책임 논의로",
+    "points": [
+      "비자의 원화 코인 실증과 마스터카드의 BVNK 인수로 국제 카드망의 코인 진출이 뚜렷하다.",
+      "금융권 AI가 송금·결제까지 넘보면서 오결제 책임을 정할 규칙이 급해졌다.",
+      "토스 유출과 PG 정산자금 보호는 외부 업체 관리와 자금 보관을 결제사의 숙제로 남겼다."
+    ]
+  },
+  "top3": [
+    "bfd2459ff031a14f74bac7d12637ff7f5d012d40",
+    "8aa147ddcc8639eee3a10cde68ba6b7bdff168dc",
+    "f228548e1633e351bc591363885cfe7093989ceb"
+  ],
+  "items": [
+    {
+      "id": "733d1734b2c683182efc9d43cd563923c1f3bf42",
+      "title": "“분석·추천 넘어 송금·결제까지”… 금융권 AI 에이전트 확산",
+      "source": "한국보험신문",
+      "publishedAt": "2026-12-28T00:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5CeGNRbDQxd3RuNExSNVB6VEVnYjBQZE5LaXAtZkttM2VGRTBZSW1FZll4YW1CN3RoQUtyNHpVLWFPYUh5NzA2TUEwT1F2c1M5eTRDM3NtZ3VkcFBTMXlRUE9aRk9TaU9rMEpJ0gFvQVVfeXFMUHJobUlpMVh2eGVBdjlSNmF6OG04clgwMlZXemo4ZFFHU21mS3N6SVlMUzRVSTdZVy1HcXBZbkFyaVJCUjdHZVhfU0hUMnhuc1hka2VMenZnZm52UmVyLVFFMTczRW4xZmpzeUlQeGNv?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "금융권 AI 에이전트의 역할이 분석·추천을 넘어 송금·결제 실행까지 넓어지고 있다."
+      ],
+      "insight": "우리 API를 조회용과 송금·결제 실행용으로 나누고 실행용에 걸 인증·한도 조건을 정리.",
+      "importance": 1
+    },
+    {
+      "id": "e89a6f82331fbb7a2f97ea5fdbb7018ffade7edf",
+      "title": "마스터카드, BVNK를 최대 18억 달러에 인수…스트라이프 11억 달러 기록 넘었다",
+      "source": "위키트리",
+      "publishedAt": "2026-12-27T22:21:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBrV2xabmUyU01zYTR2UHhMbWZPUHRuWUdQYXFOWTBveDc3SlZEenBTUENyMDdKckN1cjdnUktxU1QzWHNQeW1Scmk0SlRPclBZXzB6Tmt3?oc=5",
+      "category": "market",
+      "summary": [
+        "마스터카드가 최대 18억달러에 BVNK를 인수해 올해 암호화폐 업계 최대 M&A로 꼽혔다."
+      ],
+      "insight": "해외 정산 제휴 후보 중 카드망·대형 PG에 인수된 곳을 표시하고 대체 제휴사를 정리.",
+      "importance": 2
+    },
+    {
+      "id": "bfd2459ff031a14f74bac7d12637ff7f5d012d40",
+      "title": "토스 '2차 해킹' 피해…임직원·제휴사 4507명 개인정보 유출",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-27T21:02:03+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261227204816",
+      "category": "market",
+      "summary": [
+        "토스와 제휴업체 임직원 4507명의 이름·회사 이메일 등이 유출됐다.",
+        "공격자는 외부 보안업체 나이트폴을 해킹해 토스가 준 접근 키를 빼냈다.",
+        "이 키로 24일 오전 4시 47분~9시 30분 토스 사내 업무 시스템에 접속했다."
+      ],
+      "insight": "토스 제휴 담당자의 유출 여부를 확인하고, 외부 솔루션에 준 접근 키의 권한·만료일을 점검.",
+      "importance": 3,
+      "why": [
+        "외부 솔루션에 사내 시스템 접근 키를 맡기면 그 업체의 사고가 곧 내 사고가 된다.",
+        "제휴사 직원 정보도 새어, 결제사 간 연동 계약의 보안 요건이 강화될 수 있다."
+      ]
+    },
+    {
+      "id": "d5a5ca9adf670ab4145efb353228013062153f46",
+      "title": "다윈KS, 스테이블코인 환전·결제 및 신원인증 ATM 특허 ‘BB등급’ 획득",
+      "source": "대한경제",
+      "publishedAt": "2026-12-27T17:04:05+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE40SmFtV2FwRkkzUjVsZ1lPWWMxQjUwNVRTeHlfQzE2di1sR0ZVOGdRWXdhc3lWb1A1WnpRQ0lvMVdGM0JDUXNha1M2SXZtWjlWN2dKTnFlSExaM010VDRLVU5ZUnVIa0hRaGJmTnRfNzFrQkU?oc=5",
+      "category": "payment",
+      "summary": [
+        "다윈KS의 스테이블코인 환전·결제·신원인증 ATM 특허가 'BB등급'을 받았다."
+      ],
+      "insight": "방한 외국인이 코인을 원화로 바꿔 결제하기까지 신원확인이 몇 번 필요한지 흐름도로 정리.",
+      "importance": 1
+    },
+    {
+      "id": "8aa147ddcc8639eee3a10cde68ba6b7bdff168dc",
+      "title": "[이슈] AI 비서가 결제 실수하면 누가 물어주나…약관은 '이용자 책임', 정부는 규칙 짠다",
+      "source": "위런치",
+      "publishedAt": "2026-12-27T10:48:49+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAzUEU3OS0zQ0pOSllHcHBEV0VPeFhkUXhhSjVCNEo2WVIxRnVmWmxVRlY4YU1vVjFIWE1qX1pYNVEydWY5TVI1bUlOMEJNVERxVkhnMV9jYTFwTUZyZTV3cU14bFk?oc=5",
+      "category": "regulation",
+      "summary": [
+        "AI 비서의 결제 실수를 약관은 이용자 책임으로 두고, 정부는 관련 규칙을 만들고 있다."
+      ],
+      "insight": "우리 약관에서 AI 대리 결제 오류가 이용자 책임으로 읽히는 조항을 찾아 법무팀과 검토.",
+      "importance": 3,
+      "why": [
+        "AI가 결제를 대신하면 이용자가 건마다 직접 승인하지 않아 책임을 가리기 어렵다.",
+        "정부 규칙에 따라 PG·가맹점의 환불 절차와 배상 분담이 달라질 수 있다."
+      ]
+    },
+    {
+      "id": "f228548e1633e351bc591363885cfe7093989ceb",
+      "title": "비자 \"원화 스테이블코인, 발행 아닌 해외 유통·결제망 맡는다\"…국내 카드사와 실증",
+      "source": "블록체인투데이",
+      "publishedAt": "2026-12-27T07:53:03+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90UHVTWng3ZUxTUU5rQXRTVmpNRThXWm9PekpRX2tsd1UyNjNwSXZNT3Y4T0pXSklCYzVER201cExDa1ZHQVU0TnVLeUhYbm5UcXZhaHZ3bExlWG0zSWJIaDZWdkpZY0ZiMWo4Q2RtTUk?oc=5",
+      "category": "settlement",
+      "summary": [
+        "비자가 원화 스테이블코인의 발행 대신 해외 유통·결제망을 맡겠다며 국내 카드사와 실증한다."
+      ],
+      "insight": "원화 코인의 발행·유통·환전·가맹점 정산 단계별 담당사를 그려 우리가 맡을 구간을 표시.",
+      "importance": 3,
+      "why": [
+        "비자는 달러 스테이블코인 USDC로 카드 대금을 정산하는 사업을 이미 해 왔다.",
+        "원화 코인이 비자망에 실리면 해외 결제·정산에서 국내 PG의 역할이 바뀔 수 있다."
+      ]
+    },
+    {
+      "id": "98d447b5b69d94133622e52771e4dc39f67f642c",
+      "title": "티메프 사태 2년여 만에 PG 정산자금 보호…은행 '기회'·중소 PG '부담'",
+      "source": "굿모닝경제",
+      "publishedAt": "2026-12-27T07:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAwSXpHZUhoc2Y0SktLeXlidi0xbG5GTnc5LWphM1liX1VmdXozbi1hLWc1cHM0ZUxWUVMzY3NXcFdZdkZrcGpEalNXVnR5aGtWQ1k0RnZEbXhKTk1DaHZNQkRmSHhCbUZ1RUNyaw?oc=5",
+      "category": "regulation",
+      "summary": [
+        "티메프 사태 2년여 만에 시작된 PG 정산자금 보호가 은행엔 기회, 중소 PG엔 부담으로 꼽힌다."
+      ],
+      "insight": "은행 신탁과 지급보증의 견적을 받아 정산자금 규모별로 늘어나는 월 비용을 비교.",
+      "importance": 2
+    }
+  ]
+}
