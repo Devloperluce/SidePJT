@@ -2,11 +2,263 @@
   "date": "2026-12-29",
   "window": {
     "from": "2026-12-28T07:00:00+09:00",
-    "to": "2026-12-28T08:50:02+09:00"
+    "to": "2026-12-28T15:23:29+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
+    {
+      "id": "5235ee5ccf6ff3c427e1eb922192fbbf6dec076f",
+      "title": "이지뱅크, 휴대폰소액결제현금화 알아보는 소비자에 상품별 견적부터 수량별 정산까지 안내",
+      "source": "유스연합",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE80NzljckU4LVU4cEd1QWNHVVBlMEN3Q1cwUXdoUm1hMUhwcVV0RTQ3R24yRFlVa2xhLW95V1JmZ2M0MlZPWEZrdlozc2N5TTlrOEhB?oc=5",
+      "publishedAt": "2026-12-28T15:00:59+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "ff0b9e7b71f1243a85f2e1511364b2e3b352e312",
+      "title": "日·홍콩 스테이블코인 영토 확장…韓은 첫발도 못 뗐다",
+      "source": "전자신문",
+      "description": "일본과 홍콩이 자국 통화 기반 스테이블코인으로 송금·결제 시장 공략에 나섰다. 유럽은 37개 은행이 유로화 스테이블코인 공동 발행에 나서고 미국은 새해 1월 지니어스법을 시행한다. 세계 주요국이 디지털 결제시장 선점 경쟁에 속도를 내는 사이 한국은 원화 스테이블코인 제도화가 또다시 해를 넘길 전망이다. 28일 일본 SBI그룹에 따르면 새해 1월 6일부터 자사 디지털자산 거래소에서만 사용할 수 있던 엔화 스테이블코인 'JPYSC'를 외부로 송금할",
+      "link": "https://www.etnews.com/20261228000255",
+      "publishedAt": "2026-12-28T15:00:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "9f04d1f80e97e5cb0df3375018556202aedc5a7b",
+      "title": "금융권 양자내성암호 전환 추진…가상자산 지갑 보안도 강화",
+      "source": "뉴스웍스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5TM1oxQzY0SjN5dnpjZEFXLXZXOGNzT29VS2lsM0wxMVZTNnRuNjQzcVpJSTRlXzFUNzdKejJWRlZmcE9sZGV1d1ViMlc3WWFkUVlzSkoxdlZmY1JxWUNUTHNtZ3g4YXlCbk9PbHg5a9IBc0FVX3lxTE9RUldibE15N183Sm5JNEtyNkxxblMzcEtaTkFObUtpaXV3WFFIMXZlSkV2clhVWEhvUklCbVF2TktJZDI4b1JTZDBKZEtHZE5pRk9iQl8tWTFkdXc0M3J6RnRoWTFrTUhoUnNYMmlEcDdWN1U?oc=5",
+      "publishedAt": "2026-12-28T15:00:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "2299a807553a5fd4fc246dea37386b3ab2b6fb74",
+      "title": "금융권, 인터넷뱅킹·카드결제부터 양자내성암호로 바꾼다",
+      "source": "이투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBrbHg0Qy1hb0t4OVlrWWNXMmlJeDVEMEU0UzNpWDNyRnlhZjBqQXJCWGpYbGFXbnhmdGkyOUhHWGpscmpNV2ZDcjhZSVE3V195SF9LcQ?oc=5",
+      "publishedAt": "2026-12-28T15:00:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "c79a6ab7c189f0b1a01632fbd24b84a61ce9e631",
+      "title": "중기부 '상생결제' 200조원 돌파…국토부 별도 시스템 구축에 중복투자 논란",
+      "source": "전자신문",
+      "description": "중소벤처기업부가 주도해 온 상생결제가 연간 결제액 200조원을 돌파하며 제조업을 넘어 건설공사 분야까지 빠르게 확산하고 있다. 기존 전자대금지급시스템을 상생결제로 전환하는 공공기관도 늘고 있다. 그러나 국토교통부가 유사 기능을 갖춘 차세대 전자대금지급시스템 구축에 나서면서 정부 재정 중복투자 우려와 부처 간 정책 엇박자 논란이 일고 있다. 28일 중소벤처기업부와 대·중소기업·농어업협력재단 등에 따르면 올해 상생결제 결제액은 지난 11일 기준 2",
+      "link": "https://www.etnews.com/20261228000177",
+      "publishedAt": "2026-12-28T15:00:00+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "b682828b087e908ff305222993ac6f3dc2fae471",
+      "title": "한국간편결제진흥원-소상공인시장진흥공단, 소상공인 지원 확대에 맞손",
+      "source": "매일타임즈",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54WmIwa3l3d0pjMGsyWVdhYW5xNW9HU1l3QVM0ZzFRNWNPRDVwZ0pHR0lKMkFMLXp2NnJZN1VmY2o5Ui1Yc1NRVVJVa2xldWlQSGdNQ05IclkwTDhqZWc?oc=5",
+      "publishedAt": "2026-12-28T14:50:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "bd0edd644f9c7f2e4f3e222d2e16a491891ff465",
+      "title": "\"저 계좌로 이체\" 성탄연휴 결제망 잇단 해킹…산타 대신 해커",
+      "source": "머니투데이",
+      "description": "中 결제업체 50여곳 성탄 이브 AI 해킹 伊 넥시 카드 거래 4만2000건 정보 유출 홍콩선 증권 계좌 무단 매도도 연말 연휴를 전후해 세계 각국에 금융 결제망을 노린 해킹이 잇따르고 있다. 중국에선 크리스마스 이브에 결제업체 50여곳이 AI(인공지능)를 앞세운 해킹에 뚫렸다. 이탈리아 대형 결제업체 넥시에선 카드 정보가 털렸다. 홍콩에선 해커가 증권 계좌에 몰래 들어가 주식을 팔았다. AI로 해킹이 빨라지고 규모도 커지면서 각국 금융당국은 비상이 걸렸다. 로이터통신이 중국 경제매체 차이신을 인용한 보도에 따르면 지난 24일(현지시간) 밤 해커들이 중국 제3자 결제업체 50여곳의 정산 계좌를 뚫었다. 해커들은 기업 내부 관리시스템의 허점을 파악해 코드를 바꾼 뒤 은행에 이체 지시를 보냈다. 이로 인해 한…",
+      "link": "https://www.mt.co.kr/world/2026/12/28/2026122810082552465",
+      "publishedAt": "2026-12-28T14:49:04+09:00",
+      "feed": "머니투데이"
+    },
+    {
+      "id": "e77b38f0fccc6fee200d2ff5b077909630a1b6e1",
+      "title": "\"손님들이 많이 써야죠\"…자영업자들의 원화 코인 셈법 [결제의 미래②]",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1oQl80a1VmMmtZMHBRMmtnMndTZGc4d0ZhT1lRdmlUSjZ1WHV2Ui1fTXNwWmRQZ3gtUTlUaDd6MkxmMW5FdENnMHJ1U1BCbGI3?oc=5",
+      "publishedAt": "2026-12-28T14:46:03+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "1ac47201a6e83c152c44bc02c3976b4fab7ddd97",
+      "title": "간편결제진흥원, 소진공과 소상공인 매출 증대등 모색",
+      "source": "메트로신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fTnZaWjdnQ3R0TFYxa0pyX1EwV3BkSE9mMlVYejVSM0JoMW5pcXViZlY5Mi1zVE42VzZDYkhTZ0h1MnFoSUotWDVaRExCSUdNc1I3aTJLc0dLYVZiVTNvZw?oc=5",
+      "publishedAt": "2026-12-28T14:42:25+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "9ae5821fe210a58e7a4f26ad67e6eb5af9cbf28f",
+      "title": "핀테크 스타트업, 투자 넘어 사업화로…금융권 협업 확대",
+      "source": "서울창업신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UNjFQZ1E3RVEzUDZhM0M4aHlWZzF4UWFHakpBOGlFNXNiZU56ZG1mZE9zd2FYcVR0dzd2cmNmTFNobHhtRjBJYTduOWx2Q24tS2doVUVkdU9YR2YwRkVhV1VDeWZjSm51RWJETUJiRHlOdUxJNmx0Sl9Saw?oc=5",
+      "publishedAt": "2026-12-28T14:29:18+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "3845c8b64bfd05b91077a356ce820fb20bf8e9d1",
+      "title": "병원 문턱 넘은 ‘제도권 코인’… 헥토, 외국인 결제 시험대",
+      "source": "파이낸셜포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QbVBUWkFiRFBUVlJSSDdtZGdKcnZndmNtQmJubG0zOWh2WmtNd3NYTW9BcVhubTdlUHMycXNuSjdvR25Gb2RVWlk2N2JwSWd3QjRVYjVfMENDcUhiTXdJSVVWenpETjJDVUozSHFYajhJNm16?oc=5",
+      "publishedAt": "2026-12-28T13:48:47+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "12013532b46f0077629164469a83b255850f9941",
+      "title": "\"의료 관광 외국인 잡아라\"…헥토이노베이션, 스테이블코인 인프라 준비",
+      "source": "머니투데이",
+      "description": "헥토이노베이션이 개정 외국환거래법 시행 등 규제 변화에 맞춰 방한 외국인을 위한 스테이블코인 인프라 구축에 나선다. 고액 결제가 잦은 의료시장에서 스테이블코인 활용도를 높인다는 구상이다. 헥토이노베이션은 △강남그랜드안과의원 △닥터스마일의원 △더뷰티성형외과의원 △미니쉬치과병원 △수원광교 휴내과의원 △첫번째의원 △청담이든의원 △케이셀의원 △JW정원성형외과의원 등 국내 의료기관 9곳과 협업해 스테이블코인 인프라 구축을 준비한다고 28일 밝혔다. 국내 의료기관을 찾는 외국인의 스테이블코인 활용 수요에 맞춰 관련 규제에 부합하는 병·의원 맞춤형 서비스를 공급한다는 계획이다....",
+      "link": "https://www.mt.co.kr/tech/2026/12/28/2026122813184168941",
+      "publishedAt": "2026-12-28T13:32:18+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c97d8b8513105c97e7cc3f80e402b0d1f8b3b0c6",
+      "title": "AI·블록체인 금융의 미래 한눈에…핀테크 위크 성료",
+      "source": "재경일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9STmpvZWM4amlqV3FiMVNnWWtLRjNUM3JSek1nUThfcUlnT2ZSbjRiMkNUX0JJUzZxcGVLTHhOU1B1VGpzTlk5T25iaw?oc=5",
+      "publishedAt": "2026-12-28T13:30:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "6db3ee6feb36659548a86abf4717758508384176",
+      "title": "CU 개인정보 사고 또 발생···고객·임직원 이어 가맹점까지",
+      "source": "서울파이낸스",
+      "description": "편의점 CU에서 이달 들어 두 번째 개인정보 유출 사고가 발생했다. 앞서 고객과 전·현직 임직원 정보가 노출된 데 이어 이번에는 가맹점주와 매장 근무자 정보까지 피해 대상에 포함되면서 개인정보 관리 체계에 대한 우려가 제기되고 있다.28일 BGF리테일에 따르면 점포 관리 앱 'CU스쿨'에 외부 침입이 발생해 가맹점주 3만3122명, 근무자 1만5317명, 교육 관리자 30명 등 총 4만8469명의 개인정보가 유출되거나 외부에서 조회된 것으로 파악됐다.노출된 정보는 이름과 연락처, 회원번호, 점포명 및 주",
+      "link": "https://www.seoulfn.com/news/articleView.html?idxno=646962",
+      "publishedAt": "2026-12-28T13:29:49+09:00",
+      "feed": "서울파이낸스"
+    },
+    {
+      "id": "b5887c62f4a1da5c7a550f34e2df90681a1043d2",
+      "title": "크리스마스 밤 노렸다…“한곳만 수억원 털려” 中 결제업체 50여곳 AI 해킹에 당해",
+      "source": "전자신문",
+      "description": "인공지능(AI)을 활용하는 해커들이 중국 결제 서비스 업체 50여곳의 전산 시스템을 공격해 돈을 빼내는 사건이 발생했다. 이들은 기업 내부 업무망에 침투한 뒤 시스템 정보를 변조해 은행에 가짜 자금 이체 지시를 전달하는 수법을 사용한 것으로 조사됐다. 27일(현지시간) 로이터통신은 지난 24일 밤 중국 제3자 결제업체 50여곳과 연계된 결제 계좌가 AI 기반 사이버 공격에 노출됐다고 보도했다. 이 가운데 한 기업에서만 수억원에 이르는 금액이 사",
+      "link": "https://www.etnews.com/20261228000247",
+      "publishedAt": "2026-12-28T13:23:36+09:00",
+      "feed": "전자신문"
+    },
+    {
+      "id": "a43e7d11af09017ddf50a3ad1fd40d2ffb85106c",
+      "title": "AI에게 쥐여 준 용돈 500위안, 중국 결제 시장의 새 실험",
+      "source": "플래텀(Platum)",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5BaFl5N0F0cVZ1OHZyRnZDNTRfWnY0VTZRLVNwd1N4ZGpGSGNOdWE5SXR0dnJZU1hsUnFNREgyaUhQWm81d0pzRQ?oc=5",
+      "publishedAt": "2026-12-28T13:21:19+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "ea1151e681302d83c7e1f3d64780b51245d5b33a",
+      "title": "KG파이낸셜 모빌카드, 올해 인기 체크카드 9위…선불카드 중 유일",
+      "source": "블로터",
+      "description": "KG파이낸셜의 선불카드 플랫폼 '모빌카드'가 올해 인기 체크카드 10위권에 진입했다. 은행과 카드사 상품이 주를 이루는 가운데 선불카드 플랫폼으로는 유일하게 이름을 올렸다.KG파이낸셜은 모빌카드가 카드 비교·추천 플랫폼 카드고릴라의 '2026년 인기 체크카드 TOP10'에서 9위를 기록했다고 28일 밝혔다. 순위는 올해 상품 조회수와 신청 전환수 등을 기반으로 산정됐다.모빌카드는 연회비와 전월 실적 조건, 적립 한도 없이 온라인 결제액의 1%, 오프라인 결제액의 0.5%를 적립해준다. 앱 내 바코드 결제와 모빌마켓 이용 시 추가 적",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682506",
+      "publishedAt": "2026-12-28T12:54:27+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "fa7e7d17a12a55853d6a46d26e0c02a6a01a06d4",
+      "title": "코리아 핀테크 위크, 역대 최대 규모에 1만3천명 방문...재방문 의향 91%",
+      "source": "CWN",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBWMUJ2ajM5czBqTWpGVUY1Z1htbFFVUl9qNFRuekQ3UFZ5MjdoTWZ6YmllV2NLaFd2TUdQVW1XVnNGcXpjVWMtTFJYNmZwdFJUMU5BbFVKYmxkWE82a1FRdmF3?oc=5",
+      "publishedAt": "2026-12-28T12:24:26+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "ac8565bbd2772d4c7db62965cd469d854a6e6cea",
+      "title": "2026 코리아 핀테크 위크 1만3000명 방문…아이디어 공모전 역대 최다",
+      "source": "데일리안",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOUUhaRlM5UDFKX0c4OGx3ZzNHOVItcVBHdW8zQlc4N2l4bzhJdEI2X2JFZ1k0LUI2d0JTS2JLc0pUSkJRV1N0WWo3bzJyNzRKbXZRZkdWaXkwNTd2MEgtSGh2NkwwaVVvRllfSkhoMzUwMklXQkRqVnoyUkoyT0RsajdSaFV0cVo2S3Zva3NnT0x2NzdyUjZMcU05MVY4Q1YxdE1MLUp0dS1lOTFCLUl4a2taTDVBUTNNWE9kV1lBX1VQQXBZcVowdDhocW01RlN6M2lfcjQyd00?oc=5",
+      "publishedAt": "2026-12-28T12:01:00+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
+      "id": "9cdcd733881e76d7fe4cd9cf83b7178fe71a0a16",
+      "title": "토스 4507명 개인정보 유출…보안 업체에 준 '접근 키'가 화근",
+      "source": "블로터",
+      "description": "토스(비바리퍼블리카)와 외주·제휴 업체 임직원 등 4507명의 개인정보가 유출되면서 외부 보안 솔루션 관리 체계가 도마 위에 올랐다. 개인정보 유출을 방지하기 위해 도입한 솔루션이 오히려 사내 업무 시스템을 침해하는 경로로 악용됐다. 정상적으로 발급된 접근 키가 탈취된 만큼 외부 업체의 보안 수준뿐 아니라 인증 정보와 접근 행위를 관리하는 체계도 살펴볼 필요가 있다.28일 금융권에 따르면 이번 사고는 토스가 이용하는 미국 보안 업체 나이트폴(Nightfall)의 침해사고에서 비롯됐다. 나이트폴은 클라우드와 메신저, 협업 도구 등에",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682503",
+      "publishedAt": "2026-12-28T11:25:31+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "ae0e176de895c863b789500eb3a7148977e4796f",
+      "title": "팩트블록-ADI, 스테이블코인 결제·자산 토큰화 협력",
+      "source": "경향게임스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9SdnVRWkRRSGFBOWVNOXFHc2VuQUVhRVFfa0d3QXZWTFljVnFJQi1wVEhzS1hYUVlwSlVaQjNKLWpCVVpFVGZqMmpiX0FxTkhuRUFnRGgtTE9SLWVEQlhvWUlkRDhqQ3J3bmFmRg?oc=5",
+      "publishedAt": "2026-12-28T11:18:38+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "6960a7704b3b461a1605182cbe293ef0817c2c62",
+      "title": "오동석 넥슨 디렉터 \"빈딕투스: 디파잉 페이트, 능력치보다 액션 실력 중요\"",
+      "source": "지디넷코리아",
+      "description": "넥슨의 신작 액션 게임 ‘빈딕투스: 디파잉 페이트’가 원작 ‘마비노기 영웅전’의 액션 문법을 계승하면서도 조작 실력 중심의 전투 구조로 차별화를 꾀한다. 오동석 넥슨 디렉터는 28일 인터뷰를 통해 “기본 방향이자 기준은 ‘피하고 때리는 것이 재미있는 전투’”라며 “다른 요소에 집중하다 이 부분을 놓치면 전투의 재미가 떨어지는 경우가 발생하는 만큼, 기본기가 먼저 갖춰져야 나머지 재미도 살아난다”고 밝혔다. 오 디렉터는 적의 공격을 피한 뒤 빈틈을 노려 실력껏 콤보를 성공시키는 손맛을 원작에서 계승한 핵심 재미로 꼽았다. 다만 장비 능력치 비중이 커 플레이어와 몬스터의 속도가 점점 빨라지고, 때로는 공격을 감수하며 싸우기도 했던 원작과 달리 신작은 능력치보다 액션 실력 자체에 무게를 뒀다. 그는 “공격…",
+      "link": "https://zdnet.co.kr/view/?no=20261228110821",
+      "publishedAt": "2026-12-28T11:10:09+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "3413dae670d4d59a5c400ffb6126a1e384f37dc6",
+      "title": "“축의금 10만원 보내줘”…챗GPT에 송금 요청하는 시대, 금융앱은 살아남을까",
+      "source": "테크42",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQd2dMbHRnMTNrYjNHS1hLRWl3b20weHNWUDgyQmhFbUI1SDVubUVMaXZacnZ0cl9sVzl5WDJPazFaSXg5elRScFJBSXViQ0ItRHFCbGdseWxoZk5PNjgxOXN5WWNrVUdoSlBOT3dvQVVfLWdCMkpYSnM0eHRHbGxMbEZ6MXRMYjlJYzVUdEZxeG9OMFpoUzNKLVZpVG5sQnNpeVZETXZ2MURxUXJDNGlHR0xUNVNpeC1n?oc=5",
+      "publishedAt": "2026-12-28T11:07:12+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "fb3b00d504175c923f94710006995204e41e121a",
+      "title": "팩트블록·ADI 재단, 한국-UAE 디지털 금융 협력…스테이블코인 결제·RWA 사업 추진",
+      "source": "블록미디어",
+      "description": "코리아블록체인위크(KBW) 주최사 팩트블록이 아랍에미리트(UAE)의 블록체인 인프라 기관 ADI 재단과 손잡고 한국과 중동을 잇는 디지털 금융 인프라 구축에 나선다. 스테이블코인을 활용한 국경 간 결제와 자산 토큰화를 추진하고 국내 금융기관의 중동 디지털자산 시장 진출을 지원한다는 구상이다. 28일 팩트블록과 ADI 재단은 최근 UAE 아부다비에서 이 같은 내용을 담은 전략적 파트너십을 체결했다고 밝혔다. 이번 협력은 ADI [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1184072?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-28T11:00:05+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "fef41def62992cdea07f32e459fa50e31ce04640",
+      "title": "제천시, 카카오페이머니 등 간편결제 서비스로 지방세 환급금 지급 추진",
+      "source": "뉴스미터",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBwbXV4bEhjdkI0MmFwSTVaenU4XzJKdkt4cGFIaDV3aHI2NmVpS3FPRUtYWEVtaTBFcHB5eUFSX05yVmp4NEh1Sl9kb1lIcUJz?oc=5",
+      "publishedAt": "2026-12-28T10:53:02+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "e5e703f1971c74b07b66764dc754959f4dca8215",
+      "title": "경복궁 매표 줄 사라진다…새해부터 QR코드 바로 입장, 간편결제도 OK",
+      "source": "포커스타임즈",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA1Q0d2bS1wdlB4a2RXa0R5UHBUQl9PQWZfN0JxcndvN1F2QkdYbXpfWEZadGNWQTgzRktmX2h5Z01mSVotZW5EdnVnMHhubmZNc2lLRzVKN1Q?oc=5",
+      "publishedAt": "2026-12-28T10:38:01+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "03a2f656050ec2e9d5658f8e930a440676b91926",
+      "title": "온라인 예매에 간편결제까지…내년부터 궁능 입장 편해진다",
+      "source": "머니투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1KLWVXZEw4V1pjVi1xNm9vb1ZTem5VMHh4Znc2UFdRemVwaDE5MU1IeHF1bjBMRkwxOFI1dnR2aExBV1NTYmlWaEV4amtkWmYxU2pLX25sUHUza2JYWV9vWE93YmI2WXZ4X2Fj0gFwQVVfeXFMTmZLaGl4MWZNSTZBZ0ZUbGFJbjBKQ2YzN3ZDR3NmcmV3Y2VUV3FWYUFlVU51eWs3eDliWDEycDdLVFZESFdEVmdtWVNkVnNZd21wQ3dfVzRBRjVjZVAxbDJ3WEc4eEtZXzV6WmY2QU56aQ?oc=5",
+      "publishedAt": "2026-12-28T10:20:55+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "33c2374e9b308f58434834666348178a7622001d",
+      "title": "현금·계좌이체에서 앱 결제로…카카오페이, 동대문종합시장 결제 디지털화",
+      "source": "비즈월드",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9lSDhyMk80NXdNZXNBRmRYSU1PYlpCQUI4cE4zQy1yZk1OcHZkR2E2a04zSFU4TjFzbkpZT2lqTmwxRVJOUkdUc3V2OWs5NlNhd2dzVXdKTE03Y3pqbXZNWVNUaHFscXNKakE?oc=5",
+      "publishedAt": "2026-12-28T09:14:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
     {
       "id": "3d426df23a86b4cb48af49163dd48e6bc3072b01",
       "title": "헥토이노베이션, 외국인 환자용 스테이블코인 인프라 구축...병의원들과 협력",
@@ -14,7 +266,7 @@
       "description": "헥토이노베이션은 강남그랜드안과의원, 닥터스마일의원, 더뷰티성형외과의원, 미니쉬치과병원, 수원광교 휴내과의원, 첫번째의원, 청담이든의원, 케이셀의원, JW정원성형외과의원 등 국내 의료기관들과 협업해 스테이블코인 인프라 구축에 나선다고 28일 밝혔다.이를 통해 국내 의료기관을 찾는 외국인 스테이블코인 활용 수요에 대응하고 관련 규제에 부합하는 병의원 맞춤형 서비스를 공급한다는 목표다.헥토이노베이션 행보는 개정 외국환거래법 시행에 따른 것이다. 법개정으로 가상자산을 활용한 국경 간 자금 이동도 외환 관리 체계에",
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725547",
       "publishedAt": "2026-12-28T08:41:45+09:00",
-      "feed": "디지털투데이"
+      "feed": "키워드: 스테이블코인 결제"
     },
     {
       "id": "fb87ee06bf5bffdffd8e1a69435198768e0aedab",
@@ -24,15 +276,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=725544",
       "publishedAt": "2026-12-28T08:36:16+09:00",
       "feed": "디지털투데이"
-    },
-    {
-      "id": "adf32501dfd947aacf8773508a37dc68b960bfaa",
-      "title": "“축의금 10만원 보내줘”…챗GPT에 송금 요청하는 시대, 금융앱은 살아남을까",
-      "source": "테크42",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxNemNLbFJGTGxYQXRtcW9VSmVJTkJoc3JhTzZGaU1qNEVxR2VqU184X203d0Rac1BQNTNBMTdyRlo1b1ZrbnpfZFZKcThTdDdiNUpzNmFqWkdSRnh6MmFreTZEcDVvcXc2c2ZfZmpyUGdmaW5RQkJaWlRLR1p4VGJwUDVuVERtckRHUEtnaWlWRjVBa205N1I4dUtIaEYwZ3E5ZzlvNWtDQWRCWndFVGtLWS1kTUVBQUlZT1FpdVB2YjRQTVpmWnNBNUNJWGlJalFyWWpRMVJUNVg3dVU4MHlnNWhfeXJ6VDlLZXhQZWpMVUVPcGtrajhfTVFhNmd3ZTBWSHloV3oyQ0xYYWhZLWZLR09zSmpHNW0wUk9xWDlGdm1NV29C?oc=5",
-      "publishedAt": "2026-12-28T08:25:21+09:00",
-      "feed": "키워드: AI 에이전트 결제"
     },
     {
       "id": "129e146656ab392a3c1503a63140a327ff02db0e",
