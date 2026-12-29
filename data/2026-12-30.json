@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-30",
+  "window": {
+    "from": "2026-12-29T07:00:00+09:00",
+    "to": "2026-12-30T06:11:32+09:00"
+  },
+  "generatedAt": "2026-12-30T07:38:39+09:00",
+  "overview": {
+    "headline": "블록체인 송금은 열리고, 쿠팡은 매장 결제로 나선다",
+    "points": [
+      "국내는 블록체인 송금의 길을 열었지만 스테이블코인은 입법 뒤로 미뤘다.",
+      "미국은 법 시행을 앞두고 인가 신청이 이어지고, 홍콩은 발행 뒤 수익성이 과제로 남았다.",
+      "쿠팡의 편의점 진출과 BIDV의 삼성페이 도입으로 매장 간편결제 경쟁이 넓어진다."
+    ]
+  },
+  "top3": [
+    "e7f32306e6898814289c26badc286fa8dae36d92",
+    "3626f4ff9a04c987dc5c954dc4770b85e2d56408",
+    "26bfc6bddf74727724dfbd7e3fd595afae39830a"
+  ],
+  "items": [
+    {
+      "id": "4cf8dbdd6f7794be0bfdc1dc87d7129f75235338",
+      "title": "간편결제·새벽배송에 기댄 韓 유통망…한 곳만 막혀도 생수 한 병 못산다",
+      "source": "이데일리",
+      "publishedAt": "2026-12-30T05:50:04+09:00",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc29fVUlCU2hUdUxPR3RUZ3NtMGxIQlZwckw3UXVRRU9SRVNzU1FpV2hTZmZoMHc5MjBTZmFreFdEdVpKMXlZTlM4a2Y0czEwYTF6dGxLLWt3MDhaMUdKclBHaGxEREFiZFczMEttLWJFWnlGanZ1djUtYUJGc0I4dA?oc=5",
+      "category": "market",
+      "summary": [
+        "간편결제·새벽배송 의존이 커져 한 곳만 막혀도 생필품을 사기 어렵다는 지적이 나왔다."
+      ],
+      "insight": "주 결제수단이 멈췄을 때 결제창에서 다른 수단으로 넘기는 절차와 안내 문구를 점검.",
+      "importance": 1
+    },
+    {
+      "id": "0921cd544a1d01870cd6f7186bcc147a4d3a802e",
+      "title": "페이팔까지 뛰어든 달러 코인…글로벌 결제시장 경쟁 본격화",
+      "source": "핀포인트뉴스",
+      "publishedAt": "2026-12-30T05:07:47+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LSlF0VzBjaUd1Z3YyS3U5VUgxdm90aW80alBlU2ZIcm9XT0NvVEN5RWZ0MGJaRGtKUGRuTmVBRHFxY3N2LWxURDdUbHhGcWppTGpBam8tS2laSkc2Vk4yX2hvWEZVR2IxNTl2RjBhMl9WVnM?oc=5",
+      "category": "market",
+      "summary": [
+        "페이팔까지 달러 코인에 뛰어들며 글로벌 결제시장 경쟁이 본격화하고 있다."
+      ],
+      "insight": "페이팔 코인과 USDC를 놓고 지원 국가·가맹점 정산 통화·환전 비용을 표로 비교.",
+      "importance": 1
+    },
+    {
+      "id": "a7c050b8f279cc3fa3275d601f27ecdc541723d4",
+      "title": "소파이·팍소스, 美 스테이블코인 발행 인가 신청…내년 1월 지니어스법 시행 대비",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-30T02:46:55+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBEd0ZUNWtWN0tYZXdmVTB5UThYVVJrWE5oOFM4alBLRFNTcUpTdjFydzZRcE43cUZ0OUd2N2dwd1NvaWZ1WGNrWmlPbTJqOFZ2?oc=5",
+      "category": "regulation",
+      "summary": [
+        "소파이와 팍소스가 미국에서 스테이블코인 발행 인가를 신청했다.",
+        "내년 1월 지니어스법 시행에 대비한 움직임이다."
+      ],
+      "insight": "제휴 후보 코인 발행사별로 미국 인가 신청 여부와 예상 심사 단계를 표에 추가.",
+      "importance": 2
+    },
+    {
+      "id": "636897247423fe2f281313b35678f30914558941",
+      "title": "네이버·카카오·쿠팡… 간편결제 겨냥 ‘히든카드’ 출시",
+      "source": "조선일보",
+      "publishedAt": "2026-12-30T00:47:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcEw4VV80MTdXYlIwZ2tMcWlJcloyRHJDZW8xMFIxdE8yTXdQdHVHU1JGS1k0ZXUxSXpPTHk2RGVCOGwwbEhmQ3BPdnFBZnJILXBsX2RvMUxiS1ZwX182THpKdy1BdDlZeGhFQzdYVkQtdnE0MGtwZXFHTkVxYnlQTUh3ZmxoY1VSQ1RBOHhR?oc=5",
+      "category": "market",
+      "summary": [
+        "네이버·카카오·쿠팡이 간편결제를 겨냥한 '히든카드'를 내놨다."
+      ],
+      "insight": "3사가 내놓은 결제 혜택의 적립률·월 한도·이용 조건을 우리 혜택과 나란히 비교.",
+      "importance": 2
+    },
+    {
+      "id": "e7f32306e6898814289c26badc286fa8dae36d92",
+      "title": "美 클래리티법 상원서 49대 50 제동…스테이블코인법은 1월 18일 시행",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-29T22:23:58+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726219",
+      "category": "regulation",
+      "summary": [
+        "스테이블코인을 규제하는 미국 지니어스법이 2027년 1월 18일 시행된다.",
+        "반면 가상자산 감독권을 나누는 클래리티법은 상원 표결에서 막혀 해를 넘긴다.",
+        "본회의로 가기 위한 9월 표결 결과는 찬성 49표, 반대 50표였다."
+      ],
+      "insight": "1월 18일 전에 달러 코인 연동 기획안에서 발행사 인가가 필요한 항목을 따로 표시.",
+      "importance": 3,
+      "why": [
+        "지니어스법은 2025년 7월 제정된 미국의 첫 연방 스테이블코인 규제법이다.",
+        "발행 규칙이 먼저 확정돼 결제용 코인이 투자용 코인보다 빨리 자리 잡을 수 있다."
+      ]
+    },
+    {
+      "id": "3626f4ff9a04c987dc5c954dc4770b85e2d56408",
+      "title": "쿠팡, 편의점 3사서 ‘로켓페이’ 시범 운영…오프라인 결제 시장 진출",
+      "source": "매일일보",
+      "publishedAt": "2026-12-29T20:01:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSWjhHSXdWdXgyQ0hGd0wwOEFsNmdpVWx3a0p0ck5GYmlhNUt4NG01VlV2MVU2cXhKWk9ORzJKVjN5Vm50REUtRGpaZGtrZlVRemdlaTBwME9jVkhkbkg2ZnotSHk?oc=5",
+      "category": "payment",
+      "summary": [
+        "쿠팡이 편의점 3사에서 간편결제 '로켓페이'를 시범 운영하며 오프라인 결제에 진출한다."
+      ],
+      "insight": "편의점에서 로켓페이와 네이버·카카오페이의 결제 단계 수와 적립 혜택을 직접 비교.",
+      "importance": 3,
+      "why": [
+        "쿠팡의 간편결제는 그동안 주로 쿠팡 앱 안의 쇼핑과 배달 주문에 쓰였다.",
+        "쿠팡 이용자가 매장 결제로 옮겨 오면 오프라인 간편결제 점유율 경쟁이 커질 수 있다."
+      ]
+    },
+    {
+      "id": "51892c593f5fcadc03b0d48f569b867c45e5cf08",
+      "title": "트론, 4분기 들어 스테이블코인 결제액 2조1900억달러 추정",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-29T18:38:56+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NZW9TQm4wRjhJVW1PTnVjcVMtWjZQTnBQc0N1TE5FbGlXNjBsTVNzT3ctWUNaOXdkN1VMR1NVcThEdVNaVzIxb2NTZmZmOS1iY21DcGRRSk9lSlFDYzZmbdIBZkFVX3lxTE5xdkdjMFV6c1dwN0pYNW10dlRXY2pybUREMEIwX1k0cGhSWmNCTlNaZG4wLU13TkVWNURoZklOSnNza1JkYXp1SmtleXQ5VmhSam9TWFNyTGpTdGdSM1d6RUFlbXJsQQ?oc=5",
+      "category": "market",
+      "summary": [
+        "트론의 4분기 스테이블코인 결제액이 2조1900억달러로 추정됐다."
+      ],
+      "insight": "이 추정치에 거래소 간 이동이 섞였는지 집계 기준을 확인한 뒤 시장 규모 자료에 인용.",
+      "importance": 1
+    },
+    {
+      "id": "b2be4785e73bb7c3aa82f81991525a46caf9f459",
+      "title": "\"이용자·개발사 모두 윈윈\"…헥토이노, 원스토어에 스테이블코인 결제 탑재",
+      "source": "파이낸셜포스트",
+      "publishedAt": "2026-12-29T18:34:52+09:00",
+      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBIV2Z1VGJnRWRIZDJ0WUZlZDVEWGdvbi1kb2Y1UVJBUEp1MXlVRFhmVlhJUDZiMEdGNGFnMmpSdmxiLTI4REtpaldfY0w3RmVEVEQtWVM0UFdBaDE4U0k3OEh6emhIVHI0RWFWUWEzMUdreUta?oc=5",
+      "category": "payment",
+      "summary": [
+        "헥토이노베이션이 앱마켓 원스토어에 스테이블코인 결제를 탑재했다."
+      ],
+      "insight": "원스토어에서 코인 결제 시 개발사 수수료·정산 주기·환불 방식이 카드와 어떻게 다른지 비교.",
+      "importance": 2
+    },
+    {
+      "id": "7cf98a6780472f3a1017b5638bbb1484b98f937d",
+      "title": "토스증권도 털렸다…임직원 등 997명 개인정보 유출",
+      "source": "매일경제",
+      "publishedAt": "2026-12-29T17:38:11+09:00",
+      "link": "https://www.mk.co.kr/news/it/12245334",
+      "category": "market",
+      "summary": [
+        "토스증권 임직원과 거래처 관계자 등 997명의 개인정보가 유출됐다.",
+        "이름과 계좌번호 일부가 포함됐고, 고객 계좌 시스템 침해 정황은 없다고 한다."
+      ],
+      "insight": "거래처 담당자의 이름·계좌번호를 저장하는 사내 시스템을 찾아 보관 기간과 접근 권한을 점검.",
+      "importance": 2
+    },
+    {
+      "id": "736b8025122f1053e5718fd16b296400842856c3",
+      "title": "토큰화·스테이블코인 실사용 확대… 내년 디지털자산 새 국면",
+      "source": "아시아투데이",
+      "publishedAt": "2026-12-29T17:27:24+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ueVU2OHZwRF80TlZLUTQ1RFRXMWNkODdseUY5YUZlWWk4aWc0VUlPT05xZWw0cDJMWHhuNjM4aDlEUUtYZUVtVG43dTVpR20tZTl1cFR1cm93OVhDZnl5QmhwcmRtS2s0bkhoSGdn?oc=5",
+      "category": "market",
+      "summary": [
+        "토큰화와 스테이블코인의 실사용이 늘며 내년 디지털자산 시장이 새 국면을 맞는다."
+      ],
+      "insight": "내년 로드맵의 코인 과제를 지금 가능한 것과 입법 뒤 가능한 것으로 나눠 정리.",
+      "importance": 1
+    },
+    {
+      "id": "add8881d4fb4324aa59f1cf918575fb2d7736f24",
+      "title": "[현장+] \"발행은 韓, 수수료는 해외?\"…스테이블코인 유통망 '경고'",
+      "source": "블로터",
+      "publishedAt": "2026-12-29T16:47:30+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682691",
+      "category": "regulation",
+      "summary": [
+        "스테이블코인 발행뿐 아니라 유통 기반도 국내에 갖춰야 한다는 제언이 국회에서 나왔다.",
+        "거래가 해외 플랫폼에 몰리면 수수료 결정권과 거래 정보가 해외로 쏠릴 수 있어서다."
+      ],
+      "insight": "원화 코인 사업안에서 해외 플랫폼에 내는 수수료와 넘어가는 거래 정보를 항목별로 표시.",
+      "importance": 2
+    },
+    {
+      "id": "af383a27266bfec3f76b4cfa70da4e18f89cded6",
+      "title": "베트남 BIDV 삼성페이 도입...간편결제 확대",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-29T16:24:09+09:00",
+      "link": "https://www.fnnews.com/news/202612291530457833",
+      "category": "payment",
+      "summary": [
+        "베트남 국영은행 BIDV가 지난 15일 비자·마스터카드 대상 삼성페이 결제를 시작했다.",
+        "카드를 삼성 월렛에 등록하면 NFC 단말기가 있는 가맹점에서 비접촉 결제할 수 있다."
+      ],
+      "insight": "베트남 가맹점 제휴안에 QR과 NFC 비접촉 결제의 단말기 보급·수수료 비교를 추가.",
+      "importance": 2
+    },
+    {
+      "id": "301f54cab9a87465e151318d783b5cf8d556edb7",
+      "title": "홍콩달러 스테이블코인 '첫 시험' 성적표: 두 발행사 유통량 7억 홍콩달러 미만…손익분기점과 거리 멀고, 무이자로는 자금 유치 난망",
+      "source": "PANews",
+      "publishedAt": "2026-12-29T16:13:40+09:00",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pRGpkN3VnNzA5andfQXVmcWp4YTR0R1REN29NLVNsd2IySjg0dmU4UUpTQ3BiS3plRlBHOTFwLXRib0lWZ1lZU1VCQjRMbnZQTFozMkt1NUd5TDNLMGVHQm9RUnVQSG9oSElfQ3U3LWNCdHJscDFlcDA3T1ZxaVU?oc=5",
+      "category": "market",
+      "summary": [
+        "홍콩달러 스테이블코인 발행사 두 곳의 유통량이 7억홍콩달러를 밑돌았다.",
+        "손익분기점과 거리가 멀고, 이자를 주지 못해 자금을 모으기도 어렵다는 평가다."
+      ],
+      "insight": "원화 코인 수익 모델에서 손익분기점에 필요한 유통량을 계산해 홍콩 실적과 비교.",
+      "importance": 2
+    },
+    {
+      "id": "e3b8c2c3fc38e891f7aecc2aefe6339d1b451baf",
+      "title": "PG업 정산자금 보호 및 전자금융업자 건전성 강화를 위한「전자금융거래법 시행령」 개정의 주요 내용과 시사점",
+      "source": "법률신문",
+      "publishedAt": "2026-12-29T14:19:09+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9xTTcycjJyajg4czVOYjRqM3pJWXNHR256NzVRM0VBVDJuVGF3d1YzaU5OLTg1QW1VZ093a3pqQV9DQ0lFRGpXZ1lvWDl4QXJkbnhjSldURFZZWkd1TTE5TDl4UzBSblNuNy1PdE530gFyQVVfeXFMUHE4Y1lFWmZpNGE3WWhmbnZkOW44NFl6R3Mwa3ZVNjlleUhYMVkzVmdSU2c1YnZuQmZ3ZUc4RjBRSlZBV2NESG91RDZNVkxIVUpnZmtsR2NYSHpkNzRPd1dNVDlhQzJob0dxOWRvWTRGWW1n?oc=5",
+      "category": "regulation",
+      "summary": [
+        "PG 정산자금 보호와 전자금융업자 건전성 강화를 담은 시행령의 해설이 나왔다."
+      ],
+      "insight": "해설에 나온 건전성 기준을 체크리스트로 옮겨 우리 회사가 못 채운 항목을 법무팀과 확인.",
+      "importance": 2
+    },
+    {
+      "id": "26bfc6bddf74727724dfbd7e3fd595afae39830a",
+      "title": "금융사 망분리 규제 내년부터 완화…해외송금 등에 블록체인 활용 가능",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-29T12:00:00+09:00",
+      "link": "https://www.fnnews.com/news/202612291833095383",
+      "category": "regulation",
+      "summary": [
+        "금융위가 내년 1월부터 망분리 규제를 풀어 금융사의 블록체인 활용을 허용한다.",
+        "은행·카드사는 혁신금융서비스 지정을 받아 해외송금·지급결제 서비스를 개발할 수 있다.",
+        "스테이블코인을 쓰는 송금·결제는 관련 입법이 끝날 때까지 특례에서 빠진다."
+      ],
+      "insight": "블록체인 송금 과제에서 스테이블코인 없이 가능한 범위를 추려 1월 지정 신청 요건과 대조.",
+      "importance": 3,
+      "why": [
+        "국내 금융사는 전산실 시스템을 외부망과 분리해야 해 블록체인망 연결이 어려웠다.",
+        "은행이 24시간 해외송금을 내놓으면 송금 핀테크의 속도 우위가 줄어들 수 있다."
+      ]
+    },
+    {
+      "id": "c6e8d870df9c1ddce1638135812c824f656f7151",
+      "title": "간편결제만 연결해도 연 7% … 저축은행 '고금리 파킹통장' 경쟁",
+      "source": "뉴데일리 경제",
+      "publishedAt": "2026-12-29T11:47:13+09:00",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9DX21LQy1ZVzUwYkZoa29yQzV0YTREYXRrLTNROTJjbzZPaG1TVlpDcVVNYS1kaTZrbVdFZUU5UzdmV3NfLXI2TjFXN0tCTFNwTTViN204eVVTVUFrbG95R0wzc28zMlpqZ25wdjNSN0FHR2JmWjB3N2lqd9IBgAFBVV95cUxPSzFUMzhnMlozQUEtcVVGTU8wd2JPVWtfamVnS1F2cGFvc2xYenFXWjBHMEVKWXprcW9OM2NrSkpwa3FsWURRaUZhWjlLU0dkSUthTlQxYjlJaWNiNTdvOWlNWEdrVl9Lc0hwVTF6dDNfRVBQd1hWMkwzMEZDYnJEVg?oc=5",
+      "category": "market",
+      "summary": [
+        "저축은행들이 간편결제를 연결하면 연 7%를 주는 파킹통장으로 경쟁하고 있다."
+      ],
+      "insight": "연 7%가 적용되는 잔액 한도와 연결 대상 간편결제를 확인해 충전 계좌 제휴 후보를 추리기.",
+      "importance": 1
+    },
+    {
+      "id": "307fcf9d5d64a8e273d24109ab71055fe4d88615",
+      "title": "\"태양광·풍력 전력대금 떼일 걱정 줄인다\"…기업은행·한화솔루션 맞손",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-29T11:44:37+09:00",
+      "link": "https://www.fnnews.com/news/202612291026474940",
+      "category": "settlement",
+      "summary": [
+        "기업은행이 한화솔루션과 재생에너지 전력대금 정산 시스템 도입 협약을 맺었다.",
+        "은행이 대금을 신탁으로 관리하다가 정산일에 발전사업자에게 자동 지급한다.",
+        "한화솔루션은 이 시스템을 도입하는 첫 기업이다."
+      ],
+      "insight": "신탁 보관 후 자동 지급 구조를 우리 판매자 정산 흐름과 비교해 적용할 단계를 표시.",
+      "importance": 2
+    }
+  ]
+}
