@@ -1,0 +1,128 @@
+{
+  "date": "2026-12-30",
+  "window": {
+    "from": "2026-12-29T07:00:00+09:00",
+    "to": "2026-12-29T11:57:01+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "307fcf9d5d64a8e273d24109ab71055fe4d88615",
+      "title": "\"태양광·풍력 전력대금 떼일 걱정 줄인다\"…기업은행·한화솔루션 맞손",
+      "source": "파이낸셜뉴스",
+      "description": "IBK기업은행이 한화솔루션과 손잡고 태양광·풍력 등 재생에너지 발전사업자의 전력대금 정산 안정성을 높인다. 기업은행은 29일 한화솔루션과 'IBK그린e안심결제시스템' 도입 및 이용 활성화를 위한 업무협약을 체결했다고 밝혔다. IBK그린e안심결제시스템은 기업은행이 올해 하반기 구축한 재생에너지 전력대금 정산 전용 금융시스템이다. 한국전력거래소가 주관하는 전력중개시장에서 재생에너지 발전사업자에게 지급할 전력대금을 기업은행이 신탁을 통해 관리하다가 정산일에 자동으로 지급하는 방식이다. 발전사업자가 전력 판매대금을 안정적으로 회수할 수 있도록 설계했다. 한국 내 주요 전력중개사업자인 한화솔루션은 이번 협약을 통해 해당 시스템을 도입하는 첫 번째 기업이 된다. 양사는 △전사적자원관리시스템(ERP)",
+      "link": "https://www.fnnews.com/news/202612291026474940",
+      "publishedAt": "2026-12-29T11:44:37+09:00",
+      "feed": "파이낸셜뉴스"
+    },
+    {
+      "id": "0a6421410c8f5f07999308161f1778d2729ab77a",
+      "title": "IBK기업은행, 재생에너지 전력대금 정산 자동화…한화솔루션 첫 도입",
+      "source": "파이낸셜투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzWHBVREVaQTZGVzJEeFBWREl4UzFnSDk5elFMUW16c3ZZOFpvREJFLVdDdi1uMWtOcGFCU2NNVTZwTE5HRzlsZmdKNlptS2dUTTZCRW1WY09TU3c3WXltM19YcE1CZjhoWVHSAW5BVV95cUxPY0pMVWc5OEhJdF9IM0VfZm9uemJDbF92cktObVEyNWtPT3UxUFlhRHZNaTJ4NHZtZTNoOEJmaW9BZ1VWQ0tSRy04bFZyVG00SHhqZjk0WWxUT1RzUENFZjZHVjFmamhLMmxwN2Jtdw?oc=5",
+      "publishedAt": "2026-12-29T11:07:58+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "b57b69ed6b83811f42bdc1527d19f07ea18469be",
+      "title": "연말정산 확인하려다 '헉'…내 정보·회사까지 '탈탈'",
+      "source": "블로터",
+      "description": "생성형 인공지능(AI)의 발전과 잇따른 대규모 개인정보 유출 사고로 연말연시 피싱 공격에 대한 우려가 커지고 있다. 공격자가 유출된 개인정보를 바탕으로 개인별 맞춤 공격을 시도할 가능성이 높아진 데다 AI를 활용하면서 공격 수법도 정교해지고 있기 때문이다. 개인정보 탈취가 기업 내부 시스템 침해와 랜섬웨어 감염으로 이어질 수 있어 기업 차원의 보안 관리도 중요해지고 있다.29일 안랩이 발표한 보안 수칙에 따르면 주요 피싱 유형은 △연말정산 및 세금 환급 안내 △물류 및 택배 배송 알림 △신년 이벤트 안내 △금융 거래 알림 △모바일",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682624",
+      "publishedAt": "2026-12-29T10:58:42+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "bd3b0558e196fe5ec256bcba4eefa3a439759367",
+      "title": "[단독] 쿠팡 로켓페이, 오프라인 상륙…간편결제 판 흔든다",
+      "source": "매일경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBaGJDQmNHcjBVR2tGSUdsdUt4OEowMW01THJfN1IySDZmb1lSNzhSMVRqWmxoNWVrWTNSaWl3NGVUSE5pc0pER3Vpenhtd3B0a0JLS0ZB?oc=5",
+      "publishedAt": "2026-12-29T10:42:28+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "0f3ca6b8f05fc261fa421f7acc7fd7082f8ff4f3",
+      "title": "검찰, PG사 끼고 카드매출 숨겨 부가세 254억 포탈 일당 기소",
+      "source": "CEO저널",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5RMTdjTWZpMGFVcF93WFUwTXVIdXRGVVJFWVpua282ODNFSkVaWmM4SHg0cl9oaEJzN3otRlp0ZXZueC1Bb2tmbHlXXy1OMnVFV2xJS3AybGRzTGd2RXBjZGRpazU4bHfSAWtBVV95cUxNYkp5Y1JFa0p4TWxhSFlrOWVfV29rbkFkM1hNQ044M1lNNFZEaG9LanRlMFZwaVdEaTQ0UDM2ekpNWHRka2pvaTYtMno2eFBHQ1VDY0JleTk2WXpwbnBMejhtYnpKZ2tRM2E3VQ?oc=5",
+      "publishedAt": "2026-12-29T10:42:03+09:00",
+      "feed": "키워드: PG사"
+    },
+    {
+      "id": "4ef47dc975c35044ea894d2ff85216743c78c751",
+      "title": "\"전력대금 보다 안전하게\"...IBK기업은행, 한화솔루션과 안심결제시스템 도입",
+      "source": "소비자경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xajNuSjNpeWQxOFJuT2hlSS14aWdvdUg5Q3RBZmtoWTR5RTBhcVl5OUdEdUtNOHAwcFVDblAtT0hiTWdSUThqYXdZaERvMTBMTXdtSS0taVFtQWxCY3ZPam0zdkh6bnBkb3c?oc=5",
+      "publishedAt": "2026-12-29T10:32:15+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "3c91c0d5349e6c6bea29d51cd216922640977177",
+      "title": "한국간편결제진흥원-소상공인시장진흥공단, 소상공인 지원 확대에 맞손",
+      "source": "www.intn.co.kr",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5JdUtqaEcyOGQ3RmpOWUxvS1gyeHpuY2tFMklqTlprNjI3N0piV1VDVTVQT01BT2JGa1BVNEpVTmZjU1JKQVYybUs5Z1dVSGE0X2JwSjg3bTJjZkVYWGY4ekgzUUhlMDJETkE?oc=5",
+      "publishedAt": "2026-12-29T09:54:17+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "d60612950b0b35886042d6dde6d211e94ed273ba",
+      "title": "장현국의 원체인, 게임 넘어 금융으로…헥토그룹 손잡고 스테이블코인 생태계 키운다",
+      "source": "테크M",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBVMzlNOFBuQzdpZlNldjNjWWh1eFRReWEwTE1CRW90LWFjUUl0OGlGR2F2X3NSUlM0ZlU0dmM1cG8wZllFdmJ6UFJPdWRMT0hTMTZBdUpoWnJscU10RlZyYk9JMldLUdIBakFVX3lxTE56ck1IZDlKU05zeDdocW9jdFNWNl9UOUFZTkw2TGtNV1JXZTV2SXA0SGhzck92WVZEVmlGblhpQndkZlhVMjZOZXo5QlE4MTUyNDlxRk1wZUNnVDRsdjI5ODdXUGdWYlZnWVE?oc=5",
+      "publishedAt": "2026-12-29T09:50:49+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "be15c15bc4750c30e7477cbf1d300e9430172ca0",
+      "title": "알투스, 신한카드 디지털자산 컨설팅 완료…\"차세대 결제 인프라 모델 제시\"",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1sS2JCQmVtOHc5WXZ0UldUUGU1TmdKeEFMLU5fSjJrQzl1VmNDeHZqdEE3c0t4bWJwdXF4R3NSOXJXZEtKNXJsbXRXd1BnZXhF?oc=5",
+      "publishedAt": "2026-12-29T09:23:37+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "3338f23943744f13208008093891621cbb512c27",
+      "title": "전국 80개 소상공인지원센터와 연계한 226만개 제로페이 가맹 소상공인 지원",
+      "source": "데일리경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5WQTlvZi1ITGdpV0dfNFFhUXhTbTdZSHVaS3dubEVsb1RldFdrNkVWZklvbW83ZnZTUjZZN04tR0lKZzJGNWRHVlE2ODd2d2x1TGtGUFY4NlBzQ3ZjRWxNZkt0R2V6Ul9pcHBCVg?oc=5",
+      "publishedAt": "2026-12-29T08:57:43+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "682ac524406d6e13879e19343a522caaf5f3fd01",
+      "title": "[AI 라이프] 메일·결제 맡긴 AI…정부가 ‘첫 기준점’ 그었다",
+      "source": "코인리더스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE91WkhvZWlVM0R2UHloeG9OOGdFUVBBdGt6eU1MS05uWTIycG1jUDlqc2l2Mkl1LWZ6dUxVZVRndHNKcGlwSWdRcVpR?oc=5",
+      "publishedAt": "2026-12-29T08:01:49+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "138e9cfc5a89c537bc79cd2bd41b031f7e3178af",
+      "title": "AI가 결제·송금까지 대신…네이버·카카오, 개인정보 보호 강화",
+      "source": "디지털투데이",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE03UEdDYTM0YzhQYkJXTUJlYTdRR1JoUXUyVE00bFdCdDNMR1lpWFdHdk1jNzVrSGpIaGVUeERTekEzMDNkZ3ZVTTltRmI5NFpxeVZVRTR1bHh2UGRzVXU4OS1Jb2R4Qkl5NGt0TEw2ZlgzMHM?oc=5",
+      "publishedAt": "2026-12-29T07:30:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "e5d8e6cb718784851869fb64402a544e8b25213a",
+      "title": "달러 스테이블코인 시장 재편…테더·USDC 독주에 페이팔·리플 도전장",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBOcThCVjF4dEhxeWZNbGdIMnJIakpZbGRzMDRnQnRpdmxXN1JtLXZjdUJrM09ESks4WXpidGhPbzIyd3o4Nm5BdUkxMWhFUW9kQmFLVFVrd053c0VTRXNPVDJIOHNaY2lJOWdTYm5sVjdLbm8?oc=5",
+      "publishedAt": "2026-12-29T07:25:47+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    }
+  ]
+}
