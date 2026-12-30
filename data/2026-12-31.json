@@ -1,0 +1,231 @@
+{
+  "date": "2026-12-31",
+  "window": {
+    "from": "2026-12-30T07:00:00+09:00",
+    "to": "2026-12-31T04:29:07+09:00"
+  },
+  "generatedAt": "2026-12-31T07:38:44+09:00",
+  "overview": {
+    "headline": "빅딜은 막히고, AI 결제는 승인 조건부로 열린다",
+    "points": [
+      "네이버·두나무 결합이 막힌 가운데 은행과 간편결제사의 원화 스테이블코인 협력이 거론된다.",
+      "AI 이체·결제 실증이 1분기로 잡히면서 본인 승인과 오결제 책임이 함께 쟁점이 됐다.",
+      "VAN사 해킹과 외부 보안업체 침해가 겹치며 결제사의 협력사 관리와 배상 책임이 부각됐다."
+    ]
+  },
+  "top3": [
+    "7c8db8afe4c05814d65ba96c272c3fdc3d68db9e",
+    "2adacade0b92ac474bd96d1528c157c06a022de6",
+    "e7320141891fb0224a2d69caec3b52e4445a9c27"
+  ],
+  "items": [
+    {
+      "id": "7c8db8afe4c05814d65ba96c272c3fdc3d68db9e",
+      "title": "미 뉴욕주, 스테이블코인 규제 정비…지니어스법 시행 대비",
+      "source": "블록미디어",
+      "publishedAt": "2026-12-31T04:17:26+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1185384?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "뉴욕주 금융서비스국이 스테이블코인 규정을 연방 지니어스법에 맞춰 개편했다.",
+        "준비자산과 위험관리 기준은 강화했다.",
+        "일정 요건을 갖춘 스테이블코인의 상장 절차는 간소화했다."
+      ],
+      "insight": "달러 스테이블코인 정산을 검토 중이면 후보 코인별로 뉴욕주 상장 요건 충족 여부를 표로 정리.",
+      "importance": 3,
+      "why": [
+        "지니어스법은 결제용 스테이블코인 발행을 다루는 미국 첫 연방법으로, 내년 1월 시행된다.",
+        "주 규정이 연방 기준에 맞춰지면 결제사가 쓸 수 있는 코인의 선별 기준이 분명해질 수 있다."
+      ]
+    },
+    {
+      "id": "2adacade0b92ac474bd96d1528c157c06a022de6",
+      "title": "[사설]국내 독과점 따지다 글로벌 시장 놓칠 판",
+      "source": "머니투데이",
+      "publishedAt": "2026-12-31T04:00:00+09:00",
+      "link": "https://www.mt.co.kr/opinion/2026/12/31/2026123017181715835",
+      "category": "regulation",
+      "summary": [
+        "공정위가 네이버파이낸셜과 두나무의 기업결합을 불허했다.",
+        "간편결제·가상자산거래소 1위의 결합이 경쟁을 제한할 우려가 크다고 봤다.",
+        "아직 열리지 않은 원화 스테이블코인 시장까지 심사해 논란도 나온다."
+      ],
+      "insight": "공정위가 든 10개 경쟁제한 유형을 우리 제휴·데이터 결합 계획에 대입해 걸리는 항목을 표시.",
+      "importance": 3,
+      "why": [
+        "네이버파이낸셜은 네이버페이를, 두나무는 업비트를 운영하는 각 분야 1위 사업자다.",
+        "결제와 코인 유통을 한 회사로 묶는 길이 막혀, 스테이블코인 경쟁이 제휴 중심으로 갈 수 있다."
+      ]
+    },
+    {
+      "id": "d7c0fce55b27c22728c8ff184bccd41f9d65b1c5",
+      "title": "카이아(KAIA), 인가 원화 스테이블코인 위한 '중립 결제망' 목표…1월 7일 하드포크",
+      "source": "제민일보",
+      "publishedAt": "2026-12-31T01:15:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YMWsyZnJZZ0ZxWUEtU0tIamlKMm5DRkF3cVBkakdjSy1YOUdrOEdNTVhLNWt5NmJJaWltaXlseloyZWZGQkd2OVRnUTR6aFJocDBoYkF2QUkwMlk2bzdkU3pjS2FYS2c?oc=5",
+      "category": "payment",
+      "summary": [
+        "카이아가 인가 원화 스테이블코인용 중립 결제망을 목표로 1월 7일 하드포크를 한다."
+      ],
+      "insight": "카이아 기반 연동이 있다면 1월 7일 하드포크 전후 입출금 중단 여부와 노드 업데이트 일정을 확인.",
+      "importance": 2
+    },
+    {
+      "id": "b7e2302c8e60447d681f3645745b421b61f81fc2",
+      "title": "솔라나(SOL), 스테이블코인 카드 결제 4500만달러 최고치",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-30T19:12:26+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9hLTIxcnVDS3JlNG9JS1dublBaUjF2NDhpZ0xPeVR0YUJlb09IeUJvNEpQMy1IRFRGSW5ISFJvU1JiUjVKdmd2TWtDMUtwNmt4NGF5U1lVOE1jWG16cVFsV9IBZkFVX3lxTFAtLWluZTFNY0p5RUZOd05ydVgyMlZtRVB1R0pGYXIzQkRTYk1qay1yMjUwdHQ5c2ZCb0lXOGs2RVdjcXFzQjczYkNOV000VEpwNTFxRVMzandPX0hrczJKRnFmTlphUQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "솔라나 기반 스테이블코인 카드 결제액이 4500만달러로 최고치를 기록했다."
+      ],
+      "insight": "스테이블코인 카드의 환전 시점과 가맹점 정산 통화를 일반 해외카드 결제와 나란히 비교.",
+      "importance": 1
+    },
+    {
+      "id": "ae7d2e779b7e9ccdbd8e2628dc98837d8eb5d041",
+      "title": "AI 에이전트 78%, 승인 없이 외부 메일·결제 가능…FBI \"구조적 차단\" 경고",
+      "source": "AI포스트",
+      "publishedAt": "2026-12-30T18:53:33+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yRXpJcW1PLVFobjJ0NFhXOUxWTVVpLXBFYWltMmhVVEljRjJmNHJBOXpWY1I3Rm1wUTdaeF9NTDYzVzhwdFBqaXcwNFR3LUJ1UHdUMXpwSi1XN2JzeHp2aE5oMUY4TlhSbHhmcFN30gFyQVVfeXFMTjlWTGxjcWt0QzdHaE95bzljZXlzbUZfRGZOY3RwQk94NW10OGJyNFk5RTdEZkY1RE54NVZyVlBGWi1PWE1jdG9uUkpqYVAtYldCYlgxR1p2OWIyNHBJTVJGZUZ2RVpJWnBMREs2QjhzVjhB?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 에이전트의 78%가 승인 없이 외부 메일·결제를 할 수 있고, FBI는 구조적 차단을 주문했다."
+      ],
+      "insight": "에이전트가 호출할 수 있는 결제 API를 뽑아, 사용자 승인 없이 실행되는 경로가 있는지 점검.",
+      "importance": 1
+    },
+    {
+      "id": "1b6142f12a8834f91cff952e09c95789e50722c8",
+      "title": "IBK기업은행, 금융권 첫 법인 범용 간편인증서 비대면 발급",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-30T18:18:32+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726468",
+      "category": "market",
+      "summary": [
+        "기업은행이 법인사업자용 범용 간편인증서를 비대면으로 발급하기 시작했다.",
+        "영업점 방문이나 서류 제출 없이 'IBK인증서'를 즉시 받을 수 있다.",
+        "PIN과 패턴 인증만으로 은행 업무 등에 쓸 수 있다."
+      ],
+      "insight": "법인 가맹점 가입 단계에서 요구하는 인증서·서류 중 비대면 인증서로 대체할 항목을 추리기.",
+      "importance": 1
+    },
+    {
+      "id": "ede9a4ff95ddb5217f33ae47aba113d63d9c7874",
+      "title": "케이뱅크, VAN사 해킹으로 고객 카드번호 유출...\"선제적 보호 조치\"",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-30T17:14:58+09:00",
+      "link": "https://www.fnnews.com/news/202612301621026399",
+      "category": "payment",
+      "summary": [
+        "한국신용카드결제 해킹으로 케이뱅크 고객의 카드번호가 일부 유출됐다.",
+        "케이뱅크는 해당 고객에게 카드 정지와 무료 재발급을 권하고 있다.",
+        "유출 카드에는 24시간 이상거래탐지를 돌려 이상거래를 즉시 차단한다."
+      ],
+      "insight": "우리 결제 경로에 이 VAN사가 있는지 확인하고, 유출 카드 재발급 시 빌링키 갱신 절차를 점검.",
+      "importance": 2
+    },
+    {
+      "id": "93e71da91171d690231cf88f34c1a68d8277440b",
+      "title": "AI 비서가 멋대로 결제하면 누가 책임 지나…정부, 안전·신뢰 확보에 40억 투입 [AI 에이전트 보안 사각지대 (하)]",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-30T16:29:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mNWVjNm45V1JsaDNXeTFzelNKZXM0ZnpiaUticUxkUVkydWd2WG5lTjBIaVdYZnJGWW5CaERXOU0xWDhRMEhxdm5WcHhQUEZLN21qSmN3UlhxUQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "AI 비서의 임의 결제 책임이 쟁점인 가운데 정부가 안전·신뢰 확보에 40억원을 쓴다."
+      ],
+      "insight": "AI가 잘못 결제했을 때의 취소·환불·입증 책임을 현행 약관이 어디까지 다루는지 조항별로 점검.",
+      "importance": 2
+    },
+    {
+      "id": "e38a3e89aad20f142464da5b692e12a0ec4588bc",
+      "title": "로켓페이, 오프라인에서도 쓴다...편의점부터 시작",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-30T16:18:52+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261230111446",
+      "category": "payment",
+      "summary": [
+        "쿠팡 로켓페이가 전용 앱으로 온·오프라인 결제 시범 운영을 시작했다.",
+        "편의점 3사와 모두투어, 신세계면세점 온라인몰, 롯데월드 예매에서 쓸 수 있다.",
+        "1분기에는 이디야커피·공차·데일리샷 등으로 사용처를 넓힌다."
+      ],
+      "insight": "로켓페이 앱을 깔아 첫 결제까지 단계 수와 적립 조건을 네이버·카카오·토스페이와 비교.",
+      "importance": 2
+    },
+    {
+      "id": "ece868c8928f8177b06d56fead6117928b48b1a6",
+      "title": "토스, '4507명 개인정보 유출' 美 보안업체와 계약 해지 검토",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-30T15:45:12+09:00",
+      "link": "https://www.fnnews.com/news/202612300922510712",
+      "category": "market",
+      "summary": [
+        "토스가 미국 보안업체 나이트폴과의 계약 해지를 검토하고 있다.",
+        "나이트폴 침해로 접근키가 탈취돼 계열사 임직원 등 4507명의 정보가 샜다.",
+        "토스는 연동을 해제하고 유출된 접근키를 폐기했다."
+      ],
+      "insight": "외부 SaaS에 준 접근키 목록을 뽑아 권한 범위와 폐기 담당자, 만료일이 있는지 확인.",
+      "importance": 1
+    },
+    {
+      "id": "8570c84f4ffd525dcfee9f329f6eba041ab6ec59",
+      "title": "이나인페이, 해외서 들어온 송금액 5276억…9개월 만에 지난해 추월",
+      "source": "블로터",
+      "publishedAt": "2026-12-30T14:54:53+09:00",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682828",
+      "category": "settlement",
+      "summary": [
+        "이나인페이의 3분기까지 타발송금액이 5276억원으로 지난해 연간 실적을 넘었다.",
+        "타발송금은 해외에서 국내로 들어오는 송금으로, 2023년에는 2405억원이었다.",
+        "들어오는 외화가 늘면 외화 조달비용을 줄일 기반이 넓어진다."
+      ],
+      "insight": "당발·타발 송금을 상계할 때 줄어드는 환전 비용을 우리 해외 정산 통화별로 계산.",
+      "importance": 2
+    },
+    {
+      "id": "b617b363f89cd7ec0778685d5e3f4fa2e7f2b122",
+      "title": "공정위 \"개인정보 유출·서비스 장애, 포털·간편결제 사업자 책임 있으면 배상\"",
+      "source": "브레이크뉴스",
+      "publishedAt": "2026-12-30T14:12:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFA2Z0lOYVh6UThSQmNuMHdrVXNlYU14N1FfbTBTVC0yTVNDc0twV2FtSndGaWtMc0FXZWxYNkR6VjFDdw?oc=5",
+      "category": "regulation",
+      "summary": [
+        "공정위가 정보 유출·서비스 장애에 책임 있는 포털·간편결제사는 배상해야 한다고 밝혔다."
+      ],
+      "insight": "우리 이용약관의 장애·유출 면책 조항을 찾아 회사 귀책 시 배상 문구가 있는지 법무와 확인.",
+      "importance": 2
+    },
+    {
+      "id": "e7320141891fb0224a2d69caec3b52e4445a9c27",
+      "title": "금융위, 내년 1분기 AI에 이체·결제 맡기는 실증 추진…타인 송금은 2단계로",
+      "source": "녹색경제신문",
+      "publishedAt": "2026-12-30T14:10:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE50emxuRkJkNEpldEl4UnltVkc1eFBCaGUxV1VmQVY4QXo2QlJsSWtSTnJMYlJMb1luLWhkTkxkdEVONTZhZXdkMEhJNm1naEwwV183Sy16RVdwdHp1LWxFdU8yaEczb1hC?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "금융위가 내년 1분기 AI 이체·결제 실증을 시작하고 타인 송금은 2단계에서 다룬다."
+      ],
+      "insight": "AI 결제 흐름에서 본인 최종 승인을 받을 화면과 인증 수단, 승인 기록 항목을 초안으로 정리.",
+      "importance": 3,
+      "why": [
+        "AI가 상품 추천을 넘어 이체·결제까지 실행하는 서비스가 국내외에서 잇따라 나오고 있다.",
+        "본인 승인을 전제로 한 단계적 허용이 국내 AI 결제 서비스 설계의 기준이 될 수 있다."
+      ]
+    },
+    {
+      "id": "a0eafb842074fda03a3aaffa78ea74704be25d2d",
+      "title": "신한·우리은행·네이버페이, 원화 스테이블코인 협력 검토…디지털 결제망 구축 주목",
+      "source": "이코노미사이언스",
+      "publishedAt": "2026-12-30T13:25:56+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMT0pCcjhONWpPNTVGYlEydmZEYmF5SzRMMFlqV0NkZXVvWlQ4VHg5eDFjMGlSdjRRVm55SmZOVmU2OG8zanJGNlllVTlId2loajBwV25vM3BZanJsQUg4dWVsTGtHenlBcjBsdzl5VQ?oc=5",
+      "category": "payment",
+      "summary": [
+        "신한·우리은행과 네이버페이가 원화 스테이블코인 협력을 검토하고 있다."
+      ],
+      "insight": "은행 발행·간편결제 유통 구조를 가정해 발행·지갑·가맹점 정산에서 PG가 맡을 역할을 도식화.",
+      "importance": 2
+    }
+  ]
+}
