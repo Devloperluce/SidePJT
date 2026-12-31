@@ -1,0 +1,266 @@
+{
+  "date": "2027-01-01",
+  "window": {
+    "from": "2026-12-31T07:00:00+09:00",
+    "to": "2027-01-01T02:53:09+09:00"
+  },
+  "generatedAt": "2027-01-01T07:38:43+09:00",
+  "overview": {
+    "headline": "AI 결제, 사람 승인과 공동기준부터 세운다",
+    "points": [
+      "카카오는 사람 승인을 의무화하고 카드업계는 공동기준을 준비하며 AI 결제의 규칙을 세운다.",
+      "요기요·모두의 AI는 주문·예매부터 결제까지 AI로 잇는 생활 서비스 경쟁에 나섰다.",
+      "원화 스테이블코인은 공정위가 독점을 경계하고, 미국은 리플·피델리티로 인가 경쟁이 넓어진다."
+    ]
+  },
+  "top3": [
+    "5daedafdba6012d6495f81e76d0f6e144724b1bc",
+    "a500b693de3bac20236797850ca5d50e0cf05ff1",
+    "2d7a92eecdf2fb96bc5cdb97c670a531e75874cf"
+  ],
+  "items": [
+    {
+      "id": "5be739efc71af1c29f01671e2ad6ed7dd0ca1b0d",
+      "title": "리플 은행 인가에도 XRP 연준 접근 불가…RLUSD가 수혜",
+      "source": "블록미디어",
+      "publishedAt": "2027-01-01T02:26:53+09:00",
+      "link": "https://www.blockmedia.co.kr/archives/1185797?utm_source=general&utm_medium=rss",
+      "category": "regulation",
+      "summary": [
+        "미국 통화감독청이 10월 26일 리플의 신탁은행 설립을 최종 승인했다.",
+        "직접적인 수혜는 XRP보다 스테이블코인 RLUSD와 수탁 사업에 돌아간다는 분석이 나왔다.",
+        "XRP의 연준 결제망 접근은 이번 인가로 열리지 않는다고 봤다."
+      ],
+      "insight": "RLUSD·USDC·PYUSD의 발행 주체 인가 종류와 상환 조건을 한 표로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "5daedafdba6012d6495f81e76d0f6e144724b1bc",
+      "title": "공정위 \"원화 스테이블코인 시장, 심사 안 하면 독점 방치\"",
+      "source": "디지털애셋",
+      "publishedAt": "2026-12-31T19:56:07+09:00",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DemZHWkN6WnlzZVZsMzBYVGZKcXdlMktYNVBZNV9oRUtiVlBVdmgySkNZRFVKYl9lM3ctUnpkZUNTSjBJc1VxZFB5OEdhajJ2anRNc0ZUT3FUOUo1blZWSUVFNl8zZHNZQkZ4RWdlOWl2UQ?oc=5",
+      "category": "regulation",
+      "summary": [
+        "공정위가 원화 스테이블코인 시장을 심사하지 않으면 독점을 방치하는 셈이라고 밝혔다."
+      ],
+      "insight": "발행·유통·결제를 한 회사가 함께 맡는 제휴안이 있는지 추려 경쟁제한 소지를 법무와 점검.",
+      "importance": 3,
+      "why": [
+        "공정위는 네이버파이낸셜과 두나무의 결합을 불허하며 이 시장까지 심사해 논란이 됐다.",
+        "법제화 전 시장도 심사 대상이 되면 결제사의 코인 제휴·인수 설계가 달라질 수 있다."
+      ]
+    },
+    {
+      "id": "a5422fe16fcd3a9558cdd7b18cd061787f06c328",
+      "title": "스테이블코인 결제 핀테크, 약 20억7200만달러 조달",
+      "source": "토큰포스트",
+      "publishedAt": "2026-12-31T18:50:19+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtajdMdFpvbGwzbi1BR19DcGJwN1kxYl9WamJOd2xpQ2tENEhMMkxaWkJfQlVmVEx0NHpjaDdoWGhOUmZjdzgtSlJTMzJtQ29CM1JPdDJmV0trV1BJbmtUWdIBZkFVX3lxTE03WS1oeFFvYy1xTG1sRmhrMWRuTnlSeG9Yb1p4VW0xNHZia2NSU21OVDhGWDNhLUhkTDQwbldJemR3by1rTEZrTHJaSGx2SXh0NzVxWEtBQXZwUlFXNU9FeV92blZydw?oc=5",
+      "category": "market",
+      "summary": [
+        "스테이블코인 결제 핀테크들이 약 20억7200만달러를 조달했다."
+      ],
+      "insight": "조달 기업을 발행·정산망·카드 연동으로 나눠 우리와 겹치는 영역의 해외 업체를 추리기.",
+      "importance": 2
+    },
+    {
+      "id": "de4bd4547023495b75e7f76fecbbf2ac384c79c9",
+      "title": "말 한마디로 KTX 예매·결제까지…'모두의 AI' 생활밀착형 경쟁",
+      "source": "포쓰저널",
+      "publishedAt": "2026-12-31T16:05:20+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WDNsd2c2M2JNZTZidzVZWWpRVkNpOVlYTE5NVzRocmRpTktzRkVzd0U2eGM0T3kzY2tfN2I3aTUweV9HMFZWczNvc0FFQjFpM2RELTV1LXFGMkt0QkpxNGs4T1M?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "'모두의 AI'가 말 한마디로 KTX 예매와 결제까지 되는 생활밀착형 기능으로 경쟁한다."
+      ],
+      "insight": "음성 예매에서 결제수단 선택과 최종 승인이 어느 화면에서 이뤄지는지 직접 써보고 기록.",
+      "importance": 2
+    },
+    {
+      "id": "ec5995625fef6cf2a446b0b4edd37836a85c93b1",
+      "title": "신한·삼성카드 순익 경쟁 재점화…롯데카드 제재·KB국민카드 스테이블코인 선제 실증 [2026 카드 뉴스]",
+      "source": "한국금융신문",
+      "publishedAt": "2026-12-31T15:34:55+09:00",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sU2c3Sk1LdnUyNjk1aVh4VklCcVBTVnk5YzRhN1pVakd5VTRjRGNPSzhodnhlaHBHbzNjajZZZjdPVzlYUGpmYnU5YWNfb0FqNmJqMHVSb183Z3VyZmhiRVNjN1RST0s1ZV9HaC0xQ3NQWVM5UjN4M0o2WFE?oc=5",
+      "category": "market",
+      "summary": [
+        "신한·삼성카드의 순익 경쟁이 다시 불붙고 KB국민카드는 스테이블코인을 먼저 실증했다."
+      ],
+      "insight": "KB국민카드 실증에서 충전·승인·가맹점 정산 중 어디까지 다뤘는지 공개 자료로 확인.",
+      "importance": 2
+    },
+    {
+      "id": "6c359a7cfd5f539a94ad11f465219e55c49116eb",
+      "title": "[인터뷰] 패스키, 다음 과제는 ‘AI 에이전트 결제’",
+      "source": "컴퓨터월드",
+      "publishedAt": "2026-12-31T15:04:28+09:00",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZdkZjY3VJeGlZVTBkd1ZRYlc2Q2dfdDd1c3FxSjBKWFZjMDU4d2RmMzRSb0IzWTRfRDFMRVROc2RDQW8xaGRrOUtNRm5Wamc2RlpKZnI3QlI1N3Blamx6MWpQamFRaTdycjJTSQ?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "패스키의 다음 과제로 'AI 에이전트 결제'를 꼽은 인터뷰가 나왔다."
+      ],
+      "insight": "AI가 결제를 요청할 때 패스키 인증을 매 건 받을지, 한도 내 1회로 끝낼지 두 안을 비교.",
+      "importance": 1
+    },
+    {
+      "id": "590d0631cbb59a4c6e462955d2ac309efd8b872b",
+      "title": "카카오 '하츠' AI 송금 열었지만…AI 직접 이체 실증은 내년 하반기부터",
+      "source": "녹색경제신문",
+      "publishedAt": "2026-12-31T14:48:49+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhNjdRQ1hSV1dxWFRJSXVuaklqRkRtWDlvNjd3SlJjdkl3MWtEeFBfSDBQbE4ybjBheFJDSXV4QmpNLTdfYmR5M1VGTXlpZURPcm56czdwZ1hNaGJZSk40M1lGcWF6bG03?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "카카오 '하츠'가 AI 송금을 열었지만 AI 직접 이체 실증은 2027년 하반기부터라고 전해졌다."
+      ],
+      "insight": "전날 보도된 금융위의 1분기 실증과 시점이 다르니 대상 업무와 단계 구분을 원문에서 대조.",
+      "importance": 2
+    },
+    {
+      "id": "c4a73036c14bbc6b65ce3bc137419e2e843ba86f",
+      "title": "네이버 두나무 합병 무산에도 스테이블코인 포기 안한다, 최수연 60% 장악한 간편결제서 돌파구",
+      "source": "허프포스트코리아",
+      "publishedAt": "2026-12-31T13:55:39+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yNUg0LUkzdUEwaGxBMHFTV2lmSm13dUwwU19YMzJVMnljc0xxVFUtS1ZSRlpCT3JjOWxJR0xtV09wSXBZNXRTLTFxTm1GZjk4QWFnVHdMZw?oc=5",
+      "category": "market",
+      "summary": [
+        "네이버가 두나무 합병 무산에도 스테이블코인을 접지 않고 간편결제에서 돌파구를 찾는다."
+      ],
+      "insight": "네이버페이가 코인 결제를 붙일 때 가맹점 정산 통화와 수수료가 바뀔 지점을 가정해 정리.",
+      "importance": 2
+    },
+    {
+      "id": "dc3a369ca4c97a1a5a97ab6f0f9209fd62d83d22",
+      "title": "피델리티도 美 통화감독청에 스테이블코인 발행 인가 신청",
+      "source": "블루밍비트",
+      "publishedAt": "2026-12-31T13:47:21+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTVFiQnVhdFd1WS1MX1JKUW5Cckc0WENvc1pwZmk3R1RoMUYtZlgtQXJEemFWTGF6MGRYUXNqM1I0aDY0UkdPTG9uZ3R1V1BE?oc=5",
+      "category": "regulation",
+      "summary": [
+        "피델리티가 미국 통화감독청에 스테이블코인 발행 인가를 신청했다."
+      ],
+      "insight": "소파이·팍소스에 이어 피델리티까지 인가 신청사 목록과 예상 용도를 갱신.",
+      "importance": 2
+    },
+    {
+      "id": "1e4e72ef70fa9476e71a3f73568b40579d24fec1",
+      "title": "캐디피에 카드·간편결제 선택지…골프장 표준약관 개정",
+      "source": "이즈보험",
+      "publishedAt": "2026-12-31T13:44:42+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBueWFvRS1rYkExNWFRamNzQWFZTG04UzVCQ280Sjh0d3FTUFpFR0hzMVdBZFN4aUJ1d3VfOXRBZWx2dTNzdlFiOU0ta2s3dnZtZ05qQUtzT05oOVJ5Y0FSVFVXZERkSDRvQnc?oc=5",
+      "category": "payment",
+      "summary": [
+        "골프장 표준약관이 개정돼 캐디피를 카드나 간편결제로도 낼 수 있게 된다."
+      ],
+      "insight": "캐디처럼 개인이 받는 봉사료를 카드로 받을 때 가맹점 명의와 정산 주체를 누구로 둘지 검토.",
+      "importance": 2
+    },
+    {
+      "id": "ac749c2a3a2d298a2118bc5001ca516768651b73",
+      "title": "요기요도 ‘피클’과 손 잡았다…매장·메뉴 탐색부터 주문·결제까지",
+      "source": "CEO스코어데일리",
+      "publishedAt": "2026-12-31T13:17:27+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5QZmtMY25iSHNNOGo3RS1HTW1kWVU4dEo2Z2RydTRsTlMwZ014ZG90T01kbTlDb1M5ajdxaHNjT2JXX0J2cEtDT09NRTdBNTlLSnNTT2FFdG9pZXZURmpjVWZvekhaRHhw?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "요기요가 AI 에이전트 '피클'과 손잡고 매장·메뉴 탐색부터 주문·결제까지 잇는 서비스를 추진한다."
+      ],
+      "insight": "피클 안에서 결제가 끝나는지 요기요 결제창으로 넘어가는지 확인해 연동 방식별 장단점 정리.",
+      "importance": 2
+    },
+    {
+      "id": "a500b693de3bac20236797850ca5d50e0cf05ff1",
+      "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+      "source": "지디넷코리아",
+      "publishedAt": "2026-12-31T13:00:19+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20261231125628",
+      "category": "ai_agent",
+      "summary": [
+        "카카오가 AI 에이전트의 권한과 행동 범위를 제한하는 기준을 마련했다.",
+        "결제·계약·데이터 삭제처럼 되돌리기 어려운 작업은 사람 승인을 거쳐야 한다.",
+        "외부 전문가 7명과 만든 윤리 원칙 'SPIRIT'과 이행 체계 'NORMA'도 공개했다."
+      ],
+      "insight": "우리 서비스의 결제·환불·정기결제 해지 중 사람 승인이 꼭 필요한 동작을 목록으로 분류.",
+      "importance": 3,
+      "why": [
+        "AI가 직접 판단하고 실행하는 영역이 넓어지며 기존 윤리 기준을 구체화할 필요가 커졌다.",
+        "대형 플랫폼이 사람 승인을 원칙으로 삼으면 AI 결제의 사실상 기본 절차가 될 수 있다."
+      ]
+    },
+    {
+      "id": "a6a17a12ce5c34f29534faebb697001c4610380f",
+      "title": "[바스리] 포스는 왜 써보지도 않고 계약해야 할까…페이히어의 공략법",
+      "source": "바이라인네트워크",
+      "publishedAt": "2026-12-31T12:52:42+09:00",
+      "link": "https://byline.network/2026/12/394802834234234/",
+      "category": "payment",
+      "summary": [
+        "바이라인네트워크가 포스를 써보지 않고 계약하는 관행을 짚으며 페이히어를 소개했다.",
+        "대형 프랜차이즈 일부는 포스를 자체 개발하지만 중소형 매장은 비용이 부담이다.",
+        "포스는 하드웨어와 함께 그에 맞는 소프트웨어도 필요하다."
+      ],
+      "insight": "가맹점이 계약 전에 우리 단말기·결제 화면을 체험할 경로가 있는지 확인하고 데모 범위 정하기.",
+      "importance": 1
+    },
+    {
+      "id": "2d7a92eecdf2fb96bc5cdb97c670a531e75874cf",
+      "title": "이동철 여신협회장 \"스테이블코인·AI 결제 시대 대비\" [신년사]",
+      "source": "파이낸셜뉴스",
+      "publishedAt": "2026-12-31T12:13:38+09:00",
+      "link": "https://www.fnnews.com/news/202612311211526852",
+      "category": "regulation",
+      "summary": [
+        "여신금융협회장이 신년사에서 카드사의 스테이블코인 업무 근거를 마련하겠다고 밝혔다.",
+        "AI 에이전트 결제는 인프라 검증을 거쳐 업권 공동기준을 세울 계획이다.",
+        "데이터·AI 기반 종합금융플랫폼 전환도 지원한다."
+      ],
+      "insight": "카드업권 공동기준에 넣을 항목(위임 한도, 승인 기록, 취소 책임)을 PG 입장에서 초안으로 작성.",
+      "importance": 3,
+      "why": [
+        "카드사는 법에 정해진 업무만 할 수 있어 스테이블코인을 다루려면 별도 근거가 필요하다.",
+        "카드업권 공동기준이 나오면 PG와 가맹점의 AI 결제 연동 규격도 여기에 맞춰질 수 있다."
+      ]
+    },
+    {
+      "id": "ac3ef5704e69e9624e2142250c940b99d0a2faa3",
+      "title": "中 은행들, 결제 자금 탈취에 결국 '수동 확인' 부활…AI 시대 역설",
+      "source": "디지털투데이",
+      "publishedAt": "2026-12-31T11:45:35+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726773",
+      "category": "payment",
+      "summary": [
+        "중국 은행들이 일부 자금 이체에 사람이 직접 확인하는 절차를 되살렸다.",
+        "AI를 쓴 것으로 추정되는 해킹으로 기업 결제 자금이 탈취된 데 따른 조치다.",
+        "외부 결제 시스템에 대한 보안 검증도 강화하고 있다."
+      ],
+      "insight": "기업 대량이체·정산 지급에서 수취계좌 변경과 고액 건에 수동 확인이 걸리는 기준 금액을 점검.",
+      "importance": 2
+    },
+    {
+      "id": "351fee80812932359126ff717d8251877aa226b7",
+      "title": "윤호영 카카오뱅크 대표, 원화 스테이블코인 ‘대반전’ 기회 잡았다",
+      "source": "인사이트코리아",
+      "publishedAt": "2026-12-31T11:14:50+09:00",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9jZXYyUTVDQmw3MWlYcGNteW5pOTNoejd3RzBCQS1DOHd0ZUVuNk9aVWRFNlVlUW5WVUVnc3FHb0F0cUEwbzJYVUd3VjNXbENEbDVPaWtwcTd2bFVQSDR0Q21saHVZeVZiMkZDS2EwNm0tSHPSAXdBVV95cUxQeF9EQjkyMV94T2JiZTItS2QzRUZxWEdoQk1DVUhDUm5ZajhyUXJFWm9pWlg1V3pzTWZreWlMdGEyanBPUDdYNkF4c0I2elR4cTZPVnlDNTg5cVk2QTg4QmljM25iZnFaVnlQaWdDcU5PNHNKUkU4Zw?oc=5",
+      "category": "market",
+      "summary": [
+        "윤호영 카카오뱅크 대표가 원화 스테이블코인에서 반전의 기회를 잡았다는 분석이 나왔다."
+      ],
+      "insight": "카카오뱅크·카카오페이가 발행과 결제를 나눠 맡을 경우 네이버페이·은행 협력안과 구도 비교.",
+      "importance": 1
+    },
+    {
+      "id": "159f8419b92e2c3ba154bdf8748b8ff6849163fe",
+      "title": "[스타트업-ing] 금액은 규칙으로, 점검은 AI로···소프트랜더스, 통합정산·정기결제 자동화 넓힌다",
+      "source": "동아일보",
+      "publishedAt": "2026-12-31T11:00:35+09:00",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42QkNZN1FJQzJnbnNjSm1iS1h0aV9LOHIzQzFjWEhmRmxmemlOMU5fcmc3UndJM2l3ZklSN3NCOFkxOURJRmlXeUFYRlRBT2F0elRfY1g2UEJacjF2RTNuZ2RkN1NWS2JUakEzLXE0RdIBZkFVX3lxTE9vOTFhVFBQSzNrQXdGOS0zTk5pR0V4c3lfZzJTLTFxRGlUckN1cTJ1NDExZzE5bWw4clk4bDlZYnJVdjNvOUQ2Mk5mWTV4WDdESEN0STREWHY4Z3dKT21tUVR6b1Jydw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "소프트랜더스가 금액은 규칙으로, 점검은 AI로 처리하는 통합정산·정기결제 자동화를 넓힌다."
+      ],
+      "insight": "우리 정산 업무를 금액 계산과 이상 점검으로 나눠 AI에 맡겨도 되는 단계를 표시.",
+      "importance": 1
+    }
+  ]
+}
