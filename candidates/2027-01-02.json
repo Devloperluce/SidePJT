@@ -1,0 +1,56 @@
+{
+  "date": "2027-01-02",
+  "window": {
+    "from": "2027-01-01T07:00:00+09:00",
+    "to": "2027-01-01T08:34:20+09:00"
+  },
+  "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
+  "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
+  "items": [
+    {
+      "id": "5ae343b0331dbd79dcaca582b19d58f1ead819b6",
+      "title": "새해 달라지는 금융제도...포용금융 확대·디지털 금융 고도화",
+      "source": "디지털투데이",
+      "description": "2027년 새해 은행과 금융지주, 핀테크, 저축은행 등 금융권을 둘러싼 제도적 환경이 달라진다. 금융회사의 자본·건전성 관리체계가 개편되는 가운데 대안신용평가 활용 확대와 업권 간 협업을 통한 포용금융 공급도 본격 추진된다. 원화국제결제망 가동과 예금토큰 실거래 확대, 블록체인 활용을 위한 망분리 규제 개선 등 디지털 금융 분야에서도 변화가 이어질 전망이다.◆은행권 자본·건전성 관리체계 변화1월1일부터 은행의 부동산 프로젝트파이낸싱(PF) 관련 신용공여 한도 규제가 시행된다. 부동산 PF 관련 신용공여를",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726805",
+      "publishedAt": "2027-01-01T08:03:14+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "4a7b4578494657c5b38f276e84949b5d2d5c8fb5",
+      "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+      "source": "지디넷코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80d1pVeVo2Zno2Q3ozMld4Ymc0Vi1KeHF0aHQ2VnFOeFJ2azN3aHIzRlh4aUs3YUlrWXhMMEswTG1vY0lzSzdaTDhuemR3Yk5ldjh0a193?oc=5",
+      "publishedAt": "2027-01-01T07:54:30+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "8be8b604593ccd6ac2cd14239f1effb70e8231db",
+      "title": "[AI픽] SKT, AI가 결제하기 전 '문자 승인'…글로벌 표준화 제안",
+      "source": "매일경제 마켓",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WQ3Vha3YxLTVQeVBQVTFGdzlTTE9uV1ZpQ19NaWxZeWdRR2pqei1LUmRqNTNvclhyYm9SWE1Lcl9fbklNTW5mNGFseUVXYnRXRWc?oc=5",
+      "publishedAt": "2027-01-01T07:29:31+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "fa56fd5cd38e488756ddbb7f8e4b8af467057d94",
+      "title": "캐디피 카드·간편결제 길 열려…골프장 도입은 협의",
+      "source": "재경일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFA5NnNfMWxSTllZdkRSOGZKTWRZc0JpVWNXTEZUVHBmT0NEYnB2QWwxZldDTXluaHY5LW1hQzFmVFZqazZkTU1GcW9maw?oc=5",
+      "publishedAt": "2027-01-01T07:15:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "e32aa19fb9b8957f00961b02d694b3bc119efece",
+      "title": "[금융 빅블러 ③] 카드없는 결제 시대… 무한경쟁 시작됐다",
+      "source": "IT조선",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Bc0ZUUFV5bTU0cnIyT3ZMd2dLRDhucEhDenJoZjNKTk9UQnlXU0t1WlRYdzdQLWlBX1JMY1hwU0lRVEZPWUQxM2Rocy1BQWJWaTlIM0ZycmgwZ3pDUlJnVFhxUm1tR3JieVlwWnJ0T23SAXRBVV95cUxQVHBVWENwSmdnaUItcG1XTXFxVUZMcEh2TV9RNUtZRGRTSUJabUp4UTRBdWNjU3lPak10c0N4aVMtZEtxUFJ5a0FOTEVkYVhhS05RanJrY3FaZUUtS25WTUsweUVmSG4tSG1fTDhDdWs0X2xPMA?oc=5",
+      "publishedAt": "2027-01-01T07:00:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    }
+  ]
+}
