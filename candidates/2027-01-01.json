@@ -2,19 +2,226 @@
   "date": "2027-01-01",
   "window": {
     "from": "2026-12-31T07:00:00+09:00",
-    "to": "2026-12-31T10:01:44+09:00"
+    "to": "2026-12-31T18:23:19+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
   "items": [
     {
-      "id": "be389f0a723b5661cdc740126675a2d1fa218b3d",
-      "title": "가맹점주 10%만 모여도 협상 의무…담합반복 사업자 공공입찰 막힌다",
-      "source": "머니투데이",
-      "description": "앞으로 가맹본부(프랜차이즈 본사)는 가맹점주 10% 이상 또는 본부 규모별 일정 수 이상이 가입한 점주단체의 요청이 있으면 협의에 응해야 한다. 점주 50명 미만 브랜드의 경우 5명의 점주만 모여도 단체 등록이 가능하다. 담합 반복 사업자의 공공입찰 참여 제한은 강화된다. 일정 규모 이상인 해외 통신판매중개자·통신판매업자는 국내 대리인을 의무적으로 지정해야 한다. 31일 정부가 발표한 2027년부터 이렇게 달라집니다 에 따르면 같은 프랜차이즈 브랜드의 가맹점주 10% 이상이 모이거나 브랜드 규모별 일정 인원 요건을 충족하면 점주단체로 등록해 가맹본부에 거래조건 변경 등을 위한 협의를 요청할 수 있다....",
-      "link": "https://www.mt.co.kr/economy/2026/12/31/2026123108185471539",
-      "publishedAt": "2026-12-31T10:00:00+09:00",
-      "feed": "머니투데이"
+      "id": "bb5bbb08a50c538425e9905a56b8f39db3fd9456",
+      "title": "결제·계약·데이터 삭제는 사람이 승인… AI 에이전트 안전 체크리스트",
+      "source": "천지일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBMMnZqVjJIejVId1MyTFl4RWFFRXJ0Y0tzcFd4a2FmNWRCRTBmc2lfV3diNGVuMXpXOGEyWG0yNGtkQkk2aFZ0amFPbG51VHM1NHlxMzAzNWxYZkRxS3FxY1JuMkE2TEtOc0E?oc=5",
+      "publishedAt": "2026-12-31T18:19:59+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "4197c3e03e895097059bb440377e3dbeedb7c386",
+      "title": "카카오, AI 단독 결제·계약 막는다…자율형 에이전트 안전장치 강화",
+      "source": "중앙이코노미뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9Td2FwVG9zSEdBeDNvZ1IxSktzekFGR0tGNWs4Y0ZXUktMQi1SSGpCLVN5RW4wU2dqWXNBV2hsOUpfNVVMVmw3YWNGOUw3em5KWExlUjFJejN1Y055STdBSTM4QTNPdE1RR0wtVGFpcmdDZw?oc=5",
+      "publishedAt": "2026-12-31T18:00:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "1a867b0bc4ee65c0f426259c39aa8ef90f64f348",
+      "title": "여신금융협회, 스테이블코인 업무 근거·AI 결제 기준 추진",
+      "source": "토큰포스트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PODNZNFRwbUdFV1hNVEdWanVWUXd6NlZUcDVxaDM4NTFUTDNadWtKdE5HUm9STEtMSjVpakZFbmdoYjgxSnFBajg2SnZmd01nWnFJVDFOb3AzZXJIU3ZRUdIBZkFVX3lxTFBRY0JxOGw4RFVvUlFrR0NOVk5lN0FFUmFvUTd0YmZmcV9wV2RTdG5NWmtlOF9heS1HeUs0TXVkaUpvRUhtaFNsc1FjbEFaU2dNMWw5Y3RENjFvZm5hZ19XUlMyN3JPZw?oc=5",
+      "publishedAt": "2026-12-31T17:59:02+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "09e30e41dc68fc5aa94f40d4315e746c0361ca78",
+      "title": "24억원 오송금에 ‘덜미’⋯비텐서 해커, 신퓨처스 사건 해커와 동일인 의혹",
+      "source": "블록미디어",
+      "description": "비텐서(Bittensor), 신퓨처스(SynFutures) 등 최소 6건의 디파이(DeFi) 해킹 사건과 연결된 것으로 보이는 지갑이 온체인 업체에 의해 발견됐다. 공격자가 탈취한 토큰을 다른 블록체인으로 옮기는 과정에서 첫 번째 물량을 과거 해킹에 연루된 지갑으로 잘못 보낸 거래가 결정적 단서가 됐다. 블록체인 분석업체 체이널리시스(Chainalysis)는 31일(현지시각) X를 통해 비텐서 해킹과 관련한 온체인 추적 결과를 공개했다. 분석에 따르면 공격자는 [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1185592?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-31T16:30:31+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "de4bd4547023495b75e7f76fecbbf2ac384c79c9",
+      "title": "말 한마디로 KTX 예매·결제까지…'모두의 AI' 생활밀착형 경쟁",
+      "source": "포쓰저널",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB6WDNsd2c2M2JNZTZidzVZWWpRVkNpOVlYTE5NVzRocmRpTktzRkVzd0U2eGM0T3kzY2tfN2I3aTUweV9HMFZWczNvc0FFQjFpM2RELTV1LXFGMkt0QkpxNGs4T1M?oc=5",
+      "publishedAt": "2026-12-31T16:05:20+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "d23524393ebe8bba9e92885aec9d8437250b5e17",
+      "title": "캐디피 카드결제 가능하다는데…골프장에 현금 안 가져가도 될까",
+      "source": "녹색경제신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1WYW9XbmFJMTNhWlNlcG5HeVBFWUdSR3B3R013V0N4SjNvSEJvN2lXcnQxYVdWNHZuelR2SEt0ZGF6QUR0UUlZOVV1bEJqeFJGdUE5WEg1eUpZbjdaTXNhQmJyRlRQNUNq?oc=5",
+      "publishedAt": "2026-12-31T15:58:37+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "ec5995625fef6cf2a446b0b4edd37836a85c93b1",
+      "title": "신한·삼성카드 순익 경쟁 재점화…롯데카드 제재·KB국민카드 스테이블코인 선제 실증 [2026 카드 뉴스]",
+      "source": "한국금융신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5sU2c3Sk1LdnUyNjk1aVh4VklCcVBTVnk5YzRhN1pVakd5VTRjRGNPSzhodnhlaHBHbzNjajZZZjdPVzlYUGpmYnU5YWNfb0FqNmJqMHVSb183Z3VyZmhiRVNjN1RST0s1ZV9HaC0xQ3NQWVM5UjN4M0o2WFE?oc=5",
+      "publishedAt": "2026-12-31T15:34:55+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "5613d304accded7da8afb9c8c6d5cef2324388aa",
+      "title": "골프장 캐디피도 신용카드·간편결제 가능해진다",
+      "source": "동아일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KUnFaM2xyYTFaYUVBSk9NQ2RhY2R6NDRpT29OeG5WU2ktQ3Z0eV80ZFZrejBFbkIxemVpX1A4YmpDZkhNTWRhVE45cWRyRFFteVBLU2FwZ1UyZVVobmliV1RMdmJiTnlwTU9tLWF4UmZFa0VVTlHSAWZBVV95cUxQbGQ4YUJYcTU2NTItQmdab1Z2RlBVMnd2c2lfVlFNVEgwQkZOWDA4ZWx4SDZHdEhRa2UtaFFGVlJDdV9XRm9fbmg0UGRtbFNZckxlV3htTzVtZWxtMFM3VmtrWW92Qmc?oc=5",
+      "publishedAt": "2026-12-31T15:26:00+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "f6ecbdeb57b4266589e5c5987990efbde7a7b487",
+      "title": "[신년사] 이동철 여신금융협회장 “AI 에이전트 결제 공동기준 마련”",
+      "source": "메트로신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5tQTVPRk1Kby1EUDktYjRnSmtMYXB4Szdzc1NOWV93QnMtc1V6SVV3azlBVDdSdUtGSG0wUlFfSVlMUU9qRF9fdDQxdy1tMEtzMVBwUHZKRFFfc2JGUVNuUw?oc=5",
+      "publishedAt": "2026-12-31T15:20:39+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "132641ab607c5842525f8d654e28124d1e97f495",
+      "title": "SKT소액결제현금화 관련 문의… 이지뱅크, 주말 상담부터 정산 시점까지 개별 안내",
+      "source": "한국공공정책신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5QRGFCbVBjb1pNRTlKZWQyZnhQLTBKLWRNcjZFc29kSnBKaGctNUVsaUg3LVNoc2RQVENEUGZRX1BGVjUz?oc=5",
+      "publishedAt": "2026-12-31T15:15:48+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "6c359a7cfd5f539a94ad11f465219e55c49116eb",
+      "title": "[인터뷰] 패스키, 다음 과제는 ‘AI 에이전트 결제’",
+      "source": "컴퓨터월드",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZdkZjY3VJeGlZVTBkd1ZRYlc2Q2dfdDd1c3FxSjBKWFZjMDU4d2RmMzRSb0IzWTRfRDFMRVROc2RDQW8xaGRrOUtNRm5Wamc2RlpKZnI3QlI1N3Blamx6MWpQamFRaTdycjJTSQ?oc=5",
+      "publishedAt": "2026-12-31T15:04:28+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "590d0631cbb59a4c6e462955d2ac309efd8b872b",
+      "title": "카카오 '하츠' AI 송금 열었지만…AI 직접 이체 실증은 내년 하반기부터",
+      "source": "녹색경제신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBhNjdRQ1hSV1dxWFRJSXVuaklqRkRtWDlvNjd3SlJjdkl3MWtEeFBfSDBQbE4ybjBheFJDSXV4QmpNLTdfYmR5M1VGTXlpZURPcm56czdwZ1hNaGJZSk40M1lGcWF6bG03?oc=5",
+      "publishedAt": "2026-12-31T14:48:49+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    },
+    {
+      "id": "837fa94cc1a1e68eb2917f810654491f2c5beb20",
+      "title": "[기자의 눈]태어나지도 않은 원화 스테이블코인, 독과점부터 걱정하는 정부",
+      "source": "뉴스1",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBQZzJvTG5ZdFRkTUJjMEJkNlE5d1JfeE9Yb1g1aXBsR3F6X0d5cVRRZXFNOHM5ZU5UaHNVRC1TaUVQWFlydW9xQ2xTTnp1QXV6bEFFTFVqQ0ZmSjJmRy1KOXhGOVFLQQ?oc=5",
+      "publishedAt": "2026-12-31T14:28:29+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "c4a73036c14bbc6b65ce3bc137419e2e843ba86f",
+      "title": "네이버 두나무 합병 무산에도 스테이블코인 포기 안한다, 최수연 60% 장악한 간편결제서 돌파구",
+      "source": "허프포스트코리아",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yNUg0LUkzdUEwaGxBMHFTV2lmSm13dUwwU19YMzJVMnljc0xxVFUtS1ZSRlpCT3JjOWxJR0xtV09wSXBZNXRTLTFxTm1GZjk4QWFnVHdMZw?oc=5",
+      "publishedAt": "2026-12-31T13:55:39+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "dc3a369ca4c97a1a5a97ab6f0f9209fd62d83d22",
+      "title": "피델리티도 美 통화감독청에 스테이블코인 발행 인가 신청",
+      "source": "블루밍비트",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9VTVFiQnVhdFd1WS1MX1JKUW5Cckc0WENvc1pwZmk3R1RoMUYtZlgtQXJEemFWTGF6MGRYUXNqM1I0aDY0UkdPTG9uZ3R1V1BE?oc=5",
+      "publishedAt": "2026-12-31T13:47:21+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "46d821f1296a07cbc8b3e0c975c738e5498c0f07",
+      "title": "뉴욕주, 지니어스법 맞춰 스테이블코인 규제 개편…주정부 감독권 유지 추진",
+      "source": "블록미디어",
+      "description": "미국 뉴욕주가 스테이블코인 규제법인 지니어스법(GENIUS Act) 시행을 앞두고 기존 규제체계를 개편했다. 연방정부의 규제 기준을 충족하는 동시에 기존 스테이블코인 발행사에 대한 주정부의 감독 권한을 유지하기 위한 조치다. 30일(현지시각) 더블록에 따르면 뉴욕주 금융서비스국(NYDFS)은 지니어스법과의 정합성을 확보하기 위한 스테이블코인 규제안을 최종 채택했다. 지난 2022년 6월 마련한 스테이블코인 규제 지침을 법제화하고 연방정부의 규제 요건을 추가로 반영했다. [...]",
+      "link": "https://www.blockmedia.co.kr/archives/1185550?utm_source=general&utm_medium=rss",
+      "publishedAt": "2026-12-31T13:30:41+09:00",
+      "feed": "블록미디어"
+    },
+    {
+      "id": "a500b693de3bac20236797850ca5d50e0cf05ff1",
+      "title": "AI가 멋대로 결제·계약 못하게…카카오, AI 에이전트 안전 기준 강화",
+      "source": "지디넷코리아",
+      "description": "카카오가 이용자를 대신해 업무를 수행하는 인공지능(AI) 에이전트의 권한과 행동 범위를 제한하는 기준을 마련했다. AI가 결제나 계약, 데이터 삭제 등 실행 이후 되돌리기 어려운 작업을 수행할 때는 반드시 사람의 승인을 거치도록 했다. 카카오는 새로운 AI 윤리 원칙과 이행 체계, 계열사별 기술윤리 활동 등을 담은 '2026 카카오 그룹 AI·기술윤리 보고서'를 발간했다고 31일 밝혔다. 카카오는 AI 에이전트의 등장으로 AI가 직접 판단하고 행동하는 영역이 넓어지면서 기존 윤리 기준을 구체화할 필요가 있다고 판단했다. 이에 AI 안전과 법률, 아동권리, 국제 정책 분야 외부 전문가 7명과 함께 새로운 AI 윤리 원칙 'SPIRIT'과 이행 체계 'NORMA'를 마련했다. 카카오는 지난 11월부터 외부에…",
+      "link": "https://zdnet.co.kr/view/?no=20261231125628",
+      "publishedAt": "2026-12-31T13:00:19+09:00",
+      "feed": "지디넷코리아"
+    },
+    {
+      "id": "a6a17a12ce5c34f29534faebb697001c4610380f",
+      "title": "[바스리] 포스는 왜 써보지도 않고 계약해야 할까…페이히어의 공략법",
+      "source": "바이라인네트워크",
+      "description": "매장의 주문과 결제를 담당하는 포스(POS·Point of Sale) 시스템은 자영업자들에게 필수 인프라다. 일부 대형 프랜차이즈는 매장 운영 방식에 맞춰 포스 시스템을 자체 개발하지만, 중소형 매장을 운영하는 자영업자들에게는 현실적으로 비용적 부담이 있을 수 밖에 없다. 포스는 하드웨어뿐만 아니라 이에 맞는 소프트웨어도 필요하기 때문이다.",
+      "link": "https://byline.network/2026/12/394802834234234/",
+      "publishedAt": "2026-12-31T12:52:42+09:00",
+      "feed": "바이라인네트워크"
+    },
+    {
+      "id": "13a7a6ef9cf9417ad5c6cf6e7a4ce62182c7854e",
+      "title": "간편결제 2026년 12월 브랜드평판...네이버페이, 삼성페이, 토스페이 順",
+      "source": "에너지신문",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE50b1VsNHNQYUhYRGloRENjYjhha0VEaWZYckw1aHBRMmdzV1ZGYzRLbElnVjJWMTdFZnN0RVNSVUdFa3ZxYnZJUENYSTgzQzhUSGlfc2hHaGxLNThrRWRxUVA0b0IxTm0xSU9OZlJ6cjRkdw?oc=5",
+      "publishedAt": "2026-12-31T12:32:03+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "2d7a92eecdf2fb96bc5cdb97c670a531e75874cf",
+      "title": "이동철 여신협회장 \"스테이블코인·AI 결제 시대 대비\" [신년사]",
+      "source": "파이낸셜뉴스",
+      "description": "이동철 여신금융협회장은 31일 \"스테이블코인 제도화에 맞춰 업무 근거를 마련하고 AI 에이전트 결제에 대비한 인프라 검증(PoC)을 통해 업권 공동기준을 수립하겠다\"고 밝혔다. 카드사의 데이터·인공지능(AI) 기반 종합금융플랫폼 전환을 지원하고 디지털 금융 혁신을 통해 미래 성장동력 확보에 나선다는 구상이다. 이 회장은 이날 발표한 2027년 신년사에서 미래 성장동력 확보와 생산적 금융 대전환, 리스크 관리 강화, 소비자 보호를 올해 핵심 과제로 제시했다. 우선 카드업계의 디지털 경쟁력 강화에 나선다. 데이터와 AI를 기반으로 종합금융플랫폼 전환을 지원하고 스테이블코인 업무 기반 마련과 AI 에이전트 결제 인프라 검증을 추진한다. 리스·할부금융업은 취급한도 규제 합리화와 겸영·부수업무 범위",
+      "link": "https://www.fnnews.com/news/202612311211526852",
+      "publishedAt": "2026-12-31T12:13:38+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "ac3ef5704e69e9624e2142250c940b99d0a2faa3",
+      "title": "中 은행들, 결제 자금 탈취에 결국 '수동 확인' 부활…AI 시대 역설",
+      "source": "디지털투데이",
+      "description": "중국 은행들이 인공지능(AI)을 활용한 것으로 추정되는 해킹으로 기업 결제 자금이 탈취되자 일부 자금 이체에 대해 사람이 직접 확인하는 절차를 재도입했다. 금융 거래 자동화 과정에서 발생한 보안 취약점이 새로운 사이버 위협으로 부상하고 있다.31일(이하 현지시간) 로이터통신 등에 따르면 중국 주요 은행들은 최근 기업 결제 시스템을 겨냥한 사이버 공격이 잇따르자 수동 확인 절차를 재도입하고 외부 결제 시스템에 대한 보안 검증을 강화하고 있다.지난 24일 발생한 사이버 공격은 은행의 핵심 전산망이 아닌",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726773",
+      "publishedAt": "2026-12-31T11:45:35+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "1502ff42fe5afcb5cddf541c72ef48d346891ef3",
+      "title": "쿠팡 로켓페이, 편의점 3사 품고 오프라인 확장…생활 결제 시장 정조준",
+      "source": "핀포인트뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBvdTFfcUZuQmowTDVMUGkzanBpZ21rajZDamFxNUJNSEFtWERfQTBfRmJrQU03MGVEc1pIdVJ2em5QWTM1d1RvUE1SU1F0SUEwVDFPbk5YdEJKX0hMOVdweDk5ZzU4Y0JLTE9tWF9PMTU1QXM?oc=5",
+      "publishedAt": "2026-12-31T11:23:26+09:00",
+      "feed": "키워드: 간편결제"
+    },
+    {
+      "id": "159f8419b92e2c3ba154bdf8748b8ff6849163fe",
+      "title": "[스타트업-ing] 금액은 규칙으로, 점검은 AI로···소프트랜더스, 통합정산·정기결제 자동화 넓힌다",
+      "source": "동아일보",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE42QkNZN1FJQzJnbnNjSm1iS1h0aV9LOHIzQzFjWEhmRmxmemlOMU5fcmc3UndJM2l3ZklSN3NCOFkxOURJRmlXeUFYRlRBT2F0elRfY1g2UEJacjF2RTNuZ2RkN1NWS2JUakEzLXE0RdIBZkFVX3lxTE9vOTFhVFBQSzNrQXdGOS0zTk5pR0V4c3lfZzJTLTFxRGlUckN1cTJ1NDExZzE5bWw4clk4bDlZYnJVdjNvOUQ2Mk5mWTV4WDdESEN0STREWHY4Z3dKT21tUVR6b1Jydw?oc=5",
+      "publishedAt": "2026-12-31T11:00:35+09:00",
+      "feed": "키워드: 정산 결제"
+    },
+    {
+      "id": "e6f3a5bb67a717fc456655b323e0fbce8b85a8ee",
+      "title": "공정위, 네이버·두나무 기업결합 불허…20조원 빅딜 무산 위기, 스테이블코인 독과점 우려",
+      "source": "유스연합",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9FVTd0UE5NaDMzVVFKenNYNVNlLVAyOWs1YzFETThObTAwTWFYbUM1TTFKZENaY25JOFBqRi04dW1fODl1a0Q3WG1tc0xEbkZDRV9Z?oc=5",
+      "publishedAt": "2026-12-31T10:44:22+09:00",
+      "feed": "키워드: 스테이블코인 결제"
     },
     {
       "id": "2e20095d48923e4e18a557dcc8fb609f53eb2e20",
@@ -23,16 +230,16 @@
       "description": "골프장 캐디에게 주는 서비스 이용료(캐디피)를 현금 외에 신용카드나 간편결제 등으로 할 수 있는 길이 열린다. 공정거래위원회는 이같은 내용을 골자로 골프장 이용 표준약관 을 개정했다고 31일 밝혔다. 그동안 상당수 골프장은 캐디피를 현금으로만 지급하도록 하는 관행을 유지해왔다. 캐디피 지급을 위해 별도로 현금을 준비해야 하고, 결제내역을 증빙하기 어렵다는 골프장 이용자의 불만이 지속된 배경이다. 이와 관련, 한국소비자원은 캐디피의 현금결제 관행이 소비자의 결제수단 선택권을 제한한다며, 디지털 결제 환경에 맞춰 다양한 결제방식을 이용할 수 있도록 개선할 필요가 있다는 의견을 제시했다....",
       "link": "https://www.mt.co.kr/sports/2026/12/31/2026123107590318199",
       "publishedAt": "2026-12-31T10:00:00+09:00",
-      "feed": "머니투데이"
+      "feed": "키워드: 간편결제"
     },
     {
-      "id": "6dfd9f2bcce73ade8e2eee9a0507a5054f471104",
-      "title": "[신년사] 이동철 여신금융협회장 “AI 에이전트 결제, 인프라 검증해 공동 기준 마련”",
-      "source": "헤럴드경제",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UU09yLWhZdDZUeUt0R01BRGRCOW9leDMxNlV4RWpmNjA3eDFBeTNlX2VJeXJ0LWgzUTQxNmZyc2VnN1h5ZktMQ2VQU3czUVU4Y1JOVm9n?oc=5",
-      "publishedAt": "2026-12-31T09:58:09+09:00",
-      "feed": "키워드: AI 에이전트 결제"
+      "id": "be389f0a723b5661cdc740126675a2d1fa218b3d",
+      "title": "가맹점주 10%만 모여도 협상 의무…담합반복 사업자 공공입찰 막힌다",
+      "source": "머니투데이",
+      "description": "앞으로 가맹본부(프랜차이즈 본사)는 가맹점주 10% 이상 또는 본부 규모별 일정 수 이상이 가입한 점주단체의 요청이 있으면 협의에 응해야 한다. 점주 50명 미만 브랜드의 경우 5명의 점주만 모여도 단체 등록이 가능하다. 담합 반복 사업자의 공공입찰 참여 제한은 강화된다. 일정 규모 이상인 해외 통신판매중개자·통신판매업자는 국내 대리인을 의무적으로 지정해야 한다. 31일 정부가 발표한 2027년부터 이렇게 달라집니다 에 따르면 같은 프랜차이즈 브랜드의 가맹점주 10% 이상이 모이거나 브랜드 규모별 일정 인원 요건을 충족하면 점주단체로 등록해 가맹본부에 거래조건 변경 등을 위한 협의를 요청할 수 있다....",
+      "link": "https://www.mt.co.kr/economy/2026/12/31/2026123108185471539",
+      "publishedAt": "2026-12-31T10:00:00+09:00",
+      "feed": "머니투데이"
     },
     {
       "id": "ce85d603ce4ed5f309e88da16ebd93f4228e5570",
@@ -44,6 +251,15 @@
       "feed": "키워드: 스테이블코인 결제"
     },
     {
+      "id": "577368bec9658ce6c85dbf5cc3fef7cb2ab49cac",
+      "title": "[신년사] 김종현 핀테크산업협회장 “법정단체 전환 추진해 공적 역할 강화”",
+      "source": "헤럴드경제",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE8zQ0xmS3pxazQ0aWN2UGRtSEdjbHRUVS1WS0tTQmdXQm51Uzd3VmYtdjR4aGFvU3RBVGJpUzFiQ25hZEo4VGMteERxanhxWUwzaXp5WEVB?oc=5",
+      "publishedAt": "2026-12-31T09:47:46+09:00",
+      "feed": "키워드: 금융위원회 핀테크"
+    },
+    {
       "id": "cba5cd0d15200f5e3aa71d2292a9f06acaee3458",
       "title": "KT, '이음큐브'에 KTX 예매·결제 기능 탑재…생활밀착형 AI 강화",
       "source": "디지털투데이",
@@ -53,13 +269,13 @@
       "feed": "디지털투데이"
     },
     {
-      "id": "7de2b694f4a4436bb9f9a79ece2528682720538e",
-      "title": "[신년사] 이동철 여신금융협회장 \"스테이블코인·AI 결제, 새로운 성장 기회\"",
-      "source": "뉴스핌",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLWElWRnl3Vko3ZFBUUmwzSXVJQXFoa1dHdWtPeEJ5cHVUaS1xVWpHLU5NbDhUeFVXeS1YQVRXa2I2d0J1YWZGbnJlZ0J4QVNkc0YwQ3ItY0ctajFv?oc=5",
-      "publishedAt": "2026-12-31T09:19:00+09:00",
-      "feed": "키워드: 스테이블코인 결제"
+      "id": "7a8ebf8b4b57bfd158d7bf0be38c69d2c39f31f5",
+      "title": "구글, 31일 韓 인앱결제 수수료 개편…업계 “정부 시정명령 취지 온전히 못 담아”",
+      "source": "전자신문",
+      "description": "구글이 해가 바뀌기 직전인 31일부터 한국에서 새로운 인앱결제 수수료 정책을 시행한다. 지난 10월 방송미디어통신위원회의 과징금 부과 및 시정명령 의결 이후 내놓은 후속 조치지만, 국내 게임업계는 결제방식 선택권만 형식적으로 넓혔을 뿐 기존의 과도한 수수료 구조가 여전하다며 반발하고 있다. 특히 과거 위법행위로 발생한 피해에 대한 실질적 배상과 정부의 원상회복 조치가 병행돼야 한다는 목소리를 냈다. 구글이 새롭게 적용하는 수수료 정책에 따르면,",
+      "link": "https://www.etnews.com/20261231000014",
+      "publishedAt": "2026-12-31T09:30:05+09:00",
+      "feed": "전자신문"
     },
     {
       "id": "a76a744804016b5493b24a187d99eca6afac1c91",
@@ -80,15 +296,6 @@
       "feed": "디지털투데이"
     },
     {
-      "id": "d74d55b3f02495302400b011fc43abaeee1ddfd7",
-      "title": "간편결제 브랜드평판 1위 네이버페이…삼성페이·토스페이 뒤이어",
-      "source": "조세일보",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0yT2dobmxNY1ZWSVZlZDJrQUdIZ1FMUzN6RldmMkhpVW5IU1lwSTNfcnV5cWMtZHB1ZDRwRHpKUTR4eklUekRNV1F6NXI1OUpkMXM3YzBFams1V2Z1X1Uycl84TlJfUkwzeEI0TUpXbVRralJR?oc=5",
-      "publishedAt": "2026-12-31T09:00:54+09:00",
-      "feed": "키워드: 간편결제"
-    },
-    {
       "id": "781b2a3da19705362807a4ffcb4dca95b0d429cf",
       "title": "AI가 허무는 금융권 기술 장벽…결제 인프라 현대화 속도",
       "source": "디지털투데이",
@@ -96,15 +303,6 @@
       "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726666",
       "publishedAt": "2026-12-31T08:38:40+09:00",
       "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "d6b4e6fd71a51327cf0d8cc804955f7303ed21fc",
-      "title": "네이버페이, 간편결제 브랜드평판 2026년 12월...1위",
-      "source": "비욘드포스트",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tSkZIQVlxb3ZBM2JCQk9Gb0VvRjQxT2RpNnBLdmlacGdnR0ktMXJRRHJmT2c4eGVHbTZfQUdMTnRFaFdPZG5rNXQxTXdNSFFfV3FtV1NnVFRLQjJ2ejNSZU82RWhEWS10eDFHd2Z3ZlpWUXNsZEY3cno3cDY?oc=5",
-      "publishedAt": "2026-12-31T08:19:14+09:00",
-      "feed": "키워드: 간편결제"
     },
     {
       "id": "de17955f6bfe1fc6bd71f317cb9fbd1adaf50b02",
@@ -141,15 +339,6 @@
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NbmpmUVZ2bEd4b08xckEwWmFkN2VyWlhUTHpPZExENjgzMHcwUU1OeWRZaDY2RnFDRDRhaURtem5fLW00U2ZjbFdYZnFYWTI3ZVRrUHhOYnpFeC1BMnRIT1lJOGlMVjJCSkFXVw?oc=5",
       "publishedAt": "2026-12-31T07:17:15+09:00",
       "feed": "키워드: AI 에이전트 결제"
-    },
-    {
-      "id": "53d5d78386f13efd9c2bb03d41353aa88f84ec29",
-      "title": "공정위, 네이버파이낸셜·두나무 결합 금지…기존 플랫폼·스테이블코인 제동",
-      "source": "열린뉴스통신",
-      "description": "",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5rSmROajBRc3lZYmlUZUo4Zk1RWm45c09aaEcwZzZMeXFKRFAzeURYV0lTSDJmQVNFcnE4QVVLUVo2S1ZQbDl6WmF1M2ZSN2YtQnF5NVVmQzZPN0JsSGI1cUhSX0U?oc=5",
-      "publishedAt": "2026-12-31T07:16:09+09:00",
-      "feed": "키워드: 스테이블코인 결제"
     }
   ]
 }
