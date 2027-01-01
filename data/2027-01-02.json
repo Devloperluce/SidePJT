@@ -1,0 +1,171 @@
+{
+  "date": "2027-01-02",
+  "window": {
+    "from": "2027-01-01T07:00:00+09:00",
+    "to": "2027-01-02T01:39:58+09:00"
+  },
+  "generatedAt": "2027-01-02T07:38:21+09:00",
+  "overview": {
+    "headline": "AI 결제, 역할 분리와 승인 절차로 모인다",
+    "points": [
+      "결제 표준·문자 승인·침해 시나리오가 잇따르며 AI 결제의 안전장치가 구체화된다.",
+      "비자 정산과 국경 간 이동액 증가로 스테이블코인의 실사용 무게가 정산·송금에 실린다.",
+      "국내는 원화국제결제망과 예금토큰이 먼저 움직이고 원화 코인은 입법 촉구가 이어진다."
+    ]
+  },
+  "top3": [
+    "a0b537798257899ac91e7a9cc8fe242d83bf5e48",
+    "5ae343b0331dbd79dcaca582b19d58f1ead819b6",
+    "4a7b4578494657c5b38f276e84949b5d2d5c8fb5"
+  ],
+  "items": [
+    {
+      "id": "8cc88ae2fe0260117c66924b749d5abace516907",
+      "title": "비자, 스테이블코인 정산 연환산 250억달러",
+      "source": "토큰포스트",
+      "publishedAt": "2027-01-01T21:57:23+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGYkg0Qm1UclZkVjUtN05PclV5bVdPZF9fS1pkb1dqZDVXMm45dFJnME5JSjRYUGtuTW1FaThXemhKeXVWYXJRaTdkdE80Rk14dEVzTDVOXzdmSzJuNDVIQ9IBZkFVX3lxTE16NjFPdW8wNnh4V2Q2RVpIN0lXNmpreUlsTzl2U2h5NGJISURzcV83anhJOEd2dXVnNVc3NVFCajdjakxOOTdDMUhHT09zS20wZVgwUHRIWU05YmhMNnRSNkl5NEkwdw?oc=5",
+      "category": "settlement",
+      "summary": [
+        "비자의 스테이블코인 정산 규모가 연환산 250억달러에 이르렀다."
+      ],
+      "insight": "비자 코인 정산을 쓰는 발행사·매입사 조건을 찾아 우리 카드 정산 주기와 입금 시점을 비교.",
+      "importance": 2
+    },
+    {
+      "id": "90ecced5aea325fab9fb94d7a0e83dc6ac5db8b0",
+      "title": "Circle, 일상 결제용 스테이블코인 도입 확대 주도",
+      "source": "IDNFinancials",
+      "publishedAt": "2027-01-01T20:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOSzUtekI3eGxKNnRha24xMVRVb3JQMExiVzhaYmhOWHNKZGhxRzdVN1NDZjdKQ21aaTdxX29WUzhjSHA1R2k5VTZYLUlOWE1QT2tGNFY5TmJJRnlBSUF0ajVSU3RQbzBiN2hEUlRCYnJWMTBKZVRyTGo5VnBQWEpfNjJJdmk4Ykp0VDREbTNWQk1VcHFjQWp4ZnRHcGN3eEF0THZ4X3habjlsSVozTjd5eUl0a0R5NjFSU3FXWUVNeGlIX3RCd1ktNDk0anZqUWhBNkFRS1pvOThyVkVBeHR3Z09hOFJVLXdvY2RmU1Y5V051Q3ZCVlVXZGN4eW94Z3JFRVZGNXJYR2xRRjc0TUtMYkctUVhJTlcxT2xhZEhhS3cwcVRBNDN2WGg1d1RtVnFCTjd5VlBmLWR3djBobUJj?oc=5",
+      "category": "payment",
+      "summary": [
+        "서클이 일상 결제에 쓰는 스테이블코인의 도입 확대를 이끌고 있다."
+      ],
+      "insight": "서클이 내세우는 일상 결제 사례를 온라인·매장·송금으로 나눠 국내에 없는 유형을 표시.",
+      "importance": 1
+    },
+    {
+      "id": "9d8ec08d05f181b8ed9e52fb801fc97a06ad7db6",
+      "title": "장현국의 원체인, 헥토그룹과 맞손…게임·핀테크 협력 확대",
+      "source": "한스경제",
+      "publishedAt": "2027-01-01T18:30:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LYlRkMXc4bjMybnN1T3d5RlNNVVhqbjltUzFqOHd6aDBnR0dTZUJMVThQdVc2dzl1bGFVU2t3R2t6S0NOamU0UExvbFR0RWduRlU4QlJTTGNDMHQxdHMxd0RlSVA0a3F2RFNj0gFvQVVfeXFMUE9XbHl4NEhFR0tMSWc1b2hzd2k4WE1mRW9XY1lXQmhUTDBCd1pQbG5UVnR2d3ZPcWc3X1pHQW12dnNOcGd1bEhMT0ZSdU5mSWllaG5LeU9fbDRWMHUzc2JvOTFoLTFKZXluNWJFLWdz?oc=5",
+      "category": "market",
+      "summary": [
+        "장현국 대표의 원체인이 헥토그룹과 손잡고 게임·핀테크 협력을 넓힌다."
+      ],
+      "insight": "헥토의 원스토어 코인 결제 탑재 건과 묶어 게임 결제에서 헥토가 맡는 구간을 도식화.",
+      "importance": 2
+    },
+    {
+      "id": "bb791960b8bfaefa6dda6042bbcabf7c29f0c2b4",
+      "title": "“원화 스테이블코인 더 늦출 수 없다”…민병덕 의원, 포스텍 블록체인·디지털자산 전문가과정 12기 개강 특강",
+      "source": "블록체인투데이",
+      "publishedAt": "2027-01-01T12:29:59+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1hNV90N09UYXpBR1BVaTlqZ01Ia0N5cUpYai1WMEJCUThGZmMtaFZpZzFjQzRXUGdVcFlrLVQwdTJqSUU1QlBiWGwtdUF1WXdFVVoxSW1jTHkzeHh0QldJcDZ3TlBCMHVlRGJnWm5GTmU?oc=5",
+      "category": "regulation",
+      "summary": [
+        "민병덕 의원이 포스텍 과정 특강에서 원화 스테이블코인을 더 늦출 수 없다고 말했다."
+      ],
+      "insight": "원화 스테이블코인 법안별 발행 자격과 유통 규정 차이를 표로 만들어 PG 영향 항목을 표시.",
+      "importance": 1
+    },
+    {
+      "id": "a0b537798257899ac91e7a9cc8fe242d83bf5e48",
+      "title": "[카드뉴스] AI에이전트 결제 '이런 사고' 어떻게 막을까",
+      "source": "지디넷코리아",
+      "publishedAt": "2027-01-01T10:00:03+09:00",
+      "link": "https://zdnet.co.kr/view/?no=20270101084300",
+      "category": "ai_agent",
+      "summary": [
+        "금융보안원이 AI 에이전트의 6대 침해 시나리오와 사전 방어선을 제시했다.",
+        "조회용 AI의 무단 이체, 계좌번호 바꿔치기, 임의·중복 결제 등이 위협으로 꼽혔다.",
+        "대응책에는 위변조 방지 로그 보관과 전용 API·최소 권한 부여가 담겼다."
+      ],
+      "insight": "6대 시나리오를 우리 결제 API에 대입해 권한 분리·중복 결제 차단·로그 보관의 빈 곳을 표시.",
+      "importance": 3,
+      "why": [
+        "AI 에이전트가 송금·결제까지 대신하면 오작동이나 해킹이 곧바로 금전 피해로 이어진다.",
+        "이 방안이 금융권 점검 기준으로 쓰이면 PG의 AI 결제 연동 요건도 구체화될 수 있다."
+      ]
+    },
+    {
+      "id": "d387622d108ba6d9e1173211ab35ead8db027d00",
+      "title": "암호화폐 업계 2027년 최대 과제 '실사용·보안'",
+      "source": "디지털투데이",
+      "publishedAt": "2027-01-01T09:30:27+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726841",
+      "category": "market",
+      "summary": [
+        "암호화폐 업계 경영진들이 2027년 과제로 투기보다 실사용 확대를 꼽았다.",
+        "국경 간 스테이블코인 이동액은 6월까지 1년간 2203억달러로 77.5% 늘었다.",
+        "반면 스테이블코인 시가총액은 2026년 들어 7.4% 줄어 2774억달러다."
+      ],
+      "insight": "해외 정산 상위 국가를 골라 은행 송금과 스테이블코인의 수수료·입금 소요 시간을 비교.",
+      "importance": 2
+    },
+    {
+      "id": "5ae343b0331dbd79dcaca582b19d58f1ead819b6",
+      "title": "새해 달라지는 금융제도...포용금융 확대·디지털 금융 고도화",
+      "source": "디지털투데이",
+      "publishedAt": "2027-01-01T08:03:14+09:00",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726805",
+      "category": "regulation",
+      "summary": [
+        "2027년 원화국제결제망이 가동되고 예금토큰 실거래가 확대될 전망이다.",
+        "금융권이 블록체인을 쓸 수 있도록 망분리 규제도 개선된다.",
+        "대안신용평가 활용과 업권 간 협업을 통한 포용금융 공급도 본격 추진된다."
+      ],
+      "insight": "원화국제결제망·예금토큰·망분리 완화의 시행 시점을 올해 정산·해외결제 로드맵에 표시.",
+      "importance": 3,
+      "why": [
+        "망분리는 내부망과 외부망을 나누는 규제로, 금융권의 신기술 도입을 늦춘다는 지적을 받아 왔다.",
+        "원화 결제망과 예금토큰이 함께 넓어지면 정산·해외송금의 경로 선택지가 늘 수 있다."
+      ]
+    },
+    {
+      "id": "4a7b4578494657c5b38f276e84949b5d2d5c8fb5",
+      "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+      "source": "지디넷코리아",
+      "publishedAt": "2027-01-01T07:54:30+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80d1pVeVo2Zno2Q3ozMld4Ymc0Vi1KeHF0aHQ2VnFOeFJ2azN3aHIzRlh4aUs3YUlrWXhMMEswTG1vY0lzSzdaTDhuemR3Yk5ldjh0a193?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "일반 에이전트와 금융 에이전트를 나눠 챗GPT에 카드번호를 넘기지 않는 결제 표준이 가동됐다."
+      ],
+      "insight": "주문은 일반 AI, 결제는 금융 에이전트가 맡는 흐름을 그려 우리 결제창이 들어갈 위치를 정하기.",
+      "importance": 3,
+      "why": [
+        "범용 AI에 카드번호를 직접 넘기면 정보 유출과 무단 결제 위험이 커진다.",
+        "역할 분리가 표준이 되면 PG는 금융 에이전트 쪽 연동 규격을 새로 맞춰야 할 수 있다."
+      ]
+    },
+    {
+      "id": "8be8b604593ccd6ac2cd14239f1effb70e8231db",
+      "title": "[AI픽] SKT, AI가 결제하기 전 '문자 승인'…글로벌 표준화 제안",
+      "source": "매일경제 마켓",
+      "publishedAt": "2027-01-01T07:29:31+09:00",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5WQ3Vha3YxLTVQeVBQVTFGdzlTTE9uV1ZpQ19NaWxZeWdRR2pqei1LUmRqNTNvclhyYm9SWE1Lcl9fbklNTW5mNGFseUVXYnRXRWc?oc=5",
+      "category": "ai_agent",
+      "summary": [
+        "SKT가 AI가 결제하기 전 문자로 승인받는 방식을 글로벌 표준으로 제안했다."
+      ],
+      "insight": "AI 결제 승인 수단으로 문자·앱 푸시·패스키의 이탈 가능성과 탈취 위험을 한 표로 비교.",
+      "importance": 2
+    },
+    {
+      "id": "e32aa19fb9b8957f00961b02d694b3bc119efece",
+      "title": "[금융 빅블러 ③] 카드없는 결제 시대… 무한경쟁 시작됐다",
+      "source": "IT조선",
+      "publishedAt": "2027-01-01T07:00:00+09:00",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5Bc0ZUUFV5bTU0cnIyT3ZMd2dLRDhucEhDenJoZjNKTk9UQnlXU0t1WlRYdzdQLWlBX1JMY1hwU0lRVEZPWUQxM2Rocy1BQWJWaTlIM0ZycmgwZ3pDUlJnVFhxUm1tR3JieVlwWnJ0T23SAXRBVV95cUxQVHBVWENwSmdnaUItcG1XTXFxVUZMcEh2TV9RNUtZRGRTSUJabUp4UTRBdWNjU3lPak10c0N4aVMtZEtxUFJ5a0FOTEVkYVhhS05RanJrY3FaZUUtS25WTUsweUVmSG4tSG1fTDhDdWs0X2xPMA?oc=5",
+      "category": "market",
+      "summary": [
+        "IT조선이 금융 빅블러 연재에서 카드 없는 결제 시대의 무한경쟁을 다뤘다."
+      ],
+      "insight": "최근 석 달 결제액을 실물카드·간편결제·계좌로 나눠 카드 없는 결제 비중 변화를 확인.",
+      "importance": 1
+    }
+  ]
+}
