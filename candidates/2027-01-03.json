@@ -2,9 +2,46 @@
   "date": "2027-01-03",
   "window": {
     "from": "2027-01-02T07:00:00+09:00",
-    "to": "2027-01-02T08:34:25+09:00"
+    "to": "2027-01-02T15:06:02+09:00"
   },
   "rules": "독자: 결제·PG·정산 서비스를 만드는 회사의 상품기획자. 출근 전에 5분 안에 읽는다.\n\n[category] payment(결제·PG·간편결제) | settlement(정산·송금·외환) | ai_agent(AI·에이전트 결제) | regulation(규제·정책·당국) | market(경쟁사·투자·시장) 중 하나\n\n[summary] 문장 배열\n- 리드(설명)가 있으면 2~3문장, 없으면 제목으로 알 수 있는 사실만 1문장.\n- 누가 / 무엇을 / 언제·얼마나를 구체적으로. 회사명·서비스명·숫자를 살린다.\n- 기사 문장을 그대로 옮기지 말고 자기 말로 다시 쓴다. 각 문장 60자 이내, \"~다.\"로 끝낸다.\n- 리드·제목에 없는 사실은 쓰지 않는다. 추측은 summary가 아니라 insight에서만, \"~일 수 있다\"로.\n\n[insight] 상품기획자가 오늘 할 일 또는 던질 질문 1문장 (70자 이내)\n- 이 기사 때문에 무엇을 확인·비교·준비해야 하는지 구체적으로 쓴다.\n- 나쁜 예: \"관련 수요를 확인할 필요.\" / \"동향을 지켜볼 필요.\"\n- 좋은 예: \"토스·카카오페이와 본인확인 단계 수를 비교해 가입 이탈 구간을 점검.\" / \"원화 스테이블코인 정산 시 가맹점 수수료 구조가 어떻게 바뀔지 시나리오 정리.\"\n\n[importance] 1~3 정수\n- 3: 규제·제도 변화, 대형 사업자의 신규 결제 서비스 출시, 시장 구조를 바꾸는 사건 (하루 0~3건)\n- 2: 경쟁사 기능 업데이트, 제휴, 투자 유치, 실적\n- 1: 행사·시상·인사·단신·홍보성 기사\n\n[why] 그날 가장 중요한 3건에만 (importance 3, 3건이 안 되면 importance 2 중 가장 중요한 기사로 채움). \"왜 중요한가\" 2문장 (각 60자 이내)\n- 1문장: 이 일이 왜 생겼는지 배경. 기사에 없는 배경은 널리 알려진 사실만 쓴다.\n- 2문장: 결제·핀테크 업계에 어떤 의미인지. 전망은 \"~수 있다\"로.\n- 나머지 기사는 why를 쓰지 않는다.\n\n[relevant] true/false\n- 결제·송금·정산·핀테크 서비스나 그 규제와 직접 관련이 없으면 false\n  (일반 증시·투자·코인 시세·보안·부동산 기사, 쇼핑 할인 홍보 글 등)",
   "overviewRules": "[_overview] 오늘 브리프 전체를 보고 쓴다.\n- headline: 오늘 흐름을 한 문장으로 (35자 이내, 마침표 없이). 예: \"원화 스테이블코인, 결제 실사용 논의로 넘어간다\"\n- points: 3개. 각 60자 이내 문장. 가능하면 기사 여러 건을 묶은 흐름으로 쓰고, 단일 기사 요약을 반복하지 않는다.",
-  "items": []
+  "items": [
+    {
+      "id": "2d6081fd1acb11b3fbabb497ae8300bdc381129e",
+      "title": "[디깅노트] 원화코인 써보기도 전 독점 걱정…네이버·두나무 막은 공정위",
+      "source": "블로터",
+      "description": "원화 스테이블코인을 누가 쓸지도 모르는데 한국은 벌써 누가 시장을 독차지할지부터 걱정한다. 네이버와 두나무가 자본을 합칠지 제휴에 그칠지는 돈을 거는 두 회사가 판단할 문제다. 그렇게 내놓은 결제수단이 쓸 만한지는 소비자가 써보고 가릴 일이다. 걸음마도 떼지 못한 시장에서 독점이 두렵다고 공정위가 기업의 도전 방식부터 정하고 소비자가 써볼 기회까지 거둬들이면 대체 이 산업은 언제 클 수 있을까.금융위원회가 2026년 11월24일 내놓은 법안에는 은행권이 과반 지분을 보유한 컨소시엄부터 원화 스테이블코인 발행을 허용하되 핀테크 기업도",
+      "link": "https://www.bloter.net/news/articleView.html?idxno=682918",
+      "publishedAt": "2027-01-02T14:00:00+09:00",
+      "feed": "블로터"
+    },
+    {
+      "id": "8059e8d9f799538ce83b6bb0be04c3669bfc269c",
+      "title": "한국은행 예금토큰 내달 실거래…카드사 결제망 흔들린다",
+      "source": "자본시장뉴스",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBHWlA4R0Zhd0ZtM2dPdmJ1dXVQbU1KLWM3Rjl2MGJpY3VSWWJmSDE2M1NIQUpuZmM5d2pIZ2NvRXB3T196eU5GQm11UDhBTWtkdUN1Ti1ZR1A1N3dzNzVIN1gwYUlZOTlh?oc=5",
+      "publishedAt": "2027-01-02T13:30:00+09:00",
+      "feed": "키워드: 스테이블코인 결제"
+    },
+    {
+      "id": "f1b6898583fe0f913f1d17c1ca6413bf79bad3eb",
+      "title": "바이낸스 월렛, 릴레이 프로토콜 보안 사고에 서비스 제공 중단",
+      "source": "디지털투데이",
+      "description": "암호화폐 거래소 바이낸스가 운영하는 지갑 서비스 바이낸스 월렛이 외부 릴레이 프로토콜이 제공하는 서비스를 중단했다고 로이터가 1일(현지시간) 보도했다.보도에 따르면 릴레이는 보안 사고가 발생하자 지원하는 모든 블록체인에서 운영을 중단했다.바이낸스 월렛도 이에 따라 서비스를 중단했다. 릴레이는 사용자들이 서로 다른 블록체인 네트워크 간에 암호화폐를 옮기거나 교환할 수 있게 해주는 서비스다.바이낸스 월렛은 사용자들이 암호화폐를 다른 블록체인으로 옮길 때 릴레이를 이용하지 못하게 막았다. 사고와 관련된 스마트",
+      "link": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=726875",
+      "publishedAt": "2027-01-02T11:00:48+09:00",
+      "feed": "디지털투데이"
+    },
+    {
+      "id": "da78bc0a36d651cf6eb76a1444f8476deaf22347",
+      "title": "“송금·결제는 AI가, 최종 승인은 소비자가”···금융위, 금융거래 대행 실증 나선다",
+      "source": "시사저널e",
+      "description": "",
+      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYcU15c09Va25GYzNJR2NXbHNaa281VkQ4VE9SMzN0OENSX2NxM28ydF80YTduaHhwa1VJNUs0T0l1WWRUVG5wR3FXaGpLNnBsTU9DTWxoYnpTbi1GMzJ3ejZQV0xyVDZxekxZNDJZWnZVd9IBdkFVX3lxTE1NQmk3U1l6ZWdPZDRwRVljdGRSRlctd01ka0kxVDRNSUZMYy1rYlBwYm52anNwNWR5dGIyRC12djJoYnU0MkFPZVNOMHotaFRZLWRPQ21qSDM2MW1TUlByd0ZOWUUxeGJ2a3ZuZm5NWXN5cnZfYWc?oc=5",
+      "publishedAt": "2027-01-02T08:20:00+09:00",
+      "feed": "키워드: AI 에이전트 결제"
+    }
+  ]
 }
